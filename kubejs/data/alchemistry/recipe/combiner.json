@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "machines",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "U": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "R": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "pattern": [
+    "RDR",
+    "UQU",
+    "RPR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemistry:combiner"
+  }
+}

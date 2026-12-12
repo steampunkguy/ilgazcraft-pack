@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:ore_laser_base"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "f": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "b": {
+      "item": "bosses_of_mass_destruction:void_thorn"
+    },
+    "m": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "g": {
+      "tag": "c:gears/diamond"
+    },
+    "r": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "PfL",
+    "bmb",
+    "grg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:ore_laser_base"
+  }
+}

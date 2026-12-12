@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:storage_blocks/refined_obsidian"
+    },
+    "G": {
+      "tag": "c:ingots/refined_glowstone"
+    }
+  },
+  "pattern": [
+    " I ",
+    "IGI",
+    " I "
+  ],
+  "result": {
+    "count": 18,
+    "id": "mekanism:teleporter_frame"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "W": {
+      "item": "cataclysm:lava_power_cell"
+    },
+    "C": {
+      "tag": "c:circuits/ultimate"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "Q": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "A": {
+      "tag": "c:pellets/polonium"
+    }
+  },
+  "pattern": [
+    "PWP",
+    "CXC",
+    "QAQ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:modification_station"
+  }
+}

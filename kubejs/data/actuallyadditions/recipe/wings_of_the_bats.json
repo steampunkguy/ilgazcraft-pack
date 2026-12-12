@@ -1,0 +1,40 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "actuallyadditions:wings_of_the_bats"
+  },
+  "ingredients": [
+    {
+      "item": "actuallyadditions:bats_wing"
+    },
+    {
+      "item": "actuallyadditions:bats_wing"
+    },
+    {
+      "item": "actuallyadditions:bats_wing"
+    },
+    {
+      "item": "actuallyadditions:bats_wing"
+    },
+    {
+      "item": "actuallyadditions:bats_wing"
+    },
+    {
+      "item": "actuallyadditions:bats_wing"
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    {
+      "item": "irons_spellbooks:ender_upgrade_orb"
+    }
+  ],
+  "input": {
+    "item": "actuallyadditions:ender_star"
+  },
+  "power_cost": 1000000
+}

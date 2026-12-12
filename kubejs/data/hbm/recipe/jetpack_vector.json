@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "hbm:tank_steel"
+    },
+    "C": {
+      "item": "hbm:circuit_advanced"
+    },
+    "M": {
+      "item": "hbm:motor"
+    },
+    "J": {
+      "item": "hbm:jetpack_break"
+    },
+    "B": {
+      "tag": "c:bolts/dura_steel"
+    },
+    "X": {
+      "tag": "c:ingots/tough_alloy"
+    }
+  },
+  "pattern": [
+    "TCT",
+    "MJM",
+    "BXB"
+  ],
+  "result": {
+    "id": "hbm:jetpack_vector"
+  }
+}

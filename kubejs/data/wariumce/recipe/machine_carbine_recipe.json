@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aI ",
+    "bc ",
+    "M d"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:small_bored_barrel"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "b": {
+      "item": "wariumce:wood_component"
+    },
+    "c": {
+      "item": "wariumce:advanced_automatic_rifle_receiver"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "d": {
+      "item": "wariumce:rifle_stock"
+    }
+  },
+  "result": {
+    "id": "wariumce:machine_carbine",
+    "count": 1
+  }
+}

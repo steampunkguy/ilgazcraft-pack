@@ -1,0 +1,7 @@
+{
+  "__comment": "Pack fix 2026-12-06: goetyominus:thrasher_servant needs Upgrade Aquatic, which isn't installed, so this tag failed to load. Kept as optional.",
+  "replace": true,
+  "values": [
+    {"id": "goetyominus:thrasher_servant", "required": false}
+  ]
+}

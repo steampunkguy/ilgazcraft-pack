@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "C": {
+      "tag": "c:storage_blocks/copper"
+    },
+    "S": {
+      "tag": "c:stones"
+    },
+    "X": {
+      "item": "undergarden:froststeel_block"
+    }
+  },
+  "pattern": [
+    " K ",
+    "HCH",
+    "SXS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "theurgy:distiller"
+  }
+}

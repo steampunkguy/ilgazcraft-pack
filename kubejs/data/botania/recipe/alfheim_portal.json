@@ -1,0 +1,76 @@
+{
+  "type": "astralsorcery:altar_crafting",
+  "base_focus_shatter_chance": 0.0,
+  "duration": 200,
+  "effects": [
+    "astralsorcery:default_altar_sparkle",
+    "astralsorcery:default_central_beam",
+    "astralsorcery:default_lumen_input",
+    "astralsorcery:default_relay_input"
+  ],
+  "grid": {
+    "key": {
+      "W": {
+        "type": "item",
+        "ingredient": {
+          "tag": "botania:livingwood_logs"
+        }
+      },
+      "T": {
+        "type": "item",
+        "ingredient": {
+          "tag": "botania:terrasteel_nuggets"
+        }
+      },
+      "H": {
+        "type": "item",
+        "ingredient": {
+          "item": "malum:hallowed_gold_ingot"
+        }
+      },
+      "R": {
+        "type": "item",
+        "ingredient": {
+          "item": "astralsorcery:resonating_gem"
+        }
+      },
+      "I": {
+        "type": "item",
+        "ingredient": {
+          "item": "astralsorcery:illumination_powder"
+        }
+      }
+    },
+    "pattern": [
+      "WTW",
+      "HRH",
+      "WTW"
+    ],
+    "relay_pattern": [
+      "I   I",
+      "     ",
+      "     ",
+      "     ",
+      "I   I"
+    ]
+  },
+  "may_chain": false,
+  "only_night": true,
+  "output_modifiers": [],
+  "outputs": [
+    {
+      "count": 1,
+      "id": "botania:alfheim_portal"
+    }
+  ],
+  "required_additional_inputs": [],
+  "required_fluid": [
+    {
+      "amount": 1000,
+      "id": "astralsorcery:liquid_starlight"
+    }
+  ],
+  "required_lumen": [],
+  "required_starlight": [],
+  "required_type": "luminance"
+}

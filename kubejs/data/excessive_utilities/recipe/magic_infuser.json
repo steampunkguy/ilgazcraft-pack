@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "excessive_utilities:magical_wood"
+    },
+    {
+      "item": "minecraft:enchanting_table"
+    },
+    {
+      "item": "minecraft:enchanting_table"
+    },
+    [
+      {
+        "tag": "c:ingots/steel"
+      },
+      {
+        "tag": "c:plates/steel"
+      },
+      {
+        "tag": "c:ingots/brass"
+      },
+      {
+        "item": "create:brass_casing"
+      },
+      {
+        "item": "create:precision_mechanism"
+      },
+      {
+        "item": "create:electron_tube"
+      },
+      {
+        "item": "create:sturdy_sheet"
+      },
+      {
+        "item": "immersiveengineering:component_steel"
+      },
+      {
+        "item": "tfmg:steel_mechanism"
+      },
+      {
+        "item": "actuallyadditions:empowered_restonia_crystal"
+      },
+      {
+        "item": "embers:dawnstone_ingot"
+      },
+      {
+        "item": "naturesaura:infused_iron"
+      },
+      {
+        "item": "naturesaura:sky_ingot"
+      },
+      {
+        "item": "eidolon_repraised:pewter_ingot"
+      },
+      {
+        "tag": "c:ingots/arcane_gold"
+      },
+      {
+        "item": "eidolon_repraised:lesser_soul_gem"
+      },
+      {
+        "item": "aether:zanite_gemstone"
+      },
+      {
+        "item": "aether:enchanted_gravitite"
+      }
+    ]
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:magic_infuser"
+  }
+}

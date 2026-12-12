@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rlr",
+    "gqg",
+    "hhh"
+  ],
+  "key": {
+    "r": {
+      "item": "minecraft:iron_ingot"
+    },
+    "l": {
+      "item": "tfmg:transistor"
+    },
+    "g": {
+      "item": "minecraft:dropper"
+    },
+    "q": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "h": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "result": {
+    "id": "cyclic:collector"
+  }
+}

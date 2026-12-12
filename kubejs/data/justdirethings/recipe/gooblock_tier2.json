@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "justdirethings",
+  "key": {
+    "b": {
+      "item": "minecraft:blaze_powder"
+    },
+    "D": {
+      "item": "embers:dawnstone_ingot"
+    },
+    "w": {
+      "item": "minecraft:nether_wart"
+    },
+    "g": {
+      "item": "justdirethings:gooblock_tier1"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    "bDb",
+    "wgw",
+    "bSb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:gooblock_tier2"
+  }
+}

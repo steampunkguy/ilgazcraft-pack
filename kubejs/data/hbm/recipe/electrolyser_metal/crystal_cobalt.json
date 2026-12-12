@@ -1,0 +1,25 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_cobalt",
+  "molten": [
+    {
+      "material": "cobalt",
+      "amount": 216
+    },
+    {
+      "material": "iron",
+      "amount": 288
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "immersiveengineering:dust_copper",
+      "count": 4
+    },
+    {
+      "id": "hbm:powder_lithium_tiny",
+      "count": 3
+    }
+  ],
+  "order": 17
+}

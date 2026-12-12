@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "h": {
+      "tag": "c:nuggets/iron"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "P": {
+      "item": "create:piston_extension_pole"
+    }
+  },
+  "pattern": [
+    "hSh",
+    " B ",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createbigcannons:cannon_builder"
+  }
+}

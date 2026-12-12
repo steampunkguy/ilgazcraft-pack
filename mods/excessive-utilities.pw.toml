@@ -1,0 +1,14 @@
+name = "Excessive Utilities"
+filename = "excessive-utilities-1.21.1-1.12.0-build.77.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "b9d26e6fbff1b2b26f7f0bce8de231cd3cb0f9cd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9515038
+project-id = 1482270

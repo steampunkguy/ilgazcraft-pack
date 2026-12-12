@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    }
+  ],
+  "type": "immersiveengineering:crusher",
+  "energy": 6000,
+  "input": {
+    "item": "evilcraft:dark_ore_deepslate"
+  },
+  "result": {
+    "basePredicate": {
+      "item": "evilcraft:dark_gem"
+    },
+    "count": 5
+  },
+  "secondaries": [
+    {
+      "chance": 0.5,
+      "output": {
+        "item": "evilcraft:dark_gem"
+      }
+    }
+  ]
+}

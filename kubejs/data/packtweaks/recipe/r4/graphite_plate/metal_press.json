@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
+    }
+  ],
+  "type": "immersiveengineering:metal_press",
+  "energy": 2400,
+  "input": {
+    "tag": "c:ingots/graphite"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "result": {
+    "id": "nuclearcraft:graphite_plate"
+  }
+}

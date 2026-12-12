@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PBP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/titanium"
+    },
+    "B": {
+      "tag": "c:storage_blocks/titanium"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:solid_titanium_machine_casing"
+  }
+}

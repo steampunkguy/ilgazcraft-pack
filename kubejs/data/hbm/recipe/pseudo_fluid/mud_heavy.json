@@ -1,0 +1,11 @@
+{
+  "type": "hbm:pseudo_fluid",
+  "name": "MUD_HEAVY",
+  "consumed": 500,
+  "produced": 0,
+  "outputs": [
+    "immersiveengineering:dust_iron",
+    "hbm:dust",
+    "hbm:nuclear_waste_tiny"
+  ]
+}

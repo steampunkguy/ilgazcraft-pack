@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "forbidden_arcanus:rune"
+    },
+    {
+      "item": "forbidden_arcanus:mundabitur_dust"
+    },
+    {
+      "tag": "c:storage_blocks/starcore"
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    {
+      "item": "ntmspace:raw_australium"
+    },
+    {
+      "item": "cataclysm:remnant_skull"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "forbidden_arcanus:quantum_core"
+  }
+}

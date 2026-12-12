@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "n": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "h": {
+      "item": "neovitae:hellforged_parts"
+    },
+    "T": {
+      "item": "eternal_starlight:thermal_springstone"
+    },
+    "r": {
+      "item": "neovitae:rune_capacity"
+    },
+    "X": {
+      "tag": "c:gems/starcore"
+    },
+    "s": {
+      "tag": "minecraft:stone_crafting_materials"
+    }
+  },
+  "pattern": [
+    "nhn",
+    "TrX",
+    "nsn"
+  ],
+  "result": {
+    "count": 1,
+    "id": "neovitae:rune_2_capacity"
+  }
+}

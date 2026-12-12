@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gateways"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "lidgazcraft"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ATA",
+    "CEC",
+    "ATA"
+  ],
+  "key": {
+    "A": {
+      "item": "elementalcraft:swift_alloy_ingot"
+    },
+    "C": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "E": {
+      "item": "minecraft:nether_star"
+    },
+    "T": {
+      "type": "neoforge:components",
+      "items": "lidgazcraft:boss_trophy",
+      "components": {
+        "lidgazcraft:boss": "legendary_monsters:overgrown_colossus"
+      },
+      "strict": false
+    }
+  },
+  "result": {
+    "id": "gateways:gate_pearl",
+    "count": 1,
+    "components": {
+      "gateways:gateway": "packtweaks:mythic/tier5"
+    }
+  }
+}

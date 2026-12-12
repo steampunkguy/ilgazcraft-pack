@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 6.0,
+  "ingredient": {
+    "item": "hbm:raw_tungsten"
+  },
+  "result": {
+    "id": "hbm:ingot_tungsten"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

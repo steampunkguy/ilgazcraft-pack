@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "inventorypets:pet_meta_50"
+  },
+  "ingredients": [
+    {
+      "tag": "inventorypets:legendary_pets"
+    },
+    {
+      "tag": "inventorypets:legendary_pets"
+    },
+    {
+      "tag": "inventorypets:nonlegendary_pets"
+    },
+    {
+      "tag": "inventorypets:nonlegendary_pets"
+    },
+    {
+      "item": "draconicevolution:wyvern_core"
+    },
+    {
+      "item": "elementalcraft:fireite_ingot"
+    }
+  ]
+}

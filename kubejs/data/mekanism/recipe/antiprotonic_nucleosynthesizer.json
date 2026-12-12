@@ -1,0 +1,35 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "#": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "C": {
+      "tag": "c:circuits/ultimate"
+    },
+    "A": {
+      "tag": "c:pellets/antimatter"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "U": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "pattern": [
+    "#K#C#K#",
+    "AKUXUKA",
+    "#KOOOK#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:antiprotonic_nucleosynthesizer"
+  }
+}

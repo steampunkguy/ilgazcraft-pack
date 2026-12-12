@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "g": {
+      "tag": "c:ingots/gold"
+    },
+    "i": {
+      "tag": "c:ingots/copper"
+    },
+    "l": {
+      "item": "twilightforest:tanned_leather"
+    },
+    "M": {
+      "item": "mahoutsukai:mana_circuit"
+    },
+    "c": {
+      "tag": "c:gems/carminite"
+    },
+    "N": {
+      "item": "irons_spellbooks:nature_upgrade_orb"
+    }
+  },
+  "pattern": [
+    "g g",
+    "ili",
+    "McN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "twilightforest:travellers_wings"
+  }
+}

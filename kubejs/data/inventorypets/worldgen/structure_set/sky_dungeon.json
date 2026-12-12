@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "inventorypets:sky_dungeon",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1200354918,
+    "spacing": 48,
+    "separation": 36
+  }
+}

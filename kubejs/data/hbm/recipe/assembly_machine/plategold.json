@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.plategold",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/gold"
+    }
+  ],
+  "output_items": [
+    "create:golden_sheet"
+  ],
+  "duration": 60,
+  "power": 100,
+  "blueprint_pools": [
+    "alt.plates"
+  ],
+  "auto_switch_group": "autoswitch.plates",
+  "order": 256
+}

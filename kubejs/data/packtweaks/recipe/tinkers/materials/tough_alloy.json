@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/tough_alloy"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/tough_alloy"
+  },
+  "material": "packtweaks:tough_alloy",
+  "needed": 1,
+  "value": 1
+}

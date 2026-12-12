@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aLa",
+    "cMc",
+    "adX"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:reactioncomponent"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "c": {
+      "item": "wariumce:neutron_reflector"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "d": {
+      "item": "wariumce:advanced_component"
+    },
+    "X": {
+      "tag": "packtweaks:pit_hearts"
+    }
+  },
+  "result": {
+    "id": "wariumce:breeder_reactor_core",
+    "count": 1
+  }
+}

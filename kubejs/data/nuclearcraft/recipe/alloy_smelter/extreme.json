@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/extreme"
+      }
+    }
+  ],
+  "type": "nuclearcraft:alloy_smelter",
+  "energy_per_tick": 55,
+  "item_inputs": [
+    {
+      "count": 3,
+      "tag": "c:dusts/tough_alloy"
+    },
+    {
+      "count": 3,
+      "tag": "c:dusts/hard_carbon"
+    }
+  ],
+  "item_outputs": [
+    {
+      "count": 2,
+      "tag": "c:ingots/extreme"
+    }
+  ],
+  "process_time": 200
+}

@@ -1,0 +1,24 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "createpropulsion:deepslate_platinum_ore"
+    }
+  ],
+  "results": [
+    {
+      "id": "createpropulsion:crushed_raw_platinum"
+    },
+    {
+      "chance": 0.75,
+      "count": 4,
+      "id": "create:experience_nugget"
+    }
+  ],
+  "processingTime": 250,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

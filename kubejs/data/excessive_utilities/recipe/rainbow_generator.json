@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "T": {
+      "item": "excessive_utilities:rainbow_generator_top_slab"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "B": {
+      "item": "excessive_utilities:rainbow_generator_bottom_slab"
+    }
+  },
+  "pattern": [
+    "KTK",
+    "QBQ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:rainbow_generator"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "nuclearcraft:assembler",
+  "item_inputs": [
+    {
+      "count": 4,
+      "tag": "c:pellets/polonium"
+    },
+    {
+      "count": 1,
+      "item": "mekanismgenerators:fusion_reactor_frame"
+    },
+    {
+      "count": 1,
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    {
+      "count": 1,
+      "item": "nuclearcraft:thermoconducting_ingot"
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mekanism:sps_casing"
+    }
+  ],
+  "energy_per_tick": 200,
+  "process_time": 400
+}

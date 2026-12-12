@@ -1,0 +1,20 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.stainless",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/steel"
+    },
+    {
+      "ingredient": "#c:ingots/nickel_pure"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "modern_industrialization:stainless_steel_ingot",
+      "count": 2
+    }
+  ],
+  "duration": 400,
+  "order": 17
+}

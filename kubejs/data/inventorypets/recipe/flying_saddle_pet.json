@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_flying_saddle"
+  },
+  "pattern": [
+    "OXO",
+    "YDY",
+    "OXO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "O": {
+      "item": "minecraft:diamond"
+    },
+    "D": {
+      "item": "inventorypets:pet_saddle"
+    },
+    "X": {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    "Y": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.platedesh",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/desh",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:dusts/any_plastic",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/dura_steel",
+      "count": 3
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:plate_desh",
+      "count": 4
+    }
+  ],
+  "duration": 200,
+  "power": 100,
+  "order": 3840
+}

@@ -1,0 +1,65 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:motus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:turret_basic"
+  },
+  "components": [
+    {
+      "item": "astralsorcery:resonating_gem"
+    },
+    {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    {
+      "item": "thaumaturge:mechanism_complex"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    {
+      "item": "minecraft:diamond_shovel"
+    },
+    {
+      "item": "thaumaturge:morphic_resonator"
+    },
+    {
+      "item": "thaumaturge:rare_earth"
+    },
+    {
+      "item": "twilightforest:fiery_blood"
+    }
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "thaumaturge:arcane_bore"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:arcane_bore"
+  }
+}

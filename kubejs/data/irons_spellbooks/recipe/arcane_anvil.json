@@ -1,0 +1,34 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "reagent": [
+    {
+      "item": "minecraft:anvil"
+    }
+  ],
+  "pedestalItems": [
+    {
+      "item": "twilightforest:fiery_block"
+    },
+    {
+      "item": "minecraft:amethyst_block"
+    },
+    {
+      "item": "minecraft:amethyst_block"
+    },
+    {
+      "item": "astralsorcery:resonating_gem"
+    },
+    {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    {
+      "item": "malum:soul_stained_steel_ingot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "irons_spellbooks:arcane_anvil"
+  },
+  "sourceCost": 3000,
+  "keepNbtOfReagent": false
+}

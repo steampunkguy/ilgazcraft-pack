@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lemons",
+  "pattern": [
+    "CSC",
+    "STS",
+    "RXH"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:ender_chest"
+    },
+    "S": {
+      "tag": "apothic_enchanting:infused_shelves"
+    },
+    "T": {
+      "item": "minecraft:enchanting_table"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "X": {
+      "item": "undergarden:forgotten_ingot"
+    }
+  },
+  "result": {
+    "id": "apothic_enchanting:library",
+    "count": 1
+  }
+}

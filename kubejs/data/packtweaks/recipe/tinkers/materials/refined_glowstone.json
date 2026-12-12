@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/refined_glowstone"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/refined_glowstone"
+  },
+  "material": "packtweaks:refined_glowstone",
+  "needed": 1,
+  "value": 1
+}

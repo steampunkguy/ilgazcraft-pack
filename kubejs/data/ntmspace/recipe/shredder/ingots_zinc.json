@@ -1,0 +1,5 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:ingots/zinc",
+  "output": "createmetalwork:zinc_dust"
+}

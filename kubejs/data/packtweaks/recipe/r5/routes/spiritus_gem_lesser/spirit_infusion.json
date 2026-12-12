@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neovitae"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    }
+  ],
+  "type": "malum:spirit_infusion",
+  "input": {
+    "count": 2,
+    "item": "neovitae:spiritus_gem_petty"
+  },
+  "extraInputs": [
+    {
+      "count": 2,
+      "tag": "c:gems/diamond"
+    },
+    {
+      "count": 2,
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "count": 2,
+      "tag": "c:storage_blocks/lapis"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "neovitae:spiritus_gem_lesser"
+  },
+  "spirits": [
+    {
+      "type": "malum:wicked",
+      "count": 4
+    },
+    {
+      "type": "malum:arcane",
+      "count": 4
+    }
+  ]
+}

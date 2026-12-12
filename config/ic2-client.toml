@@ -1,0 +1,57 @@
+[audio]
+	#Enable IC2's custom sound system.
+	enabled = true
+	#Volume of IC2's sounds, range from 0 (silent) ... 1 (100%).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	volume = 1.0
+	#The number of blocks the sounds attenuate over.
+	# Default: 16
+	# Range: > 0
+	fadeDistance = 16
+	#Maximum number of active audio sources, only change it if you know what you're doing.
+	# Default: 32
+	# Range: > 0
+	maxSourceCount = 32
+
+[misc]
+	#Show equipped gravitation gear charge and engine status.
+	graviHud = true
+	#Gravi HUD corner: 1 top left, 2 top right, 3 bottom left, 4 bottom right.
+	# Default: 3
+	# Range: 1 ~ 4
+	graviHudCorner = 3
+	#Enable hiding of secret recipes in CraftGuide/NEI.
+	hideSecretRecipes = true
+	#Enable activation of the quantum leggings' speed boost when sprinting instead of holding the boost key.
+	quantumSpeedOnSprint = true
+
+[energyHud]
+	#HUD size relative to the game GUI. Can be changed live with F8.
+	# Default: 0.75
+	# Range: 0.4 ~ 1.5
+	scale = 0.75
+	#HUD panel background opacity.
+	# Default: 0.75
+	# Range: 0.2 ~ 1.0
+	opacity = 0.75
+	#Show charge for carried and equipped powered items. Includes Gravi engine status instead of duplicating its charge panel.
+	enabled = true
+	#Include backpack inventory and unselected hotbar slots, in addition to held and equipped items.
+	includeInventory = true
+	#Corner: 1 top left, 2 top right, 3 bottom left, 4 bottom right.
+	# Default: 1
+	# Range: 1 ~ 4
+	corner = 1
+	#Maximum item rows. The total includes items hidden by this limit.
+	# Default: 6
+	# Range: 1 ~ 12
+	maxRows = 6
+	#Horizontal inset from the selected corner.
+	# Default: 6
+	# Range: 0 ~ 2000
+	offsetX = 6
+	#Vertical inset. Bottom corners also leave room for the hotbar.
+	# Default: 6
+	# Range: 0 ~ 2000
+	offsetY = 6

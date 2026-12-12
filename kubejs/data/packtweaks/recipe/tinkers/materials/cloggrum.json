@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/cloggrum"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/cloggrum"
+  },
+  "material": "packtweaks:cloggrum",
+  "needed": 1,
+  "value": 1
+}

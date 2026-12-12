@@ -1,0 +1,46 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.dysonlauncher",
+  "input_items": [
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "combine_steel",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "stainless",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 8
+    },
+    {
+      "ingredient": "nuclearcraft:thermoconducting_ingot",
+      "count": 16
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 16
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:stellar_flux",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "ntmspace:dyson_launcher"
+  ],
+  "duration": 1200,
+  "power": 10000000,
+  "order": 46,
+  "ignition_temp": 50000000
+}

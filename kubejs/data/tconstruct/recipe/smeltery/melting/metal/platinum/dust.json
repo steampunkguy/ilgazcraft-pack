@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:dusts/platinum"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "c:molten_platinum"
+  },
+  "temperature": 970,
+  "time": 49
+}

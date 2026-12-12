@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "hbm:chunk_ore_cryolite"
+  },
+  "item_output": "immersiveengineering:dust_aluminum",
+  "fluid_output": {
+    "type": "hbm:lye",
+    "amount": 150
+  },
+  "order": 11
+}

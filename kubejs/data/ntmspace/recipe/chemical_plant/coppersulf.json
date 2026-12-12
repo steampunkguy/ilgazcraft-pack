@@ -1,0 +1,35 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.coppersulf",
+  "input_fluids": [
+    {
+      "type": "ntmspace:aqueous_copper",
+      "amount": 500
+    }
+  ],
+  "output_items": [
+    {
+      "id": "immersiveengineering:dust_nickel",
+      "count": 2
+    },
+    {
+      "id": "immersiveengineering:dust_copper",
+      "count": 2
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "ntmspace:coppersulfate",
+      "amount": 200
+    }
+  ],
+  "duration": 50,
+  "power": 100,
+  "icon": {
+    "id": "hbm:fluid_icon",
+    "item_data": {
+      "fluid": "ntmspace:coppersulfate"
+    }
+  },
+  "order": 100
+}

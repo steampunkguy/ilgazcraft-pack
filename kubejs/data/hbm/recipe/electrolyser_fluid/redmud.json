@@ -1,0 +1,27 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "hbm:redmud",
+  "amount": 450,
+  "output1": {
+    "type": "hbm:mercury",
+    "amount": 150
+  },
+  "output2": {
+    "type": "hbm:lye",
+    "amount": 50
+  },
+  "byproducts": [
+    {
+      "id": "hbm:powder_titanium",
+      "count": 3
+    },
+    {
+      "id": "immersiveengineering:dust_iron",
+      "count": 3
+    },
+    {
+      "id": "immersiveengineering:dust_aluminum",
+      "count": 2
+    }
+  ]
+}

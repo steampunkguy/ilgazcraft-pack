@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:nether_star"
+    },
+    "S": {
+      "item": "nameless_trinkets:ultimate_dust"
+    },
+    "Z": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "pattern": [
+    "#Z#",
+    "#S#",
+    "#Z#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nameless_trinkets:dying_star"
+  }
+}

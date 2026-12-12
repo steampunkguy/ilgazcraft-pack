@@ -1,0 +1,14 @@
+name = "Macabre - Call of False Prophets"
+filename = "macabre-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "7f236627d7690f476b4483b2fcaf3e29db554f26"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9427459
+project-id = 933001

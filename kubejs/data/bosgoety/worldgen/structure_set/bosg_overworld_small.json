@@ -1,0 +1,35 @@
+{
+  "structures": [
+    {
+      "structure": "bosgoety:rotten_shed",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:adventure_tents",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:strange_portal",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:stone_resting",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:ruined_monument",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:light_pillager_outpost",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 985273,
+    "spacing": 14,
+    "separation": 6,
+    "spread_type": "linear",
+    "type": "minecraft:random_spread"
+  }
+}

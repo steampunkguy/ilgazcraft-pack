@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": {
+      "tag": "c:ingots/infused_entro"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "P": {
+      "item": "ae2:printed_silicon"
+    },
+    "G": {
+      "item": "ae2:quartz_glass"
+    }
+  },
+  "pattern": [
+    "EPE",
+    "CGC",
+    "EPE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "extendedae:machine_frame"
+  }
+}

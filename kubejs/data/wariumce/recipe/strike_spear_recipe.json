@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "cdT",
+    " cU"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:heat_projectile"
+    },
+    "b": {
+      "item": "wariumce:advanced_component"
+    },
+    "c": {
+      "item": "wariumce:bent_component"
+    },
+    "d": {
+      "item": "wariumce:tech_component"
+    },
+    "T": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "U": {
+      "item": "hbm:rocket_fuel"
+    }
+  },
+  "result": {
+    "id": "wariumce:strike_spear_missile",
+    "count": 1
+  }
+}

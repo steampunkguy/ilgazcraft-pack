@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [
+    {
+      "item": "oritech:platinum_gem"
+    }
+  ],
+  "energy": 51200,
+  "input": {
+    "item": "oritech:platinum_gem"
+  },
+  "results": [
+    {
+      "basePredicate": {
+        "item": "oritech:platinum_ingot"
+      },
+      "count": 4
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_illuminati"
+  },
+  "pattern": [
+    "OOO",
+    "YDY",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "item": "draconicevolution:wyvern_core"
+    },
+    "G": {
+      "item": "minecraft:nether_star"
+    },
+    "O": {
+      "item": "inventorypets:nugget_emerald"
+    },
+    "Y": {
+      "tag": "c:storage_blocks/fireite"
+    }
+  }
+}

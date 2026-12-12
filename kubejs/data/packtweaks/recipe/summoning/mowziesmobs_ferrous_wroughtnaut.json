@@ -1,0 +1,50 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:anvil"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:iron_ingot",
+   "count": 24
+  },
+  {
+   "item": "minecraft:chain",
+   "count": 8
+  },
+  {
+   "tag": "c:ingots/steel",
+   "count": 4
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "mowziesmobs:ferrous_wroughtnaut",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "offsetY": 1,
+   "predicate": {
+    "can_see_sky": false
+   }
+  }
+ ]
+}

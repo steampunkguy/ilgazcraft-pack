@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.platecopper",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/copper"
+    }
+  ],
+  "output_items": [
+    "create:copper_sheet"
+  ],
+  "duration": 60,
+  "power": 100,
+  "blueprint_pools": [
+    "alt.plates"
+  ],
+  "auto_switch_group": "autoswitch.plates",
+  "order": 1536
+}

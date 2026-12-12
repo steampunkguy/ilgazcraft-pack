@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:ignis"
+    }
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:black_wool"
+    },
+    "G": {
+      "tag": "c:ingots/arcane_gold"
+    }
+  },
+  "pattern": [
+    " C ",
+    " G ",
+    "CCC"
+  ],
+  "research": {
+    "entry": "thaumaturge:golem_accessories"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:golem_top_hat"
+  },
+  "vis": 16
+}

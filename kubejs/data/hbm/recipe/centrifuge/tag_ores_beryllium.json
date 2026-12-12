@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/beryllium"
+  },
+  "outputs": [
+    "hbm:powder_beryllium",
+    "hbm:powder_beryllium",
+    "mekanism:dust_emerald",
+    "minecraft:gravel"
+  ],
+  "order": 41
+}

@@ -1,0 +1,33 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 5,
+      "aspect": "thaumaturge:ordo"
+    }
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "N": {
+      "tag": "c:nuggets/arcane_gold"
+    }
+  },
+  "pattern": [
+    "NNI",
+    "N  "
+  ],
+  "research": {
+    "entry": "thaumaturge:warded_arcana"
+  },
+  "result": {
+    "count": 2,
+    "id": "thaumaturge:arcane_key_gold"
+  },
+  "vis": 10
+}

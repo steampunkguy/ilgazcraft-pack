@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "M": {
+      "tag": "c:storage_blocks/manasteel"
+    },
+    "H": {
+      "item": "minecraft:shears"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "G": {
+      "item": "apotheosis:gem_dust"
+    },
+    "D": {
+      "tag": "c:storage_blocks/deorum"
+    }
+  },
+  "pattern": [
+    "MHM",
+    "PGP",
+    "PDP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apotheosis:gem_cutting_table"
+  }
+}

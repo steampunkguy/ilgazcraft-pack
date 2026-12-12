@@ -1,0 +1,19 @@
+{
+  "type": "embers:melting",
+  "bonus": {
+    "amount": 10,
+    "tag": "c:molten_iron"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "input": {
+    "tag": "c:raw_materials/aluminum"
+  },
+  "output": {
+    "amount": 120,
+    "tag": "c:molten_aluminum"
+  }
+}

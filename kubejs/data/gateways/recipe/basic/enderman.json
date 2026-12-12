@@ -1,0 +1,35 @@
+{
+  "type": "gateways:gate_recipe",
+  "group": "gateways",
+  "pattern": [
+    "ARA",
+    "PEP",
+    "AKA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:gems/amethyst"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "P": {
+      "tag": "c:ender_pearls"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ]
+  },
+  "result": {
+    "id": "gateways:gate_pearl"
+  },
+  "gateway": "gateways:basic/enderman"
+}

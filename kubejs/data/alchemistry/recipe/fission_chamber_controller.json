@@ -1,0 +1,34 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "C": {
+      "item": "alchemistry:reactor_casing"
+    },
+    "I": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "P": {
+      "item": "nuclearcraft:plate_advanced"
+    },
+    "X": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "pattern": [
+    "  C  ",
+    " IPI ",
+    "CGXRC",
+    " IPI ",
+    "  C  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemistry:fission_chamber_controller"
+  }
+}

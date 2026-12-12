@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_lithium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_lithium",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_lithium",
+      "count": 2
+    },
+    "mekanism:dust_quartz",
+    "mekanism:dust_fluorite"
+  ],
+  "order": 177
+}

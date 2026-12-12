@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rsr",
+    "gTg",
+    "oKo"
+  ],
+  "key": {
+    "r": {
+      "item": "minecraft:andesite"
+    },
+    "s": {
+      "item": "minecraft:dropper"
+    },
+    "g": {
+      "tag": "c:nuggets/copper"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "o": {
+      "tag": "c:storage_blocks/cobblestone"
+    },
+    "K": {
+      "item": "tfmg:capacitor"
+    }
+  },
+  "result": {
+    "id": "cyclic:placer"
+  }
+}

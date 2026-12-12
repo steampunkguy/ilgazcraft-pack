@@ -1,0 +1,14 @@
+# Files in the pack folder that are not part of the pack.
+README.md
+*.md
+.nojekyll
+.claude/
+CLAUDE.md
+*claude*
+logs/
+*.log
+crash-reports/
+*.bak
+*.bak-*
+*.bak[0-9]
+config/DistantHorizons.toml

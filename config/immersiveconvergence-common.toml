@@ -1,0 +1,107 @@
+#Mechanical system global settings
+[mechanical]
+	#Global maximum rotational speed in RPM for all mechanical devices (turbines, alternators, etc.). Default 7200 RPM.
+	# Default: 7200
+	# Range: 1000 ~ 50000
+	max_rpm = 7200
+
+#Heat system global settings
+[heat]
+	#Global maximum heat level for all heat-related devices. Default 2000.0
+	# Default: 2000.0
+	# Range: 100.0 ~ 10000.0
+	max_heat = 2000.0
+
+#Wire settings
+[wires]
+	#The most energy per tick an Immersive Convergence low voltage terminal holds and passes on to the block it faces, in FE. Default 2048. A change needs a game restart.
+	# Default: 2048
+	# Range: > 1
+	lvRate = 2048
+	#The most energy per tick an Immersive Convergence medium voltage terminal holds and passes on to the block it faces, in FE. Default 8192. A change needs a game restart.
+	# Default: 8192
+	# Range: > 1
+	mvRate = 8192
+	#The most energy per tick an Immersive Convergence high voltage terminal holds and passes on to the block it faces, in FE. Default 32768. A change needs a game restart.
+	# Default: 32768
+	# Range: > 1
+	hvRate = 32768
+
+#Fluid pipe settings
+[pipes]
+	#How much a fluid pipe can move per operation, in mB. Default 100.
+	# Default: 100
+	# Range: > 1
+	transferRate = 100
+	#How much a fluid pipe can move per operation while pressurized, in mB. Default 2500.
+	# Default: 2500
+	# Range: > 1
+	pressurizedTransferRate = 2500
+	#Pipes remember the last path they served (cheaper) instead of round-robining every destination. Default false.
+	lastServed = false
+
+#Multiblock settings shared by every machine built on Immersive Convergence, Immersive Engineering's and Immersive Petroleum's included
+[multiblocks]
+	#How a machine comes apart. PROCESS_QUEUE breaks it down block by block over a few ticks and drops all its materials at the broken block; TEMPLATE_BLOCKS instantly reverts it to its placed blocks. Sneaking while breaking always uses TEMPLATE_BLOCKS.
+	#Allowed Values: PROCESS_QUEUE, TEMPLATE_BLOCKS
+	disassembly_mode = "PROCESS_QUEUE"
+
+#Creative content settings
+[creative]
+	#Whether the Creative Energy Source block is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own creative capacitor; TRUE always registers it and FALSE never does. Read once at startup; a change needs a game restart.
+	#Allowed Values: AUTO, TRUE, FALSE
+	energySource = "AUTO"
+
+#Manual settings
+[manual]
+	#Whether the Immersive Manual item is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own manual; TRUE always registers it and FALSE never does. Read once at startup; a change needs a game restart.
+	#Allowed Values: AUTO, TRUE, FALSE
+	registration = "AUTO"
+
+	[blocks.barrels]
+		#Whether the Creative Barrel is registered. When false it is not registered at all, and a placed Creative Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		barrel_creative_enable = true
+		#Whether the Open Barrel is registered. When false it is not registered at all, and a placed Open Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		barrel_open_enable = true
+		#Whether the Steel Barrel is registered. When false it is not registered at all, and a placed Steel Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		barrel_steel_enable = true
+		#Whether the Metal Barrel is registered. AUTO registers it only when Immersive Engineering is not loaded, since Immersive Engineering has its own metal barrel; TRUE always registers it and FALSE never does. When it is not registered, a placed Metal Barrel and its fluid are removed when its chunk loads. Read once at startup; a change needs a game restart.
+		#Allowed Values: AUTO, TRUE, FALSE
+		barrel_metal_registration = "AUTO"
+		#How much fluid the Creative Barrel offers each neighbor per tick. Default 2147483647.
+		# Default: 2147483647
+		# Range: > 1
+		barrel_creative_outputAmount = 2147483647
+		#The capacity of the tank for the Open Barrel. Default 12000.
+		# Default: 12000
+		# Range: > 1
+		barrel_open_tankSize = 12000
+		#How fast can the Open Barrel push fluids out, in mB. Default 1000.
+		# Default: 1000
+		# Range: > 1
+		barrel_open_transferSpeed = 1000
+		#The capacity of the tank for the Steel Barrel. Default 24000.
+		# Default: 24000
+		# Range: > 1
+		barrel_steel_tankSize = 24000
+		#How fast can the Steel Barrel push fluids out, in mB. Default 1000.
+		# Default: 1000
+		# Range: > 1
+		barrel_steel_transferSpeed = 1000
+		#The capacity of the tank for the Metal Barrel. Default 12000.
+		# Default: 12000
+		# Range: > 1
+		barrel_metal_tankSize = 12000
+		#How fast can the Metal Barrel push fluids out, in mB. Default 40.
+		# Default: 40
+		# Range: > 1
+		barrel_metal_transferSpeed = 40
+
+#Experimental settings
+[experimental]
+	#EXPERIMENTAL. Run as though Immersive Engineering were not installed, even when it is.
+	#Every Immersive Engineering path in Immersive Convergence and Immersive Technology gates off: no wires, no fittings, no IE multiblock templates, and none of the content built out of IE blocks or items. Immersive Technology keeps two template sets, and its recipes switch between them at load. Immersive Petroleum gates off with it, because it cannot work without Immersive Engineering.
+	#Recipes that name IE items will have no valid ingredients, multiblocks whose templates are built from IE blocks cannot be assembled, and anything already placed from them will not come back.
+	#Turning this on means: I know what I am doing.
+	#Read once at startup; a change needs a game restart.
+	disable_immersive_engineering = false

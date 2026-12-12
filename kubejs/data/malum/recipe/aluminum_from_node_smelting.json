@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "malum:node_smelting",
+  "cookingTime": 200,
+  "experience": 0.25,
+  "group": "",
+  "ingredient": {
+    "item": "malum:aluminum_node"
+  },
+  "output": {
+    "tag": "c:nuggets/aluminum"
+  },
+  "outputCount": 6
+}

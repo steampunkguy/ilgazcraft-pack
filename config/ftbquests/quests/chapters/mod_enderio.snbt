@@ -1,0 +1,537 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_enderio"
+	group: "37C636A470C5AB04"
+	icon: { count: 1, id: "enderio:alloy_smelter" }
+	id: "38AE93463DD9083B"
+	images: [
+		{ id: "31EC0B7541E65BF5", x: 1.7d, y: -0.4d, width: 5.3d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "1BB38EE5AEDAD05B", x: 0.7d, y: -2.8d, width: 2.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "605B88D7E14D3B24", x: 3.2d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6E72FCF6878065F5", x: 8.875d, y: -0.4d, width: 7.05d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "50E382A523C6E869", x: 8.55d, y: -2.8d, width: 4.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "785612D15F8FDAFA", x: 11.55d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3AAF6FD919678FA7", x: 16.875d, y: -0.4d, width: 6.95d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "7FA6ED8ED98F7453", x: 16.175d, y: -2.8d, width: 5.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0EDEB0C36FDDA6D6", x: 19.5d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "61EBAAC2328DB9FE", x: 24.825d, y: -0.4d, width: 6.95d, height: 2.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "6094DB809DCA7C4C", x: 22.625d, y: -1.3d, width: 2.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "55C5AC07BED30335", x: 25.95d, y: -1.25d, width: 4.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "053B2C0041107A4C", x: 33.4d, y: -1.15d, width: 8.2d, height: 7.2d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "37336A2B49925E41", x: 33.075d, y: -4.3d, width: 5.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3C5B53CC03E4DE7E", x: 36.65d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0B1503B03B419233", x: 43.45d, y: -0.4d, width: 9.9d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "65034097939FF57F", x: 39.4d, y: -2.8d, width: 1.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6D18314D840A3B79", x: 40.85d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "25E45573E5AA1965", x: 53.05d, y: -0.4d, width: 7.3d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "183EE9DFA23A9EC7", x: 52.425d, y: -2.8d, width: 4.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "688290CF4D7F3A06", x: 55.55d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "753F0505A3C94BE4", x: 61.85d, y: -1.15d, width: 8.3d, height: 7.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "352DA83340428324", x: 58.975d, y: -4.3d, width: 2.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "67AA96691A5B4BA9", x: 62.317d, y: -4.25d, width: 4.133d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0352B3CB65F1F128", x: 2.4d, y: 5.1d, width: 6.7d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "4C218DE8DFD25D4C", x: 0.125d, y: 4.2d, width: 1.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3EE521AD82DE733D", x: 1.883d, y: 4.25d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0B14BEA40452D181", x: -0.839d, y: -6.2d, width: 4.722d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 7
+	quest_links: [
+		{ id: "7034B6E8BE4EA53A", linked_quest: "1E87624A1242B58D", x: 5.85d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "34216F90BBD85846", linked_quest: "7CA9D2CF72D74CB4", x: 29.8d, y: -4.3d, shape: "hexagon", size: 0.75d }
+		{ id: "1A8E1C9B390ADD41", linked_quest: "71F00B0E1D9AA8CE", x: 49.9d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "1C190AA7F2FC1C0A", linked_quest: "3171C44AAB115021", x: 6.3d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "0CD2730C6DA05925", linked_quest: "7B5B58F7BC5AFFB7", x: 39.45d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "5106CD37373C1546", linked_quest: "19DEB73A0A65D628", x: 53.55d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "0092504EACBB08E6", linked_quest: "162B5007FF8995D5", x: 53.55d, y: -1.5d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "595198BC5A77832F"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "060DFA890A71B233", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			id: "014E53B20F8481D4"
+			rewards: [{ count: 1, id: "3DD16CADEBA033EC", item: { count: 1, id: "minecraft:flint_and_steel" }, type: "item" }, { id: "46BA2F2D69790FA9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ count: 8L, id: "461F986BE32A1B7C", item: { count: 1, id: "enderio:grains_of_infinity" }, type: "item" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["014E53B20F8481D4"]
+			id: "1E77F7BDAFE0FB9D"
+			rewards: [{ count: 8, id: "7CF16FA4F1D3AFAC", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }, { id: "0C8A1A0156A0C640", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3969720F58DC5528", item: { count: 1, id: "enderio:yeta_wrench" }, type: "item" }]
+			x: 1.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["014E53B20F8481D4"]
+			id: "7BAEE082A85F5817"
+			rewards: [{ count: 16, id: "6D08A84B9FD32DED", item: { count: 1, id: "minecraft:gold_nugget" }, type: "item" }, { id: "770B5937C839A051", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "13911CD5F595A633", item: { count: 1, id: "enderio:basic_capacitor" }, type: "item" }]
+			x: 1.6d
+			y: 0d
+		}
+		{
+			dependencies: ["014E53B20F8481D4"]
+			id: "4763BA9E680082C3"
+			rewards: [{ count: 8, id: "6C08760FE56E289B", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "2D017F8F79E35AF6", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3E1D0AE07F49351F", item: { count: 1, id: "enderio:void_chassis" }, type: "item" }]
+			x: 1.6d
+			y: 1.5d
+		}
+		{
+			id: "4A524443BD1822A3"
+			rewards: [{ count: 16, id: "01D175D4E411F065", item: { count: 1, id: "minecraft:clay_ball" }, type: "item" }, { id: "6769FCACEF70BD47", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "31FD80AA26F8E274", item: { count: 1, id: "enderio:conduit_binder" }, type: "item" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3171C44AAB115021"]
+			id: "337EC20178DD7C7E"
+			optional: true
+			rewards: [{ count: 16, id: "0A6E2B9A1592AD3F", item: { count: 1, id: "minecraft:quartz" }, type: "item" }, { id: "172D8DBBFD4923EC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "42DA16C6A8442536", item: { count: 1, id: "enderio:fused_quartz" }, type: "item" }]
+			x: 6.3d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3171C44AAB115021"]
+			id: "38625C03AEC3A79F"
+			rewards: [{ count: 16, id: "2749318B4145E45A", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }, { id: "03FEBFCB7CD3D9EE", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "07EB0FFBF09B15C5", item: { count: 1, id: "enderio:conductive_alloy_ingot" }, type: "item" }]
+			x: 7.9d
+			y: 0d
+		}
+		{
+			dependencies: ["3171C44AAB115021"]
+			id: "02C6B3CF1A906858"
+			rewards: [{ count: 16, id: "0EB400D67755FCD7", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "267F532DB0BA35AD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "54B3D195901E1603", item: { count: 1, id: "enderio:redstone_alloy_ingot" }, type: "item" }]
+			x: 7.9d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3171C44AAB115021"]
+			id: "235712884C94D78F"
+			rewards: [{ count: 4, id: "237C9553C7C5E5DF", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }, { id: "1E38F6887CB7C0BE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "7D4E8C309FC60133", item: { count: 1, id: "enderio:pulsating_alloy_ingot" }, type: "item" }]
+			x: 7.9d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3171C44AAB115021"]
+			id: "607BA0A75E0DE11B"
+			rewards: [{ count: 16, id: "77BFF3F1BC469356", item: { count: 1, id: "minecraft:soul_sand" }, type: "item" }, { id: "650E259E8666325A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "4E4C30B79368EFBB", item: { count: 1, id: "enderio:soularium_ingot" }, type: "item" }]
+			x: 6.3d
+			y: 1.5d
+		}
+		{
+			dependencies: ["235712884C94D78F"]
+			id: "0BD99403CE25DA54"
+			rewards: [{ id: "1888DEE82B4300F5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "30A107E323B6998E", item: { count: 1, id: "enderio:pulsating_crystal" }, type: "item" }]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4763BA9E680082C3"]
+			hide_dependency_lines: true
+			id: "4643404DD5DFF7CF"
+			rewards: [{ count: 8, id: "4FD9D30DC4F1882C", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }, { id: "2BFB27FBE150DD27", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "15258C5506AA4045", item: { count: 1, id: "enderio:stirling_generator" }, type: "item" }]
+			x: 14.35d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "7BAEE082A85F5817": false }
+			dependencies: ["4643404DD5DFF7CF", "7BAEE082A85F5817"]
+			icon: { count: 1, id: "enderio:basic_capacitor_bank" }
+			id: "11BF80FAB8CB31D1"
+			rewards: [{ count: 2, id: "2DA6A6E7A876F053", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }, { id: "7BA15C11E658AF2C", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "enderio:place_capacitor_bank", criterion: "", id: "4277C6E458FB597D", type: "advancement" }]
+			x: 15.95d
+			y: 0d
+		}
+		{
+			dependencies: ["4643404DD5DFF7CF"]
+			id: "5854D2C3492C49B1"
+			rewards: [{ id: "473A4A63C4FF71C0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1A2A3ACA81F4A3C1", item: { count: 1, id: "enderio:energetic_photovoltaic_module" }, type: "item" }]
+			x: 15.95d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4763BA9E680082C3"]
+			hide_dependency_lines: true
+			id: "4D2F10E6B3B49DAF"
+			rewards: [{ count: 16, id: "6FED7A48A61A0D9B", item: { count: 1, id: "minecraft:raw_iron" }, type: "item" }, { id: "6F9F7CE40715E95B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1266A6BE7A8A2308", item: { count: 1, id: "enderio:sag_mill" }, type: "item" }]
+			x: 14.35d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: { "38625C03AEC3A79F": false }
+			dependencies: ["4D2F10E6B3B49DAF", "38625C03AEC3A79F"]
+			id: "381DAC0F88EA0AA9"
+			rewards: [{ id: "4B2A7A5702F3133D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "676E83342D236B06", item: { count: 1, id: "enderio:conductive_alloy_grinding_ball" }, type: "item" }]
+			x: 15.95d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4A524443BD1822A3", "38625C03AEC3A79F"]
+			hide_dependency_lines: true
+			id: "48F6D6EA845E56C6"
+			rewards: [{ count: 16, id: "091C3C9B1E87A891", item: { count: 1, id: "enderio:conduit_binder" }, type: "item" }, { id: "0788D56C44D713CB", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "78DA0F7D30D37872", item: { count: 1, id: "enderio:conduit" }, type: "item" }]
+			x: 22.3d
+			y: 0d
+		}
+		{
+			dependencies: ["48F6D6EA845E56C6"]
+			id: "48CCF97C19C8A941"
+			rewards: [{ id: "563B6296F92F70E7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "598D96FFA2D4D004", item: { count: 1, id: "enderio:basic_item_filter" }, type: "item" }]
+			x: 23.9d
+			y: 0d
+		}
+		{
+			dependencies: ["38625C03AEC3A79F"]
+			hide_dependency_lines: true
+			id: "5EAFF76EA148B5FC"
+			rewards: [{ count: 16, id: "0CB69063019830D9", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "01C603D20ECCD32C", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "341B59368CFA9A2A", item: { count: 1, id: "enderio:energetic_alloy_ingot" }, type: "item" }]
+			x: 30.25d
+			y: 0d
+		}
+		{
+			dependencies: ["3171C44AAB115021"]
+			hide_dependency_lines: true
+			id: "5B369C1C22A99A18"
+			rewards: [{ count: 8, id: "191E86F80F8FABE5", item: { count: 1, id: "minecraft:obsidian" }, type: "item" }, { id: "33FE125957ED24EA", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "107658B15C94381B", item: { count: 1, id: "enderio:dark_steel_ingot" }, type: "item" }]
+			x: 30.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5EAFF76EA148B5FC"]
+			id: "5B649581B135EB07"
+			rewards: [{ count: 16, id: "30C8E55700404F56", item: { count: 1, id: "minecraft:glowstone_dust" }, type: "item" }, { id: "68B79A19269655A5", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "35D0CEF6B54AC4DB", item: { count: 1, id: "enderio:vibrant_alloy_ingot" }, type: "item" }]
+			x: 31.85d
+			y: 0d
+		}
+		{
+			dependencies: ["5B649581B135EB07"]
+			id: "2FE7906939250139"
+			rewards: [{ count: 4, id: "36D5ADC87E87A3C3", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { id: "493068FD3050ACF8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "23A1DDED75B6017E", item: { count: 1, id: "enderio:vibrant_crystal" }, type: "item" }]
+			x: 33.45d
+			y: 0d
+		}
+		{
+			dependencies: ["5B369C1C22A99A18"]
+			id: "0C0681F53451B93E"
+			rewards: [{ count: 16, id: "40081EE57751AE31", item: { count: 1, id: "minecraft:end_stone" }, type: "item" }, { id: "24FC14797697EF67", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "152650A22BE2285F", item: { count: 1, id: "enderio:end_steel_ingot" }, type: "item" }]
+			x: 31.85d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: { "7BAEE082A85F5817": false }
+			dependencies: ["5EAFF76EA148B5FC", "7BAEE082A85F5817"]
+			id: "7839B2FE876FF0B3"
+			rewards: [{ count: 2, id: "465410EF932DF20C", item: { count: 1, id: "enderio:basic_capacitor" }, type: "item" }, { id: "285FD7CAE05CD2AD", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "49D30DCA65638B9F", item: { count: 1, id: "enderio:double_layer_capacitor" }, type: "item" }]
+			x: 31.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7839B2FE876FF0B3", "5B649581B135EB07"]
+			id: "67C653BBDEC2373D"
+			rewards: [{ id: "2EA02D9DF6E63C59", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "52E22B3BBEBCB3F1", item: { count: 1, id: "enderio:octadic_capacitor" }, type: "item" }]
+			x: 33.45d
+			y: -1.5d
+		}
+		{
+			dependencies: ["67C653BBDEC2373D"]
+			id: "1FC23BE71CD86371"
+			optional: true
+			rewards: [{ id: "0AB79912A61D2F42", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "368565D17FB8457C", item: { count: 1, id: "enderio:vibrant_capacitor_bank" }, type: "item" }]
+			x: 33.45d
+			y: -3d
+		}
+		{
+			dependencies: ["7B5B58F7BC5AFFB7"]
+			id: "2CB6E5882AE7847C"
+			rewards: [{ count: 2, id: "190B99280F13C558", item: { count: 1, id: "minecraft:zombie_head" }, type: "item" }, { id: "2D0275BF33329280", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2CB5F274ABEFF743", item: { count: 1, id: "enderio:slice_and_splice" }, type: "item" }]
+			x: 41.05d
+			y: 0d
+		}
+		{
+			dependencies: ["2CB6E5882AE7847C"]
+			id: "650BB0BF43F78C3A"
+			rewards: [{ id: "2AAED69044C4A794", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "629002AA1CD1336D", item: { count: 1, id: "enderio:z_logic_controller" }, type: "item" }]
+			x: 42.65d
+			y: 0d
+		}
+		{
+			dependencies: ["607BA0A75E0DE11B", "337EC20178DD7C7E"]
+			hide_dependency_lines: true
+			id: "2AB3C4F3E67456DA"
+			rewards: [{ count: 2, id: "7F05A267230680AE", item: { count: 1, id: "enderio:soularium_ingot" }, type: "item" }, { id: "6DCF7C240D6784D4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "016103D2407CEEE3", item: { count: 1, id: "enderio:soul_vial" }, type: "item" }]
+			x: 42.65d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5EAFF76EA148B5FC"]
+			hide_dependency_lines: true
+			id: "39FE593A6AC9F547"
+			rewards: [{ id: "1DAEFBAA79531B43", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "5344A462858C2B1F", item: { count: 1, id: "enderio:energized_gear" }, type: "item" }]
+			x: 42.65d
+			y: 1.5d
+		}
+		{
+			dependencies: ["650BB0BF43F78C3A", "2AB3C4F3E67456DA", "39FE593A6AC9F547"]
+			id: "3CFBB98BBF9D6914"
+			rewards: [{ count: 4, id: "57DFC1F0A3B0FB17", item: { count: 1, id: "enderio:soul_vial" }, type: "item" }, { id: "72CC2EA3937323F0", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			size: 1.3d
+			tasks: [{ count: 1L, id: "1F35CC47A05D743D", item: { count: 1, id: "enderio:soul_binder" }, type: "item" }]
+			x: 44.25d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "2FE7906939250139": false }
+			dependencies: ["3CFBB98BBF9D6914", "2FE7906939250139"]
+			id: "08E4BADE4DF153E7"
+			rewards: [{ id: "7C809683BADB2B29", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "20894ACFCEC38BFD", item: { count: 1, id: "enderio:ender_crystal" }, type: "item" }]
+			x: 45.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["08E4BADE4DF153E7"]
+			id: "6D1BF2729988240E"
+			optional: true
+			rewards: [{ id: "1DCC46304104DDA3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "103312645031FD0F", item: { count: 1, id: "enderio:prescient_crystal" }, type: "item" }]
+			x: 47.45d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3CFBB98BBF9D6914"]
+			id: "13E7AC4D0BC1BA35"
+			rewards: [{ id: "62F8076EEBF56655", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "20D186588A04D84A", item: { count: 1, id: "enderio:broken_spawner" }, type: "item" }]
+			x: 45.85d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: { "650BB0BF43F78C3A": false }
+			dependencies: ["13E7AC4D0BC1BA35", "650BB0BF43F78C3A"]
+			id: "261751995B7A19BD"
+			rewards: [{ id: "10A36C378C157585", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2D9A9C71783A1026", item: { count: 1, id: "enderio:powered_spawner" }, type: "item" }]
+			x: 47.45d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3CFBB98BBF9D6914"]
+			id: "1AE1401B29245483"
+			optional: true
+			rewards: [{ id: "26DB1C8079F1E557", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "51247E18201001B8", item: { count: 1, id: "enderio:soul_engine" }, type: "item" }]
+			x: 45.85d
+			y: 0d
+		}
+		{
+			dependencies: ["650BB0BF43F78C3A"]
+			id: "4B6DA084DB44B60D"
+			optional: true
+			rewards: [{ id: "4D35A2AD61E6E05F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "31532EAE43A93869", item: { count: 1, id: "enderio:farming_station" }, type: "item" }]
+			x: 41.05d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5B369C1C22A99A18"]
+			hide_dependency_lines: true
+			id: "3E1B2D548C54046E"
+			rewards: [{ id: "10979F381CD3FD69", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6D00ED634703E015", item: { count: 1, id: "enderio:dark_steel_sword" }, type: "item" }]
+			x: 50.35d
+			y: 0d
+		}
+		{
+			dependencies: ["5B369C1C22A99A18"]
+			hide_dependency_lines: true
+			id: "7A1335FACB5D95E0"
+			rewards: [{ count: 8, id: "59E651DEB482A991", item: { count: 1, id: "minecraft:leather" }, type: "item" }, { id: "7057B64A6825E8E2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5A57C04BB543691D", item: { count: 1, id: "enderio:glider" }, type: "item" }]
+			x: 50.35d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: { "0BD99403CE25DA54": false }
+			dependencies: ["3E1B2D548C54046E", "0BD99403CE25DA54"]
+			id: "3A766A605532AB86"
+			rewards: [{ id: "05E10696D5E3176B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "1A032346B3824D79", item: { count: 1, id: "enderio:travel_anchor" }, type: "item" }]
+			x: 51.95d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "6D1BF2729988240E": false }
+			dependencies: ["7A1335FACB5D95E0", "6D1BF2729988240E"]
+			id: "147004F7224AC340"
+			optional: true
+			rewards: [{ id: "5A73935B193B2D2C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4C88F287F7AD8F38", item: { count: 1, id: "enderio:staff_of_levity" }, type: "item" }]
+			x: 51.95d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3E1B2D548C54046E"]
+			id: "1C51843DB42331F6"
+			optional: true
+			rewards: [{ id: "71905B68AC258256", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "500F479516EC107C", item: { count: 1, id: "enderio:enchanter" }, type: "item" }]
+			x: 51.95d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2FE7906939250139", "4D2F10E6B3B49DAF"]
+			hide_dependency_lines: true
+			id: "78ABC89327A0003E"
+			rewards: [{ count: 16, id: "288FF7816A981D99", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }, { id: "3F0094CF6D5A673D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "29A392EA3E6A1A25", item: { count: 1, id: "enderio_endergy:vivid_alloy_ingot" }, type: "item" }]
+			x: 58.65d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "67C653BBDEC2373D": false }
+			dependencies: ["78ABC89327A0003E", "67C653BBDEC2373D"]
+			id: "26FCF20B7912A321"
+			rewards: [{ id: "66BD9B73331508EF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "0D0F3021F1419245", item: { count: 1, id: "enderio_endergy:vivid_capacitor" }, type: "item" }]
+			x: 60.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["78ABC89327A0003E"]
+			id: "5E7779F90DA9DA34"
+			rewards: [{ count: 8, id: "0F54316E60AB29BE", item: { count: 1, id: "minecraft:prismarine_crystals" }, type: "item" }, { id: "17ADD2C225306374", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "38EE569CD93837F3", item: { count: 1, id: "enderio_endergy:crystalline_alloy_ingot" }, type: "item" }]
+			x: 60.25d
+			y: 0d
+		}
+		{
+			dependencies: ["26FCF20B7912A321", "5E7779F90DA9DA34"]
+			id: "5B88B50155DC2E2A"
+			rewards: [{ id: "20BF59DCF7B7D3E9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "109377839A82E5CF", item: { count: 1, id: "enderio_endergy:crystalline_capacitor" }, type: "item" }]
+			x: 61.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5B88B50155DC2E2A"]
+			id: "56BC1CFCED20B07E"
+			optional: true
+			rewards: [{ id: "15E5CBE4467B1023", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1601C4E350D22DCB", item: { count: 1, id: "enderio_endergy:totemic_capacitor" }, type: "item" }]
+			x: 61.85d
+			y: -3d
+		}
+		{
+			dep_line_visibility: { "0C0681F53451B93E": false }
+			dependencies: ["5E7779F90DA9DA34", "0C0681F53451B93E"]
+			id: "026A32CC70B08288"
+			rewards: [{ count: 16, id: "262DF8B0E9DC6526", item: { count: 1, id: "minecraft:popped_chorus_fruit" }, type: "item" }, { id: "33313DABF624AEE0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "18F4DF94E820FF03", item: { count: 1, id: "enderio_endergy:melodic_alloy_ingot" }, type: "item" }]
+			x: 61.85d
+			y: 0d
+		}
+		{
+			dependencies: ["5B88B50155DC2E2A", "026A32CC70B08288"]
+			id: "0081C3B6D3B5FA78"
+			rewards: [{ id: "3F6E67D0A9B04281", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6B77D836A5819EF0", item: { count: 1, id: "enderio_endergy:melodic_capacitor" }, type: "item" }]
+			x: 63.45d
+			y: -1.5d
+		}
+		{
+			dependencies: ["026A32CC70B08288"]
+			id: "5BC293DC72BB8D71"
+			rewards: [{ id: "0DCB32DC35E96FE0", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "342BA0BD2F28A611", item: { count: 1, id: "enderio_endergy:stellar_alloy_ingot" }, type: "item" }]
+			x: 63.45d
+			y: 0d
+		}
+		{
+			dependencies: ["0081C3B6D3B5FA78", "5BC293DC72BB8D71"]
+			id: "4ED2BCE9B03337E5"
+			rewards: [{ id: "042F1B6E07F80A5A", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{ count: 1L, id: "7C92BC8ED431B2CD", item: { count: 1, id: "enderio_endergy:stellar_capacitor" }, type: "item" }]
+			x: 65.05d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3171C44AAB115021"]
+			hide_dependency_lines: true
+			id: "781045FFBE13504F"
+			optional: true
+			rewards: [{ id: "26799665A1639EF0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "4652E55BA76E0DC4", item: { count: 1, id: "enderio_endergy:crude_steel_ingot" }, type: "item" }]
+			x: 58.65d
+			y: 1.5d
+		}
+		{
+			dependencies: ["38625C03AEC3A79F"]
+			hide_dependency_lines: true
+			id: "3A38E46E2684D59A"
+			optional: true
+			rewards: [{ id: "43661FB5AF9CCFC2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6BC39D479B7F451E", item: { count: 1, id: "enderio:painting_machine" }, type: "item" }]
+			x: 0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3A38E46E2684D59A"]
+			icon: { count: 1, id: "minecraft:diamond_block" }
+			id: "10301D60EC3B3F48"
+			optional: true
+			rewards: [{ id: "78D3BD537987B664", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "enderio:adventure/rich", criterion: "", id: "46219ADD3DF7B768", type: "advancement" }]
+			x: 1.6d
+			y: 5.5d
+		}
+		{
+			dependencies: ["607BA0A75E0DE11B"]
+			hide_dependency_lines: true
+			id: "0736B2C2FF548311"
+			optional: true
+			rewards: [{ id: "3DE1742686EBE9E8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6919F579FF25967C", item: { count: 1, id: "enderio:void_vial" }, type: "item" }]
+			x: 4.8d
+			y: 5.5d
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/extreme"
+      }
+    }
+  ],
+  "type": "nuclearcraft:ingot_former",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 270,
+      "fluid": "nuclearcraft:molten_extreme"
+    }
+  ],
+  "item_outputs": [
+    {
+      "tag": "c:ingots/extreme"
+    }
+  ],
+  "process_time": 200
+}

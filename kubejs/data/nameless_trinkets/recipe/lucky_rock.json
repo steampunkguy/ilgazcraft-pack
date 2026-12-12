@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:cobblestone"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "nameless_trinkets:dubious_dust"
+    },
+    "g": {
+      "item": "minecraft:gold_ingot"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Z": {
+      "item": "twilightforest:naga_scale"
+    }
+  },
+  "pattern": [
+    "#R#",
+    "iSg",
+    "#Z#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nameless_trinkets:lucky_rock"
+  }
+}

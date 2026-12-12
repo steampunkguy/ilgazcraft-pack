@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.littleboy",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:fins_small_steel"
+    },
+    {
+      "ingredient": "hbm:circuit_controller",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dyes/blue",
+      "count": 4
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_boy"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 52992,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

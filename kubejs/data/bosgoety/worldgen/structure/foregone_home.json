@@ -1,0 +1,16 @@
+{
+  "type": "bosgoety:flat_jigsaw_structure",
+  "biomes": "#packtweaks:structure_biomes/bosgoety/foregone_home",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "spawn_overrides": {},
+  "start_pool": "bosgoety:foregone_home/foregone_home",
+  "size": 5,
+  "start_height": {
+    "absolute": 0
+  },
+  "start_jigsaw_name": "bosgoety:foregone_home_1",
+  "project_start_to_heightmap": "WORLD_SURFACE",
+  "max_distance_from_center": 116,
+  "use_expansion_hack": false
+}

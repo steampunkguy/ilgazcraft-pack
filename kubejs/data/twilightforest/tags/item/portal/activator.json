@@ -1,0 +1,77 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "#c:ingots/steel",
+      "required": false
+    },
+    {
+      "id": "#c:plates/steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/brass",
+      "required": false
+    },
+    {
+      "id": "create:brass_casing",
+      "required": false
+    },
+    {
+      "id": "create:precision_mechanism",
+      "required": false
+    },
+    {
+      "id": "create:electron_tube",
+      "required": false
+    },
+    {
+      "id": "create:sturdy_sheet",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:component_steel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_mechanism",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:empowered_restonia_crystal",
+      "required": false
+    },
+    {
+      "id": "embers:dawnstone_ingot",
+      "required": false
+    },
+    {
+      "id": "naturesaura:infused_iron",
+      "required": false
+    },
+    {
+      "id": "naturesaura:sky_ingot",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:pewter_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/arcane_gold",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:lesser_soul_gem",
+      "required": false
+    },
+    {
+      "id": "aether:zanite_gemstone",
+      "required": false
+    },
+    {
+      "id": "aether:enchanted_gravitite",
+      "required": false
+    }
+  ]
+}

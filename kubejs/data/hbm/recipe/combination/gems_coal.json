@@ -1,0 +1,12 @@
+{
+  "type": "hbm:combination",
+  "input": {
+    "ingredient": "#c:gems/coal"
+  },
+  "item_output": "immersiveengineering:coal_coke",
+  "fluid_output": {
+    "type": "hbm:coalcreosote",
+    "amount": 100
+  },
+  "order": 0
+}

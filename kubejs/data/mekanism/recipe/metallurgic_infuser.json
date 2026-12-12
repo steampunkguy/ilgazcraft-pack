@@ -1,0 +1,33 @@
+{
+  "type": "modern_industrialization:assembler",
+  "item_inputs": [
+    {
+      "amount": 4,
+      "tag": "c:ingots/iron"
+    },
+    {
+      "amount": 1,
+      "item": "minecraft:furnace"
+    },
+    {
+      "amount": 2,
+      "item": "modern_industrialization:analog_circuit"
+    },
+    {
+      "amount": 1,
+      "tag": "c:ingots/osmium"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:motor"
+    }
+  ],
+  "eu": 8,
+  "duration": 400,
+  "item_outputs": [
+    {
+      "item": "mekanism:metallurgic_infuser",
+      "amount": 1
+    }
+  ]
+}

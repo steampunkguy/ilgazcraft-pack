@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AD ",
+    "PC ",
+    "  C"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:string"
+    },
+    "D": {
+      "tag": "c:ingots/drenched_iron"
+    },
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "C": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "mahoutsukai:hammer"
+  }
+}

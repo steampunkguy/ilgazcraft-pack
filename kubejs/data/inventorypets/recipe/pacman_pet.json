@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_pacman"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "F": {
+      "item": "minecraft:cookie"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "O": {
+      "item": "minecraft:gold_nugget"
+    }
+  }
+}

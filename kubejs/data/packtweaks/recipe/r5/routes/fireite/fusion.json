@@ -1,0 +1,60 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "elementalcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "tag": "c:ingots/netherite"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/swift_alloy"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/swift_alloy"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "elementalcraft:springaline_shard"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "elementalcraft:springaline_shard"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "elementalcraft:firecrystal"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "elementalcraft:firecrystal"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "elementalcraft:fireite_ingot"
+  },
+  "techLevel": "wyvern",
+  "totalEnergy": 1000000
+}

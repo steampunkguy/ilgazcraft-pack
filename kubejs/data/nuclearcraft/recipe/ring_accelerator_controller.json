@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nuclearcraft_accelerator",
+  "key": {
+    "P": {
+      "item": "nuclearcraft:plate_elite"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "A": {
+      "item": "nuclearcraft:advanced_processor"
+    },
+    "F": {
+      "item": "nuclearcraft:accelerator_casing"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "W": {
+      "item": "cataclysm:witherite_ingot"
+    }
+  },
+  "pattern": [
+    "POP",
+    "AFA",
+    "WKW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:ring_accelerator_controller"
+  }
+}

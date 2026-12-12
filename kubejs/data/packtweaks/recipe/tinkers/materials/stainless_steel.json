@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/stainless_steel"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/stainless_steel"
+  },
+  "material": "packtweaks:stainless_steel",
+  "needed": 1,
+  "value": 1
+}

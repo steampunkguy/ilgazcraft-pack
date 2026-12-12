@@ -1,0 +1,140 @@
+{
+  "type": "gateways:endless",
+  "size": "large",
+  "color": "#3FA7D6",
+  "base_wave": {
+    "max_wave_time": 3600,
+    "setup_time": 200,
+    "entities": [
+      {
+        "type": "gateways:standard",
+        "entity": "legendary_monsters:overgrown_colossus",
+        "count": 1
+      }
+    ],
+    "rewards": [
+      {
+        "type": "gateways:experience",
+        "experience": 150,
+        "orb_size": 10
+      }
+    ]
+  },
+  "modifiers": [
+    {
+      "application_mode": {
+        "type": "gateways:after_wave",
+        "wave": 3
+      },
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "entity": "legendary_monsters:cloud_golem",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "application_mode": {
+        "type": "gateways:after_wave",
+        "wave": 6
+      },
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "entity": "block_factorys_bosses:yeti",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "application_mode": {
+        "type": "gateways:after_wave",
+        "wave": 10
+      },
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "entity": "legendary_monsters:lava_eater",
+          "count": 1
+        }
+      ],
+      "max_wave_time": 1200
+    },
+    {
+      "application_mode": {
+        "type": "gateways:after_every_n_waves",
+        "waves": 1,
+        "max": 50
+      },
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.12
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.06
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "application_mode": {
+        "type": "gateways:only_on_every_n_waves",
+        "waves": 5
+      },
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 500,
+          "orb_size": 25
+        }
+      ]
+    },
+    {
+      "application_mode": {
+        "type": "gateways:only_on_wave",
+        "wave": 10
+      },
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "packtweaks:mythic_sigil_2",
+            "count": 1
+          }
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "type": "gateways:mob_effect",
+      "effect": "minecraft:weakness",
+      "duration": 2400,
+      "amplifier": 1
+    }
+  ],
+  "rules": {
+    "lives": 3,
+    "player_damage_only": true,
+    "remove_mobs_on_failure": true,
+    "requires_nearby_player": true,
+    "allow_discarding": false
+  },
+  "spawn_algorithm": "gateways:inward_spiral",
+  "boss_event": {
+    "mode": "boss_bar",
+    "fog": true
+  }
+}

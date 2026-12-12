@@ -1,0 +1,79 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "1": {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:aer"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    "2": {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:ignis"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    "3": {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:aqua"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    "4": {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:terra"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    "5": {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:ordo"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    "6": {
+      "type": "neoforge:components",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:perditio"
+        }
+      },
+      "items": "thaumaturge:essentia_crystal"
+    },
+    "I": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "S": {
+      "item": "thaumaturge:salis_mundus"
+    }
+  },
+  "pattern": [
+    "123",
+    "ISI",
+    "456"
+  ],
+  "research": {
+    "entry": "thaumaturge:unlock_artifice"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:primal_charm"
+  },
+  "vis": 150
+}

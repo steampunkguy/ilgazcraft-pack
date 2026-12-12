@@ -1,0 +1,14 @@
+name = "Botania Revived"
+filename = "Botania-Revived-1.21.1-3.0.0-NeoForge.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "9ba447208ec03574684c56918f72436a27011b3f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10014751
+project-id = 1725641

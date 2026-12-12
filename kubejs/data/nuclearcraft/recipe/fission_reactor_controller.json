@@ -1,0 +1,29 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "L": {
+      "item": "nuclearcraft:fission_reactor_casing"
+    },
+    "P": {
+      "item": "nuclearcraft:plate_advanced"
+    },
+    "D": {
+      "item": "nuclearcraft:decay_hastener"
+    },
+    "H": {
+      "item": "hbm:circuit_advanced"
+    },
+    "X": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "pattern": [
+    "LLPLPLL",
+    "HLXDXLH",
+    "LLPLPLL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:fission_reactor_controller"
+  }
+}

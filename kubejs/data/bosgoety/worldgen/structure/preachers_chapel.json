@@ -1,0 +1,16 @@
+{
+  "type": "bosgoety:flat_jigsaw_structure",
+  "biomes": "#packtweaks:structure_biomes/bosgoety/preachers_chapel",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "spawn_overrides": {},
+  "start_pool": "bosgoety:preachers_chapel/preachers_chapel",
+  "size": 2,
+  "start_jigsaw_name": "bosgoety:preachers_chapel_1_2",
+  "start_height": {
+    "absolute": 1
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE",
+  "max_distance_from_center": 116,
+  "use_expansion_hack": false
+}

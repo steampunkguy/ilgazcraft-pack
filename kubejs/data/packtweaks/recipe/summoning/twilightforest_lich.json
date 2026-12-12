@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:totem_of_undying"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:bone",
+   "count": 16
+  },
+  {
+   "item": "minecraft:ender_pearl",
+   "count": 8
+  },
+  {
+   "item": "minecraft:gold_ingot",
+   "count": 8
+  },
+  {
+   "item": "eidolon_repraised:lesser_soul_gem",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilightforest:lich",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

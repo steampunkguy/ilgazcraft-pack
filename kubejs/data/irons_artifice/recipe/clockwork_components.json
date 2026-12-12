@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "irons_artifice:mechanical_components"
+    },
+    "I": {
+      "tag": "c:ingots/gold"
+    },
+    "V": {
+      "tag": "c:ingots/swift_alloy"
+    },
+    "S": {
+      "item": "elementalcraft:springaline_shard"
+    }
+  },
+  "pattern": [
+    "MI ",
+    "VSV",
+    " IM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "irons_artifice:clockwork_components"
+  }
+}

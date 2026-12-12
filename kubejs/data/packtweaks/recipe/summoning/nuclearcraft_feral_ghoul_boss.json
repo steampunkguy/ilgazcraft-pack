@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:fermented_spider_eye"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:rotten_flesh",
+   "count": 32
+  },
+  {
+   "tag": "c:ingots/uranium",
+   "count": 4
+  },
+  {
+   "item": "minecraft:bone",
+   "count": 8
+  },
+  {
+   "item": "industrialforegoing:pink_slime_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "nuclearcraft:feral_ghoul_boss",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "nuclearcraft:wasteland"
+   }
+  }
+ ]
+}

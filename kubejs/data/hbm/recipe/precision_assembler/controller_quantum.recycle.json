@@ -1,0 +1,68 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.controller_quantum.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:circuit_controller_quantum"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:circuit_chip_quantum",
+      "count": 16,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:circuit_chip_bismoid",
+      "count": 48,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:circuit_atomic_clock",
+      "count": 8,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:circuit_controller_advanced",
+      "count": 2,
+      "chance": 0.75
+    },
+    {
+      "id": "hbm:upgrade_overdrive_1",
+      "chance": 0.75
+    },
+    {
+      "id": "immersiveengineering:wire_lead",
+      "count": 32,
+      "chance": 0.75
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl_cold",
+      "amount": 4500
+    }
+  ],
+  "duration": 600,
+  "power": 250000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:circuit_controller_quantum"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 17,
+  "requires": [
+    "enable_528",
+    "!expensive_mode"
+  ],
+  "golem:requires": [
+    "enable_528",
+    "!expensive_mode"
+  ]
+}

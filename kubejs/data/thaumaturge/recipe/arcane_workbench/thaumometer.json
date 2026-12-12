@@ -1,0 +1,48 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "A": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "I": {
+      "item": "naturesaura:infused_iron"
+    },
+    "P": {
+      "tag": "c:glass_panes"
+    }
+  },
+  "pattern": [
+    " A ",
+    "IPI",
+    " A "
+  ],
+  "research": {
+    "entry": "thaumaturge:first_steps",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:thaumometer"
+  },
+  "vis": 20
+}

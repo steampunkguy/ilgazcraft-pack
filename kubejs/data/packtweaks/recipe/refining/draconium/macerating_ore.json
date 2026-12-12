@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "modern_industrialization:macerator",
+  "duration": 200,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "tag": "c:ores/draconium"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 5,
+      "item": "draconicevolution:draconium_dust"
+    }
+  ]
+}

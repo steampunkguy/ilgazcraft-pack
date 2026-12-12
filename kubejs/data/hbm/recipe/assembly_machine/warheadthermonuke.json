@@ -1,0 +1,51 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadthermonuke",
+  "input_items": [
+    {
+      "material": "titanium",
+      "shape": "castplate",
+      "count": 12
+    },
+    {
+      "material": "lead",
+      "shape": "castplate",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:billets/pu239",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:ball_tatb",
+      "count": 12
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 2
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:deuterium",
+      "amount": 4000
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_mirv"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 69632,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

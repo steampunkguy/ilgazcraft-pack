@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "I": {
+      "tag": "c:storage_blocks/copper"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SIS",
+    " S "
+  ],
+  "result": {
+    "count": 18,
+    "id": "mekanism:thermal_evaporation_block"
+  }
+}

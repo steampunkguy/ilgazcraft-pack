@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "embers"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eidolon_repraised"
+    }
+  ],
+  "type": "eidolon_repraised:crucible",
+  "steps": [
+    {
+      "items": [
+        {
+          "tag": "c:ingots/copper"
+        },
+        {
+          "tag": "c:ingots/copper"
+        }
+      ]
+    },
+    {
+      "stirs": 1,
+      "items": [
+        {
+          "tag": "c:ingots/gold"
+        },
+        {
+          "tag": "c:ingots/gold"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "item": "embers:ember_shard"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "id": "embers:dawnstone_ingot",
+    "count": 3
+  }
+}

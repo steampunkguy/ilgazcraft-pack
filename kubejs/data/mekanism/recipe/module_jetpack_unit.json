@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:alloys/elite"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "P": {
+      "item": "mekanism:module_base"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "H": {
+      "tag": "c:pellets/polonium"
+    },
+    "#": [
+      {
+        "item": "mekanism:jetpack"
+      },
+      {
+        "item": "mekanism:jetpack_armored"
+      }
+    ]
+  },
+  "pattern": [
+    "A#A",
+    "KPQ",
+    "HHH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:module_jetpack_unit"
+  }
+}

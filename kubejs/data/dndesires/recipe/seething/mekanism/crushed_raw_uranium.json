@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "dndesires:seething",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_uranium"
+    }
+  ],
+  "results": [
+    {
+      "id": "mekanism:ingot_uranium"
+    },
+    {
+      "chance": 0.25,
+      "id": "mekanism:ingot_uranium"
+    }
+  ]
+}

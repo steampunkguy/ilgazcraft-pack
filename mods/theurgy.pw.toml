@@ -1,0 +1,14 @@
+name = "Theurgy"
+filename = "theurgy-1.21.1-neoforge-1.80.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "c42f8a041fbe51e4c330759d72ac1cb5793dd8c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9647611
+project-id = 430636

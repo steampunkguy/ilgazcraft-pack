@@ -1,0 +1,44 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "655AA1E534C26CC1"
+	loot_crate: {
+		color: 11561952
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "Tier 6 Cache"
+		string_id: "tier_6"
+	}
+	loot_size: 4
+	order_index: 4
+	rewards: [
+		{ id: "2BAECE30608E5EF2", item: { count: 16, id: "hbm:ingot_desh" }, type: "item", weight: 8.0f }
+		{ id: "063C14E8155A28CC", item: { count: 16, id: "immersiveengineering:ingot_steel" }, type: "item", weight: 6.0f }
+		{ id: "73114589D81FC222", item: { count: 8, id: "immersiveengineering:plate_steel" }, type: "item", weight: 5.0f }
+		{ id: "24C829593109FCC9", item: { count: 8, id: "hbm:ingot_tungsten" }, type: "item", weight: 5.0f }
+		{ id: "272184E04A1B0E29", item: { count: 8, id: "tconstruct:cobalt_ingot" }, type: "item", weight: 3.0f }
+		{ id: "0810BE705012A34B", item: { count: 1, id: "botania:gaia_ingot" }, type: "item", weight: 4.0f }
+		{ id: "6D87F103D45385B3", item: { count: 2, id: "ae2:singularity" }, type: "item", weight: 4.0f }
+		{ id: "32A1F8E902FB14C2", item: { count: 16, id: "ae2:matter_ball" }, type: "item", weight: 5.0f }
+		{ id: "03307939EA04CA71", item: { count: 4, id: "oritech:platinum_ingot" }, type: "item", weight: 5.0f }
+		{ id: "477F3A21F41C9E78", item: { count: 8, id: "modern_industrialization:chromium_ingot" }, type: "item", weight: 5.0f }
+		{ id: "1BBB2F8ED2A4C53C", item: { count: 4, id: "hbm:ingot_titanium" }, type: "item", weight: 5.0f }
+		{ id: "3EC2DA57A7387405", item: { count: 2, id: "mekanism:pellet_plutonium" }, type: "item", weight: 4.0f }
+		{ id: "3637A5BE43BB05C1", item: { count: 8, id: "mekanism:enriched_refined_obsidian" }, type: "item", weight: 5.0f }
+		{ id: "4665257E7F21B979", item: { count: 16, id: "draconicevolution:draconium_dust" }, type: "item", weight: 6.0f }
+		{ id: "6A76667E31B8FE50", item: { count: 4, id: "draconicevolution:draconium_ingot" }, type: "item", weight: 5.0f }
+		{ id: "60B64808A1EF6358", item: { count: 8, id: "astralsorcery:starmetal_ingot" }, type: "item", weight: 5.0f }
+		{ id: "0398E9C265F84603", item: { count: 1, id: "astralsorcery:celestial_crystal" }, type: "item", weight: 3.0f }
+		{ id: "143254CF258894FB", item: { count: 4, id: "extendedcrafting:crystaltine_ingot" }, type: "item", weight: 4.0f }
+		{ id: "68E244E246CA17F9", item: { count: 2, id: "justdirethings:eclipsealloy_ingot" }, type: "item", weight: 4.0f }
+		{ id: "7EC46938F4332926", item: { count: 8, id: "oritech:energite_ingot" }, type: "item", weight: 5.0f }
+		{ id: "142A61FD728973D5", item: { count: 4, id: "oritech:adamant_ingot" }, type: "item", weight: 5.0f }
+		{ id: "708DEBAC5A7C6703", item: { count: 1, id: "cataclysm:ignitium_ingot" }, type: "item", weight: 3.0f }
+		{ id: "355252370021C26B", item: { count: 4, id: "hbm:ingot_schrabidium" }, type: "item", weight: 4.0f }
+		{ id: "025A7AB7D8E659C7", item: { count: 1, id: "irons_spellbooks:legendary_ink" }, type: "item", weight: 3.0f }
+		{ id: "195BE0A1F0C7CEC9", item: { count: 32, id: "minecraft:experience_bottle" }, type: "item", weight: 6.0f }
+		{ id: "346E32BF5CEC1708", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item", weight: 4.0f }
+		{ id: "32F067208B77DC16", item: { count: 3, id: "chancecubes:chance_cube" }, type: "item", weight: 2.0f }
+	]
+	use_title: true
+}

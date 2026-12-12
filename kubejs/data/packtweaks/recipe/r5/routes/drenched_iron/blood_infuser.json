@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "elementalcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    }
+  ],
+  "type": "evilcraft:blood_infuser",
+  "input_item": {
+    "item": "minecraft:iron_ingot"
+  },
+  "input_fluid": {
+    "id": "evilcraft:blood",
+    "amount": 2000
+  },
+  "output_item": {
+    "id": "elementalcraft:drenched_iron_ingot"
+  },
+  "duration": 200,
+  "xp": 0.5,
+  "tier": 1
+}

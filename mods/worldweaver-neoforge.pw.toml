@@ -1,0 +1,14 @@
+name = "WorldWeaver: New Dawn"
+filename = "worldweaver-21.0.34.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "ce8eb2cb5dc28fb2b875b30bb23e499a02761ab9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9932058
+project-id = 1422284

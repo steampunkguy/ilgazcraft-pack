@@ -1,0 +1,161 @@
+	[spells.soul_barrier]
+		#Soul cost per second of the Soul Barrier spell
+		# Default: 200
+		# Range: > 0
+		soul_cost_per_second = 200
+
+	[spells.fireshot]
+		#Maximum Fireshot damage at point blank
+		# Default: 20
+		# Range: > 0
+		max_damage = 20
+		#Cast time of the Fireshot spell (ticks)
+		# Default: 30
+		# Range: > 0
+		cast_time = 30
+		#Soul cost of the Fireshot spell
+		# Default: 50
+		# Range: > 0
+		soul_cost = 50
+		#Cooldown of the Fireshot spell (ticks)
+		# Default: 40
+		# Range: > 0
+		cooldown = 40
+		#Minimum Fireshot damage at max range
+		# Default: 8
+		# Range: > 0
+		min_damage = 8
+
+	[spells.focus_wildfire]
+		#Summon down duration of the Focus Wildfire spell (ticks)
+		# Default: 200
+		# Range: > 0
+		summon_down = 200
+		#Cast time of the Focus Wildfire spell (ticks)
+		# Default: 60
+		# Range: > 0
+		cast_time = 60
+		#Soul cost of the Focus Wildfire spell
+		# Default: 120
+		# Range: > 0
+		soul_cost = 120
+		#Cooldown of the Focus Wildfire spell (ticks)
+		# Default: 600
+		# Range: > 0
+		cooldown = 600
+		#Summon limit of the Focus Wildfire spell
+		# Default: 1
+		# Range: > 0
+		limit = 1
+
+	[spells.sharknado]
+		#Charge time of the Sharknado Focus spell (ticks)
+		# Default: 80
+		# Range: > 0
+		cast_time = 80
+		#Soul cost of the Sharknado Focus spell
+		# Default: 120
+		# Range: > 0
+		soul_cost = 120
+		#Cooldown of the Sharknado Focus spell (ticks)
+		# Default: 1200
+		# Range: > 0
+		cooldown = 1200
+		#Damage multiplier when the Sharknado is cast with a Deep (Abyss) staff
+		# Default: 1.25
+		# Range: 1.0 ~ 10.0
+		deep_staff_damage_multiplier = 1.25
+		#Damage per hit dealt by the Sharknado to entities inside it, multiplied by (Potency + 1)
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		base_damage = 4.0
+
+	[spells.mining_curse]
+		#Cast time of the Mining Curse spell (ticks)
+		# Default: 0
+		# Range: > 0
+		cast_time = 0
+		#Base duration of the Mining Curse spell (seconds)
+		# Default: 12
+		# Range: > 0
+		base_duration = 12
+		#Soul cost of the Mining Curse spell
+		# Default: 4
+		# Range: > 0
+		soul_cost = 4
+		#Cooldown of the Mining Curse spell (ticks)
+		# Default: 100
+		# Range: > 0
+		cooldown = 100
+
+	[spells.time_stop]
+		#Base radius of the Time Stop spell (blocks)
+		# Default: 10
+		# Range: > 0
+		base_radius = 10
+		#Extra Time Stop radius per Radius level
+		# Default: 2
+		# Range: > 0
+		radius_per_level = 2
+		#Cast time of the Time Stop spell (ticks)
+		# Default: 20
+		# Range: > 0
+		cast_time = 20
+		#Base duration of the Time Stop spell (seconds)
+		# Default: 5
+		# Range: > 0
+		base_duration = 5
+		#Soul cost of the Time Stop spell
+		# Default: 3000
+		# Range: > 0
+		soul_cost = 3000
+		#Cooldown of the Time Stop spell (ticks)
+		# Default: 600
+		# Range: > 0
+		cooldown = 600
+		#Extra Time Stop duration per Duration level (seconds)
+		# Default: 1
+		# Range: > 0
+		duration_per_level = 1
+
+	[spells.fading]
+		#Soul cost of the Fading Focus spell
+		# Default: 30
+		# Range: > 0
+		soul_cost = 30
+		#Cooldown of the Fading Focus spell (ticks)
+		# Default: 50
+		# Range: > 0
+		cooldown = 50
+
+	[spells.ice_monarch]
+		#Summon down duration of the Ice Monarch spell (ticks)
+		# Default: 200
+		# Range: > 0
+		summon_down = 200
+		#Cast time of the Ice Monarch spell (ticks)
+		# Default: 80
+		# Range: > 0
+		cast_time = 80
+		#Soul cost of the Ice Monarch spell
+		# Default: 500
+		# Range: > 0
+		soul_cost = 500
+		#Cooldown of the Ice Monarch spell (ticks)
+		# Default: 800
+		# Range: > 0
+		cooldown = 800
+		#Summon limit of the Ice Monarch spell
+		# Default: 1
+		# Range: > 0
+		limit = 1
+
+	[spells.dodging]
+		#Soul cost of the Dodging Focus spell
+		# Default: 20
+		# Range: > 0
+		soul_cost = 20
+		#Cooldown of the Dodging Focus spell (ticks)
+		# Default: 20
+		# Range: > 0
+		cooldown = 20

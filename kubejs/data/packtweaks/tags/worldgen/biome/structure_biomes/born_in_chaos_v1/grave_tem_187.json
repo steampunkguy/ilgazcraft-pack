@@ -1,0 +1,15 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:sparse_jungle",
+                   "minecraft:savanna",
+                   {
+                       "id":  "#minecraft:is_jungle",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#minecraft:is_savanna",
+                       "required":  false
+                   }
+               ]
+}

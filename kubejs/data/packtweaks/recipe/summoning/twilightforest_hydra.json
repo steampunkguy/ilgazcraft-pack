@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:fire_charge"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:blaze_powder",
+   "count": 16
+  },
+  {
+   "item": "minecraft:magma_block",
+   "count": 8
+  },
+  {
+   "item": "minecraft:diamond",
+   "count": 4
+  },
+  {
+   "item": "occultism:afrit_essence",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilightforest:hydra",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    4,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+name = "Totemic"
+filename = "Totemic-neoforge-1.21.1-0.12.18.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "a5d26431e667de3f1b21333560a04b615cfdd268"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7126951
+project-id = 237541

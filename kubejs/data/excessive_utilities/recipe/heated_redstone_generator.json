@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    },
+    "C": {
+      "item": "tfmg:capacitor"
+    },
+    "B": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "M": {
+      "item": "excessive_utilities:magmatic_generator"
+    }
+  },
+  "pattern": [
+    "RAR",
+    "CBC",
+    "RMR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:heated_redstone_generator"
+  }
+}

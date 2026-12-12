@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_ghast"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "F": {
+      "item": "minecraft:blaze_powder"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "O": {
+      "item": "minecraft:quartz"
+    }
+  }
+}

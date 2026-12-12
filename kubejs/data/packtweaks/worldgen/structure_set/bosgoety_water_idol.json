@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "bosgoety:water_idol",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1992456,
+    "spacing": 48,
+    "separation": 24,
+    "spread_type": "linear",
+    "type": "minecraft:random_spread"
+  }
+}

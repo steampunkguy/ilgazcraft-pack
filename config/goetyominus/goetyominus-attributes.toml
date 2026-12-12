@@ -1,0 +1,685 @@
+	["Servants Attributes".Necromancer]
+		#How much Max Health Sunken Necromancers have, Default: 50.0
+		# Default: 50.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		SunkenNecromancerHealth = 50.0
+		#How much natural Armor Sunken Necromancers have, Default: 5.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		SunkenNecromancerArmor = 5.0
+		#How much following/detection range Sunken Necromancers have, Default: 16.0
+		# Default: 16.0
+		# Range: 1.0 ~ 2048.0
+		SunkenNecromancerFollowRange = 16.0
+		#How much damage Sunken Necromancers deals, Default: 5.0
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		SunkenNecromancerDamage = 5.0
+
+	["Servants Attributes"."Storm Necromancer"]
+		#How much Max Health Storm Necromancers have, Default: 220.0
+		# Default: 220.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		stormNecromancerHealth = 220.0
+		#How much natural Armor Storm Necromancers have, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		stormNecromancerArmor = 4.0
+		#How much following/detection range Storm Necromancers have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 2048.0
+		stormNecromancerFollowRange = 32.0
+		#How much damage Storm Necromancers deals, Default: 3.0
+		# Default: 3.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		stormNecromancerDamage = 3.0
+
+	["Servants Attributes".Beldam]
+		#How much Max Health Beldam have, Default: 26.0
+		# Default: 26.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		beldamHealth = 26.0
+
+	["Servants Attributes".Zealot]
+		#How much Max Health Zealot have, Default: 24.0
+		# Default: 24.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		zealotHealth = 24.0
+
+	["Servants Attributes".Fanatic]
+		#How much Max Health Fanatic have, Default: 24.0
+		# Default: 24.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		fanaticHealth = 24.0
+		#How much damage Fanatic deals, Default: 2.0
+		# Default: 2.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		fanaticDamage = 2.0
+
+	["Servants Attributes".Thug]
+		#How much Max Health Thug have, Default: 50.0
+		# Default: 50.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		thugHealth = 50.0
+		#How much damage Thug deals, Default: 7.0
+		# Default: 7.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		thugDamage = 7.0
+
+	["Servants Attributes".Martyr]
+		#How much Max Health Martyr have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		martyrHealth = 32.0
+
+	["Servants Attributes".Channeller]
+		#How much Max Health Channeller have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		channellerHealth = 32.0
+
+	["Servants Attributes".Scorch]
+		#How much Max Health Scorch have, Default: 14.0
+		# Default: 14.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		scorchHealth = 14.0
+		#How much damage Scorch deals, Default: 6.0
+		# Default: 6.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		scorchDamage = 6.0
+
+	["Servants Attributes".Urbhadhach]
+		#How much Max Health Urbhadhach have, Default: 50.0
+		# Default: 50.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		urbhadhachHealth = 50.0
+		#How much damage Urbhadhach deals, Default: 12.0
+		# Default: 12.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		urbhadhachDamage = 12.0
+
+	["Servants Attributes"."Piglin Servant"]
+		#How much Max Health Piglin Servants have, Default: 16.0
+		# Default: 16.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		piglinServantHealth = 16.0
+		#How much natural Armor Piglin Servants have, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinServantArmor = 0.0
+		#How much damage Piglin Servants deals, Default: 5.0
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		piglinServantDamage = 5.0
+		#How fast Piglin Servants move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinServantMovementSpeed = 0.35
+		#How much following/detection range Piglin Servants have, Default: 16.0
+		# Default: 16.0
+		# Range: 1.0 ~ 2048.0
+		piglinServantFollowRange = 16.0
+
+	["Servants Attributes"."Piglin Brute Servant"]
+		#How much Max Health Piglin Brute Servants have, Default: 50.0
+		# Default: 50.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		piglinBruteServantHealth = 50.0
+		#How much natural Armor Piglin Brute Servants have, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinBruteServantArmor = 0.0
+		#How much damage Piglin Brute Servants deals, Default: 7.0
+		# Default: 7.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		piglinBruteServantDamage = 7.0
+		#How fast Piglin Brute Servants move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinBruteServantMovementSpeed = 0.35
+		#How much following/detection range Piglin Brute Servants have, Default: 16.0
+		# Default: 16.0
+		# Range: 1.0 ~ 2048.0
+		piglinBruteServantFollowRange = 16.0
+		#How much bonus Max Health Evolved Piglin Brute Servants gain, Default: 20.0
+		# Default: 20.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinBruteServantEvolvedHealthBonus = 20.0
+		#How much bonus damage Evolved Piglin Brute Servants deal, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinBruteServantEvolvedDamageBonus = 3.0
+		#How much bonus Max Health Stage 2 Evolved Piglin Brute Servants gain, Default: 20.0
+		# Default: 20.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinBruteServantEvolved2HealthBonus = 20.0
+		#How much bonus damage Stage 2 Evolved Piglin Brute Servants deal, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinBruteServantEvolved2DamageBonus = 3.0
+
+	["Servants Attributes"."Piglin Hunter Servant"]
+		#How much Max Health Piglin Hunter Servants have, Default: 50.0
+		# Default: 50.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		piglinHunterServantHealth = 50.0
+		#How much natural Armor Piglin Hunter Servants have, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinHunterServantArmor = 0.0
+		#How much damage Piglin Hunter Servants deal, Default: 7.0
+		# Default: 7.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		piglinHunterServantDamage = 7.0
+		#How fast Piglin Hunter Servants move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinHunterServantMovementSpeed = 0.35
+		#How much following/detection range Piglin Hunter Servants have, Default: 16.0
+		# Default: 16.0
+		# Range: 1.0 ~ 2048.0
+		piglinHunterServantFollowRange = 16.0
+		#How much bonus Max Health Evolved Piglin Hunter Servants gain, Default: 20.0
+		# Default: 20.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinHunterServantEvolvedHealthBonus = 20.0
+		#How much bonus damage Evolved Piglin Hunter Servants deal, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinHunterServantEvolvedDamageBonus = 3.0
+		#How much bonus Max Health Stage 2 Evolved Piglin Hunter Servants gain, Default: 20.0
+		# Default: 20.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinHunterServantEvolved2HealthBonus = 20.0
+		#How much bonus damage Stage 2 Evolved Piglin Hunter Servants deal, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		piglinHunterServantEvolved2DamageBonus = 3.0
+
+	["Servants Attributes"."Fungus Thrower"]
+		#How much Max Health Fungus Thrower have, Default: 20.0
+		# Default: 16.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		fungusThrowerHealth = 16.0
+		#How much natural Armor Fungus Thrower have, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		fungusThrowerArmor = 0.0
+		#How much damage Fungus Thrower deal, Default: 3.0
+		# Default: 2.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		fungusThrowerDamage = 2.0
+		#How fast Fungus Thrower move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		fungusThrowerMovementSpeed = 0.35
+		#How much following/detection range Fungus Thrower have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		fungusThrowerFollowRange = 32.0
+
+	["Servants Attributes"."Crimson Spider Servant"]
+		#How much Max Health Crimson Spider Servants have, Default: 24.0
+		# Default: 24.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		crimsonSpiderServantHealth = 24.0
+		#How much damage Crimson Spider Servants deal, Default: 5.0
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		crimsonSpiderServantDamage = 5.0
+
+	["Servants Attributes"."Magispeller Servant"]
+		#How much Max Health Magispeller Servants have, Default: 250.0
+		# Default: 250.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		magispellerServantHealth = 250.0
+		#How much damage Magispeller Servants deals, Default: 5.0
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		magispellerServantDamage = 5.0
+		#How fast Magispeller Servants move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		magispellerServantMovementSpeed = 0.35
+		#How much following/detection range Magispeller Servants have, Default: 96.0
+		# Default: 96.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		magispellerServantFollowRange = 96.0
+		#How much natural Armor Magispeller Servants have, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		magispellerServantArmor = 0.0
+		#How much natural Armor Toughness Magispeller Servants have, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		magispellerServantArmorToughness = 0.0
+
+	["Servants Attributes"."Absorber Servant"]
+		#How much Max Health Absorber Servants have, Default: 100.0
+		# Default: 100.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		absorberServantHealth = 100.0
+		#How much damage Absorber Servants deals, Default: 15.0
+		# Default: 15.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		absorberServantDamage = 15.0
+		#How fast Absorber Servants move, Default: 0.15
+		# Default: 0.15
+		# Range: 0.0 ~ 1.7976931348623157E308
+		absorberServantMovementSpeed = 0.15
+		#How much following/detection range Absorber Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		absorberServantFollowRange = 32.0
+		#How much Knockback Resistance Absorber Servants have, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		absorberServantKnockbackResistance = 1.0
+		#How much Attack Knockback Absorber Servants have, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		absorberServantAttackKnockback = 2.0
+
+	["Servants Attributes"."Twittollager Servant"]
+		#How much Max Health Twittollager Servants have, Default: 24.0
+		# Default: 24.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		twittollagerServantHealth = 24.0
+		#How much damage Twittollager Servants deals, Default: 5.0
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		twittollagerServantDamage = 5.0
+		#How fast Twittollager Servants move, Default: 0.2
+		# Default: 0.2
+		# Range: 0.0 ~ 1.7976931348623157E308
+		twittollagerServantMovementSpeed = 0.2
+		#How much following/detection range Twittollager Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		twittollagerServantFollowRange = 32.0
+
+	["Servants Attributes"."Crashager Servant"]
+		#How much Max Health Crashager Servants have, Default: 500.0
+		# Default: 500.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		crashagerServantHealth = 500.0
+		#How much damage Crashager Servants deals, Default: 15.0
+		# Default: 15.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		crashagerServantDamage = 15.0
+		#How fast Crashager Servants move, Default: 0.8
+		# Default: 0.8
+		# Range: 0.0 ~ 1.7976931348623157E308
+		crashagerServantMovementSpeed = 0.8
+		#How much following/detection range Crashager Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		crashagerServantFollowRange = 32.0
+
+	["Servants Attributes"."Kaboomer Servant"]
+		#How much Max Health Kaboomer Servants have, Default: 500.0
+		# Default: 500.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		kaboomerServantHealth = 500.0
+		#How much damage Kaboomer Servants deals, Default: 15.0
+		# Default: 15.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		kaboomerServantDamage = 15.0
+		#How fast Kaboomer Servants move, Default: 0.8
+		# Default: 0.8
+		# Range: 0.0 ~ 1.7976931348623157E308
+		kaboomerServantMovementSpeed = 0.8
+		#How much following/detection range Kaboomer Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		kaboomerServantFollowRange = 32.0
+
+	["Servants Attributes"."Illashooter Servant"]
+		#How much Max Health Illashooter Servants have, Default: 2.0
+		# Default: 2.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		illashooterServantHealth = 2.0
+		#How much damage Illashooter Servants deals, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		illashooterServantDamage = 0.0
+		#How fast Illashooter Servants move, Default: 0.4
+		# Default: 0.4
+		# Range: 0.0 ~ 1.7976931348623157E308
+		illashooterServantMovementSpeed = 0.4
+		#How much following/detection range Illashooter Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		illashooterServantFollowRange = 32.0
+
+	["Servants Attributes"."Dispenser Servant"]
+		#How much Max Health Dispenser Servants have, Default: 15.0
+		# Default: 15.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		dispenserServantHealth = 15.0
+		#How much damage Dispenser Servants deals, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		dispenserServantDamage = 0.0
+		#How fast Dispenser Servants move, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		dispenserServantMovementSpeed = 0.0
+		#How much following/detection range Dispenser Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		dispenserServantFollowRange = 32.0
+
+	["Servants Attributes"."Axolotl Servant"]
+		#How much Max Health Axolotl Servants have, Default: 15.0
+		# Default: 14.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		AxolotlServantHealth = 14.0
+		#How much damage Axolotl Servants deals, Default: 0.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		AxolotlServantDamage = 3.0
+		#How fast Axolotl Servants move, Default: 0.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		AxolotlServantMovementSpeed = 1.0
+		#How much following/detection range Axolotl Servants have, Default: 32.0
+		# Default: 16.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		AxolotlServantFollowRange = 16.0
+
+	["Servants Attributes".Acolyte]
+		#How much Max Health Acolytes have, Default: 50.0
+		# Default: 50.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		acolyteHealth = 50.0
+		#How much natural Armor Acolytes have, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		acolyteArmor = 2.0
+		#How much damage Acolytes deal, Default: 3.0
+		# Default: 3.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		acolyteDamage = 3.0
+		#How fast Acolytes move, Default: 0.25
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		acolyteMovementSpeed = 0.35
+		#How much following/detection range Acolytes have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		acolyteFollowRange = 32.0
+
+	["Servants Attributes"."Heresiarch Servant"]
+		#How much Max Health Heresiarch Servants have, Default: 200.0
+		# Default: 130.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		heresiarchServantHealth = 130.0
+		#How much natural Armor Heresiarch Servants have, Default: 10.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		heresiarchServantArmor = 4.0
+		#How much damage Heresiarch Servants deals, Default: 8.0
+		# Default: 2.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		heresiarchServantDamage = 2.0
+
+	["Servants Attributes"."SAR Servants (Optional)"]
+		#How much Max Health Creepie Servants have, Default: 5.0
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		creepieServantHealth = 5.0
+		#How much damage Creepie Servants deals, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		creepieServantDamage = 2.0
+		#How fast Creepie Servants move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		creepieServantMovementSpeed = 0.35
+		#How much Max Health Griefer Servants have, Default: 24.0
+		# Default: 24.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		grieferServantHealth = 24.0
+		#How much damage Griefer Servants deals, Default: 5.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		grieferServantDamage = 5.0
+		#How fast Griefer Servants move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		grieferServantMovementSpeed = 0.35
+		#How much following/detection range Griefer Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		grieferServantFollowRange = 32.0
+		#How much Max Health Executioner Servants have, Default: 35.0
+		# Default: 35.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		executionerServantHealth = 35.0
+		#How much damage Executioner Servants deals, Default: 8.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		executionerServantDamage = 8.0
+		#How fast Executioner Servants move, Default: 0.30
+		# Default: 0.3
+		# Range: 0.0 ~ 1.7976931348623157E308
+		executionerServantMovementSpeed = 0.3
+		#How much following/detection range Executioner Servants have, Default: 14.0
+		# Default: 14.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		executionerServantFollowRange = 14.0
+		#How much natural Armor Executioner Servants have, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		executionerServantArmor = 3.0
+		#How much Max Health Skeleton Villager Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		skeletonVillagerServantHealth = 20.0
+		#How much damage Skeleton Villager Servants deals, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		skeletonVillagerServantDamage = 3.0
+		#How fast Skeleton Villager Servants move, Default: 0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		skeletonVillagerServantMovementSpeed = 0.25
+		#How much following/detection range Skeleton Villager Servants have, Default: 16.0
+		# Default: 16.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		skeletonVillagerServantFollowRange = 16.0
+		#How much Max Health Trickster Servants have, Default: 24.0
+		# Default: 24.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		tricksterServantHealth = 24.0
+		#How fast Trickster Servants move, Default: 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.7976931348623157E308
+		tricksterServantMovementSpeed = 0.5
+		#How much following/detection range Trickster Servants have, Default: 16.0
+		# Default: 16.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		tricksterServantFollowRange = 16.0
+
+	["Servants Attributes"."UA Servants (Optional)"]
+		#How much Max Health Thrasher Servants have, Default: 50.0
+		# Default: 50.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		thrasherServantHealth = 50.0
+		#How much damage Thrasher Servants deals, Default: 5.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		thrasherServantDamage = 5.0
+		#How fast Thrasher Servants move, Default: 0.55
+		# Default: 0.55
+		# Range: 0.0 ~ 1.7976931348623157E308
+		thrasherServantMovementSpeed = 0.55
+		#How much following/detection range Thrasher Servants have, Default: 32.0
+		# Default: 32.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		thrasherServantFollowRange = 32.0
+		#How much Knockback Resistance Thrasher Servants have, Default: 1.25
+		# Default: 1.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		thrasherServantKnockbackResistance = 1.25
+		#How much natural Armor Thrasher Servants have, Default: 8.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		thrasherServantArmor = 8.0
+		#How much Max Health Great Thrasher Servants have, Default: 125.0
+		# Default: 125.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		greatThrasherServantHealth = 125.0
+		#How much damage Great Thrasher Servants deals, Default: 8.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		greatThrasherServantDamage = 8.0
+		#How much natural Armor Great Thrasher Servants have, Default: 16.0
+		# Default: 16.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		greatThrasherServantArmor = 16.0
+		#How much Max Health Flare Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		flareServantHealth = 20.0
+		#How much damage Flare Servants deals, Default: 8.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		flareServantDamage = 8.0
+		#How much natural Armor Flare Servants have, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		flareServantArmor = 2.0
+		#How fast Flare Servants fly, Default: 0.6
+		# Default: 0.6
+		# Range: 0.0 ~ 1.7976931348623157E308
+		flareServantFlyingSpeed = 0.6
+		#How fast Flare Servants move, Default: 0.3
+		# Default: 0.3
+		# Range: 0.0 ~ 1.7976931348623157E308
+		flareServantMovementSpeed = 0.3
+		#How much following/detection range Flare Servants have, Default: 64.0
+		# Default: 64.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		flareServantFollowRange = 64.0
+
+	["Servants Attributes"."MutantMore Servants (Optional)"]
+		#How much Max Health Mutant Wither Skeleton Servants have, Default: 200.0
+		# Default: 200.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantHealth = 200.0
+		#How much natural Armor Mutant Wither Skeleton Servants have, Default: 6.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantArmor = 6.0
+		#How much natural Armor Toughness Mutant Wither Skeleton Servants have, Default: 0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantArmorToughness = 0.0
+		#How much Knockback Resistance Mutant Wither Skeleton Servants have, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantKnockbackResistance = 1.0
+		#How much following/detection range Mutant Wither Skeleton Servants have, Default: 64.0
+		# Default: 64.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantFollowRange = 64.0
+		#How fast Mutant Wither Skeleton Servants move, Default: 0.27
+		# Default: 0.27
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantMovementSpeed = 0.27
+		#How much damage Mutant Wither Skeleton Servants deal, Default: 8.0
+		# Default: 8.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantAttackDamage = 8.0
+		#How much Attack Knockback Mutant Wither Skeleton Servants have, Default: 0.2
+		# Default: 0.2
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantWitherSkeletonServantAttackKnockback = 0.2
+
+	["Servants Attributes"."Mutant Hoglin Servant"]
+		#How much Max Health Mutant Hoglin Servants have, Default: 250.0
+		# Default: 250.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mutantHoglinServantHealth = 250.0
+		#How much natural Armor Mutant Hoglin Servants have, Default: 12.0
+		# Default: 12.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantHoglinServantArmor = 12.0
+		#How much natural Armor Toughness Mutant Hoglin Servants have, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantHoglinServantArmorToughness = 0.0
+		#How much Knockback Resistance Mutant Hoglin Servants have, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantHoglinServantKnockbackResistance = 1.0
+		#How much following/detection range Mutant Hoglin Servants have, Default: 64.0
+		# Default: 64.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mutantHoglinServantFollowRange = 64.0
+		#How fast Mutant Hoglin Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantHoglinServantMovementSpeed = 0.28
+		#How much damage Mutant Hoglin Servants deal, Default: 8.0
+		# Default: 8.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mutantHoglinServantAttackDamage = 8.0
+		#How much Attack Knockback Mutant Hoglin Servants have, Default: 1.75
+		# Default: 1.75
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mutantHoglinServantAttackKnockback = 1.75
+
+	["Servants Attributes"."AM Servants (Optional)"]
+		#How much Max Health Murmur Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		murmurServantHealth = 30.0
+		#How much damage Murmur Servants deal, Default: 3.0
+		# Default: 3.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		murmurServantDamage = 3.0
+		#How fast Murmur Servants move, Default: 0.2
+		# Default: 0.2
+		# Range: 0.0 ~ 1.7976931348623157E308
+		murmurServantMovementSpeed = 0.2
+		#How much following/detection range Murmur Servants have, Default: 48.0
+		# Default: 48.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		murmurServantFollowRange = 48.0
+		#How much Knockback Resistance Murmur Servants have, Default: 0.3
+		# Default: 0.3
+		# Range: 0.0 ~ 1.7976931348623157E308
+		murmurServantKnockbackResistance = 0.3
+
+	["Servants Attributes"."Overgrown Colossus Servant (Optional - LM)"]
+		#How much Max Health Overgrown Colossus Servants have, Default: 170.0
+		# Default: 170.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		overgrownColossusServantHealth = 170.0
+		#How much natural Armor Overgrown Colossus Servants have, Default: 10.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		overgrownColossusServantArmor = 10.0
+		#How much damage Overgrown Colossus Servants deal, Default: 14.0
+		# Default: 14.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		overgrownColossusServantDamage = 14.0
+		#How fast Overgrown Colossus Servants move, Default: 0.3
+		# Default: 0.3
+		# Range: 0.0 ~ 1.7976931348623157E308
+		overgrownColossusServantMovementSpeed = 0.3
+		#How much following/detection range Overgrown Colossus Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		overgrownColossusServantFollowRange = 30.0
+		#How much Knockback Resistance Overgrown Colossus Servants have, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		overgrownColossusServantKnockbackResistance = 1.0
+		#How much Attack Knockback Overgrown Colossus Servants have, Default: 1.5
+		# Default: 1.5
+		# Range: 0.0 ~ 1.7976931348623157E308
+		overgrownColossusServantAttackKnockback = 1.5

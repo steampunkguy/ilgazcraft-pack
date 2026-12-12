@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hbm:ore_australium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_gneiss_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_nether_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_sellafield_schrabidium",
+      "required": false
+    }
+  ]
+}

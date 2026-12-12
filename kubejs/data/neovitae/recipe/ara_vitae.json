@@ -1,0 +1,39 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "count": 1,
+    "item": "minecraft:furnace"
+  },
+  "extraInputs": [
+    {
+      "count": 4,
+      "tag": "neovitae:vitae_stone"
+    },
+    {
+      "count": 2,
+      "tag": "c:ingots/gold"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/deorum"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/manasteel"
+    }
+  ],
+  "spirits": [
+    {
+      "type": "malum:sacred",
+      "count": 8
+    },
+    {
+      "type": "malum:infernal",
+      "count": 8
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "neovitae:ara_vitae"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "elementalcraft:fire_source_seed"
+  },
+  "ingredients": [
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "item": "elementalcraft:springaline_shard"
+    },
+    {
+      "item": "elementalcraft:springaline_shard"
+    },
+    {
+      "item": "elementalcraft:springaline_shard"
+    },
+    {
+      "item": "elementalcraft:springaline_shard"
+    },
+    {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  ],
+  "input": {
+    "item": "elementalcraft:pristine_fire_gem"
+  },
+  "power_cost": 5000000
+}

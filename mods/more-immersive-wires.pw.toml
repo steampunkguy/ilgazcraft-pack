@@ -1,0 +1,14 @@
+name = "More Immersive Wires"
+filename = "more-immersive-wires-1.21.1-1.1.9.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "4f1a986222e5cc516d8d3ccc23371ae1c2a7d691"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7658494
+project-id = 850891

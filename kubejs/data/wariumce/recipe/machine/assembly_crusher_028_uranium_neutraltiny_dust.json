@@ -1,0 +1,54 @@
+{
+  "type": "wariumce:machine",
+  "machine": "assembly_crusher",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:raw_materials/uranium"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "wariumce:uranium_neutraltiny_dust",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "wariumce:uranium_neutraltiny_dust",
+        "count": 1
+      },
+      "chance": 0.33
+    },
+    {
+      "stack": {
+        "id": "wariumce:uranium_depleted_tiny_dust",
+        "count": 1
+      },
+      "chance": 0.33
+    },
+    {
+      "stack": {
+        "id": "mekanism:dust_lead",
+        "count": 1
+      },
+      "chance": 0.15
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 1,
+  "mode": "",
+  "tool": [
+    {
+      "item": "wariumce:irongear"
+    },
+    {
+      "item": "wariumce:steel_crushing_wheel"
+    }
+  ]
+}

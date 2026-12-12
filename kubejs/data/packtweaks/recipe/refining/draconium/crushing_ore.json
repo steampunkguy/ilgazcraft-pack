@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:ores/draconium"
+    }
+  ],
+  "processingTime": 300,
+  "results": [
+    {
+      "id": "draconicevolution:draconium_dust",
+      "count": 4
+    },
+    {
+      "id": "draconicevolution:draconium_dust",
+      "chance": 0.5
+    },
+    {
+      "id": "create:experience_nugget",
+      "chance": 0.75
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "hbm:pseudo_fluid",
+  "name": "PF6",
+  "from": "hbm:puf6",
+  "consumed": 300,
+  "produced": 0,
+  "outputs": [
+    "hbm:nugget_pu238",
+    {
+      "id": "hbm:nugget_pu_mix",
+      "count": 2
+    },
+    "mekanism:dust_fluorite"
+  ]
+}

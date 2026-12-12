@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "A": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    },
+    "I": {
+      "item": "naturesaura:infused_iron"
+    }
+  },
+  "pattern": [
+    "SAS",
+    "WIW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:table_wood"
+  }
+}

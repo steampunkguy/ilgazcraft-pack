@@ -1,0 +1,29 @@
+[supremeMasteries]
+	enabled = true
+	# Default: 96
+	# Range: 16 ~ 192
+	ritualScanRadius = 96
+	#Whether repeated servants of the same entity type receive diminishing score
+	servantVarietyEnabled = true
+	#How many servants of each entity type grant their full configured score
+	# Default: 3
+	# Range: 1 ~ 64
+	servantFullValueCopiesPerType = 3
+	#Multiplier applied successively after the full-value copies. With 0.5, later copies grant 50%, 25%, 12.5%, and so on
+	# Default: 0.5
+	# Range: 0.0 ~ 0.95
+	servantDuplicateScoreDecay = 0.5
+	servantScoreRequiredPerLevel = [20, 50, 100]
+	evokersRequiredPerLevel = [4, 8, 15]
+	magicServantsRequiredPerLevel = [0, 4, 0]
+	enchantingPowerRequiredPerLevel = [30, 50, 100]
+	lecternsWithBooksRequiredPerLevel = [0, 8, 20]
+	chargedLazethystRequiredPerLevel = [1, 4, 10]
+	ominousChargedLazethystRequiredPerLevel = [0, 0, 4]
+	magicVesselsRequiredPerLevel = [0, 20, 40]
+	servantScores = ["goety:pillager_servant=1", "goety:vindicator_servant=1", "goety:vindicator_chef_servant=1", "goety:piker_servant=1", "goety:signaler_servant=1", "goety:mountaineer_servant=1", "goety:crusher_servant=2", "goety:evoker_servant=2", "goety:geomancer_servant=3", "goety:iceologer_servant=3", "goety:cryologer_servant=3", "goety:wind_caller_servant=3", "goety:storm_caster_servant=3", "goety:witch_servant=3", "goety:warlock_servant=3", "goety:heretic_servant=3", "goety:maverick_servant=3", "goety:reprobate_servant=3", "goety:royal_guard_servant=3", "goety:mod_ravager=5", "goety:redstone_golem=5", "goety:redstone_monstrosity=20"]
+	magicServantEntityIds = ["goety:witch_servant", "goety:warlock_servant", "goety:iceologer_servant", "goety:geomancer_servant", "goety:wind_caller_servant", "goety:storm_caster_servant"]
+	#Blocks counted as Stash Urns by Supreme Mastery rituals
+	magicVesselBlockIds = ["goety:stash_urn"]
+	#Fallback enchanting-power values for blocks that do not expose NeoForge's enchanting-power API
+	enchantingPowerBlocks = ["minecraft:bookshelf=1", "minecraft:chiseled_bookshelf=1"]

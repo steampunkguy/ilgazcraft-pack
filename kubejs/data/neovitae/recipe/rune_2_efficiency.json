@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "n": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "r": {
+      "item": "neovitae:rune_efficiency"
+    },
+    "T": {
+      "item": "eternal_starlight:thermal_springstone"
+    },
+    "s": {
+      "tag": "minecraft:stone_crafting_materials"
+    },
+    "X": {
+      "tag": "c:gems/starcore"
+    }
+  },
+  "pattern": [
+    "nrn",
+    "TsX",
+    "nrn"
+  ],
+  "result": {
+    "count": 1,
+    "id": "neovitae:rune_2_efficiency"
+  }
+}

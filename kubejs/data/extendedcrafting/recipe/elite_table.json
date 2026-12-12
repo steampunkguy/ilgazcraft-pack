@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "extendedcrafting:tables"
+    }
+  ],
+  "pattern": [
+    "BAB",
+    "CIC",
+    "BMB"
+  ],
+  "key": {
+    "M": [
+      {
+        "item": "advanced_ae:quantum_alloy"
+      },
+      {
+        "item": "advanced_ae:quantum_processor"
+      },
+      {
+        "item": "ae2:singularity"
+      },
+      {
+        "item": "industrialforegoing:pink_slime_ingot"
+      },
+      {
+        "item": "industrialforegoing:machine_frame_simple"
+      },
+      {
+        "item": "integrateddynamics:logic_director"
+      },
+      {
+        "item": "botania:life_essence"
+      },
+      {
+        "item": "evilcraft:corrupted_tear"
+      },
+      {
+        "item": "elementalcraft:swift_alloy_ingot"
+      },
+      {
+        "item": "elementalcraft:drenched_iron_ingot"
+      },
+      {
+        "item": "elementalcraft:springaline_shard"
+      },
+      {
+        "item": "theurgy:mercury_shard"
+      },
+      {
+        "tag": "iceandfire:scales/dragon"
+      },
+      {
+        "tag": "packtweaks:pit_hearts"
+      }
+    ],
+    "B": {
+      "item": "extendedcrafting:elite_component"
+    },
+    "A": {
+      "item": "extendedcrafting:elite_catalyst"
+    },
+    "C": [
+      {
+        "item": "extendedcrafting:advanced_table"
+      },
+      {
+        "item": "extendedcrafting:advanced_auto_table"
+      }
+    ],
+    "I": {
+      "tag": "c:storage_blocks/diamond"
+    }
+  },
+  "result": {
+    "id": "extendedcrafting:elite_table"
+  }
+}

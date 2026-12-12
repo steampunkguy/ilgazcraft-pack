@@ -1,0 +1,28 @@
+{
+  "result": {
+    "id": "inventorypets:pet_purplicious_cow"
+  },
+  "pattern": [
+    "OFB",
+    "ODB",
+    "OGB"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_nugget"
+    },
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "F": {
+      "item": "inventorypets:nugget_diamond"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "O": {
+      "item": "inventorypets:nugget_lapis"
+    }
+  }
+}

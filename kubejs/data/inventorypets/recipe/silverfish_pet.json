@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_silverfish"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "item": "botania:life_essence"
+    },
+    "F": {
+      "item": "minecraft:cobblestone"
+    },
+    "G": {
+      "item": "advanced_ae:quantum_alloy"
+    },
+    "O": {
+      "item": "minecraft:iron_nugget"
+    }
+  }
+}

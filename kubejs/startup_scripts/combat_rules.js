@@ -1,0 +1,173 @@
+// Combat rules borrowed from Linggango's ideas (2026-12-05): no one-shots either way.
+// 1. Players: at least DAMAGE_FLOOR of every hit gets through armor and resistances,
+//    and no single hit can take more than ONE_HIT_CAP of max health.
+// 2. Bosses (entity tag packtweaks:bosses): lose at most 1/MIN_FIGHT_SECONDS of max health
+//    per second, with BURST_SECONDS of saved-up budget. The limit is lifted for players
+//    who have already beaten that boss (stage set in server_scripts/boss_extras.js).
+// Uses NeoForge's LivingDamageEvent.Pre (damage after armor, just before it hits health).
+
+var DAMAGE_FLOOR = 0.13
+var ONE_HIT_CAP = 0.5
+var MIN_FIGHT_SECONDS = 30
+var BURST_SECONDS = 3
+
+var DamageTypeTags = Java.loadClass('net.minecraft.tags.DamageTypeTags')
+var TagKey = Java.loadClass('net.minecraft.tags.TagKey')
+var Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+var ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+var BOSS_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.parse('packtweaks:bosses'))
+var Reduction = null
+try { Reduction = Java.loadClass('net.neoforged.neoforge.common.damagesource.DamageContainer$Reduction') } catch (e) {}
+
+var bossBudget = {} // entity UUID -> { tokens, tick }
+// Endgame weapons that deal no damage below their tier (use locks, see server_scripts/tier_locks.js).
+var LOCKED_WEAPONS = { 'malum:tyrving': 6, 'malum:weight_of_worlds': 6, 'malum:edge_of_deliverance': 6,
+  // Mahoutsukai Noble Phantasms (their right-click abilities are locked in server_scripts/tier_locks.js)
+  'mahoutsukai:caliburn': 5, 'mahoutsukai:clarent': 5, 'mahoutsukai:morgan': 5, 'mahoutsukai:rule_breaker': 5,
+  'mahoutsukai:theripper': 5, 'mahoutsukai:rhongomyniad': 6 }
+var lockWarned = {} // player UUID -> game time of last warning
+
+// KubeJS replaces Entity.getType() with one that returns the id as text, so read the id either way.
+var CR_ENTITY_REG = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
+var CR_RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+function crEntityId(e) {
+  var t = e.getType()
+  try { return String(t.builtInRegistryHolder().key().location()) } catch (x) { return String(t) }
+}
+function crEntityType(e) {
+  return CR_ENTITY_REG.get(CR_RL.parse(crEntityId(e)))
+}
+
+function bossStage(entity) {
+  return 'beat_' + crEntityId(entity).replace(/[^a-z0-9_]/g, '_')
+}
+
+// KubeJS hides some vanilla methods behind its own names (DamageSource.getEntity -> getActual),
+// so every read here tries both.
+function crSourceEntity(source) {
+  try { if (typeof source.getActual === 'function') return source.getActual() } catch (x) {}
+  try { return source.getEntity() } catch (x) {}
+  try { return source.actual } catch (x) {}
+  return null
+}
+function crItemId(stack) {
+  try { return String(stack.getId()) } catch (x) {}
+  try { return String(stack.getItem().builtInRegistryHolder().key().location()) } catch (x) {}
+  return ''
+}
+function attackingPlayer(source) {
+  var e = crSourceEntity(source)
+  return e && e.isPlayer && e.isPlayer() ? e : null
+}
+// KubeJS (2101.7.2) hides Entity.level() from scripts and renames Level.getGameTime() to getTime()
+// and Entity.getStringUUID() to getStringUuid() (checked in its mixins, 2026-12-06). Before this fix
+// the boss limit and the locked-weapon warning below threw on the vanilla names and never worked.
+function crNow(e) {
+  try { return Number(e.getLevel().getTime()) } catch (x) {}
+  return Number(e.level().getGameTime())
+}
+function crUuid(e) {
+  try { return String(e.getStringUuid()) } catch (x) {}
+  return String(e.getStringUUID())
+}
+var CR_FAILED = false
+
+try {
+  NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre', function (event) {
+    try { crOnDamage(event) } catch (e) { // never let a script error crash the server tick
+      if (!CR_FAILED) { CR_FAILED = true; console.error('[packtweaks] combat rules error (now silent): ' + e) }
+    }
+  })
+} catch (e) {
+  console.error('[packtweaks] combat rules not registered: ' + e)
+}
+
+// Tier damage for everything that isn't a melee swing (2026-12-12). server_scripts/mob_scaling.js scales a mob's
+// attack damage attribute, which only reaches its melee hits. Arrows, spells, breath, explosions and boss abilities
+// kept their base damage, so ranged mobs and bosses fell behind the gear. Here any hit on a player whose attacker
+// carries the packtweaks:tier_health modifier (health +0.3 per tier above 1) gets the same damage factor the
+// attribute gives (+0.2 per tier above 1), unless it is the mob's own melee hit with the attribute already raised.
+// Runs before armor, so the 13% floor below scales with it.
+var CR_Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+var CR_TIER_HP = ResourceLocation.parse('packtweaks:tier_health')
+var CR_TIER_DMG = ResourceLocation.parse('packtweaks:tier_damage')
+var CR_TIER_FAILED = false
+function crTierFactor(mob) {
+  var hp = mob.getAttribute(CR_Attributes.MAX_HEALTH)
+  var m = hp == null ? null : hp.getModifier(CR_TIER_HP)
+  if (m == null) return 1
+  return 1 + Number(m.amount()) * (0.2 / 0.3)
+}
+try {
+  NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', function (event) {
+    try {
+      var target = event.getEntity()
+      if (!target || !target.isPlayer()) return
+      var src = event.getSource()
+      var mob = src.getEntity()
+      if (!mob || !mob.isLiving || !mob.isLiving() || mob.isPlayer()) return
+      var direct = src.getDirectEntity()
+      if (direct != null && direct.getId() == mob.getId()) { // Rhino wrappers: compare ids, not objects
+        var ad = mob.getAttribute(CR_Attributes.ATTACK_DAMAGE)
+        if (ad != null && ad.getModifier(CR_TIER_DMG) != null) return // melee: the attribute already did it
+      }
+      var f = crTierFactor(mob)
+      if (f > 1) event.setAmount(event.getAmount() * f)
+    } catch (e) {
+      if (!CR_TIER_FAILED) { CR_TIER_FAILED = true; console.error('[packtweaks] tier damage error (now silent): ' + e) }
+    }
+  })
+} catch (e) {
+  console.error('[packtweaks] tier damage not registered: ' + e)
+}
+
+function crOnDamage(event) {
+    var entity = event.getEntity()
+    var source = event.getSource()
+    if (source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return // /kill, void
+    var c = event.getContainer()
+    var attacker = attackingPlayer(source)
+    if (attacker && !attacker.isCreative()) {
+      var wid = crItemId(attacker.getMainHandItem())
+      var wt = LOCKED_WEAPONS[wid]
+      if (wt && !attacker.stages.has('tier_' + wt)) {
+        c.setNewDamage(0)
+        var now0 = crNow(attacker), key = crUuid(attacker)
+        if (!lockWarned[key] || now0 - lockWarned[key] > 100) {
+          lockWarned[key] = now0
+          attacker.tell('§c' + attacker.getMainHandItem().getHoverName().getString() + ' needs Tier ' + wt + '. Hold any Tier ' + wt + ' material once to unlock it (its tooltip says "Tier ' + wt + ' material").')
+        }
+        return
+      }
+    }
+    var dmg = c.getNewDamage()
+    var max = entity.getMaxHealth()
+
+    if (entity.isPlayer()) {
+      if (entity.isCreative() || entity.isSpectator()) return
+      // floor: part of the original hit always lands (absorption hearts still count as protection)
+      var absorbed = 0
+      if (Reduction) { try { absorbed = c.getReduction(Reduction.ABSORPTION) } catch (e) {} }
+      var floor = Math.max(0, c.getOriginalDamage() * DAMAGE_FLOOR - absorbed)
+      if (dmg < floor) dmg = floor
+      // cap: no single hit takes more than half your health (falls stay vanilla)
+      if (!source.is(DamageTypeTags.IS_FALL) && dmg > max * ONE_HIT_CAP) dmg = max * ONE_HIT_CAP
+      if (dmg !== c.getNewDamage()) c.setNewDamage(dmg)
+      return
+    }
+
+    if (!crEntityType(entity)['is(net.minecraft.tags.TagKey)'](BOSS_TAG)) return
+    var player = attacker
+    if (player && player.stages.has(bossStage(entity))) return // already beaten: no limit
+    var id = crUuid(entity)
+    var now = crNow(entity)
+    var perTick = max / (MIN_FIGHT_SECONDS * 20)
+    var cap = perTick * 20 * BURST_SECONDS
+    var b = bossBudget[id]
+    if (!b) b = bossBudget[id] = { tokens: cap, tick: now }
+    b.tokens = Math.min(cap, b.tokens + (now - b.tick) * perTick)
+    b.tick = now
+    if (dmg > b.tokens) { dmg = b.tokens; c.setNewDamage(dmg) }
+    b.tokens -= dmg
+    if (entity.getHealth() - dmg <= 0) delete bossBudget[id]
+}

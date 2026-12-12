@@ -1,0 +1,318 @@
+{
+  "custom_tags": {
+    "c:coal_coke": [
+      "tfmg:coal_coke",
+      "hbm:coke_coal"
+    ],
+    "c:storage_blocks/coal_coke": [
+      "modern_industrialization:coke_block",
+      "hbm:block_coke_coal"
+    ]
+  },
+  "tag_substitutions": {
+    "c:dusts/aluminum": [
+      "c:dusts/aluminium",
+      "forge:dusts/aluminum"
+    ],
+    "c:dusts/cesium": [
+      "c:dusts/caesium"
+    ],
+    "c:dusts/coal_coke": [
+      "c:dusts/coke"
+    ],
+    "c:dusts/copper": [
+      "forge:dusts/copper"
+    ],
+    "c:dusts/gold": [
+      "forge:dusts/gold"
+    ],
+    "c:dusts/iron": [
+      "forge:dusts/iron"
+    ],
+    "c:dusts/lanthanum": [
+      "c:dusts/lanthanium"
+    ],
+    "c:dusts/lead": [
+      "forge:dusts/lead"
+    ],
+    "c:dusts/nickel": [
+      "c:dusts/nickel_pure",
+      "forge:dusts/nickel"
+    ],
+    "c:dusts/niobium": [
+      "forge:dusts/niobium"
+    ],
+    "c:dusts/saltpeter": [
+      "c:dusts/niter",
+      "c:dusts/potassium_nitrate"
+    ],
+    "c:dusts/sulfur": [
+      "forge:dusts/sulfur"
+    ],
+    "c:dusts/wood": [
+      "c:dusts/sawdust"
+    ],
+    "c:dusts/zinc": [
+      "forge:dusts/zinc"
+    ],
+    "c:ingots/aluminum": [
+      "c:ingots/aluminium",
+      "forge:ingots/aluminum"
+    ],
+    "c:ingots/cesium": [
+      "c:ingots/caesium"
+    ],
+    "c:ingots/lanthanum": [
+      "c:ingots/lanthanium"
+    ],
+    "c:ingots/lead": [
+      "forge:ingots/lead"
+    ],
+    "c:ingots/lithium": [
+      "forge:ingots/lithium"
+    ],
+    "c:ingots/nickel": [
+      "c:ingots/nickel_pure",
+      "forge:ingots/nickel"
+    ],
+    "c:ingots/niobium": [
+      "forge:ingots/niobium"
+    ],
+    "c:ingots/stainless_steel": [
+      "c:ingots/stainless"
+    ],
+    "c:ingots/zinc": [
+      "forge:ingots/zinc"
+    ],
+    "c:nuggets/lead": [
+      "forge:nuggets/lead"
+    ],
+    "c:nuggets/nickel": [
+      "c:nuggets/nickel_pure"
+    ],
+    "c:plates/aluminum": [
+      "c:plates/aluminium"
+    ],
+    "c:plates/nickel": [
+      "c:plates/nickel_pure"
+    ],
+    "c:plates/stainless_steel": [
+      "c:plates/stainless"
+    ],
+    "c:raw_materials/aluminum": [
+      "c:raw_materials/aluminium"
+    ],
+    "c:raw_materials/beryllium": [
+      "forge:raw_materials/beryllium"
+    ],
+    "c:raw_materials/lead": [
+      "forge:raw_materials/lead"
+    ],
+    "c:raw_materials/lithium": [
+      "forge:raw_materials/lithium"
+    ],
+    "c:raw_materials/nickel": [
+      "c:raw_materials/nickel_pure",
+      "forge:raw_materials/nickel"
+    ],
+    "c:raw_materials/uranium": [
+      "forge:raw_materials/uranium"
+    ],
+    "c:raw_materials/zinc": [
+      "forge:raw_materials/zinc"
+    ],
+    "c:storage_blocks/aluminum": [
+      "c:storage_blocks/aluminium",
+      "forge:blocks/aluminum"
+    ],
+    "c:storage_blocks/coal_coke": [
+      "c:storage_blocks/coke"
+    ],
+    "c:storage_blocks/lanthanum": [
+      "c:storage_blocks/lanthanium"
+    ],
+    "c:storage_blocks/lead": [
+      "forge:blocks/lead"
+    ],
+    "c:storage_blocks/nickel": [
+      "c:storage_blocks/nickel_pure",
+      "forge:blocks/nickel"
+    ],
+    "c:storage_blocks/niobium": [
+      "forge:blocks/niobium"
+    ],
+    "c:storage_blocks/saltpeter": [
+      "c:storage_blocks/niter"
+    ],
+    "c:storage_blocks/zinc": [
+      "forge:blocks/zinc"
+    ],
+    "c:wires/aluminum": [
+      "c:wires/aluminium"
+    ]
+  },
+  "item_tag_inheritance_mode": "ALLOW",
+  "item_tag_inheritance": {
+    "tfmg:blast_furnace_fuel": [
+      "c:dusts/coal_coke"
+    ],
+    "c:cokes": [
+      "c:coal_coke"
+    ],
+    "c:gems/coal_coke": [
+      "c:coal_coke"
+    ],
+    "c:gems/any_coal_coke": [
+      "c:coal_coke"
+    ],
+    "c:dusts/any_coal_coke": [
+      "c:dusts/coal_coke",
+      "c:dusts/coal"
+    ],
+    "c:dusts/coke": [
+      "c:dusts/coal_coke"
+    ],
+    "c:storage_blocks/coke": [
+      "c:storage_blocks/coal_coke"
+    ],
+    "c:dusts/niter": [
+      "c:dusts/saltpeter"
+    ],
+    "c:dusts/potassium_nitrate": [
+      "c:dusts/saltpeter"
+    ],
+    "c:storage_blocks/niter": [
+      "c:storage_blocks/saltpeter"
+    ],
+    "c:dusts/sawdust": [
+      "c:dusts/wood"
+    ],
+    "c:salts": [
+      "c:dusts/salt"
+    ],
+    "c:ingots/aluminium": [
+      "c:ingots/aluminum"
+    ],
+    "c:plates/aluminium": [
+      "c:plates/aluminum"
+    ],
+    "c:dusts/aluminium": [
+      "c:dusts/aluminum"
+    ],
+    "c:storage_blocks/aluminium": [
+      "c:storage_blocks/aluminum"
+    ],
+    "c:raw_materials/aluminium": [
+      "c:raw_materials/aluminum"
+    ],
+    "c:wires/aluminium": [
+      "c:wires/aluminum"
+    ],
+    "c:dusts/caesium": [
+      "c:dusts/cesium"
+    ],
+    "c:ingots/caesium": [
+      "c:ingots/cesium"
+    ],
+    "c:dusts/lanthanium": [
+      "c:dusts/lanthanum"
+    ],
+    "c:ingots/lanthanium": [
+      "c:ingots/lanthanum"
+    ],
+    "c:storage_blocks/lanthanium": [
+      "c:storage_blocks/lanthanum"
+    ],
+    "c:ingots/nickel_pure": [
+      "c:ingots/nickel"
+    ],
+    "c:nuggets/nickel_pure": [
+      "c:nuggets/nickel"
+    ],
+    "c:dusts/nickel_pure": [
+      "c:dusts/nickel"
+    ],
+    "c:plates/nickel_pure": [
+      "c:plates/nickel"
+    ],
+    "c:storage_blocks/nickel_pure": [
+      "c:storage_blocks/nickel"
+    ],
+    "c:raw_materials/nickel_pure": [
+      "c:raw_materials/nickel"
+    ],
+    "c:ingots/stainless": [
+      "c:ingots/stainless_steel"
+    ],
+    "c:plates/stainless": [
+      "c:plates/stainless_steel"
+    ],
+    "minecraft:beacon_payment_items": [
+      "c:ingots/.*"
+    ],
+    "minecraft:piglin_loved": [
+      "c:dusts/gold"
+    ],
+    "ae2:metal_ingots": [
+      "c:ingots/.*"
+    ],
+    "c:dyes": [
+      "c:dusts/(coal|lapis|fluorite)"
+    ],
+    "c:dyes/black": [
+      "c:dusts/coal"
+    ],
+    "c:dyes/blue": [
+      "c:dusts/lapis"
+    ],
+    "c:dyes/white": [
+      "c:dusts/fluorite"
+    ],
+    "hbm:repairs/steel": [
+      "c:ingots/steel"
+    ],
+    "hbm:repairs/cobalt_ingot": [
+      "c:ingots/cobalt"
+    ],
+    "hbm:repairs/dieselsuit": [
+      "c:plates/copper"
+    ],
+    "hbm:repairs/liquidator": [
+      "c:plates/lead"
+    ],
+    "hbm:repairs/taurun": [
+      "c:plates/iron"
+    ],
+    "hbm:ammo": [
+      "c:nuggets/lead"
+    ],
+    "nuclear_radiation:radioactive/medium": [
+      "c:dusts/radium"
+    ],
+    "nuclear_radiation:airborne_contaminant": [
+      "c:dusts/radium"
+    ]
+  },
+  "block_tag_inheritance_mode": "ALLOW",
+  "block_tag_inheritance": {
+    "minecraft:beacon_base_blocks": [
+      "c:storage_blocks/.*"
+    ],
+    "tfmg:reinforced_blast_furnace_support": [
+      "c:storage_blocks/steel"
+    ],
+    "tfmg:reinforced_blast_furnace_wall": [
+      "c:storage_blocks/steel"
+    ],
+    "nuclearcraft:decay_generator_blocks": [
+      "c:storage_blocks/.*"
+    ],
+    "hbm:radiation_shielding": [
+      "c:storage_blocks/.*"
+    ],
+    "packtweaks:shielding/hbm_heavy": [
+      "c:storage_blocks/.*"
+    ]
+  },
+  "emi_strict_hiding": false
+}

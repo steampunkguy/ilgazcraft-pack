@@ -1,0 +1,10 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "wariumce"},
+    {"type": "neoforge:not", "value": {"type": "neoforge:tag_empty", "tag": "c:tars"}}
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [{"tag": "c:tars"}],
+  "result": {"id": "wariumce:shale_oil", "count": 4}
+}

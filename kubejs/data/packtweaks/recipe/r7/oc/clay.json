@@ -1,0 +1,18 @@
+{
+  "type": "occultism:crushing",
+  "ingredient": {
+    "item": "minecraft:clay"
+  },
+  "ignore_crushing_multiplier": true,
+  "result": {
+    "type": "occultism:item",
+    "count": 4,
+    "id": "minecraft:clay_ball"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    }
+  ]
+}

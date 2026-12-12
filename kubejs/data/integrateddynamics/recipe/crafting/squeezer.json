@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "S S",
+    "PDP"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "A": {
+      "item": "mekanism:alloy_infused"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "D": {
+      "tag": "c:storage_blocks/dark_steel"
+    }
+  },
+  "result": {
+    "id": "integrateddynamics:squeezer"
+  }
+}

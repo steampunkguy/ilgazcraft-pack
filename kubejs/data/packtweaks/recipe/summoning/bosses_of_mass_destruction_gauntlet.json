@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:netherite_scrap"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:blackstone",
+   "count": 16
+  },
+  {
+   "item": "minecraft:gilded_blackstone",
+   "count": 8
+  },
+  {
+   "item": "minecraft:blaze_rod",
+   "count": 8
+  },
+  {
+   "tag": "c:ingots/dark_steel",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "bosses_of_mass_destruction:gauntlet",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "minecraft:the_nether"
+   }
+  }
+ ]
+}

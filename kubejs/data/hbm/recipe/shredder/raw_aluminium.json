@@ -1,0 +1,8 @@
+{
+  "type": "hbm:shredder",
+  "input": "#c:raw_materials/aluminum",
+  "output": {
+    "id": "hbm:chunk_ore_cryolite",
+    "count": 2
+  }
+}

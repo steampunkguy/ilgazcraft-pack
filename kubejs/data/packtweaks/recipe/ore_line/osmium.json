@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "oritech:particle_collision",
+  "ingredients": [
+    {
+      "item": "mekanism:crystal_osmium"
+    },
+    {
+      "item": "mekanism:crystal_osmium"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "mekanism:dust_osmium"
+    }
+  ],
+  "time": 300
+}

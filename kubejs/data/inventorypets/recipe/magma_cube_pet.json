@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_magma_cube"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "F": {
+      "item": "minecraft:gold_nugget"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "O": {
+      "item": "minecraft:redstone"
+    }
+  }
+}

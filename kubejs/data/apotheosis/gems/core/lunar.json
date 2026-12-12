@@ -1,0 +1,102 @@
+{
+  "type": "apotheosis:gem",
+  "weights": {
+    "quality": 0.1,
+    "weight": 100
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "apothic_attributes:cold_damage",
+      "gem_class": {
+        "key": "light_weapon",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:trident"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "cracked": 1.0,
+        "chipped": 1.5,
+        "flawed": 2.5,
+        "normal": 4.0,
+        "flawless": 6.0,
+        "perfect": 8.0
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "minecraft:generic.gravity",
+      "gem_class": {
+        "key": "core_armor",
+        "types": [
+          "apotheosis:chestplate",
+          "apotheosis:leggings"
+        ]
+      },
+      "operation": "add_multiplied_total",
+      "values": {
+        "cracked": -0.1,
+        "chipped": -0.25,
+        "flawed": -0.45,
+        "normal": -0.65,
+        "flawless": -0.85,
+        "perfect": -1.04
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "neoforge:swim_speed",
+      "gem_class": "apotheosis:boots",
+      "operation": "add_multiplied_base",
+      "values": {
+        "cracked": 0.1,
+        "chipped": 0.2,
+        "flawed": 0.3,
+        "normal": 0.45,
+        "flawless": 0.6,
+        "perfect": 0.8
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "goety:frost_potency",
+      "gem_class": {
+        "key": "dark_wand",
+        "types": [
+          "goety_apotheosis:dark_wand"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "cracked": 0.25,
+        "chipped": 1,
+        "flawed": 2,
+        "normal": 3,
+        "flawless": 4,
+        "perfect": 5
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": {
+        "key": "magic_gear",
+        "types": [
+          "irons_apothic:staff",
+          "irons_apothic:spellbook"
+        ]
+      },
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "operation": "add_multiplied_base",
+      "values": {
+        "cracked": 0.04,
+        "chipped": 0.08,
+        "flawed": 0.12,
+        "normal": 0.16,
+        "flawless": 0.2,
+        "perfect": 0.25
+      }
+    }
+  ]
+}

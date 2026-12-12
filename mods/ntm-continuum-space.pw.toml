@@ -1,0 +1,14 @@
+name = "NTM Continuum Space"
+filename = "ntmspace-neoforge-1.0.4-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "be2c158c8d7078ee99099d69cc6f668b321e64e5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9929101
+project-id = 1754149

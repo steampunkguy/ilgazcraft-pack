@@ -1,0 +1,35 @@
+{
+  "structures": [
+    {
+      "structure": "bosgoety:behemoth_graveyard",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:foregone_home",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:preachers_chapel",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:raider_camp",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:snow_fort",
+      "weight": 1
+    },
+    {
+      "structure": "bosgoety:trampler_stable",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1215455,
+    "spacing": 16,
+    "separation": 6,
+    "spread_type": "linear",
+    "type": "minecraft:random_spread"
+  }
+}

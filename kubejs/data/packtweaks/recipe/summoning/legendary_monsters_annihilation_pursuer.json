@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_annihilation"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:end_stone",
+   "count": 16
+  },
+  {
+   "item": "minecraft:obsidian",
+   "count": 8
+  },
+  {
+   "item": "legendary_monsters:enderitium_ingot",
+   "count": 2
+  },
+  {
+   "item": "advanced_ae:quantum_processor",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:annihilation_pursuer",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "minecraft:the_end"
+   }
+  }
+ ]
+}

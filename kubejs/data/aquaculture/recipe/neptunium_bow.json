@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "aquaculture:neptunium_items_enabled",
+      "value": true
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " NS",
+    "N S",
+    " NS"
+  ],
+  "key": {
+    "N": {
+      "item": "aquaculture:neptunium_ingot"
+    },
+    "S": {
+      "tag": "c:strings"
+    }
+  },
+  "result": {
+    "id": "aquaculture:neptunium_bow"
+  }
+}

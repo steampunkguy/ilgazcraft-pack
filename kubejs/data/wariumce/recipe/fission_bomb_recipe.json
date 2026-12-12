@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aQa",
+    "c c",
+    "aOa"
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:blocks/lead"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "c": {
+      "item": "wariumce:shielding_component"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    }
+  },
+  "result": {
+    "id": "wariumce:fission_bomb",
+    "count": 1
+  }
+}

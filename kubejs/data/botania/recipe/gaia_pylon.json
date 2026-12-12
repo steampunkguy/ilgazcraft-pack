@@ -1,0 +1,39 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "count": 1,
+    "item": "botania:mana_pylon"
+  },
+  "extraInputs": [
+    {
+      "count": 2,
+      "item": "botania:pixie_dust"
+    },
+    {
+      "count": 2,
+      "tag": "botania:elementium_ingots"
+    },
+    {
+      "count": 1,
+      "item": "astralsorcery:resonating_gem"
+    },
+    {
+      "count": 1,
+      "item": "malum:hallowed_gold_ingot"
+    }
+  ],
+  "spirits": [
+    {
+      "type": "malum:arcane",
+      "count": 16
+    },
+    {
+      "type": "malum:sacred",
+      "count": 8
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "botania:gaia_pylon"
+  }
+}

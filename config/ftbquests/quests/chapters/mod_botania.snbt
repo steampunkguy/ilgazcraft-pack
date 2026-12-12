@@ -1,0 +1,674 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_botania"
+	group: "324393B388EDD8EA"
+	icon: { count: 1, id: "botania:mana_spreader" }
+	id: "3576D44C2AB761C5"
+	images: [
+		{ id: "57AB83C9E4566BD2", x: 4d, y: -1.15d, width: 9.9d, height: 4.2d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "6C3B2B48C0653EDF", x: 3.675d, y: -2.8d, width: 7.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1053C8F25A18B4EE", x: 8.1d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "212303C1B4CDD082", x: 13.3d, y: -1.15d, width: 6.7d, height: 7.2d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "4B4C597F760DDB19", x: 10.775d, y: -4.3d, width: 1.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1BA18F54C49E4269", x: 13.867d, y: -4.25d, width: 4.533d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "59FF712CD3AE4AE9", x: 22.608d, y: -0.4d, width: 9.917d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "2237276610423E50", x: 21.45d, y: -2.8d, width: 5.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7CD34C93166E0C59", x: 25.883d, y: -2.75d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1154A7A9195BAFC0", x: 31.917d, y: -1.15d, width: 6.7d, height: 7.2d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "3643929C99A118C0", x: 30.392d, y: -4.3d, width: 1.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7623AD25D431337B", x: 32.017d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "094C3FF93055E461", x: 41.217d, y: -0.4d, width: 9.9d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "486E39D6AAD835A2", x: 39.542d, y: -2.8d, width: 4.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7B3C5FA0B259F52B", x: 42.917d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0EBA42C88F7AC060", x: 2.492d, y: 5.85d, width: 6.883d, height: 4.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "1D1F585DEA2B0B0B", x: 1.425d, y: 4.2d, width: 4.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "12759FFAA6390BCE", x: 4.717d, y: 4.25d, width: 1.833d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0FD130BA195F3091", x: 10.95d, y: 6.6d, width: 8.033d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "13D4E43E3946464A", x: 9.233d, y: 4.2d, width: 4.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4607C5A833D459E8", x: 13.1d, y: 4.25d, width: 3.133d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "60DC0D43AE39A26B", x: 20d, y: 5.85d, width: 8.067d, height: 4.2d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "2E4BBBEC0FBAC560", x: 18.317d, y: 4.2d, width: 4.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0EB096AEDC063077", x: 22.2d, y: 4.25d, width: 3.067d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2BC44CF61D30E653", x: 27.808d, y: 5.85d, width: 5.55d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "660C1B555DCA0379", x: 26.458d, y: 4.2d, width: 2.45d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "751226E4100E178B", x: 29.083d, y: 4.25d, width: 2.4d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "00FEE9CF7ACCE56B", x: -1.283d, y: -6.2d, width: 3.833d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 4
+	quest_links: [
+		{ id: "60962A606866FE0C", linked_quest: "7C255D1904D02873", x: -0.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "35B12C36AFB50573", linked_quest: "1E87624A1242B58D", x: 18.15d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "551D0586A5E55E81", linked_quest: "7CA9D2CF72D74CB4", x: 29.067d, y: -4.3d, shape: "hexagon", size: 0.75d }
+		{ id: "1107A033E84CF663", linked_quest: "71F00B0E1D9AA8CE", x: 36.767d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "318C955685A3146B", linked_quest: "33734B493A30F996", x: 1.6d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "0BE5BB40222D2B71", linked_quest: "5A53470AACFE0652", x: 12.5d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "4D89E420F9353546", linked_quest: "0BD26D9B78E06A25", x: 14.1d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "72667236789ECFEB", linked_quest: "6EBE2C59AA572120", x: 29.517d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "061697F259F39974", linked_quest: "2013E8EA6A57A702", x: 32.717d, y: -3d, shape: "rsquare", size: 1.35d }
+		{ id: "60745894512DFDAA", linked_quest: "549BD91BDF136C7C", x: 37.217d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "7EA1A5197663F1A2", linked_quest: "6C70AA2063B94946", x: 40.417d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "22ECFFA87B6CBF59", linked_quest: "0874D4E31228195F", x: 40.417d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "6D5327FA7B59AB8B", linked_quest: "018EF7AF24CF4C75", x: 45.217d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "336ACB42C7D4314E", linked_quest: "6C813989882DEFE6", x: 43.617d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "4BFEFA1396EAE6A9", linked_quest: "4EBF7D83CF5653DF", x: 45.217d, y: 1.5d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "6C2E7B49CCEC45FA"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "43E87B78004CDA4A", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			icon: { count: 1, id: "botania:white_mystical_flower" }
+			id: "4E04D0B9E384A11E"
+			rewards: [{ count: 16, id: "7DF48B90AD21165A", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }, { id: "1CFDD3FC6CB0F4D1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ advancement: "botania:main/root", criterion: "", id: "05361FD7860544D7", type: "advancement" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["4E04D0B9E384A11E"]
+			icon: { count: 1, id: "botania:lexicon" }
+			id: "23E4712B6242693A"
+			rewards: [{ id: "1D8533062369865B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/lexicon_use", criterion: "", id: "0CE2587928A25E3A", type: "advancement" }]
+			x: 1.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["33734B493A30F996"]
+			id: "0A99B86A2E60A928"
+			rewards: [{ count: 16, id: "009CCDBDE2259CC3", item: { count: 1, id: "minecraft:oak_log" }, type: "item" }, { id: "1106539EDD66CCCD", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "658A4B1E9205B21D", item: { count: 1, id: "botania:pure_daisy" }, type: "item" }]
+			x: 3.2d
+			y: 0d
+		}
+		{
+			dependencies: ["0A99B86A2E60A928"]
+			id: "298DCAEF9DC3365B"
+			rewards: [{ id: "4FA38E165DBB1718", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "6E7E2603A60A6CCF", item: { count: 1, id: "botania:livingwood_log" }, type: "item" }]
+			x: 4.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0A99B86A2E60A928"]
+			id: "4363048B47D62AAE"
+			rewards: [{ count: 32, id: "572A8EE394CA9457", item: { count: 1, id: "minecraft:stone" }, type: "item" }, { id: "0889805F2AD483BA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "0A2B66E79B54C2BC", item: { count: 1, id: "botania:livingrock" }, type: "item" }]
+			x: 4.8d
+			y: 0d
+		}
+		{
+			dependencies: ["298DCAEF9DC3365B"]
+			id: "39FAE4507FCB1E4D"
+			rewards: [{ id: "14DA3EC44BCF4AEB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1F121A3E75FCC896", item: { count: 1, id: "botania:twig_wand" }, type: "item" }]
+			x: 6.4d
+			y: -1.5d
+		}
+		{
+			dependencies: ["33734B493A30F996"]
+			hide_dependency_lines: true
+			id: "70F8512819ADEBCE"
+			rewards: [{ count: 32, id: "49F4982FEACE7FD6", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "345C8792BBD7D275", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "145855B76347C8FD", item: { count: 1, id: "botania:endoflame" }, type: "item" }]
+			x: 10.9d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: { "298DCAEF9DC3365B": false }
+			dependencies: ["39FAE4507FCB1E4D", "298DCAEF9DC3365B"]
+			id: "4B153CC40523C886"
+			rewards: [{ count: 8, id: "21B588D895E6C8A5", item: { count: 1, id: "botania:livingwood_log" }, type: "item" }, { id: "0CA03E6C338D28A5", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "7BD326A2E576A572", item: { count: 1, id: "botania:mana_spreader" }, type: "item" }]
+			x: 10.9d
+			y: 0d
+		}
+		{
+			dependencies: ["4B153CC40523C886"]
+			id: "5F3B4F0DC6F4483E"
+			optional: true
+			rewards: [{ count: 1, id: "6D7C536741AC4952", item: { count: 1, id: "minecraft:water_bucket" }, type: "item" }, { id: "08A993B486154009", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "02AE217A750E6209", item: { count: 1, id: "botania:hydroangeas" }, type: "item" }]
+			x: 10.9d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A53470AACFE0652"]
+			icon: { count: 1, id: "botania:spark" }
+			id: "7D6994EB69D625D9"
+			optional: true
+			rewards: [{ count: 4, id: "4D4C297EB2DEADA5", item: { count: 1, id: "minecraft:blaze_powder" }, type: "item" }, { id: "0769E4E9F69B6E57", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/spark_craft", criterion: "", id: "7F73F00ABDD42080", type: "advancement" }]
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A53470AACFE0652"]
+			id: "17463298B41A9A62"
+			optional: true
+			rewards: [{ count: 8, id: "3DC1E8D3C52A7E87", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "354F48CFDB11AEE2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2A8FD382DCC836FE", item: { count: 1, id: "botania:alchemy_catalyst" }, type: "item" }]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A53470AACFE0652"]
+			id: "4BC518CE5EB947DC"
+			rewards: [{ count: 4, id: "22221107786F6238", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }, { id: "79357356BDBB9710", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "61C7B61F76A0AF55", item: { count: 1, id: "botania:mana_pearl" }, type: "item" }]
+			x: 14.1d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A53470AACFE0652"]
+			id: "4085436567307B92"
+			rewards: [{ count: 2, id: "6922D4FFA2C6156E", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "1E4F559357CF428A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "537E70F3AFE9C6A9", item: { count: 1, id: "botania:mana_diamond" }, type: "item" }]
+			x: 14.1d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A53470AACFE0652"]
+			id: "7227A8A85B2D69F3"
+			rewards: [{ count: 16, id: "43CA9F8B56330570", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "346FC2BA6C3BFDF2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "19B2984B100FE8DE", item: { count: 1, id: "botania:mana_powder" }, type: "item" }]
+			x: 14.1d
+			y: -3d
+		}
+		{
+			dependencies: ["4BC518CE5EB947DC"]
+			id: "572E03D1B01604EE"
+			rewards: [{ id: "76F156C7384E532F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "64FA736F2D1EED79", item: { count: 1, id: "botania:mana_tablet" }, type: "item" }]
+			x: 15.7d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A53470AACFE0652"]
+			id: "540E9CCF6314DB91"
+			rewards: [{ count: 16, id: "349892C6BD135792", item: { count: 1, id: "minecraft:quartz" }, type: "item" }, { id: "4257A57F6C04CAD0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "605830C31C573ECB", item: { count: 1, id: "botania:quartz_mana" }, type: "item" }]
+			x: 15.7d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4BC518CE5EB947DC", "4363048B47D62AAE"]
+			hide_dependency_lines: true
+			id: "021C539F8756EEFB"
+			rewards: [{ count: 16, id: "57F25AAAF55C7B3F", item: { count: 1, id: "botania:livingrock" }, type: "item" }, { id: "20DB1E4F91EAC9F8", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6C93405A2B0C6A68", item: { count: 1, id: "botania:runic_altar" }, type: "item" }]
+			x: 18.6d
+			y: 0d
+		}
+		{
+			dependencies: ["021C539F8756EEFB"]
+			id: "248E4191DCCD009D"
+			rewards: [{ count: 8, id: "5DB80C627BF8CC02", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "52FD4B850524C498", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "03E8E7277A5B366D", item: { count: 1, id: "botania:rune_mana" }, type: "item" }]
+			x: 20.2d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: { "7227A8A85B2D69F3": false }
+			dependencies: ["021C539F8756EEFB", "7227A8A85B2D69F3"]
+			icon: { count: 1, id: "botania:rune_earth" }
+			id: "0EF1E4035F452E3D"
+			rewards: [{ count: 16, id: "3DF592478D4F3A77", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "7887512A17EACB29", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5299B095F9EF1343", item: { count: 1, id: "botania:rune_water" }, type: "item" }, { count: 1L, id: "3CCCFD387A2CBD31", item: { count: 1, id: "botania:rune_fire" }, type: "item" }, { count: 1L, id: "5DADB845FA09A0AD", item: { count: 1, id: "botania:rune_earth" }, type: "item" }, { count: 1L, id: "7CD3EA8A45299CE4", item: { count: 1, id: "botania:rune_air" }, type: "item" }]
+			x: 20.2d
+			y: 0d
+		}
+		{
+			dependencies: ["0EF1E4035F452E3D"]
+			icon: { count: 1, id: "botania:rune_summer" }
+			id: "7F0F19E534D785CE"
+			rewards: [{ id: "2159CCDB79FE880B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5B7443C256F871F7", item: { count: 1, id: "botania:rune_spring" }, type: "item" }, { count: 1L, id: "6B6C7DE2BFDF0CD1", item: { count: 1, id: "botania:rune_summer" }, type: "item" }, { count: 1L, id: "35762FA0A72F6C0F", item: { count: 1, id: "botania:rune_autumn" }, type: "item" }, { count: 1L, id: "615D3BFF6AB8A03E", item: { count: 1, id: "botania:rune_winter" }, type: "item" }]
+			x: 21.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F0F19E534D785CE"]
+			icon: { count: 1, id: "botania:rune_pride" }
+			id: "1136D59661CC9BBA"
+			optional: true
+			rewards: [{ count: 2, id: "26427FCE3109C903", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "1E2E6723A65FE290", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "04F7079A0630E968", item: { count: 1, id: "botania:rune_pride" }, type: "item" }, { count: 1L, id: "2D7D7A410F2B6F66", item: { count: 1, id: "botania:rune_greed" }, type: "item" }]
+			x: 23.4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0EF1E4035F452E3D", "248E4191DCCD009D"]
+			id: "4C6BE76E78ED7129"
+			rewards: [{ count: 4, id: "08370CBBFDA746C3", item: { count: 1, id: "minecraft:lapis_block" }, type: "item" }, { id: "2FD1C68DC09CCB76", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "0DF9C579F385E6C0", item: { count: 1, id: "botania:terra_plate" }, type: "item" }]
+			x: 21.8d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "4085436567307B92": false }
+			dependencies: ["4C6BE76E78ED7129", "4085436567307B92"]
+			icon: { count: 1, id: "botania:terrasteel_ingot" }
+			id: "46D08D2DA92F1678"
+			rewards: [{ count: 2, id: "095E5B023F9DDC7C", item: { count: 1, id: "botania:mana_pearl" }, type: "item" }, { id: "2D6A68B5A4245602", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ advancement: "botania:main/terrasteel_pickup", criterion: "", id: "4E58FB7B942FA8EB", type: "advancement" }]
+			x: 23.4d
+			y: 0d
+		}
+		{
+			dependencies: ["46D08D2DA92F1678"]
+			id: "164CF145528F2BAE"
+			rewards: [{ count: 2, id: "1E6FC3BEC1100DD1", item: { count: 1, id: "minecraft:ender_eye" }, type: "item" }, { id: "0C9ADBC1148ECD3F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "244AC97B7EE935C4", item: { count: 1, id: "botania:natura_pylon" }, type: "item" }]
+			x: 29.517d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6EBE2C59AA572120", "164CF145528F2BAE"]
+			icon: { count: 1, id: "botania:alfheim_portal" }
+			id: "0072FF026F45DAF3"
+			rewards: [{ count: 4, id: "2AC9FE629BB7F238", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }, { id: "0C88A4EF6FB9CF9B", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ advancement: "botania:main/elf_portal_open", criterion: "", id: "6CEB945D27621BE0", type: "advancement" }]
+			x: 31.117d
+			y: 0d
+		}
+		{
+			dependencies: ["0072FF026F45DAF3"]
+			id: "1B68256B1C90AE34"
+			rewards: [{ id: "4D5FBBF73183CB0A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "3F0E1186F5442FEC", item: { count: 1, id: "botania:dreamwood_log" }, type: "item" }]
+			x: 31.117d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0072FF026F45DAF3"]
+			icon: { count: 1, id: "botania:lexicon" }
+			id: "01ABD8BC90F10222"
+			optional: true
+			rewards: [{ id: "3E603E460DE98FB9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/elf_lexicon_pickup", criterion: "", id: "33F13BDD9F996408", type: "advancement" }]
+			x: 31.117d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0072FF026F45DAF3"]
+			id: "7DE3B00F3B0E8AAF"
+			rewards: [{ id: "71AB2B9C85E320EE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "770B9D282E1B0A70", item: { count: 1, id: "botania:pixie_dust" }, type: "item" }]
+			x: 32.717d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0072FF026F45DAF3"]
+			id: "7EBCC348FEEA20E0"
+			rewards: [{ id: "6554E45B578100DE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "78E79F2C34BF2F3D", item: { count: 1, id: "botania:dragonstone" }, type: "item" }]
+			x: 32.717d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B68256B1C90AE34", "2013E8EA6A57A702"]
+			id: "730920B3C85E1895"
+			rewards: [{ id: "740D9ACBF0E40D83", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "0D097FB0F7187D10", item: { count: 1, id: "botania:elven_spreader" }, type: "item" }]
+			x: 31.117d
+			y: -3d
+		}
+		{
+			dependencies: ["0072FF026F45DAF3"]
+			icon: { count: 1, id: "botania:pure_ender_essence" }
+			id: "50DC464AB89260A0"
+			rewards: [{ id: "1004B77AFD26821B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/ender_essence_make", criterion: "", id: "650FB6FF9AF11F33", type: "advancement" }]
+			x: 34.317d
+			y: 1.5d
+		}
+		{
+			dependencies: ["46D08D2DA92F1678"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "botania:terra_sword" }
+			id: "09766897BCEE6088"
+			rewards: [{ id: "2F09B5A9790D1C50", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/terrasteel_weapon_craft", criterion: "", id: "7AB6EE3643D6BF67", type: "advancement" }]
+			x: 37.217d
+			y: 1.5d
+		}
+		{
+			dependencies: ["549BD91BDF136C7C", "09766897BCEE6088"]
+			icon: { count: 1, id: "minecraft:beacon" }
+			id: "491023028D35BC26"
+			rewards: [{ count: 9, id: "03747D61CADBB0F3", item: { count: 1, id: "minecraft:iron_block" }, type: "item" }, { id: "43C48D1A18AD450B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4DD615FC54842E36", type: "checkmark" }]
+			x: 38.817d
+			y: 0d
+		}
+		{
+			dependencies: ["6C70AA2063B94946"]
+			icon: { count: 1, id: "botania:dandelifeon" }
+			id: "0A4FDD14DECB4A2F"
+			optional: true
+			rewards: [{ id: "21B0C0B0951AC030", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/dandelifeon_pickup", criterion: "", id: "1885635A379569B4", type: "advancement" }]
+			x: 40.417d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6C70AA2063B94946", "730920B3C85E1895"]
+			hide_dependency_lines: true
+			id: "07DDBD8AEABD611F"
+			rewards: [{ id: "795D60701D435D75", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "77F9FC3FC1648D03", item: { count: 1, id: "botania:gaia_spreader" }, type: "item" }]
+			x: 42.017d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6C70AA2063B94946"]
+			id: "508D4E25962A8561"
+			optional: true
+			rewards: [{ id: "55FB20B2B38025C7", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "79F9FA187934F38E", item: { count: 1, id: "botania:gaia_ingot" }, type: "item" }]
+			x: 42.017d
+			y: 0d
+		}
+		{
+			dependencies: ["508D4E25962A8561"]
+			icon: { count: 1, id: "botania:gaia_head" }
+			id: "1F631FFCABD94523"
+			optional: true
+			rewards: [{ id: "081B7A67D2A00E48", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{ advancement: "botania:challenge/gaia_guardian_hardmode", criterion: "", id: "13EA7480D0AA1ACB", type: "advancement" }]
+			x: 43.617d
+			y: 0d
+		}
+		{
+			dependencies: ["1F631FFCABD94523"]
+			icon: { count: 1, id: "botania:king_key" }
+			id: "41F3715251543DAE"
+			optional: true
+			rewards: [{ id: "0D4793514A172D6A", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:challenge/king_key", criterion: "", id: "69E417ADDA705A89", type: "advancement" }]
+			x: 45.217d
+			y: 0d
+		}
+		{
+			dependencies: ["1F631FFCABD94523"]
+			icon: { count: 1, id: "botania:infinite_fruit" }
+			id: "57B3783C1674777E"
+			optional: true
+			rewards: [{ id: "0E001C3CE9E18365", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:challenge/infinite_fruit", criterion: "", id: "5F3E3F87E0B08DEF", type: "advancement" }]
+			x: 43.617d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0EF1E4035F452E3D"]
+			hide_dependency_lines: true
+			id: "71BA96BA04FD262E"
+			optional: true
+			rewards: [{ id: "59F4902673993FEE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1AAF138BFC05EBDD", item: { count: 1, id: "botania:thermalily" }, type: "item" }]
+			x: 0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7F0F19E534D785CE"]
+			hide_dependency_lines: true
+			id: "0637852A67E7166C"
+			optional: true
+			rewards: [{ id: "1B153DA0D4943A3E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "431053C43E696401", item: { count: 1, id: "botania:gourmaryllis" }, type: "item" }]
+			x: 1.6d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1136D59661CC9BBA"]
+			hide_dependency_lines: true
+			id: "1616579B8E5470FA"
+			optional: true
+			rewards: [{ id: "1D269C6FB36B9BEB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "08B0A819ED4E224E", item: { count: 1, id: "botania:munchdew" }, type: "item" }]
+			x: 3.2d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1136D59661CC9BBA"]
+			hide_dependency_lines: true
+			id: "53101B5813478236"
+			optional: true
+			rewards: [{ id: "3AD72CFB5C2C7820", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "58933722C873F64B", item: { count: 1, id: "botania:entropinnyum" }, type: "item" }]
+			x: 0d
+			y: 7d
+		}
+		{
+			dependencies: ["7DE3B00F3B0E8AAF"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "botania:kekimurus" }
+			id: "77602246428249D8"
+			optional: true
+			rewards: [{ id: "1D04A73CB981438D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/kekimurus_pickup", criterion: "", id: "4457C67F0C8FB95B", type: "advancement" }]
+			x: 1.6d
+			y: 7d
+		}
+		{
+			dependencies: ["248E4191DCCD009D"]
+			hide_dependency_lines: true
+			id: "66A408377B0398CE"
+			optional: true
+			rewards: [{ id: "28FCAFF562A415E1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1794F109949F5591", item: { count: 1, id: "botania:rosa_arcana" }, type: "item" }]
+			x: 3.2d
+			y: 7d
+		}
+		{
+			dependencies: ["5A53470AACFE0652"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "botania:hopperhock" }
+			id: "21BB7A19DBDED00E"
+			optional: true
+			rewards: [{ id: "49C7BF779D7A14BE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/functional_flower", criterion: "", id: "6BDA0B1058CD0CB0", type: "advancement" }]
+			x: 7.883d
+			y: 5.5d
+		}
+		{
+			dependencies: ["21BB7A19DBDED00E"]
+			id: "566A5901809941A0"
+			optional: true
+			rewards: [{ id: "143542432CC158A3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "16D27230A9BB56F5", item: { count: 1, id: "botania:hopperhock" }, type: "item" }]
+			x: 9.483d
+			y: 5.5d
+		}
+		{
+			dependencies: ["21BB7A19DBDED00E"]
+			id: "177FD829FB0DB4D0"
+			optional: true
+			rewards: [{ id: "4D29319E59EE6D24", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "67E220410C8F8B35", item: { count: 1, id: "botania:agricarnation" }, type: "item" }]
+			x: 9.483d
+			y: 8.5d
+		}
+		{
+			dependencies: ["21BB7A19DBDED00E"]
+			id: "59054507392791C3"
+			optional: true
+			rewards: [{ id: "2D4FACBFAE48C9B4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4896E832AC08B9E9", item: { count: 1, id: "botania:exoflame" }, type: "item" }]
+			x: 7.883d
+			y: 7d
+		}
+		{
+			dependencies: ["21BB7A19DBDED00E"]
+			id: "6A24503659981B76"
+			optional: true
+			rewards: [{ id: "120115694AAF7AE7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2F2AEA4A0B1CDF82", item: { count: 1, id: "botania:jaded_amaranthus" }, type: "item" }]
+			x: 9.483d
+			y: 7d
+		}
+		{
+			dep_line_visibility: { "1136D59661CC9BBA": false }
+			dependencies: ["21BB7A19DBDED00E", "1136D59661CC9BBA"]
+			id: "4EB890F58FF66EC2"
+			optional: true
+			rewards: [{ id: "5524815CEB6A64B9", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6C57A764D7DB8BE1", item: { count: 1, id: "botania:orechid" }, type: "item" }]
+			x: 11.083d
+			y: 7d
+		}
+		{
+			dependencies: ["4EB890F58FF66EC2"]
+			id: "7C139D222E0033AA"
+			optional: true
+			rewards: [{ id: "60DDC23D99422ED8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "188BE8AAAEB85554", item: { count: 1, id: "botania:orechid_ignem" }, type: "item" }]
+			x: 12.683d
+			y: 7d
+		}
+		{
+			dependencies: ["0BD26D9B78E06A25"]
+			hide_dependency_lines: true
+			id: "1B4CDE8C44E2EDAB"
+			optional: true
+			rewards: [{ id: "24B46BDCA186488C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2D4EA5CDBF119437", item: { count: 1, id: "botania:manasteel_pick" }, type: "item" }]
+			x: 16.917d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1B4CDE8C44E2EDAB"]
+			icon: { count: 1, id: "botania:manaweave_chestplate" }
+			id: "5DCBDEB5AF622CFB"
+			optional: true
+			rewards: [{ id: "01CA9E3BDCB9E99F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/manaweave_armor_craft", criterion: "", id: "4AA0D12EBF225C5B", type: "advancement" }]
+			x: 18.517d
+			y: 5.5d
+		}
+		{
+			dependencies: ["248E4191DCCD009D"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "botania:mana_gun" }
+			id: "13B724500BC09E88"
+			optional: true
+			rewards: [{ id: "421C2BD9DF97FCCE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/mana_blaster_shoot", criterion: "", id: "4D7BFD0CCE8AA9A8", type: "advancement" }]
+			x: 20.117d
+			y: 5.5d
+		}
+		{
+			dependencies: ["248E4191DCCD009D"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "botania:brewery" }
+			id: "25BEAEF8EF153B7F"
+			optional: true
+			rewards: [{ id: "25C76743CF895E58", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/brew_pickup", criterion: "", id: "0624AEF060CA1C2A", type: "advancement" }]
+			x: 21.717d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0EF1E4035F452E3D"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "botania:dirt_rod" }
+			id: "2780364711CF2B59"
+			optional: true
+			rewards: [{ id: "1EF39FA666D92B2F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "botania:main/dirt_rod_craft", criterion: "", id: "387CE3F7DABD4EE3", type: "advancement" }]
+			x: 16.917d
+			y: 7d
+		}
+		{
+			dependencies: ["46D08D2DA92F1678"]
+			hide_dependency_lines: true
+			id: "7B7A382BB92B8066"
+			optional: true
+			rewards: [{ id: "57AFFCB881F54B26", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "38D9D50054F4985E", item: { count: 1, id: "botania:terra_pick" }, type: "item" }]
+			x: 18.517d
+			y: 7d
+		}
+		{
+			dependencies: ["46D08D2DA92F1678"]
+			hide_dependency_lines: true
+			id: "5E3C3633B66A29A3"
+			optional: true
+			rewards: [{ id: "7296A4CEB046A586", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "009AB862C535DE1E", item: { count: 1, id: "botania:terrasteel_chestplate" }, type: "item" }]
+			x: 20.117d
+			y: 7d
+		}
+		{
+			dependencies: ["2013E8EA6A57A702"]
+			hide_dependency_lines: true
+			id: "3EC8B277893B60C8"
+			optional: true
+			rewards: [{ id: "3C811E8AB8DDCD29", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "767F3F6D794EB900", item: { count: 1, id: "botania:elementium_chestplate" }, type: "item" }]
+			x: 21.717d
+			y: 7d
+		}
+		{
+			dependencies: ["50DC464AB89260A0", "7DE3B00F3B0E8AAF"]
+			hide_dependency_lines: true
+			id: "52A1E065F976CAB9"
+			optional: true
+			rewards: [{ id: "366667DA47696910", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "7F0A82DA319817FA", item: { count: 1, id: "botania:corporea_spark" }, type: "item" }]
+			x: 25.983d
+			y: 5.5d
+		}
+		{
+			dependencies: ["52A1E065F976CAB9"]
+			id: "75EDF918DC7EAA94"
+			optional: true
+			rewards: [{ id: "04E97EAF46BEF8CC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6F0A4D7A9A1A7EDA", item: { count: 1, id: "botania:corporea_spark_master" }, type: "item" }]
+			x: 27.583d
+			y: 5.5d
+		}
+		{
+			dependencies: ["75EDF918DC7EAA94"]
+			id: "64A9ECD00D8C14E4"
+			optional: true
+			rewards: [{ id: "77A86C0268962A43", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2B6E28F964CFD585", item: { count: 1, id: "botania:corporea_index" }, type: "item" }]
+			x: 29.183d
+			y: 5.5d
+		}
+		{
+			dependencies: ["75EDF918DC7EAA94"]
+			id: "549C11E3C5F92A51"
+			optional: true
+			rewards: [{ id: "6F2925B00432AB85", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5024173DA4F6B0B9", item: { count: 1, id: "botania:corporea_funnel" }, type: "item" }]
+			x: 27.583d
+			y: 7d
+		}
+		{
+			dependencies: ["75EDF918DC7EAA94"]
+			id: "27B455E9F1263AC7"
+			optional: true
+			rewards: [{ id: "74B59A8562BEBA52", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5C58FC48B5CB11B3", item: { count: 1, id: "botania:corporea_crystal_cube" }, type: "item" }]
+			x: 29.183d
+			y: 7d
+		}
+	]
+}

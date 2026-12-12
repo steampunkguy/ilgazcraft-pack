@@ -1,0 +1,42 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.pwrhes326",
+  "input_items": [
+    {
+      "ingredient": "hbm:pwr_fuel_depleted_hes326"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:nugget_solinium",
+      "count": 3
+    },
+    {
+      "id": "mekanism:nugget_lead",
+      "count": 2
+    },
+    "hbm:nugget_euphemium",
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "count": 6
+    }
+  ],
+  "duration": 100,
+  "power": 2500,
+  "icon": {
+    "id": "hbm:pwr_fuel_depleted_hes326"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.pwr",
+  "order": 27
+}

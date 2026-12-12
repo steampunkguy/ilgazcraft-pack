@@ -1,0 +1,15 @@
+{
+  "__comment": "Pack fix 2026-12-06: GoetyTwilight's file lists 'ggoetytwilightoety:carminite_golem_servant' (typo), which made this tag and every tag built on it (goety:golems, goety:servants, c:golems...) fail to load. Same entries as goety, goety_cataclysm and goetytwilight ship, with the typo corrected.",
+  "replace": true,
+  "values": [
+    "#goety:inorganic_golems",
+    "goety:whisperer",
+    "goety:wavewhisperer",
+    "goety:leapleaf",
+    {"id": "goety_cataclysm:coralssus", "required": false},
+    {"id": "goety_cataclysm:coral_golem", "required": false},
+    {"id": "goety_cataclysm:ender_golem", "required": false},
+    {"id": "goety_cataclysm:netherite_monstrosity", "required": false},
+    {"id": "goetytwilight:carminite_golem_servant", "required": false}
+  ]
+}

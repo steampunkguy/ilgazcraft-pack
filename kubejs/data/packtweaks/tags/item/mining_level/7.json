@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cataclysm:brontes",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:chaotic_pickaxe",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:chaotic_staff",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:draconic_pickaxe",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:draconic_staff",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:wyvern_pickaxe",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:thermal_springstone_hammer",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:thermal_springstone_pickaxe",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:underminer",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:unrealium_pickaxe",
+      "required": false
+    }
+  ]
+}

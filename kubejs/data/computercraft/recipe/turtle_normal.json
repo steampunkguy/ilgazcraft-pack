@@ -1,0 +1,38 @@
+{
+  "type": "computercraft:transform_shaped",
+  "category": "redstone",
+  "function": [
+    {
+      "type": "computercraft:copy_components",
+      "from": {
+        "item": "computercraft:computer_normal"
+      }
+    }
+  ],
+  "key": {
+    "#": {
+      "tag": "c:ingots/iron"
+    },
+    "X": {
+      "tag": "c:circuits/advanced"
+    },
+    "C": {
+      "item": "computercraft:computer_normal"
+    },
+    "D": {
+      "tag": "c:ingots/dark_steel"
+    },
+    "I": {
+      "tag": "c:chests/wooden"
+    }
+  },
+  "pattern": [
+    "#X#",
+    "#C#",
+    "DID"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:turtle_normal"
+  }
+}

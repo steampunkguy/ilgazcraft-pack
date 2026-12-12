@@ -1,0 +1,40 @@
+{
+  "result": {
+    "id": "inventorypets:pet_biome"
+  },
+  "pattern": [
+    "IFA",
+    "RDN",
+    "TGL"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {
+      "item": "minecraft:sand"
+    },
+    "R": {
+      "item": "minecraft:gravel"
+    },
+    "T": {
+      "item": "minecraft:cobblestone"
+    },
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "F": {
+      "item": "minecraft:grass_block"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "I": {
+      "item": "minecraft:dirt"
+    },
+    "L": {
+      "item": "minecraft:clay"
+    },
+    "N": {
+      "item": "minecraft:snowball"
+    }
+  }
+}

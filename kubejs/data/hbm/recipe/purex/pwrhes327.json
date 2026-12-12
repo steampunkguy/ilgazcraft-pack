@@ -1,0 +1,39 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.pwrhes327",
+  "input_items": [
+    {
+      "ingredient": "hbm:pwr_fuel_depleted_hes327"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:nugget_australium",
+      "count": 4
+    },
+    "mekanism:nugget_lead",
+    "hbm:nugget_euphemium",
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "count": 6
+    }
+  ],
+  "duration": 100,
+  "power": 2500,
+  "icon": {
+    "id": "hbm:pwr_fuel_depleted_hes327"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.pwr",
+  "order": 28
+}

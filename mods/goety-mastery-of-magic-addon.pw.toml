@@ -1,0 +1,14 @@
+name = "Goety: Mastery of Magic Addon"
+filename = "goety_mastery_of_magic-2.0.6.1-1.21.1-neoforge.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "bb75b712a88f2aec8e90ad235b5afba4f7736728"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8932981
+project-id = 1402437

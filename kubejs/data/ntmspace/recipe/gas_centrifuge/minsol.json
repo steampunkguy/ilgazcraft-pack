@@ -1,0 +1,12 @@
+{
+  "type": "hbm:gas_centrifuge",
+  "input": {
+    "type": "ntmspace:minsol",
+    "amount": 1000
+  },
+  "outputs": [
+    "immersiveengineering:dust_iron",
+    "ntmspace:crystal_cleaned"
+  ],
+  "centrifuges": 2
+}

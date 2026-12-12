@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "reliquary:molten_core"
+    },
+    {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    {
+      "tag": "c:rods/blaze"
+    },
+    {
+      "type": "neoforge:components",
+      "items": "reliquary:void_tear",
+      "strict": true,
+      "components": {
+        "minecraft:attribute_modifiers": {
+          "modifiers": []
+        },
+        "minecraft:enchantments": {
+          "levels": {}
+        },
+        "minecraft:lore": [],
+        "minecraft:max_stack_size": 64,
+        "minecraft:rarity": "common",
+        "minecraft:repair_cost": 0
+      }
+    },
+    {
+      "item": "astralsorcery:resonating_gem"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:sojourner_staff"
+  }
+}

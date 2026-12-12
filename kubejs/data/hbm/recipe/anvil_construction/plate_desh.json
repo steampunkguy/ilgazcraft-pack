@@ -1,0 +1,25 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:ingots/desh",
+      "count": 12
+    },
+    {
+      "ingredient": "#c:dusts/any_plastic",
+      "count": 6
+    },
+    {
+      "ingredient": "#c:ingots/dura_steel",
+      "count": 3
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:plate_desh",
+      "count": 4
+    }
+  ],
+  "tier": 3,
+  "order": 106
+}

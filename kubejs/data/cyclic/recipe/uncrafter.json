@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rLr",
+    "gsg",
+    "cDc"
+  ],
+  "key": {
+    "r": {
+      "item": "minecraft:diamond"
+    },
+    "L": {
+      "item": "ae2:logic_processor"
+    },
+    "g": {
+      "tag": "c:nuggets/netherite"
+    },
+    "s": {
+      "item": "cyclic:gem_obsidian"
+    },
+    "c": {
+      "item": "minecraft:calcite"
+    },
+    "D": {
+      "tag": "c:storage_blocks/dark_steel"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:uncrafter"
+  }
+}

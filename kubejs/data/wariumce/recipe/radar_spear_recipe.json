@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aU ",
+    "bcT",
+    " bd"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:radar_component"
+    },
+    "U": {
+      "item": "hbm:rocket_fuel"
+    },
+    "b": {
+      "item": "wariumce:aluminum_plate"
+    },
+    "c": {
+      "item": "wariumce:fire_spear_rocket"
+    },
+    "T": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "d": {
+      "item": "wariumce:bent_component"
+    }
+  },
+  "result": {
+    "id": "wariumce:radar_spear_missile",
+    "count": 1
+  }
+}

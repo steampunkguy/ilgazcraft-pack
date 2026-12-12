@@ -1,0 +1,74 @@
+{
+  "replace": false,
+  "values": {
+    "#c:crude_oil": {
+      "eu_per_mb": 16
+    },
+    "oritech:still_fuel": {
+      "eu_per_mb": 800
+    },
+    "immersiveengineering:high_power_biodiesel": {
+      "eu_per_mb": 340
+    },
+    "immersiveengineering:biodiesel": {
+      "eu_per_mb": 250
+    },
+    "oritech:still_biofuel": {
+      "eu_per_mb": 250
+    },
+    "mekanismgenerators:bioethanol": {
+      "eu_per_mb": 240
+    },
+    "industrialforegoing:biofuel": {
+      "eu_per_mb": 240
+    },
+    "immersivepetroleum:diesel": {
+      "eu_per_mb": 400
+    },
+    "immersivepetroleum:diesel_sulfur": {
+      "eu_per_mb": 400
+    },
+    "oritech:still_diesel": {
+      "eu_per_mb": 400
+    },
+    "tfmg:diesel": {
+      "eu_per_mb": 400
+    },
+    "immersivepetroleum:gasoline": {
+      "eu_per_mb": 280
+    },
+    "tfmg:gasoline": {
+      "eu_per_mb": 280
+    },
+    "immersivepetroleum:kerosene": {
+      "eu_per_mb": 260
+    },
+    "tfmg:kerosene": {
+      "eu_per_mb": 260
+    },
+    "immersivepetroleum:naphtha": {
+      "eu_per_mb": 80
+    },
+    "oritech:still_naphtha": {
+      "eu_per_mb": 80
+    },
+    "tfmg:naphtha": {
+      "eu_per_mb": 80
+    },
+    "oritech:still_heavy_oil": {
+      "eu_per_mb": 200
+    },
+    "tfmg:heavy_oil": {
+      "eu_per_mb": 200
+    },
+    "immersiveengineering:ethanol": {
+      "eu_per_mb": 200
+    },
+    "modern_industrialization:ethanol": {
+      "eu_per_mb": 200
+    },
+    "nuclearcraft:ethanol": {
+      "eu_per_mb": 200
+    }
+  }
+}

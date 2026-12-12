@@ -1,0 +1,34 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "C": {
+      "item": "alchemistry:reactor_casing"
+    },
+    "I": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "D": {
+      "item": "minecraft:nether_star"
+    },
+    "P": {
+      "item": "nuclearcraft:tough_alloy_ingot"
+    },
+    "X": {
+      "item": "cataclysm:monstrous_horn"
+    }
+  },
+  "pattern": [
+    "  C  ",
+    " IPI ",
+    "CXDRC",
+    " IPI ",
+    "  C  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemistry:fusion_chamber_controller"
+  }
+}

@@ -1,0 +1,14 @@
+name = "Small Ships"
+filename = "smallships-neoforge-1.21.1-2.0.2.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "4d5235f78d94a0feddb58d27546350ca3c999f1e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9205243
+project-id = 450659

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AcA",
+    "RCR",
+    "XDX"
+  ],
+  "key": {
+    "A": {
+      "item": "modern_industrialization:nuclear_alloy_large_plate"
+    },
+    "c": {
+      "item": "modern_industrialization:processing_unit"
+    },
+    "R": {
+      "item": "modern_industrialization:cadmium_control_rod"
+    },
+    "C": {
+      "item": "modern_industrialization:highly_advanced_machine_hull"
+    },
+    "D": {
+      "tag": "c:storage_blocks/drenched_iron"
+    },
+    "X": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:nuclear_reactor"
+  }
+}

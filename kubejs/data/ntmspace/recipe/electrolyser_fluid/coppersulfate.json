@@ -1,0 +1,20 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "ntmspace:coppersulfate",
+  "amount": 200,
+  "output2": {
+    "type": "hbm:oxygen",
+    "amount": 50
+  },
+  "duration": 40,
+  "byproducts": [
+    {
+      "id": "immersiveengineering:dust_copper",
+      "count": 2
+    },
+    {
+      "id": "hbm:sulfur",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DND",
+    "DSD",
+    "CIC"
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "minecraft:saddle"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "id": "icys-better-horses:upgraded_saddle",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GCG",
+    "INI"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:glass_panes/colorless"
+    },
+    "C": [
+      {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      {
+        "item": "thaumaturge:mechanism_simple"
+      }
+    ],
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "N": {
+      "tag": "c:ingots/netherite"
+    }
+  },
+  "result": {
+    "id": "easy_villagers:auto_trader"
+  }
+}

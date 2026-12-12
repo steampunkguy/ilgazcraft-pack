@@ -1,0 +1,14 @@
+name = "HBM Continuum Space: Flight"
+filename = "HBM-CONTINUUM-SPACE-FLIGHT-1.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "85513ee88a4c664557c6d01c30ee34b349d0d9d7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10068127
+project-id = 1806451

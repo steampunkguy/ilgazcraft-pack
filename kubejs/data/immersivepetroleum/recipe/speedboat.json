@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "modern_industrialization:motor"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "P": {
+      "tag": "immersiveengineering:treated_wood"
+    },
+    "M": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "E": {
+      "item": "immersiveengineering:light_engineering"
+    }
+  },
+  "pattern": [
+    "PME",
+    "APT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "immersivepetroleum:speedboat"
+  }
+}

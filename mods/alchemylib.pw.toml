@@ -1,0 +1,14 @@
+name = "AlchemyLib"
+filename = "alchemylib-1.21.1-1.1.6.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "adebf15c144e07bb9439eb1af2a26e469527ef2b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8234606
+project-id = 293426

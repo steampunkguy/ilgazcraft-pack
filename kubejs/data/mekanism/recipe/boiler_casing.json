@@ -1,0 +1,25 @@
+{
+  "type": "immersiveengineering:blueprint",
+  "category": "components",
+  "inputs": [
+    {
+      "basePredicate": {
+        "tag": "c:ingots/steel"
+      },
+      "count": 4
+    },
+    {
+      "item": "mekanism:steel_casing"
+    },
+    {
+      "item": "theurgy:mercury_shard"
+    },
+    {
+      "item": "integrateddynamics:logic_director"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanism:boiler_casing"
+  }
+}

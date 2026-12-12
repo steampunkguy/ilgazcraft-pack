@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_nether_portal"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "F": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "O": {
+      "item": "inventorypets:nugget_obsidian"
+    }
+  }
+}

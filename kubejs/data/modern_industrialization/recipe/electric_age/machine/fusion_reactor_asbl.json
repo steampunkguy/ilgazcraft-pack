@@ -1,0 +1,35 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "   C   ",
+    "  KQK  ",
+    " CUSUC ",
+    "CQ H QC",
+    " CUSUC ",
+    "  KQK  ",
+    "   C   "
+  ],
+  "key": {
+    "C": {
+      "item": "modern_industrialization:fusion_chamber"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "Q": {
+      "item": "modern_industrialization:quantum_circuit"
+    },
+    "H": {
+      "item": "modern_industrialization:quantum_machine_hull"
+    },
+    "S": {
+      "tag": "c:storage_blocks/starcore"
+    },
+    "U": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:fusion_reactor"
+  }
+}

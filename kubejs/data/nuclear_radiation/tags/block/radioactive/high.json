@@ -1,0 +1,105 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "chemlib:actinium_metal_block",
+      "required": false
+    },
+    {
+      "id": "chemlib:polonium_metal_block",
+      "required": false
+    },
+    {
+      "id": "chemlib:radium_metal_block",
+      "required": false
+    },
+    {
+      "id": "hbm:block_actinium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_au198",
+      "required": false
+    },
+    {
+      "id": "hbm:block_corium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_mox_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_plutonium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_plutonium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_polonium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_pu238",
+      "required": false
+    },
+    {
+      "id": "hbm:block_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:block_pu240",
+      "required": false
+    },
+    {
+      "id": "hbm:block_pu_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:block_ra226",
+      "required": false
+    },
+    {
+      "id": "hbm:block_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_schrabidium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_solinium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_u233",
+      "required": false
+    },
+    {
+      "id": "hbm:block_waste",
+      "required": false
+    },
+    {
+      "id": "hbm:block_waste_painted",
+      "required": false
+    },
+    {
+      "id": "hbm:block_waste_vitrified",
+      "required": false
+    },
+    {
+      "id": "wariumce:plutonium_block",
+      "required": false
+    },
+    {
+      "id": "wariumce:uranium_enriched_block",
+      "required": false
+    }
+  ]
+}

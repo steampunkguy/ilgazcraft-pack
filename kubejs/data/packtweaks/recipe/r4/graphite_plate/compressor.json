@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
+    }
+  ],
+  "type": "modern_industrialization:compressor",
+  "duration": 200,
+  "eu": 2,
+  "item_inputs": [
+    {
+      "amount": 1,
+      "tag": "c:ingots/graphite"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "nuclearcraft:graphite_plate"
+    }
+  ]
+}

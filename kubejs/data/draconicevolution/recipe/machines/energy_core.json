@@ -1,0 +1,41 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "A": {
+      "tag": "c:storage_blocks/draconium"
+    },
+    "B": {
+      "item": "draconicevolution:wyvern_energy_core"
+    },
+    "S": {
+      "item": "mekanism:ultimate_induction_cell"
+    },
+    "D": {
+      "item": "draconicevolution:draconium_core"
+    },
+    "W": {
+      "item": "draconicevolution:wyvern_core"
+    },
+    "C": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "X": {
+      "item": "ntmspace:raw_lanthanium"
+    }
+  },
+  "pattern": [
+    "    A    ",
+    "   ABA   ",
+    "  AXSXA  ",
+    " A  D  A ",
+    "ABSWCWSBA",
+    " A  D  A ",
+    "  AXSXA  ",
+    "   ABA   ",
+    "    A    "
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:energy_core"
+  }
+}

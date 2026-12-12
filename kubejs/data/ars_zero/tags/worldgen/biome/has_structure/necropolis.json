@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "#packtweaks:magic_biomes/caves_lost",
+    {
+      "id": "ars_zero:blight_forest",
+      "required": false
+    }
+  ]
+}

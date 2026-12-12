@@ -1,0 +1,42 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "o": {
+      "item": "ntmspace:raw_australium"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "i": {
+      "tag": "c:circuits/elite"
+    },
+    "g": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "D": {
+      "item": "minecraft:dropper"
+    },
+    "R": {
+      "item": "cataclysm:witherite_ingot"
+    },
+    "m": {
+      "tag": "quarryplus:markers"
+    }
+  },
+  "pattern": [
+    "   O   ",
+    "  oKo  ",
+    " i g i ",
+    "OKgDgKO",
+    " i g i ",
+    "  oRo  ",
+    "   m   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "quarryplus:quarry"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PcL",
+    "BCB",
+    "ppp"
+  ],
+  "key": {
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "c": {
+      "item": "modern_industrialization:processing_unit"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "B": {
+      "item": "modern_industrialization:cadmium_battery"
+    },
+    "C": {
+      "item": "modern_industrialization:highly_advanced_machine_casing"
+    },
+    "p": {
+      "item": "modern_industrialization:annealed_copper_cable"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:highly_advanced_machine_hull"
+  }
+}

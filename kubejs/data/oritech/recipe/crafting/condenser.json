@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "t": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "c": {
+      "item": "minecraft:packed_ice"
+    },
+    "f": {
+      "tag": "c:glass_blocks"
+    }
+  },
+  "pattern": [
+    " t ",
+    "fcf",
+    "fcf"
+  ],
+  "result": {
+    "count": 4,
+    "id": "oritech:reactor_condenser"
+  }
+}

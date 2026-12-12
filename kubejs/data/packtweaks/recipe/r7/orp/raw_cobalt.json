@@ -1,0 +1,25 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/cobalt"
+    }
+  ],
+  "time": 100,
+  "results": [
+    {
+      "count": 1,
+      "id": "hbm:powder_cobalt"
+    },
+    {
+      "count": 3,
+      "id": "tconstruct:cobalt_nugget"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

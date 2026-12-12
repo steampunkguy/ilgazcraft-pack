@@ -1,0 +1,13 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:soul_sand_valley",
+                   "minecraft:warped_forest",
+                   "minecraft:crimson_forest",
+                   "minecraft:nether_wastes",
+                   {
+                       "id":  "#minecraft:is_nether",
+                       "required":  false
+                   }
+               ]
+}

@@ -1,0 +1,45 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:circuit_advanced",
+  "duration": 300,
+  "consumption": 1000,
+  "fluid": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 1000
+  },
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 4
+    },
+    {
+      "ingredient": "advanced_ae:quantum_processor",
+      "count": 1
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/rubber",
+      "count": 2
+    }
+  ],
+  "solder": [
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "requires": [
+    "!lbsm_simple_crafting"
+  ],
+  "order": 2
+}

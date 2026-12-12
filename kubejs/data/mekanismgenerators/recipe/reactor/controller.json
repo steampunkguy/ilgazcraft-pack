@@ -1,0 +1,74 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "mekanism:basic_chemical_tank"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "evolvedmekanism:quantum_control_circuit"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "evolvedmekanism:quantum_control_circuit"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:glass_panes"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "nuclearcraft:thermoconducting_ingot"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "mekanismgenerators:fusion_reactor_frame"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "mekanismgenerators:fusion_reactor_frame"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "mekanismgenerators:fusion_reactor_frame"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "mekanismgenerators:fusion_reactor_frame"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "cataclysm:tidal_claws"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "ntmspace:raw_australium"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:fusion_reactor_controller"
+  },
+  "techLevel": "draconium",
+  "totalEnergy": 2000000
+}

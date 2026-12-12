@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "reliquary:alkahestry_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "reliquary:molten_core"
+    },
+    {
+      "item": "reliquary:witch_hat"
+    },
+    {
+      "item": "reliquary:eye_of_the_storm"
+    },
+    {
+      "item": "reliquary:catalyzing_gland"
+    },
+    {
+      "item": "neovitae:tabula_animata"
+    },
+    {
+      "item": "reliquary:slime_pearl"
+    },
+    {
+      "item": "reliquary:chelicerae"
+    },
+    {
+      "item": "neovitae:spiritus_gem_lesser"
+    },
+    {
+      "item": "reliquary:nebulous_heart"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:alkahestry_tome"
+  }
+}

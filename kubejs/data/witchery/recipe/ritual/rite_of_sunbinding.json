@@ -1,0 +1,89 @@
+{
+  "type": "witchery:ritual",
+  "altar_power": 8000,
+  "block_mapping": {
+    "G": "witchery:golden_ritual_chalk",
+    "M": "witchery:ritual_chalk",
+    "S": "witchery:ritual_chalk"
+  },
+  "celestial_conditions": [
+    "day"
+  ],
+  "coven_count": 3,
+  "pattern": [
+    "___MMMMM___",
+    "__M_____M__",
+    "_M__SSS__M_",
+    "M__S___S__M",
+    "M_S_____S_M",
+    "M_S__G__S_M",
+    "M_S_____S_M",
+    "M__S___S__M",
+    "_M__SSS__M_",
+    "__M_____M__",
+    "___MMMMM___"
+  ],
+  "ritual_events": [
+    {
+      "type": "witchery:consume_items",
+      "items": [
+        {
+          "item": {
+            "item": "witchery:sunstone_pendant"
+          }
+        },
+        {
+          "item": {
+            "item": "witchery:drop_of_luck"
+          }
+        },
+        {
+          "item": {
+            "item": "minecraft:blaze_rod"
+          }
+        },
+        {
+          "item": {
+            "item": "minecraft:glowstone_dust"
+          }
+        },
+        {
+          "item": {
+            "item": "minecraft:gold_ingot"
+          }
+        },
+        {
+          "item": {
+            "item": "botania:life_essence"
+          }
+        }
+      ]
+    },
+    {
+      "type": "witchery:consume_items",
+      "delay": 20,
+      "items": [
+        {
+          "item": {
+            "tag": "witchery:nether_star"
+          }
+        }
+      ]
+    },
+    {
+      "type": "witchery:summon_item",
+      "items": [
+        {
+          "components": {
+            "witchery:empowered_pendant": true
+          },
+          "count": 1,
+          "id": "witchery:sunstone_pendant"
+        }
+      ]
+    }
+  ],
+  "weather": [
+    "clear"
+  ]
+}

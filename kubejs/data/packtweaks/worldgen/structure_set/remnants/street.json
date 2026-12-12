@@ -1,0 +1,54 @@
+{
+  "structures": [
+    {
+      "structure": "packtweaks:remnants/roadside/sign_stop",
+      "weight": 2
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/sign_speed",
+      "weight": 2
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/sign_closed",
+      "weight": 2
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/lamp_post",
+      "weight": 2
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/lamp_fallen",
+      "weight": 2
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/bus_shelter",
+      "weight": 3
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/billboard_sky",
+      "weight": 2
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/billboard_red",
+      "weight": 1
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/phone_red",
+      "weight": 2
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/phone_grey",
+      "weight": 1
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/pylon_stump",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 16,
+    "salt": 1945081202
+  }
+}

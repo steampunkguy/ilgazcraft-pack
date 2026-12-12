@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "J": {
+      "item": "witchery:jar"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "A": {
+      "item": "witchery:attuned_stone"
+    },
+    "X": {
+      "item": "undergarden:froststeel_block"
+    }
+  },
+  "pattern": [
+    "JIJ",
+    "XRX",
+    "HAH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "witchery:distillery"
+  }
+}

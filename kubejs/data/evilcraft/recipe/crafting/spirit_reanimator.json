@@ -1,0 +1,29 @@
+{
+  "type": "elementalcraft:binding",
+  "element_type": "air",
+  "element_amount": 5000,
+  "ingredients": [
+    {
+      "item": "evilcraft:blood_infusion_core"
+    },
+    {
+      "item": "evilcraft:corrupted_tear"
+    },
+    {
+      "item": "botania:life_essence"
+    },
+    {
+      "tag": "packtweaks:pit_hearts"
+    },
+    {
+      "tag": "c:cobblestones"
+    },
+    {
+      "tag": "c:cobblestones"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "evilcraft:spirit_reanimator"
+  }
+}

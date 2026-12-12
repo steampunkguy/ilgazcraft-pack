@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "g": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "o": {
+      "item": "ntmspace:raw_australium"
+    },
+    "D": {
+      "item": "minecraft:furnace"
+    },
+    "i": {
+      "tag": "c:circuits/elite"
+    },
+    "R": {
+      "item": "cataclysm:witherite_ingot"
+    },
+    "m": {
+      "tag": "quarryplus:markers"
+    }
+  },
+  "pattern": [
+    "OgK",
+    "oDo",
+    "iRm"
+  ],
+  "result": {
+    "count": 1,
+    "id": "quarryplus:solid_fuel_quarry"
+  }
+}

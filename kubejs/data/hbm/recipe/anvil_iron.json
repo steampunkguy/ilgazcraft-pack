@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "B": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "D": {
+      "tag": "c:ingots/drenched_iron"
+    }
+  },
+  "pattern": [
+    "IPI",
+    " B ",
+    "IDI"
+  ],
+  "result": {
+    "id": "hbm:anvil_iron"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "reliquary:chelicerae"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "K": {
+      "item": "reliquary:kraken_shell_fragment"
+    },
+    "M": {
+      "item": "malum:soul_stained_steel_ingot"
+    }
+  },
+  "pattern": [
+    " CR",
+    " KC",
+    "M  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:serpent_staff"
+  }
+}

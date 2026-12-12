@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_cloud"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "O": {
+      "item": "minecraft:iron_nugget"
+    },
+    "F": {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    "D": {
+      "item": "minecraft:nether_star"
+    },
+    "G": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.solinium",
+  "input_items": [
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:fins_quad_titanium"
+    },
+    {
+      "ingredient": "hbm:circuit_controller"
+    },
+    {
+      "ingredient": "#c:dyes/gray",
+      "count": 8
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_solinium"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 54528,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

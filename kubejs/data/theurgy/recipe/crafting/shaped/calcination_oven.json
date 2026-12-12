@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "C": {
+      "tag": "c:storage_blocks/copper"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "X": {
+      "item": "twilightforest:fiery_block"
+    }
+  },
+  "pattern": [
+    " K ",
+    "XCX",
+    " H "
+  ],
+  "result": {
+    "count": 1,
+    "id": "theurgy:calcination_oven"
+  }
+}

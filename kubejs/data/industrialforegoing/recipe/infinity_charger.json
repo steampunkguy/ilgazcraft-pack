@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:infinity_charger"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "tag": "c:plastics"
+    },
+    "L": {
+      "item": "irons_spellbooks:lightning_upgrade_orb"
+    },
+    "A": {
+      "tag": "c:pellets/polonium"
+    },
+    "o": {
+      "item": "minecraft:redstone_block"
+    },
+    "m": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "X": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "pattern": [
+    "pLp",
+    "XAX",
+    "omo"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:infinity_charger"
+  }
+}

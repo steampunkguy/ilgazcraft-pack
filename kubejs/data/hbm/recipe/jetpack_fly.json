@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": {
+      "tag": "c:storage_blocks/swift_alloy"
+    },
+    "C": {
+      "item": "hbm:circuit_basic"
+    },
+    "T": {
+      "item": "hbm:tank_steel"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "D": {
+      "item": "hbm:thruster_small"
+    },
+    "O": {
+      "item": "integrateddynamics:logic_director"
+    }
+  },
+  "pattern": [
+    "VCV",
+    "TLT",
+    "DOD"
+  ],
+  "result": {
+    "id": "hbm:jetpack_fly"
+  }
+}

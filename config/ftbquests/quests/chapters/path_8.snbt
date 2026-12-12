@@ -1,0 +1,296 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "path_8"
+	group: "42E6813E585CDC54"
+	id: "5E4B7013D98D5B3F"
+	images: [
+		{ id: "75EC87E0483DC03C", x: 0d, y: -5.6d, width: 7.933d, height: 0.75d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1421FA140F7623A6", x: 0d, y: -4.8d, width: 12.02d, height: 0.36d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "71A3B519A310D75A", x: -11.244d, y: -1.65d, width: 10.489d, height: 0.55d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7955B2AFE4478C4B", x: -8.8d, y: 1.975d, width: 5.6d, height: 5.95d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "64CF402789A3F22B", x: -8.8d, y: -0.94d, width: 5.6d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "255DA0F7953ED331", x: -8.8d, y: -0.58d, width: 3.478d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1B0363E7C59DABBD", x: 0d, y: 2.575d, width: 3.2d, height: 4.05d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 55, order: -10 }
+		{ id: "1DC38740B166BED5", x: 0d, y: 1d, width: 2.178d, height: 0.34d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "035234DD4788E8D0", x: 0d, y: 5.1d, width: 7.409d, height: 0.46d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "34FD665BE1761A05", x: 0d, y: 7.8d, width: 12.6d, height: 7d, rotation: 0.0d, image: "#8A6A2F", color: 9071151, alpha: 40, order: -10 }
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dep_line_visibility: { "6F0530C76D61AAF0": false }
+			dependencies: ["457FE7CC977F4B69", "60F4B77B88EB64D7", "467E7D2DC6683F1D", "6F0530C76D61AAF0"]
+			dependency_requirement: "one_completed"
+			icon: { id: "draconicevolution:wyvern_core" }
+			id: "79D0EB4051C87262"
+			rewards: [{ id: "7D7D8DDB6A5646AA", type: "xp", xp: 400 }, { id: "64836BE63D006255", item: { count: 5, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "32AB6019DDEF1F80", table_id: 491586075214171514L, type: "loot" }]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [{ id: "1CC69EBBBAD077FE", stage: "tier_8", type: "gamestage" }]
+			x: 0d
+			y: -2.6d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "6F1A626424AE7C7B"
+			rewards: [{ id: "7CDA40F3524E2913", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "559AE743DB204477", item: { count: 1, id: "inventorypets:pet_illuminati" }, type: "item" }]
+			x: -10.75d
+			y: 0.35d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "1C13BE58358A45C7"
+			rewards: [{ id: "0012ED6D269AC499", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "406DBF4652539A0A", item: { count: 1, id: "inventorypets:pet_meta" }, type: "item" }]
+			x: -9.45d
+			y: 0.35d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "6623EE5BF045580E"
+			rewards: [{ id: "53A4C0B044730CC6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "12DA355B383E8AE8", item: { count: 1, id: "inventorypets:pet_meta_100" }, type: "item" }]
+			x: -8.15d
+			y: 0.35d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "40C4F618A9B631E7"
+			rewards: [{ id: "2C4161DF2BF01246", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "03465FAFA194644A", item: { count: 1, id: "inventorypets:pet_meta_25" }, type: "item" }]
+			x: -6.85d
+			y: 0.35d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "0A50FC6CDD7807DF"
+			rewards: [{ id: "7DAE8EE95DA9C5A0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "26A04445464659CB", item: { count: 1, id: "inventorypets:pet_meta_50" }, type: "item" }]
+			x: -10.75d
+			y: 1.65d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "3BF41D50FA76114F"
+			rewards: [{ id: "42A64C3B31605154", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "6DB37A70A9C151EC", item: { count: 1, id: "inventorypets:pet_meta_75" }, type: "item" }]
+			x: -9.45d
+			y: 1.65d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "5BAA8CC803D83D96"
+			rewards: [{ id: "17A253DE0DDEFF93", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "2F45205CB4311508", item: { count: 1, id: "inventorypets:pet_meta_aoe" }, type: "item" }]
+			x: -8.15d
+			y: 1.65d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "7DD9A7D2E2515F80"
+			rewards: [{ id: "07D2D9952720ED06", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "79B29D210FEE4024", item: { count: 1, id: "inventorypets:pet_meta_fan" }, type: "item" }]
+			x: -6.85d
+			y: 1.65d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "527E4CC83B97E55E"
+			rewards: [{ id: "59DFD4690F88DE38", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "4C8CDB0D12A23363", item: { count: 1, id: "inventorypets:pet_meta_mob" }, type: "item" }]
+			x: -10.75d
+			y: 2.95d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "7FE727B7DD7A17D3"
+			rewards: [{ id: "10454F6ED4DAC6DF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "5ACDA01C539122CE", item: { count: 1, id: "inventorypets:pet_meta_peaceful" }, type: "item" }]
+			x: -9.45d
+			y: 2.95d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "27E33E616714AC86"
+			rewards: [{ id: "1DF13369B352FDB5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "456E7A477126CB03", item: { count: 1, id: "inventorypets:pet_meta_special" }, type: "item" }]
+			x: -8.15d
+			y: 2.95d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "2C89002DEF393E8C"
+			rewards: [{ id: "4F24EC0B2D69610C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "546A92810BE6AFAB", item: { count: 1, id: "inventorypets:pet_meta_utility" }, type: "item" }]
+			x: -6.85d
+			y: 2.95d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			hide_dependency_lines: true
+			id: "62F659B9162FBC2E"
+			rewards: [{ id: "78EC5F474D0F3FC0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			tasks: [{ id: "10EA4AAAFFD635BB", item: { count: 1, id: "inventorypets:pet_meta_youtuber" }, type: "item" }]
+			x: -10.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "432765DDE7100B1B"
+			rewards: [{ id: "0DDB97785534B679", type: "xp", xp: 1000 }, { id: "386F9F5A8664AE35", item: { count: 1, id: "lightmanscurrency:coin_diamond" }, type: "item" }, { id: "053E653E7F35B6DE", table_id: 491586075214171514L, type: "loot" }]
+			shape: "hexagon"
+			size: 2.2d
+			tasks: [{ id: "16C60F2846307E2F", item: { count: 1, id: "extendedcrafting:ultimate_table" }, type: "item" }]
+			x: 0d
+			y: 3d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "6B2CD8E3110CB5EF"
+			rewards: [{ id: "67D4EB5C375A9EB8", type: "xp", xp: 300 }, { id: "4E982507214FFD5F", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "39B1594D506FD68D", item: { count: 1, id: "draconicevolution:reactor_core" }, type: "item" }]
+			x: -4.5d
+			y: 6.2d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "0DA5B0D8340F5186"
+			rewards: [{ id: "4FAF77F8A19BA9DE", type: "xp", xp: 300 }, { id: "6658D71746667BE7", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "4567192DDF02E1DC", item: { count: 1, id: "draconicevolution:chaotic_chestpiece" }, type: "item" }]
+			x: -1.5d
+			y: 6.2d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "0E8A0AA279F9714E"
+			rewards: [{ id: "5C332B37E3F1F186", type: "xp", xp: 300 }, { id: "43D41030E3C60905", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "386460DF0F6C4ECA", item: { count: 1, id: "draconicevolution:chaotic_staff" }, type: "item" }]
+			x: 1.5d
+			y: 6.2d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "6B386AB6D7BD9FAC"
+			rewards: [{ id: "6E9FC254A8DB14B2", type: "xp", xp: 300 }, { id: "1F8DA8DEED4B35E8", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "75BB50F29D4083A0", item: { count: 1, id: "draconicadditions:chaotic_necklace" }, type: "item" }]
+			x: 4.5d
+			y: 6.2d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "5305D8680DEA69C2"
+			rewards: [{ id: "2851B31D3962760C", type: "xp", xp: 300 }, { id: "4A177903692E6F96", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "58F1AB9CD2E434F3", item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }, type: "item" }]
+			x: -4.5d
+			y: 8d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "0FBC22B53C662A1D"
+			rewards: [{ id: "5D0B9FEA78BC30FE", type: "xp", xp: 300 }, { id: "02818727F9CD1462", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "5618B335C547BB73", item: { count: 1, id: "mekanism:antiprotonic_nucleosynthesizer" }, type: "item" }]
+			x: -1.5d
+			y: 8d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "2181753559D4EABF"
+			rewards: [{ id: "7F36CB5BCD30F0D8", type: "xp", xp: 300 }, { id: "1E5D2F32E7B949DB", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "5165783E89A9A2A4", item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }, type: "item" }]
+			x: 1.5d
+			y: 8d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "7CE0A5217BA1F829"
+			rewards: [{ id: "4FF4ECC560B2FDF3", type: "xp", xp: 300 }, { id: "5899A785D7FA329D", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "4F8765D76693636F", item: { count: 1, id: "hbm:dfc_core" }, type: "item" }]
+			x: 4.5d
+			y: 8d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "38A5CB8D84B34577"
+			rewards: [{ id: "15D9913A37F883A3", type: "xp", xp: 300 }, { id: "33FF42B7C3092C60", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "3E977F3FEA44768A", item: { count: 1, id: "hbm:struct_icf_core" }, type: "item" }]
+			x: -4.5d
+			y: 9.8d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "38A67899F2147444"
+			rewards: [{ id: "01BD07F8C9B0E3D0", type: "xp", xp: 300 }, { id: "24E654B95B40D49D", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "1C9874FD8213FFB0", item: { count: 1, id: "ntmspace:dyson_receiver" }, type: "item" }]
+			x: -1.5d
+			y: 9.8d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "732B965C186E2D48"
+			rewards: [{ id: "4F196B26AAC295CF", type: "xp", xp: 300 }, { id: "05BF457BD515333D", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "2B4C6BCF9BB7C8DC", item: { count: 1, id: "cataclysm:the_annihilator" }, type: "item" }]
+			x: 1.5d
+			y: 9.8d
+		}
+		{
+			dependencies: ["79D0EB4051C87262"]
+			id: "7F416A3D1523BB89"
+			rewards: [{ id: "3C03EBA0F08756D9", type: "xp", xp: 300 }, { id: "497D9BEF2F8FB6FB", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "6B7561420E7E7EEE", item: { count: 1, id: "cataclysm:cursium_chestplate" }, type: "item" }]
+			x: 4.5d
+			y: 9.8d
+		}
+	]
+}

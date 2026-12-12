@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nuclearcraft_fission",
+  "key": {
+    "A": {
+      "item": "minecraft:iron_bars"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "T": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "Z": {
+      "item": "nuclearcraft:plate_advanced"
+    }
+  },
+  "pattern": [
+    "TZT",
+    "ABA",
+    "TZT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:empty_heat_sink"
+  }
+}

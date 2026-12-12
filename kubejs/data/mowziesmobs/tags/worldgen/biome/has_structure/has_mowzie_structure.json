@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "ars_elemental:blazing_forest",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:cascading_forest",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:flashing_forest",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archwood_forest",
+      "required": false
+    },
+    {
+      "id": "goety:windswept_peaks",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eerie",
+      "required": false
+    }
+  ]
+}

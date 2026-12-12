@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LBL",
+    "A D",
+    "LBL"
+  ],
+  "key": {
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "B": {
+      "tag": "c:dyes/black"
+    },
+    "A": {
+      "item": "mekanism:alloy_infused"
+    },
+    "D": {
+      "tag": "c:storage_blocks/dark_steel"
+    }
+  },
+  "result": {
+    "id": "integrateddynamics:drying_basin"
+  }
+}

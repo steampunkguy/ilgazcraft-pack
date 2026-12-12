@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "botania:terrasteel_ingots"
+    },
+    "S": {
+      "item": "botania:life_essence"
+    },
+    "Z": {
+      "item": "neovitae:spiritus_gem_lesser"
+    }
+  },
+  "pattern": [
+    "ZSZ",
+    "SIS",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "botania:gaia_ingot"
+  }
+}

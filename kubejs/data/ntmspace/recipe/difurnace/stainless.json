@@ -1,0 +1,48 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.stainless",
+  "input_items": [
+    {
+      "type": "hbm:any_of",
+      "of": [
+        {
+          "ingredient": "#c:ingots/nickel_pure"
+        },
+        {
+          "ingredient": "#c:plates/nickel_pure"
+        },
+        {
+          "ingredient": "#c:gems/nickel_pure"
+        },
+        {
+          "ingredient": "#c:dusts/nickel_pure"
+        }
+      ]
+    },
+    {
+      "type": "hbm:any_of",
+      "of": [
+        {
+          "ingredient": "#c:ingots/steel"
+        },
+        {
+          "ingredient": "#c:plates/steel"
+        },
+        {
+          "ingredient": "#c:gems/steel"
+        },
+        {
+          "ingredient": "#c:dusts/steel"
+        }
+      ]
+    }
+  ],
+  "output_items": [
+    {
+      "id": "modern_industrialization:stainless_steel_ingot",
+      "count": 2
+    }
+  ],
+  "duration": 400,
+  "order": 4
+}

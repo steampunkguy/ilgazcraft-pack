@@ -1,0 +1,10 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:forest",
+                   {
+                       "id":  "#minecraft:is_forest",
+                       "required":  false
+                   }
+               ]
+}

@@ -1,0 +1,40 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "mekanism:module_elytra_unit"
+  },
+  "ingredients": [
+    {
+      "item": "mekanism:hdpe_elytra"
+    },
+    {
+      "tag": "c:alloys/elite"
+    },
+    {
+      "tag": "c:alloys/elite"
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    {
+      "tag": "c:pellets/polonium"
+    },
+    {
+      "tag": "c:pellets/polonium"
+    },
+    {
+      "tag": "c:pellets/antimatter"
+    },
+    {
+      "tag": "c:storage_blocks/aethersent"
+    }
+  ],
+  "input": {
+    "item": "mekanism:module_base"
+  },
+  "power_cost": 1000000
+}

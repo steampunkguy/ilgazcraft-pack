@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/atomic"
+    },
+    "H": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "P": {
+      "item": "minecraft:elytra"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    }
+  },
+  "pattern": [
+    "AHA",
+    "HPH",
+    "CHC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:hdpe_elytra"
+  }
+}

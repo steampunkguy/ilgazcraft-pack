@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_thorium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_thorium",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_thorium",
+      "count": 2
+    },
+    "mekanism:dust_uranium",
+    "hbm:nugget_ra226"
+  ],
+  "order": 161
+}

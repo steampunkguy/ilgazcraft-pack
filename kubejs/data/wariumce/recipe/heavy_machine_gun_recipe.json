@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abI",
+    "deb",
+    "IdM"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:huge_bored_barrel"
+    },
+    "b": {
+      "item": "wariumce:steel_spring"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "d": {
+      "tag": "c:ingots/steel"
+    },
+    "e": {
+      "item": "wariumce:mg_receiver"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    }
+  },
+  "result": {
+    "id": "wariumce:heavy_machine_gun",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:ores/emerald"
+    }
+  ],
+  "time": 100,
+  "results": [
+    {
+      "count": 2,
+      "id": "minecraft:emerald"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

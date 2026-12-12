@@ -1,0 +1,35 @@
+{
+  "type": "industrialforegoing:dissolution_chamber",
+  "input": [
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "item": "mekanism:steel_casing"
+    },
+    {
+      "item": "mekanism:energy_tablet"
+    },
+    {
+      "item": "mekanism:alloy_infused"
+    },
+    {
+      "tag": "c:ingots/energetic_alloy"
+    }
+  ],
+  "inputFluid": {
+    "amount": 500,
+    "fluid": "industrialforegoing:latex"
+  },
+  "output": {
+    "count": 4,
+    "id": "mekanism:induction_casing"
+  },
+  "processingTime": 200
+}

@@ -1,0 +1,19 @@
+{
+  "type": "embers:melting",
+  "bonus": {
+    "amount": 20,
+    "tag": "c:molten_gold"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "input": {
+    "tag": "c:ores/platinum"
+  },
+  "output": {
+    "amount": 240,
+    "tag": "c:molten_platinum"
+  }
+}

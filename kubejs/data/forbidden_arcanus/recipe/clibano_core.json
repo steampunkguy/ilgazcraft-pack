@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "D": {
+      "item": "forbidden_arcanus:darkstone"
+    },
+    "X": {
+      "item": "minecraft:blast_furnace"
+    },
+    "A": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "I": {
+      "item": "naturesaura:infused_iron"
+    }
+  },
+  "pattern": [
+    "DAD",
+    "DXD",
+    "DID"
+  ],
+  "result": {
+    "count": 1,
+    "id": "forbidden_arcanus:clibano_core"
+  }
+}

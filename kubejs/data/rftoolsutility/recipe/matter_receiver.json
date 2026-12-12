@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "o": {
+      "tag": "c:ender_pearls"
+    }
+  },
+  "pattern": [
+    "iii",
+    "LFM",
+    "ooo"
+  ],
+  "result": {
+    "count": 1,
+    "id": "rftoolsutility:matter_receiver"
+  }
+}

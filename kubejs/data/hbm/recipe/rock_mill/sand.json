@@ -1,0 +1,45 @@
+{
+  "type": "hbm:rock_mill",
+  "name": "rock.sand",
+  "input_items": [
+    {
+      "ingredient": "#c:sands"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "hbm:dust",
+        "weight": 90
+      },
+      {
+        "data": "hbm:powder_calcium",
+        "weight": 5
+      },
+      {
+        "data": "mekanism:dust_fluorite",
+        "weight": 5
+      }
+    ]
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:colloid",
+      "amount": 250
+    }
+  ],
+  "duration": 100,
+  "power": 25,
+  "icon": {
+    "id": "minecraft:sand"
+  },
+  "name_wrapper": "rock.crushing",
+  "auto_switch_group": "autoswitch.crushing",
+  "order": 2
+}

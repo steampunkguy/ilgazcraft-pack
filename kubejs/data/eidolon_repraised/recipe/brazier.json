@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "eidolon_repraised",
+  "pattern": [
+    "xZx",
+    " y ",
+    "z z"
+  ],
+  "key": {
+    "x": {
+      "tag": "c:ingots/pewter"
+    },
+    "y": {
+      "tag": "c:storage_blocks/coal"
+    },
+    "z": {
+      "tag": "c:rods/wooden"
+    },
+    "Z": {
+      "tag": "c:ingots/arcane_gold"
+    }
+  },
+  "result": {
+    "id": "eidolon_repraised:brazier"
+  }
+}

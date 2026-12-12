@@ -1,0 +1,55 @@
+{
+  "type": "hbm:plasma_forge",
+  "name": "plsm.dysonreceiver",
+  "input_items": [
+    {
+      "material": "osmiridium",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "material": "combine_steel",
+      "shape": "weldedplate",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:crystal_xen",
+      "count": 1
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "material": "bscco",
+      "shape": "densewire",
+      "count": 64
+    },
+    {
+      "ingredient": "hbm:circuit_controller_quantum",
+      "count": 16
+    },
+    {
+      "ingredient": "nuclearcraft:thermoconducting_ingot",
+      "count": 16
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 4
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:stellar_flux",
+      "amount": 8000
+    }
+  ],
+  "output_items": [
+    "ntmspace:dyson_receiver"
+  ],
+  "duration": 1200,
+  "power": 10000000,
+  "order": 46,
+  "ignition_temp": 50000000
+}

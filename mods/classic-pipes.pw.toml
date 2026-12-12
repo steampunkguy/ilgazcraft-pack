@@ -1,0 +1,14 @@
+name = "Classic Pipes"
+filename = "classicpipes-neoforge-1.21.1-1.1.7.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "99730cecd80be3ebe6ba79b169fd69ddd122ba22"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8668742
+project-id = 1351745

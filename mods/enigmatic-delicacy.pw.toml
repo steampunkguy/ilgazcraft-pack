@@ -1,0 +1,14 @@
+name = "Enigmatic Delicacy"
+filename = "enigmaticdelicacy-1.21.1-1.0.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "c0c25caaa8f5a765abf15c58be1a8d7b145e4621"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9067004
+project-id = 1115663

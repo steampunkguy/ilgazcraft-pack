@@ -1,0 +1,22 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/titanium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_titanium",
+      "count": 2
+    },
+    {
+      "id": "hbm:chunk_ore_ilmenite",
+      "count": 4
+    },
+    "immersiveengineering:dust_iron",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "lbsm_simple_centrifuge"
+  ],
+  "order": 13
+}

@@ -1,0 +1,25 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "createpropulsion:raw_platinum_block"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "id": "createpropulsion:crushed_raw_platinum"
+    },
+    {
+      "chance": 0.75,
+      "count": 32,
+      "id": "create:experience_nugget"
+    }
+  ],
+  "processingTime": 250,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

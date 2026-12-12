@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/lead"
+    },
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "B": {
+      "tag": "c:storage_blocks/lead"
+    },
+    "D": {
+      "tag": "c:ingots/drenched_iron"
+    }
+  },
+  "pattern": [
+    "IPI",
+    " B ",
+    "IDI"
+  ],
+  "result": {
+    "id": "hbm:anvil_lead"
+  }
+}

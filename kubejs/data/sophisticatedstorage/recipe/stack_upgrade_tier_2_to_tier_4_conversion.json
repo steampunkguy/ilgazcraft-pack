@@ -1,0 +1,74 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": [
+      {
+        "item": "tfmg:transistor"
+      },
+      {
+        "item": "tfmg:capacitor"
+      },
+      {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      {
+        "item": "modern_industrialization:electronic_circuit"
+      },
+      {
+        "item": "modern_industrialization:motor"
+      },
+      {
+        "item": "thaumaturge:mechanism_simple"
+      },
+      {
+        "tag": "c:ingots/manasteel"
+      },
+      {
+        "item": "botania:terrasteel_ingot"
+      },
+      {
+        "item": "botania:rune_mana"
+      },
+      {
+        "item": "occultism:afrit_essence"
+      },
+      {
+        "tag": "c:ingots/deorum"
+      },
+      {
+        "item": "twilightforest:naga_scale"
+      },
+      {
+        "item": "twilightforest:lich_trophy"
+      },
+      {
+        "item": "twilightforest:ironwood_ingot"
+      }
+    ],
+    "B": {
+      "tag": "c:storage_blocks/diamond"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "S": {
+      "item": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_3_conversion"
+    }
+  },
+  "pattern": [
+    "DDD",
+    "MSM",
+    "BDB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion"
+  }
+}

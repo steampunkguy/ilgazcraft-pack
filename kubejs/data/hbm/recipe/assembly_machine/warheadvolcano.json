@@ -1,0 +1,42 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.warheadvolcano",
+  "input_items": [
+    {
+      "material": "titanium",
+      "shape": "castplate",
+      "count": 12
+    },
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:det_nuke",
+      "count": 3
+    },
+    {
+      "ingredient": "#c:storage_blocks/u238",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor_board",
+      "count": 5
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:warhead_volcano"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 69888
+}

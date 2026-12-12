@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rTr",
+    "gbg",
+    "sMs"
+  ],
+  "key": {
+    "r": {
+      "item": "minecraft:emerald"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "g": {
+      "tag": "c:storage_blocks/cobblestone"
+    },
+    "b": {
+      "item": "cyclic:biomass"
+    },
+    "s": {
+      "tag": "c:nuggets/copper"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:harvester"
+  }
+}

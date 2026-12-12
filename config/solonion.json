@@ -1,0 +1,150 @@
+{
+  "trackCount": 1000,
+  "resetOnDeath": false,
+  "benefits": [
+    {
+      "threshold": 20,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 40,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 60,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 80,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 100,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 120,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 140,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 160,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 180,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 200,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 220,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 240,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 260,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 280,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 300,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 320,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 340,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 360,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 380,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    },
+    {
+      "threshold": 400,
+      "benefit": {
+        "attribute": "minecraft:generic.max_health",
+        "value": 2
+      }
+    }
+  ],
+  "trackedFoodDiversityDecay": false,
+  "disableDiversityCalculations": true,
+  "disabledDefaultDiversity": 1,
+  "foodDiversity": []
+}

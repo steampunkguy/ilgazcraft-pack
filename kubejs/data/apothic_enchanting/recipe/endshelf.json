@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apothic_enchanting",
+  "key": {
+    "E": {
+      "item": "minecraft:end_stone_bricks"
+    },
+    "D": {
+      "tag": "iceandfire:scales/dragon"
+    },
+    "I": {
+      "item": "apothic_enchanting:infused_breath"
+    },
+    "B": {
+      "tag": "c:bookshelves"
+    },
+    "N": {
+      "tag": "c:ender_pearls"
+    },
+    "C": {
+      "item": "evilcraft:corrupted_tear"
+    }
+  },
+  "pattern": [
+    "EDE",
+    "IBN",
+    "ECE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apothic_enchanting:endshelf"
+  }
+}

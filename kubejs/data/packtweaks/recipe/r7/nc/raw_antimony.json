@@ -1,0 +1,23 @@
+{
+  "type": "nuclearcraft:manufactory",
+  "energy_per_tick": 50,
+  "item_inputs": [
+    {
+      "count": 1,
+      "tag": "c:raw_materials/antimony"
+    }
+  ],
+  "item_outputs": [
+    {
+      "count": 2,
+      "tag": "c:dusts/antimony"
+    }
+  ],
+  "process_time": 200,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
+    }
+  ]
+}

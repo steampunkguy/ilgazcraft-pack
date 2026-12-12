@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "mekanism:alloys/reinforced"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "B": {
+      "item": "evolvedmekanism:fluid_combiner"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "BXB",
+    "PCL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "evolvedmekanism:fluid_alloyer"
+  }
+}

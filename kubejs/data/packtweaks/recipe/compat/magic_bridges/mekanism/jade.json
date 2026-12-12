@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ],
+  "type": "mekanism:enriching",
+  "input": {
+    "tag": "c:ores/jade",
+    "count": 1
+  },
+  "output": {
+    "count": 2,
+    "id": "goety:jade"
+  }
+}

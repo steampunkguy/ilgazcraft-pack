@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "elementalcraft"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "elementalcraft:deepslate_inert_crystal_ore"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "elementalcraft:inert_crystal",
+      "count": 3
+    },
+    {
+      "chance": 0.25,
+      "id": "elementalcraft:inert_crystal"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:cobbled_deepslate"
+    }
+  ]
+}

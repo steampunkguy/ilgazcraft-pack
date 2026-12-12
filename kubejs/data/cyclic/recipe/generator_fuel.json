@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pip",
+    "cbc",
+    "pip"
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:coal_block"
+    },
+    "i": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "b": {
+      "tag": "c:nuggets/copper"
+    },
+    "c": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "id": "cyclic:generator_fuel"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_black_hole"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "advanced_ae:quantum_alloy"
+    },
+    "G": {
+      "item": "botania:life_essence"
+    },
+    "O": {
+      "item": "inventorypets:nugget_coal"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "type": "embers:alchemy",
+  "aspects": [
+    {
+      "tag": "embers:aspectus/dawnstone"
+    },
+    {
+      "tag": "embers:aspectus/silver"
+    },
+    {
+      "tag": "embers:aspectus/lead"
+    },
+    {
+      "tag": "embers:aspectus/iron"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "curios"
+    }
+  ],
+  "inputs": [
+    {
+      "item": "embers:eldritch_insignia"
+    },
+    {
+      "item": "twilightforest:fiery_ingot"
+    },
+    {
+      "item": "embers:archaic_brick"
+    },
+    {
+      "item": "embers:archaic_circuit"
+    }
+  ],
+  "output": {
+    "id": "embers:nonbeliever_amulet"
+  },
+  "tablet": {
+    "item": "embers:ashen_amulet"
+  }
+}

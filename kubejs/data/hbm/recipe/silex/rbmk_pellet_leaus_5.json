@@ -1,0 +1,29 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_leaus",
+    "stage": 5
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "hbm:powder_xe135_tiny",
+      "weight": 1
+    },
+    {
+      "data": "hbm:nugget_australium_lesser",
+      "weight": 89
+    },
+    {
+      "data": "mekanism:nugget_lead",
+      "weight": 6
+    },
+    {
+      "data": "hbm:nugget_pb209",
+      "weight": 4
+    }
+  ],
+  "order": 46
+}

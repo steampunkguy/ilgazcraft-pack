@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:feather"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "A": {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    "X": {
+      "tag": "c:storage_blocks/starcore"
+    },
+    "P": {
+      "item": "minecraft:phantom_membrane"
+    }
+  },
+  "pattern": [
+    "#G#",
+    "AXA",
+    "#P#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nameless_trinkets:ethereal_wings"
+  }
+}

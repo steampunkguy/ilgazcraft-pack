@@ -1,0 +1,28 @@
+{
+  "type": "hbm:fusion",
+  "name": "fus.stellar",
+  "input_fluids": [
+    {
+      "type": "hbm:stellar_flux",
+      "amount": 5
+    }
+  ],
+  "output_items": [
+    "immersiveengineering:dust_gold"
+  ],
+  "duration": 100,
+  "power": 25000,
+  "icon": {
+    "id": "hbm:fluid_icon",
+    "item_data": {
+      "fluid": "hbm:stellar_flux"
+    }
+  },
+  "custom_localization": true,
+  "order": 9,
+  "ignition_temp": 10000000,
+  "output_temp": 50000000,
+  "neutron_flux": 10000.0,
+  "green": 0.4,
+  "blue": 0.1
+}

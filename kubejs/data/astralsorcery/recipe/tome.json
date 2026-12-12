@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": {
+      "tag": "c:ingots/deorum"
+    },
+    "A": {
+      "tag": "c:gems/aquamarine"
+    },
+    "R": {
+      "item": "botania:rune_mana"
+    },
+    "B": {
+      "item": "minecraft:book"
+    }
+  },
+  "pattern": [
+    "DAD",
+    "RBR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "astralsorcery:tome"
+  }
+}

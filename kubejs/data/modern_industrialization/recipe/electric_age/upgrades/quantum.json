@@ -1,0 +1,41 @@
+{
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 1000,
+  "item_inputs": [
+    {
+      "amount": 32,
+      "item": "modern_industrialization:highly_advanced_upgrade"
+    },
+    {
+      "amount": 8,
+      "item": "modern_industrialization:quantum_circuit"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:singularity"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:quantum_circuit_board"
+    },
+    {
+      "amount": 8,
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    {
+      "amount": 4,
+      "item": "evolvedmekanism:quantum_control_circuit"
+    }
+  ],
+  "fluid_inputs": {
+    "fluid": "modern_industrialization:uu_matter",
+    "amount": 50
+  },
+  "item_outputs": [
+    {
+      "item": "modern_industrialization:quantum_upgrade",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_magma"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:magma_block",
+   "count": 16
+  },
+  {
+   "item": "minecraft:basalt",
+   "count": 16
+  },
+  {
+   "item": "minecraft:magma_cream",
+   "count": 8
+  },
+  {
+   "item": "occultism:afrit_essence",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:lava_eater",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "minecraft:the_nether"
+   }
+  }
+ ]
+}

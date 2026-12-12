@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/copper"
+  },
+  "outputs": [
+    {
+      "id": "immersiveengineering:dust_copper",
+      "count": 2
+    },
+    "immersiveengineering:dust_copper",
+    "immersiveengineering:dust_gold",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "lbsm_simple_centrifuge"
+  ],
+  "order": 22
+}

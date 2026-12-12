@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_brewing_stand"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "F": {
+      "item": "minecraft:nether_wart"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "O": {
+      "item": "minecraft:cobblestone"
+    }
+  }
+}

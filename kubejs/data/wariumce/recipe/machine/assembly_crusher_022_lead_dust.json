@@ -1,0 +1,47 @@
+{
+  "type": "wariumce:machine",
+  "machine": "assembly_crusher",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:raw_materials/lead"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "mekanism:dust_lead",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "mekanism:dust_lead",
+        "count": 1
+      },
+      "chance": 0.33
+    },
+    {
+      "stack": {
+        "id": "immersiveengineering:dust_nickel",
+        "count": 1
+      },
+      "chance": 0.02
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 1,
+  "mode": "",
+  "tool": [
+    {
+      "item": "wariumce:irongear"
+    },
+    {
+      "item": "wariumce:steel_crushing_wheel"
+    }
+  ]
+}

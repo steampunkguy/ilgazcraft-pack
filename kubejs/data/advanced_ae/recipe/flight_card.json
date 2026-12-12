@@ -1,0 +1,40 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "advanced_ae:flight_card"
+  },
+  "ingredients": [
+    {
+      "item": "advanced_ae:quantum_alloy_plate"
+    },
+    {
+      "item": "advanced_ae:quantum_alloy_plate"
+    },
+    {
+      "item": "advanced_ae:quantum_alloy_plate"
+    },
+    {
+      "item": "advanced_ae:quantum_alloy_plate"
+    },
+    {
+      "item": "minecraft:elytra"
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "item": "minecraft:tnt"
+    },
+    {
+      "item": "ae2:singularity"
+    }
+  ],
+  "input": {
+    "item": "advanced_ae:quantum_upgrade_base"
+  },
+  "power_cost": 1000000
+}

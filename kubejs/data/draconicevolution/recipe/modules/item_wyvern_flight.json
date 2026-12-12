@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:storage_blocks/draconium"
+    },
+    "C": {
+      "item": "minecraft:elytra"
+    },
+    "A": {
+      "item": "draconicevolution:draconium_core"
+    },
+    "B": {
+      "item": "draconicevolution:module_core"
+    },
+    "S": {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    "D": {
+      "item": "minecraft:firework_rocket"
+    }
+  },
+  "pattern": [
+    "#C#",
+    "ABA",
+    "SDS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:item_wyvern_flight"
+  }
+}

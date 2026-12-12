@@ -1,0 +1,14 @@
+name = "Legendary Monsters"
+filename = "legendary_monsters-2.2.4 MC 1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "85778d7f4b7c1546279be9374be3b71b47e2c47d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9301784
+project-id = 944035

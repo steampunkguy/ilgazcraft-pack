@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    }
+  },
+  "pattern": [
+    "GSG",
+    "SGS",
+    "GSG"
+  ],
+  "result": {
+    "count": 18,
+    "id": "mekanism:structural_glass"
+  }
+}

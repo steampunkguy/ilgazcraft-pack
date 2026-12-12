@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BaB",
+    "bcb",
+    "PdP"
+  ],
+  "key": {
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "a": {
+      "item": "wariumce:steel_spring"
+    },
+    "b": {
+      "item": "wariumce:steel_component"
+    },
+    "c": {
+      "item": "wariumce:thermal_furnace"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "d": {
+      "item": "wariumce:assembly_depot"
+    }
+  },
+  "result": {
+    "id": "wariumce:assembly_furnace",
+    "count": 1
+  }
+}

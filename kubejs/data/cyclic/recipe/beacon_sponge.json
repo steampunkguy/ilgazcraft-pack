@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "sRs",
+    "sbs",
+    "oHo"
+  ],
+  "key": {
+    "s": {
+      "tag": "c:glass/dark"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "b": {
+      "item": "cyclic:sponge_milk"
+    },
+    "o": {
+      "item": "minecraft:obsidian"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:beacon_sponge"
+  }
+}

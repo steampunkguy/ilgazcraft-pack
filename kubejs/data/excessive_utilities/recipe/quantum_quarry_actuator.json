@@ -1,0 +1,29 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "E": {
+      "tag": "c:end_stones"
+    },
+    "R": {
+      "item": "minecraft:end_rod"
+    },
+    "D": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "X": {
+      "tag": "c:gems/starcore"
+    }
+  },
+  "pattern": [
+    "EEREREE",
+    "OE D EO",
+    "EEOXOEE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:quantum_quarry_actuator"
+  }
+}

@@ -1,0 +1,1221 @@
+["Servant Limits"]
+	#Number of Yeti Servants that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	yetiServantLimit = 32
+	#Number of Death Tome Servants that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	deathTomeServantLimit = 32
+	#Number of Minotaur Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	minotaurServantLimit = 16
+	#Number of Alpha Yeti Servants that an individual player can have in total, Default: 2
+	# Default: 2
+	# Range: > 1
+	alphaYetiServantLimit = 2
+	#Number of Carminite Golem Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	carminiteGolemServantLimit = 16
+	#Number of Cave Troll Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	caveTrollServantLimit = 16
+	#Number of Ice Crystal Servants that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	iceCrystalServantLimit = 32
+	#Number of Knight Phantom Servants that an individual player can have in total, Default: 12
+	# Default: 12
+	# Range: > 1
+	knightPhantomServantLimit = 12
+	#Number of Kobold Servants that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	koboldServantLimit = 32
+	#Number of Helmet Crab Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	helmetCrabServantLimit = 16
+	#Number of Redcap Goblin Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	redcapGoblinServantLimit = 16
+	#Number of Redcap Sapper Servants that an individual player can have in total, Default: 8
+	# Default: 8
+	# Range: > 1
+	redcapSapperServantLimit = 8
+	#Number of Twilight Wraith Servants that an individual player can have in total, Default: 8
+	# Default: 8
+	# Range: > 1
+	twilightWraithServantLimit = 8
+	#Number of Minoshroom Servants that an individual player can have in total, Default: 2
+	# Default: 2
+	# Range: > 1
+	minoshroomServantLimit = 2
+	#Number of Snow Guardian Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	snowGuardianServantLimit = 16
+	#Number of Snow Queen Servants that an individual player can have in total, Default: 2
+	# Default: 2
+	# Range: > 1
+	snowQueenServantLimit = 2
+	#Number of Stable Ice Core Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	stableIceCoreServantLimit = 16
+	#Number of Towerwood Borer Servants that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	towerwoodBorerServantLimit = 32
+	#Number of Skeleton Druid Servants that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	skeletonDruidServantLimit = 32
+	#Whether Skeleton Druid Servants can till, plant, harvest crops and use a bound WayStone chest, Default: true
+	skeletonDruidFarmingEnabled = true
+	#Search radius (in blocks) used by Skeleton Druid Servants for tilling, planting and harvesting crops, Default: 16
+	# Default: 16
+	# Range: 2 ~ 32
+	skeletonDruidFarmRange = 16
+	#Number of Mosquito Swarm Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	mosquitoSwarmServantLimit = 16
+	#Number of Lich Servants that an individual player can have in total, Default: 1
+	# Default: 1
+	# Range: > 1
+	lichServantLimit = 1
+	#Number of King Spider Servants that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	kingSpiderServantLimit = 16
+	#Number of Beetle Servants (Slime, Fire, and Pinch Beetles combined) that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	beetleServantLimit = 16
+	#Number of Wolf Servants (Winter Wolf and Mist Wolf combined) that an individual player can have in total, Default: 16
+	# Default: 16
+	# Range: > 1
+	wolfServantLimit = 16
+	#Number of Goblin Servants (Upper Goblin Knight, Lower Goblin Knight, and Block & Chain Goblin combined) that an individual player can have in total, Default: 32
+	# Default: 32
+	# Range: > 1
+	goblinServantLimit = 32
+	#Number of Giant Servants (Armored Giant and Giant Miner combined) that an individual player can have in total, Default: 8
+	# Default: 8
+	# Range: > 1
+	giantServantLimit = 8
+
+	["Spell Settings"."Acid Rain Spell"]
+		#Acid Rain Spell Soul Cost, Default: 100
+		# Default: 100
+		# Range: > 0
+		acidRainSoulCost = 100
+		#Acid Rain Spell Cooldown, Default: 400
+		# Default: 400
+		# Range: > 0
+		acidRainCooldown = 400
+		#Acid Rain Spell Cast Duration (in ticks), Default: 72000
+		# Default: 72000
+		# Range: > 0
+		acidRainCastDuration = 72000
+
+	["Spell Settings"."Alpha Wolf Spell"]
+		#Alpha Wolf Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		alphaWolfSoulCost = 32
+		#Alpha Wolf Spell Cooldown, Default: 600
+		# Default: 600
+		# Range: > 0
+		alphaWolfCooldown = 600
+		#Alpha Wolf Spell Cast Duration (in ticks), Default: 40
+		# Default: 40
+		# Range: > 0
+		alphaWolfCastDuration = 40
+		#Alpha Wolf Spell Summon Down Duration (in ticks), Default: 200
+		# Default: 200
+		# Range: > 0
+		alphaWolfSummonDownDuration = 200
+
+	["Spell Settings"."Annihilation Cube Spell"]
+		#Annihilation Cube Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		annihilationCubeSoulCost = 32
+		#Annihilation Cube Spell Cooldown, Default: 100
+		# Default: 100
+		# Range: > 0
+		annihilationCubeCooldown = 100
+		#Annihilation Cube Spell Cast Duration (in ticks), Default: 0
+		# Default: 0
+		# Range: > 0
+		annihilationCubeCastDuration = 0
+
+	["Spell Settings"."Arsenopyrite Spell"]
+		#Arsenopyrite Spell Soul Cost, Default: 100
+		# Default: 100
+		# Range: > 0
+		arsenopyriteSoulCost = 100
+		#Arsenopyrite Spell Cooldown, Default: 1200
+		# Default: 1200
+		# Range: > 0
+		arsenopyriteCooldown = 1200
+		#Arsenopyrite Spell Cast Duration (in ticks), Default: 160
+		# Default: 160
+		# Range: > 0
+		arsenopyriteCastDuration = 160
+
+	["Spell Settings"."Blast Bomb Spell"]
+		#Blast Bomb Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		blastBombSoulCost = 32
+		#Blast Bomb Spell Cooldown, Default: 200
+		# Default: 200
+		# Range: > 0
+		blastBombCooldown = 200
+		#Blast Bomb Spell Cast Duration (in ticks), Default: 60
+		# Default: 60
+		# Range: > 0
+		blastBombCastDuration = 60
+
+	["Spell Settings"."Carminite Golem Spell"]
+		#Carminite Golem Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		carminiteGolemSoulCost = 32
+		#Carminite Golem Spell Cooldown, Default: 960
+		# Default: 960
+		# Range: > 0
+		carminiteGolemCooldown = 960
+		#Carminite Golem Spell Cast Duration (in ticks), Default: 100
+		# Default: 100
+		# Range: > 0
+		carminiteGolemCastDuration = 100
+		#Carminite Golem Spell Summon Down Duration (in ticks), Default: 200
+		# Default: 200
+		# Range: > 0
+		carminiteGolemSummonDownDuration = 200
+
+	["Spell Settings"."Cave Troll Spell"]
+		#Cave Troll Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		caveTrollSoulCost = 32
+		#Cave Troll Spell Cooldown, Default: 320
+		# Default: 320
+		# Range: > 0
+		caveTrollCooldown = 320
+		#Cave Troll Spell Cast Duration (in ticks), Default: 40
+		# Default: 40
+		# Range: > 0
+		caveTrollCastDuration = 40
+		#Cave Troll Spell Summon Down Duration (in ticks), Default: 200
+		# Default: 200
+		# Range: > 0
+		caveTrollSummonDownDuration = 200
+
+	["Spell Settings"."Destruction Spell"]
+		#Destruction Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		destructionSoulCost = 16
+		#Destruction Spell Cooldown, Default: 100
+		# Default: 100
+		# Range: > 0
+		destructionCooldown = 100
+		#Destruction Spell Cast Duration (in ticks), Default: 0
+		# Default: 0
+		# Range: > 0
+		destructionCastDuration = 0
+
+	["Spell Settings"."Frost Bomb Spell"]
+		#Frost Bomb Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		frostBombSoulCost = 16
+		#Frost Bomb Spell Cooldown, Default: 60
+		# Default: 60
+		# Range: > 0
+		frostBombCooldown = 60
+		#Frost Bomb Spell Cast Duration (in ticks), Default: 0
+		# Default: 0
+		# Range: > 0
+		frostBombCastDuration = 0
+
+	["Spell Settings"."Giant Spell"]
+		#Giant Spell Soul Cost, Default: 64
+		# Default: 64
+		# Range: > 0
+		giantSoulCost = 64
+		#Giant Spell Cooldown, Default: 1200
+		# Default: 1200
+		# Range: > 0
+		giantCooldown = 1200
+		#Giant Spell Cast Duration (in ticks), Default: 180
+		# Default: 180
+		# Range: > 0
+		giantCastDuration = 180
+		#Giant Spell Summon Down Duration (in ticks), Default: 400
+		# Default: 400
+		# Range: > 0
+		giantSummonDownDuration = 400
+
+	["Spell Settings"."Goblin Spell"]
+		#Goblin Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		goblinSoulCost = 16
+		#Goblin Spell Cooldown, Default: 240
+		# Default: 240
+		# Range: > 0
+		goblinCooldown = 240
+		#Goblin Spell Cast Duration (in ticks), Default: 60
+		# Default: 60
+		# Range: > 0
+		goblinCastDuration = 60
+		#Goblin Spell Summon Down Duration (in ticks), Default: 200
+		# Default: 200
+		# Range: > 0
+		goblinSummonDownDuration = 200
+
+	["Spell Settings"."Ice Crystal Spell"]
+		#Ice Crystal Spell Soul Cost, Default: 8
+		# Default: 8
+		# Range: > 0
+		iceCrystalSoulCost = 8
+		#Ice Crystal Spell Cooldown, Default: 80
+		# Default: 80
+		# Range: > 0
+		iceCrystalCooldown = 80
+		#Ice Crystal Spell Cast Duration (in ticks), Default: 40
+		# Default: 40
+		# Range: > 0
+		iceCrystalCastDuration = 40
+		#Ice Crystal Spell Summon Down Duration (in ticks), Default: 40
+		# Default: 40
+		# Range: > 0
+		iceCrystalSummonDownDuration = 40
+
+	["Spell Settings"."Knight Order Spell"]
+		#Knight Order Spell Soul Cost, Default: 64
+		# Default: 64
+		# Range: > 0
+		knightOrderSoulCost = 64
+		#Knight Order Spell Cooldown, Default: 600
+		# Default: 600
+		# Range: > 0
+		knightOrderCooldown = 600
+		#Knight Order Spell Cast Duration (in ticks), Default: 160
+		# Default: 160
+		# Range: > 0
+		knightOrderCastDuration = 160
+		#Knight Order Spell Summon Down Duration (in ticks), Default: 300
+		# Default: 300
+		# Range: > 0
+		knightOrderSummonDownDuration = 300
+
+	["Spell Settings"."Kobold Spell"]
+		#Kobold Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		koboldSoulCost = 16
+		#Kobold Spell Cooldown, Default: 240
+		# Default: 240
+		# Range: > 0
+		koboldCooldown = 240
+		#Kobold Spell Cast Duration (in ticks), Default: 60
+		# Default: 60
+		# Range: > 0
+		koboldCastDuration = 60
+		#Kobold Spell Summon Down Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		koboldSummonDownDuration = 80
+
+	["Spell Settings"."King Spider Spell"]
+		#King Spider Spell Soul Cost, Default: 8
+		# Default: 8
+		# Range: > 0
+		kingSpiderSoulCost = 8
+		#King Spider Spell Cooldown, Default: 80
+		# Default: 80
+		# Range: > 0
+		kingSpiderCooldown = 80
+		#King Spider Spell Cast Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		kingSpiderCastDuration = 80
+		#King Spider Spell Summon Down Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		kingSpiderSummonDownDuration = 80
+
+	["Spell Settings"."Minotaur Spell"]
+		#Minotaur Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		minotaurSoulCost = 32
+		#Minotaur Spell Cooldown, Default: 320
+		# Default: 320
+		# Range: > 0
+		minotaurCooldown = 320
+		#Minotaur Spell Cast Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		minotaurCastDuration = 80
+		#Minotaur Spell Summon Down Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		minotaurSummonDownDuration = 80
+
+	["Spell Settings"."Mosquito Swarm Spell"]
+		#Mosquito Swarm Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		mosquitoSwarmSoulCost = 16
+		#Mosquito Swarm Spell Cooldown, Default: 240
+		# Default: 240
+		# Range: > 0
+		mosquitoSwarmCooldown = 240
+		#Mosquito Swarm Spell Cast Duration (in ticks), Default: 60
+		# Default: 60
+		# Range: > 0
+		mosquitoSwarmCastDuration = 60
+		#Mosquito Swarm Spell Summon Down Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		mosquitoSwarmSummonDownDuration = 80
+
+	["Spell Settings"."Nature Bolt Spell"]
+		#Nature Bolt Spell Soul Cost, Default: 4
+		# Default: 4
+		# Range: > 0
+		natureBoltSoulCost = 4
+		#Nature Bolt Spell Cooldown, Default: 20
+		# Default: 20
+		# Range: > 0
+		natureBoltCooldown = 20
+		#Nature Bolt Spell Cast Duration (in ticks), Default: 0
+		# Default: 0
+		# Range: > 0
+		natureBoltCastDuration = 0
+
+	["Spell Settings"."Paper Knife Spell"]
+		#Paper Knife Spell Soul Cost, Default: 4
+		# Default: 4
+		# Range: > 0
+		paperKnifeSoulCost = 4
+		#Paper Knife Spell Cooldown, Default: 60
+		# Default: 60
+		# Range: > 0
+		paperKnifeCooldown = 60
+		#Paper Knife Spell Cast Duration (in ticks), Default: 0
+		# Default: 0
+		# Range: > 0
+		paperKnifeCastDuration = 0
+
+	["Spell Settings"."Phantom Axe Spell"]
+		#Phantom Axe Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		phantomAxeSoulCost = 16
+		#Phantom Axe Spell Cooldown, Default: 40
+		# Default: 40
+		# Range: > 0
+		phantomAxeCooldown = 40
+		#Phantom Axe Spell Cast Duration (in ticks), Default: 0
+		# Default: 0
+		# Range: > 0
+		phantomAxeCastDuration = 0
+
+	["Spell Settings"."Seal Spell"]
+		#Seal Spell Soul Cost, Default: 200
+		# Default: 200
+		# Range: > 0
+		sealSoulCost = 200
+		#Seal Spell Cooldown, Default: 600
+		# Default: 600
+		# Range: > 0
+		sealCooldown = 600
+		#Seal Spell Cast Duration (in ticks), Default: 72000
+		# Default: 72000
+		# Range: > 0
+		sealCastDuration = 72000
+
+	["Spell Settings"."Skeleton Druid Spell"]
+		#Skeleton Druid Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		skeletonDruidSoulCost = 16
+		#Skeleton Druid Spell Cooldown, Default: 100
+		# Default: 100
+		# Range: > 0
+		skeletonDruidCooldown = 100
+		#Skeleton Druid Spell Cast Duration (in ticks), Default: 40
+		# Default: 40
+		# Range: > 0
+		skeletonDruidCastDuration = 40
+		#Skeleton Druid Spell Summon Down Duration (in ticks), Default: 100
+		# Default: 100
+		# Range: > 0
+		skeletonDruidSummonDownDuration = 100
+
+	["Spell Settings"."Slime Bomb Spell"]
+		#Slime Bomb Spell Soul Cost, Default: 4
+		# Default: 4
+		# Range: > 0
+		slimeBombSoulCost = 4
+		#Slime Bomb Spell Cooldown, Default: 20
+		# Default: 20
+		# Range: > 0
+		slimeBombCooldown = 20
+		#Slime Bomb Spell Cast Duration (in ticks), Default: 0
+		# Default: 0
+		# Range: > 0
+		slimeBombCastDuration = 0
+
+	["Spell Settings"."Snow Guardian Spell"]
+		#Snow Guardian Spell Soul Cost, Default: 64
+		# Default: 64
+		# Range: > 0
+		snowGuardianSoulCost = 64
+		#Snow Guardian Spell Cooldown, Default: 200
+		# Default: 200
+		# Range: > 0
+		snowGuardianCooldown = 200
+		#Snow Guardian Spell Cast Duration (in ticks), Default: 100
+		# Default: 100
+		# Range: > 0
+		snowGuardianCastDuration = 100
+		#Snow Guardian Spell Summon Down Duration (in ticks), Default: 100
+		# Default: 100
+		# Range: > 0
+		snowGuardianSummonDownDuration = 100
+
+	["Spell Settings"."Sorrow Spell"]
+		#Sorrow Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		sorrowSoulCost = 16
+		#Sorrow Spell Cooldown, Default: 200
+		# Default: 200
+		# Range: > 0
+		sorrowCooldown = 200
+		#Sorrow Spell Cast Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		sorrowCastDuration = 80
+
+	["Spell Settings"."Stable Ice Core Spell"]
+		#Stable Ice Core Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		stableIceCoreSoulCost = 32
+		#Stable Ice Core Spell Cooldown, Default: 320
+		# Default: 320
+		# Range: > 0
+		stableIceCoreCooldown = 320
+		#Stable Ice Core Spell Cast Duration (in ticks), Default: 60
+		# Default: 60
+		# Range: > 0
+		stableIceCoreCastDuration = 60
+		#Stable Ice Core Spell Summon Down Duration (in ticks), Default: 80
+		# Default: 80
+		# Range: > 0
+		stableIceCoreSummonDownDuration = 80
+
+	["Spell Settings"."Thorn Spell"]
+		#Thorn Spell Soul Cost, Default: 32
+		# Default: 32
+		# Range: > 0
+		thornSoulCost = 32
+		#Thorn Spell Cooldown, Default: 360
+		# Default: 360
+		# Range: > 0
+		thornCooldown = 360
+		#Thorn Spell Cast Duration (in ticks), Default: 50
+		# Default: 50
+		# Range: > 0
+		thornCastDuration = 50
+
+	["Spell Settings"."Time Bomb Spell"]
+		#Time Bomb Spell Soul Cost, Default: 50
+		# Default: 50
+		# Range: > 0
+		timeBombSoulCost = 50
+		#Time Bomb Spell Cooldown, Default: 400
+		# Default: 400
+		# Range: > 0
+		timeBombCooldown = 400
+		#Time Bomb Spell Cast Duration (in ticks), Default: 72000
+		# Default: 72000
+		# Range: > 0
+		timeBombCastDuration = 72000
+
+	["Spell Settings"."Tome Spell"]
+		#Tome Spell Soul Cost, Default: 10
+		# Default: 10
+		# Range: > 0
+		tomeSoulCost = 10
+		#Tome Spell Cooldown, Default: 200
+		# Default: 200
+		# Range: > 0
+		tomeCooldown = 200
+		#Tome Spell Cast Duration (in ticks), Default: 60
+		# Default: 60
+		# Range: > 0
+		tomeCastDuration = 60
+		#Tome Spell Summon Down Duration (in ticks), Default: 100
+		# Default: 100
+		# Range: > 0
+		tomeSummonDownDuration = 100
+
+	["Spell Settings"."Twilight Spell"]
+		#Twilight Spell Soul Cost, Default: 16
+		# Default: 16
+		# Range: > 0
+		twilightSoulCost = 16
+		#Twilight Spell Cooldown, Default: 40
+		# Default: 40
+		# Range: > 0
+		twilightCooldown = 40
+		#Twilight Spell Cast Duration (in ticks), Default: 40
+		# Default: 40
+		# Range: > 0
+		twilightCastDuration = 40
+
+	["Spell Settings"."Ward Spell"]
+		#Ward Spell Soul Cost, Default: 100
+		# Default: 100
+		# Range: > 0
+		wardSoulCost = 100
+		#Ward Spell Cooldown, Default: 400
+		# Default: 400
+		# Range: > 0
+		wardCooldown = 400
+		#Ward Spell Cast Duration (in ticks), Default: 72000
+		# Default: 72000
+		# Range: > 0
+		wardCastDuration = 72000
+
+	["Servant Attributes"."Alpha Yeti Servant"]
+		#How much Max Health Alpha Yeti Servants have, Default: 200.0
+		# Default: 200.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		alphaYetiServantHealth = 200.0
+		#How much damage Alpha Yeti Servants melee attack deals, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		alphaYetiServantDamage = 1.0
+		#How fast Alpha Yeti Servants move, Default: 0.38
+		# Default: 0.38
+		# Range: 0.0 ~ 1.7976931348623157E308
+		alphaYetiServantSpeed = 0.38
+		#How far Alpha Yeti Servants can track targets, Default: 40.0
+		# Default: 40.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		alphaYetiServantFollowRange = 40.0
+		#How much Knockback Resistance Alpha Yeti Servants have, Default: 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		alphaYetiServantKnockbackResistance = 0.5
+
+	["Servant Attributes"."Armored Giant Servant"]
+		#How much Max Health Armored Giant Servants have, Default: 80.0
+		# Default: 80.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		armoredGiantServantHealth = 80.0
+		#How much damage Armored Giant Servants melee attack deals, Default: 6.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		armoredGiantServantDamage = 6.0
+		#How fast Armored Giant Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		armoredGiantServantSpeed = 0.23
+		#How far Armored Giant Servants can track targets, Default: 40.0
+		# Default: 40.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		armoredGiantServantFollowRange = 40.0
+
+	["Servant Attributes"."Block & Chain Goblin Servant"]
+		#How much Max Health Block & Chain Goblin Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		blockChainGoblinServantHealth = 20.0
+		#How much damage Block & Chain Goblin Servants melee attack deals, Default: 8.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		blockChainGoblinServantDamage = 8.0
+		#How fast Block & Chain Goblin Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		blockChainGoblinServantSpeed = 0.28
+		#How much natural Armor Block & Chain Goblin Servants have, Default: 11.0
+		# Default: 11.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		blockChainGoblinServantArmor = 11.0
+
+	["Servant Attributes"."Carminite Golem Servant"]
+		#How much Max Health Carminite Golem Servants have, Default: 40.0
+		# Default: 40.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		carminiteGolemServantHealth = 40.0
+		#How much damage Carminite Golem Servants melee attack deals, Default: 9.0
+		# Default: 9.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		carminiteGolemServantDamage = 9.0
+		#How fast Carminite Golem Servants move, Default: 0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		carminiteGolemServantSpeed = 0.25
+		#How much natural Armor Carminite Golem Servants have, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		carminiteGolemServantArmor = 2.0
+		#How much Knockback Resistance Carminite Golem Servants have, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		carminiteGolemServantKnockbackResistance = 1.0
+
+	["Servant Attributes"."Cave Troll Servant"]
+		#How much Max Health Cave Troll Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		caveTrollServantHealth = 30.0
+		#How much damage Cave Troll Servants melee attack deals, Default: 10.0
+		# Default: 10.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		caveTrollServantDamage = 10.0
+		#How fast Cave Troll Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		caveTrollServantSpeed = 0.28
+
+	["Servant Attributes"."Death Tome Servant"]
+		#How much Max Health Death Tome Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		deathTomeServantHealth = 30.0
+		#How much damage Death Tome Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		deathTomeServantDamage = 4.0
+		#How fast Death Tome Servants move, Default: 0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		deathTomeServantSpeed = 0.25
+		#How fast Death Tome Servants fly, Default: 0.6
+		# Default: 0.6
+		# Range: 0.0 ~ 1.7976931348623157E308
+		deathTomeServantFlyingSpeed = 0.6
+
+	["Servant Attributes"."Fire Beetle Servant"]
+		#How much Max Health Fire Beetle Servants have, Default: 25.0
+		# Default: 25.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		fireBeetleServantHealth = 25.0
+		#How much damage Fire Beetle Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		fireBeetleServantDamage = 4.0
+		#How fast Fire Beetle Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		fireBeetleServantSpeed = 0.23
+
+	["Servant Attributes"."Giant Miner Servant"]
+		#How much Max Health Giant Miner Servants have, Default: 80.0
+		# Default: 80.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		giantMinerServantHealth = 80.0
+		#How much damage Giant Miner Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		giantMinerServantDamage = 4.0
+		#How fast Giant Miner Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		giantMinerServantSpeed = 0.23
+		#How far Giant Miner Servants can track targets, Default: 40.0
+		# Default: 40.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		giantMinerServantFollowRange = 40.0
+		#Whether Giant Miner Servants can mine Giant Ores, Default: true
+		giantMinerMiningEnabled = true
+		#How far Giant Miner Servants scan for Giant Ores, Default: 16
+		# Default: 16
+		# Range: 1 ~ 32
+		giantMinerMiningRange = 16
+		#How many swings Giant Miner Servants need to mine once, Default: 5
+		# Default: 5
+		# Range: 1 ~ 32
+		giantMinerMiningSwings = 5
+		#How much pickaxe durability is consumed per swing, Default: 1
+		# Default: 1
+		# Range: 1 ~ 32
+		giantMinerMiningDurability = 1
+		#Chance of successfully mining on each harvest: 1 out of this number. 0 means always, Default: 3
+		# Default: 3
+		# Range: 0 ~ 32
+		giantMinerMiningChance = 3
+
+	["Servant Attributes"."Ice Crystal Servant"]
+		#How much Max Health Ice Crystal Servants have, Default: 10.0
+		# Default: 10.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		iceCrystalServantHealth = 10.0
+		#How much damage Ice Crystal Servants melee attack deals, Default: 5.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		iceCrystalServantDamage = 5.0
+		#How fast Ice Crystal Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		iceCrystalServantSpeed = 0.23
+
+	["Servant Attributes"."Knight Phantom Servant"]
+		#How much Max Health Knight Phantom Servants have, Default: 35.0
+		# Default: 35.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		knightPhantomServantHealth = 35.0
+		#How much damage Knight Phantom Servants melee attack deals, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		knightPhantomServantDamage = 1.0
+		#How fast Knight Phantom Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		knightPhantomServantSpeed = 0.23
+		#How fast Knight Phantom Servants fly, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		knightPhantomServantFlyingSpeed = 0.23
+		#How far Knight Phantom Servants can track targets, Default: 40.0
+		# Default: 40.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		knightPhantomServantFollowRange = 40.0
+		#How much Knockback Resistance Knight Phantom Servants have, Default: 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		knightPhantomServantKnockbackResistance = 1.0
+
+	["Servant Attributes"."Kobold Servant"]
+		#How much Max Health Kobold Servants have, Default: 13.0
+		# Default: 13.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		koboldServantHealth = 13.0
+		#How much damage Kobold Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		koboldServantDamage = 4.0
+		#How fast Kobold Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		koboldServantSpeed = 0.28
+
+	["Servant Attributes"."Helmet Crab Servant"]
+		#How much Max Health Helmet Crab Servants have, Default: 13.0
+		# Default: 13.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		helmetCrabServantHealth = 13.0
+		#How much damage Helmet Crab Servants melee attack deals, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		helmetCrabServantDamage = 3.0
+		#How fast Helmet Crab Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		helmetCrabServantSpeed = 0.28
+		#How much Armor Helmet Crab Servants have, Default: 6.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		helmetCrabServantArmor = 6.0
+
+	["Servant Attributes"."Redcap Goblin Servant"]
+		#How much Max Health Redcap Goblin Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		redcapGoblinServantHealth = 20.0
+		#How much damage Redcap Goblin Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		redcapGoblinServantDamage = 4.0
+		#How fast Redcap Goblin Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		redcapGoblinServantSpeed = 0.28
+
+	["Servant Attributes"."Redcap Sapper Servant"]
+		#How much Max Health Redcap Sapper Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		redcapSapperServantHealth = 30.0
+		#How much damage Redcap Sapper Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		redcapSapperServantDamage = 4.0
+		#How fast Redcap Sapper Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		redcapSapperServantSpeed = 0.28
+		#How much Armor Redcap Sapper Servants have, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		redcapSapperServantArmor = 2.0
+
+	["Servant Attributes"."Twilight Wraith Servant"]
+		#How much Max Health Twilight Wraith Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		twilightWraithServantHealth = 20.0
+		#How much damage Twilight Wraith Servants melee attack deals, Default: 5.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		twilightWraithServantDamage = 5.0
+		#How fast Twilight Wraith Servants move, Default: 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.7976931348623157E308
+		twilightWraithServantSpeed = 0.5
+
+	["Servant Attributes"."Lich Servant"]
+		#How much Max Health Lich Servants have, Default: 100.0
+		# Default: 100.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		lichServantHealth = 100.0
+		#How much damage Lich Servants melee attack deals, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		lichServantDamage = 2.0
+		#How fast Lich Servants move, Default: 0.20
+		# Default: 0.2
+		# Range: 0.0 ~ 1.7976931348623157E308
+		lichServantSpeed = 0.2
+		#How far Lich Servants can track targets, Default: 64.0
+		# Default: 64.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		lichServantFollowRange = 64.0
+
+		["Servant Attributes"."Lich Servant"."Shield System"]
+			#Whether the Lich Servant shield system is enabled, Default: true
+			lichServantShieldEnabled = true
+			#Base maximum shield layers of Lich Servants, Default: 6
+			# Default: 6
+			# Range: 1 ~ 20
+			lichServantShieldMaxStrength = 6
+			#Extra shield layers granted by the Blazing Helm upgrade, Default: 1
+			# Default: 1
+			# Range: 0 ~ 5
+			lichServantShieldBlazingHelmBonus = 1
+			#Ticks needed to recover one shield layer, Default: 4800
+			# Default: 4800
+			# Range: 20 ~ 24000
+			lichServantShieldRecoveryTime = 4800
+			#Accumulated non-magic damage needed to break one shield layer, Default: 20.0
+			# Default: 20.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			lichServantShieldDamageThreshold = 20.0
+			#Accumulated non-magic damage needed to break one shield layer with the Redstone Monstrosity upgrade, Default: 30.0
+			# Default: 30.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			lichServantShieldDamageThresholdRedstone = 30.0
+			#Single magic hit damage fully ignored by the shield, Default: 6.0
+			# Default: 6.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			lichServantShieldMagicThreshold = 6.0
+			#Damage multiplier applied to frozen attacks, Default: 0.5
+			# Default: 0.5
+			# Range: 0.0 ~ 1.0
+			lichServantFrozenDamageMultiplier = 0.5
+
+		["Servant Attributes"."Lich Servant"."Upgrade Bonuses"]
+			#Max Health bonus granted by the Redstone Monstrosity upgrade, Default: 60.0
+			# Default: 60.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			lichServantRedstoneHealthBonus = 60.0
+			#Max Health bonus granted by the Howling Soul upgrade, Default: 10.0
+			# Default: 10.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			lichServantHowlingSoulHealthBonus = 10.0
+			#Max Health bonus per Soul Jar level, Default: 10.0
+			# Default: 10.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			lichServantSoulJarHealthBonus = 10.0
+			#Armor bonus per Soul Jar level, Default: 2.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			lichServantSoulJarArmorBonus = 2.0
+			#Armor Toughness bonus per Soul Jar level, Default: 1.0
+			# Default: 1.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			lichServantSoulJarToughnessBonus = 1.0
+			#Maximum Soul Jar upgrade level, Default: 3
+			# Default: 3
+			# Range: 1 ~ 10
+			lichServantSoulJarMaxLevel = 3
+
+		["Servant Attributes"."Lich Servant"."Ability Toggles"]
+			#Whether Lich Servants can summon phantom clones, Default: true
+			lichServantPhantomEnabled = true
+			#Whether Lich Servants can summon undead minions and Vex, Default: true
+			lichServantMinionSpawnEnabled = true
+			#Whether free spell casting consumes the owner's Soul Energy, Default: true
+			lichServantFreeCastSoulCostEnabled = true
+
+	["Servant Attributes"."King Spider Servant"]
+		#How much Max Health King Spider Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		kingSpiderServantHealth = 30.0
+		#How much damage King Spider Servants melee attack deals, Default: 6.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		kingSpiderServantDamage = 6.0
+		#How fast King Spider Servants move, Default: 0.35
+		# Default: 0.35
+		# Range: 0.0 ~ 1.7976931348623157E308
+		kingSpiderServantSpeed = 0.35
+
+	["Servant Attributes"."Lower Goblin Knight Servant"]
+		#How much Max Health Lower Goblin Knight Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		lowerGoblinKnightServantHealth = 20.0
+		#How much damage Lower Goblin Knight Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		lowerGoblinKnightServantDamage = 4.0
+		#How fast Lower Goblin Knight Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		lowerGoblinKnightServantSpeed = 0.28
+
+	["Servant Attributes"."Minoshroom Servant"]
+		#How much Max Health Minoshroom Servants have, Default: 120.0
+		# Default: 120.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		minoshroomServantHealth = 120.0
+		#How much damage Minoshroom Servants melee attack deals, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		minoshroomServantDamage = 2.0
+		#How fast Minoshroom Servants move, Default: 0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		minoshroomServantSpeed = 0.25
+		#How much Knockback Resistance Minoshroom Servants have, Default: 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		minoshroomServantKnockbackResistance = 0.5
+
+	["Servant Attributes"."Minotaur Servant"]
+		#How much Max Health Minotaur Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		minotaurServantHealth = 30.0
+		#How much damage Minotaur Servants melee attack deals, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		minotaurServantDamage = 2.0
+		#How fast Minotaur Servants move, Default: 0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		minotaurServantSpeed = 0.25
+
+	["Servant Attributes"."Mist Wolf Servant"]
+		#How much Max Health Mist Wolf Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mistWolfServantHealth = 30.0
+		#How much damage Mist Wolf Servants melee attack deals, Default: 6.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mistWolfServantDamage = 6.0
+		#How fast Mist Wolf Servants move, Default: 0.3
+		# Default: 0.3
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mistWolfServantSpeed = 0.3
+
+	["Servant Attributes"."Mosquito Swarm Servant"]
+		#How much Max Health Mosquito Swarm Servants have, Default: 12.0
+		# Default: 12.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		mosquitoSwarmServantHealth = 12.0
+		#How much damage Mosquito Swarm Servants melee attack deals, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mosquitoSwarmServantDamage = 3.0
+		#How fast Mosquito Swarm Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		mosquitoSwarmServantSpeed = 0.23
+
+	["Servant Attributes"."Pinch Beetle Servant"]
+		#How much Max Health Pinch Beetle Servants have, Default: 40.0
+		# Default: 40.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		pinchBeetleServantHealth = 40.0
+		#How much damage Pinch Beetle Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		pinchBeetleServantDamage = 4.0
+		#How fast Pinch Beetle Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		pinchBeetleServantSpeed = 0.23
+		#How much natural Armor Pinch Beetle Servants have, Default: 2.0
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		pinchBeetleServantArmor = 2.0
+
+	["Servant Attributes"."Skeleton Druid Servant"]
+		#How much Max Health Skeleton Druid Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		skeletonDruidServantHealth = 20.0
+		#How much damage Skeleton Druid Servants melee attack deals, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		skeletonDruidServantDamage = 3.0
+		#How fast Skeleton Druid Servants move, Default: 0.25
+		# Default: 0.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		skeletonDruidServantSpeed = 0.25
+
+	["Servant Attributes"."Slime Beetle Servant"]
+		#How much Max Health Slime Beetle Servants have, Default: 25.0
+		# Default: 25.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		slimeBeetleServantHealth = 25.0
+		#How much damage Slime Beetle Servants melee attack deals, Default: 4.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		slimeBeetleServantDamage = 4.0
+		#How fast Slime Beetle Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		slimeBeetleServantSpeed = 0.23
+
+	["Servant Attributes"."Snow Guardian Servant"]
+		#How much Max Health Snow Guardian Servants have, Default: 10.0
+		# Default: 10.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		snowGuardianServantHealth = 10.0
+		#How much damage Snow Guardian Servants melee attack deals, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		snowGuardianServantDamage = 3.0
+		#How fast Snow Guardian Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		snowGuardianServantSpeed = 0.23
+
+	["Servant Attributes"."Snow Queen Servant"]
+		#How much Max Health Snow Queen Servants have, Default: 200.0
+		# Default: 200.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		snowQueenServantHealth = 200.0
+		#How much damage Snow Queen Servants melee attack deals, Default: 7.0
+		# Default: 7.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		snowQueenServantDamage = 7.0
+		#How fast Snow Queen Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		snowQueenServantSpeed = 0.23
+		#How fast Snow Queen Servants fly, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		snowQueenServantFlyingSpeed = 0.23
+		#How far Snow Queen Servants can track targets, Default: 40.0
+		# Default: 40.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		snowQueenServantFollowRange = 40.0
+		#How much Knockback Resistance Snow Queen Servants have, Default: 0.75
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		snowQueenServantKnockbackResistance = 0.75
+
+	["Servant Attributes"."Stable Ice Core Servant"]
+		#How much Max Health Stable Ice Core Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		stableIceCoreServantHealth = 20.0
+		#How much damage Stable Ice Core Servants melee attack deals, Default: 3.0
+		# Default: 3.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		stableIceCoreServantDamage = 3.0
+		#How fast Stable Ice Core Servants move, Default: 0.23
+		# Default: 0.23
+		# Range: 0.0 ~ 1.7976931348623157E308
+		stableIceCoreServantSpeed = 0.23
+
+	["Servant Attributes"."Towerwood Borer Servant"]
+		#How much Max Health Towerwood Borer Servants have, Default: 15.0
+		# Default: 15.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		towerwoodBorerServantHealth = 15.0
+		#How much damage Towerwood Borer Servants melee attack deals, Default: 5.0
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		towerwoodBorerServantDamage = 5.0
+		#How fast Towerwood Borer Servants move, Default: 0.27
+		# Default: 0.27
+		# Range: 0.0 ~ 1.7976931348623157E308
+		towerwoodBorerServantSpeed = 0.27
+		#How far Towerwood Borer Servants can track targets, Default: 8.0
+		# Default: 8.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		towerwoodBorerServantFollowRange = 8.0
+
+	["Servant Attributes"."Upper Goblin Knight Servant"]
+		#How much Max Health Upper Goblin Knight Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		upperGoblinKnightServantHealth = 30.0
+		#How much damage Upper Goblin Knight Servants melee attack deals, Default: 8.0
+		# Default: 8.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		upperGoblinKnightServantDamage = 8.0
+		#How fast Upper Goblin Knight Servants move, Default: 0.28
+		# Default: 0.28
+		# Range: 0.0 ~ 1.7976931348623157E308
+		upperGoblinKnightServantSpeed = 0.28
+
+	["Servant Attributes"."Winter Wolf Servant"]
+		#How much Max Health Winter Wolf Servants have, Default: 30.0
+		# Default: 30.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		winterWolfServantHealth = 30.0
+		#How much damage Winter Wolf Servants melee attack deals, Default: 6.0
+		# Default: 6.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		winterWolfServantDamage = 6.0
+		#How fast Winter Wolf Servants move, Default: 0.3
+		# Default: 0.3
+		# Range: 0.0 ~ 1.7976931348623157E308
+		winterWolfServantSpeed = 0.3
+
+	["Servant Attributes"."Yeti Servant"]
+		#How much Max Health Yeti Servants have, Default: 20.0
+		# Default: 20.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		yetiServantHealth = 20.0
+		#How much damage Yeti Servants melee attack deals, Default: 0.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		yetiServantDamage = 0.0
+		#How fast Yeti Servants move, Default: 0.38
+		# Default: 0.38
+		# Range: 0.0 ~ 1.7976931348623157E308
+		yetiServantSpeed = 0.38
+		#How far Yeti Servants can track targets, Default: 4.0
+		# Default: 4.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		yetiServantFollowRange = 4.0

@@ -1,0 +1,34 @@
+{
+  "type": "immersiveengineering:blueprint",
+  "category": "components",
+  "inputs": [
+    {
+      "basePredicate": {
+        "item": "minecraft:furnace"
+      },
+      "count": 3
+    },
+    {
+      "basePredicate": {
+        "item": "modern_industrialization:motor"
+      },
+      "count": 2
+    },
+    {
+      "basePredicate": {
+        "item": "tfmg:capacitor"
+      },
+      "count": 2
+    },
+    {
+      "item": "enderio:void_chassis"
+    },
+    {
+      "tag": "c:obsidians"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio:alloy_smelter"
+  }
+}

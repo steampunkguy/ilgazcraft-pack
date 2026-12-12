@@ -1,0 +1,32 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "o": {
+      "tag": "c:ender_pearls"
+    },
+    "g": {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "R": {
+      "item": "ntmspace:raw_australium"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "X": {
+      "tag": "c:storage_blocks/starcore"
+    }
+  },
+  "pattern": [
+    "oogQgoo",
+    "R gFg R",
+    "ooRXRoo"
+  ],
+  "result": {
+    "count": 1,
+    "id": "rftoolsdim:dimension_builder"
+  }
+}

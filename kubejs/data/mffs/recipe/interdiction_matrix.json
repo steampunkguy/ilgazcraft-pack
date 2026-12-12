@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "mffs:shock_module"
+    },
+    "F": {
+      "item": "mffs:focus_matrix"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "E": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "U": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "pattern": [
+    "SUS",
+    "FQF",
+    "FEF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mffs:interdiction_matrix"
+  }
+}

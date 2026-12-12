@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "machines",
+  "key": {
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "T": {
+      "item": "eternal_starlight:thermal_springstone"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "R": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "pattern": [
+    "RPR",
+    "TQT",
+    "RPR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "alchemistry:dissolver"
+  }
+}

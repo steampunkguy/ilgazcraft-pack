@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "tag": "c:wires/red_copper"
+    },
+    "T": {
+      "item": "hbm:coil_copper_torus"
+    },
+    "I": {
+      "tag": "c:plates/steel"
+    },
+    "C": {
+      "item": "oritech:motor"
+    }
+  },
+  "pattern": [
+    " R ",
+    "ICI",
+    " T "
+  ],
+  "result": {
+    "id": "hbm:motor",
+    "count": 2
+  }
+}

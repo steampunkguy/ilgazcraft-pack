@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rlr",
+    "gqg",
+    "hhh"
+  ],
+  "key": {
+    "r": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "l": {
+      "item": "tfmg:capacitor"
+    },
+    "g": {
+      "item": "minecraft:bucket"
+    },
+    "q": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "h": {
+      "item": "minecraft:hopper"
+    }
+  },
+  "result": {
+    "id": "cyclic:collector_fluid"
+  }
+}

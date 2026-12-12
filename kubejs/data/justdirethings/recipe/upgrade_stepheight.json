@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "modern_industrialization:motor"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "f": {
+      "item": "minecraft:ladder"
+    },
+    "b": {
+      "item": "justdirethings:upgrade_blank"
+    }
+  },
+  "pattern": [
+    "AfT",
+    "fbf",
+    " f "
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:upgrade_stepheight"
+  }
+}

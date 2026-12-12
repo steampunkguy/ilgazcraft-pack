@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "MCT",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "irons_spellbooks:eldritch_manuscript"
+    },
+    "B": {
+      "item": "irons_spellbooks:divine_soulshard"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "C": {
+      "item": "irons_spellbooks:mithril_weave"
+    },
+    "T": {
+      "item": "evilcraft:corrupted_tear"
+    }
+  },
+  "result": {
+    "id": "irons_spellbooks:upgrade_orb",
+    "count": 16
+  }
+}

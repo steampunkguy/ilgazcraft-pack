@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PtP",
+    "MLM",
+    "RVR"
+  ],
+  "key": {
+    "P": {
+      "item": "modern_industrialization:pump"
+    },
+    "t": {
+      "item": "modern_industrialization:aluminum_tank"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "R": {
+      "item": "modern_industrialization:aluminum_rotor"
+    },
+    "V": {
+      "tag": "c:storage_blocks/swift_alloy"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:diesel_jetpack"
+  }
+}

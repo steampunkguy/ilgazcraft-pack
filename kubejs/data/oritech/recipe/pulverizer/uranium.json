@@ -1,0 +1,20 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/uranium"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "oritech:uranium_dust"
+    }
+  ],
+  "time": 100,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

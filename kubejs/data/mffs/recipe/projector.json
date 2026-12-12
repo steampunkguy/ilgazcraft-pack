@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "F": {
+      "item": "mffs:focus_matrix"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "B": {
+      "item": "mffs:battery"
+    },
+    "R": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "pattern": [
+    "RQR",
+    "FFF",
+    "KBK"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mffs:projector"
+  }
+}

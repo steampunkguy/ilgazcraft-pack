@@ -1,0 +1,25 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_lithium",
+  "molten": [
+    {
+      "material": "lithium",
+      "amount": 432
+    },
+    {
+      "material": "boron",
+      "amount": 144
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "mekanism:dust_quartz",
+      "count": 2
+    },
+    {
+      "id": "mekanism:dust_fluorite",
+      "count": 2
+    }
+  ],
+  "order": 15
+}

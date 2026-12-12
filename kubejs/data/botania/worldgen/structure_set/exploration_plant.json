@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "botania:module_enabled",
+      "module": "exploration"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "botania:exploration_plant",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 8942428,
+    "spacing": 13,
+    "separation": 5,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 4
+    }
+  }
+}

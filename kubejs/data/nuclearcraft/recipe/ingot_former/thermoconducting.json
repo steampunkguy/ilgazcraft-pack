@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/thermoconducting"
+      }
+    }
+  ],
+  "type": "nuclearcraft:ingot_former",
+  "energy_per_tick": 50,
+  "fluid_inputs": [
+    {
+      "amount": 270,
+      "fluid": "nuclearcraft:molten_thermoconducting"
+    }
+  ],
+  "item_outputs": [
+    {
+      "tag": "c:ingots/thermoconducting"
+    }
+  ],
+  "process_time": 200
+}

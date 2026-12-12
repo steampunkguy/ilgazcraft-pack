@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_chorus"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:chorus_fruit",
+   "count": 32
+  },
+  {
+   "item": "minecraft:purpur_block",
+   "count": 16
+  },
+  {
+   "item": "minecraft:ender_pearl",
+   "count": 8
+  },
+  {
+   "item": "advanced_ae:quantum_alloy",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:endersent",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "minecraft:the_end"
+   }
+  }
+ ]
+}

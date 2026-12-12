@@ -1,0 +1,20 @@
+#Options shared by all boiler types
+[boiler_shared]
+	#Target heat level for full operation when a recipe does not specify its own requirement (applies to all boilers). 600 is the lowest accepted value; anything below is reset to 600.
+	# Default: 600.0
+	# Range: 600.0 ~ 1.7976931348623157E308
+	default_working_heat = 600.0
+
+#Solar Tower settings
+[solar_tower]
+	#Default target heat for full-speed operation (when recipe unspecified).
+	# Default: 400.0
+	# Range: 100.0 ~ 1.7976931348623157E308
+	working_heat_level = 400.0
+
+#Solar Melter settings
+[solar_melter]
+	#Default target heat for full-speed operation (when recipe unspecified).
+	# Default: 1000.0
+	# Range: 100.0 ~ 1.7976931348623157E308
+	working_heat_level = 1000.0

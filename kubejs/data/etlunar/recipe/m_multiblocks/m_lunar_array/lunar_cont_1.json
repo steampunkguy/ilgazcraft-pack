@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TWT",
+    "SBP",
+    "TCT"
+  ],
+  "key": {
+    "T": {
+      "tag": "etlunar:crystal_blocks/litherite"
+    },
+    "C": {
+      "tag": "etlunar:mica"
+    },
+    "S": {
+      "tag": "c:storage_blocks/starcore"
+    },
+    "B": {
+      "tag": "etlunar:lunar_cells"
+    },
+    "P": {
+      "item": "eternal_starlight:tenacious_petal"
+    },
+    "W": {
+      "item": "cataclysm:tidal_claws"
+    }
+  },
+  "result": {
+    "id": "etlunar:lunar_cont_1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "ntmspace:ferric_clay"
+  },
+  "outputs": [
+    "minecraft:clay_ball",
+    "minecraft:clay_ball",
+    "immersiveengineering:dust_iron",
+    "immersiveengineering:dust_iron"
+  ],
+  "order": 54
+}

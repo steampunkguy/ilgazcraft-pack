@@ -1,0 +1,37 @@
+{
+  "type": "botania:terra_plate",
+  "ingredients": [
+    {
+      "tag": "c:ingots/draconium"
+    },
+    {
+      "tag": "c:ingots/draconium"
+    },
+    {
+      "tag": "c:ingots/draconium"
+    },
+    {
+      "tag": "c:ingots/draconium"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:pellets/polonium"
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "item": "nuclearcraft:extreme_ingot"
+    }
+  ],
+  "mana": 100000,
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:draconium_core"
+  }
+}

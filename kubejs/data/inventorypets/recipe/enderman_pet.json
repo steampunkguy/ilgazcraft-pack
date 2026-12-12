@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_enderman"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "item": "botania:life_essence"
+    },
+    "F": {
+      "item": "inventorypets:nugget_obsidian"
+    },
+    "G": {
+      "item": "advanced_ae:quantum_alloy"
+    },
+    "O": {
+      "item": "inventorypets:nugget_coal"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "wariumce:machine",
+  "machine": "assembly_crusher",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:redstone"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "wariumce:phosphorus_dust",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "hbm:sulfur",
+        "count": 1
+      },
+      "chance": 0.1
+    },
+    {
+      "stack": {
+        "id": "immersiveengineering:dust_copper",
+        "count": 1
+      },
+      "chance": 0.1
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 1,
+  "mode": "",
+  "tool": [
+    {
+      "item": "wariumce:irongear"
+    },
+    {
+      "item": "wariumce:steel_crushing_wheel"
+    }
+  ]
+}

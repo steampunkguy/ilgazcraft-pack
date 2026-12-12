@@ -1,0 +1,12 @@
+{
+  "type": "hbm:pseudo_fluid",
+  "name": "MUD",
+  "from": "hbm:watz",
+  "consumed": 1000,
+  "produced": 500,
+  "next": "MUD_HEAVY",
+  "outputs": [
+    "mekanism:dust_lead",
+    "hbm:dust"
+  ]
+}

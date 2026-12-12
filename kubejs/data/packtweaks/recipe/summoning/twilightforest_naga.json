@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:turtle_scute"
+ },
+ "item_inputs": [
+  {
+   "item": "twilightforest:moss_patch",
+   "count": 16
+  },
+  {
+   "item": "twilightforest:etched_nagastone",
+   "count": 8
+  },
+  {
+   "item": "naturesaura:infused_iron",
+   "count": 4
+  },
+  {
+   "item": "minecraft:emerald",
+   "count": 4
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilightforest:naga",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.packtweaks_fission_casing",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/lead",
+      "count": 4
+    },
+    {
+      "ingredient": "mekanism:steel_casing",
+      "count": 1
+    },
+    {
+      "ingredient": "#c:ingots/drenched_iron",
+      "count": 1
+    },
+    {
+      "ingredient": "integrateddynamics:logic_director",
+      "count": 1
+    }
+  ],
+  "output_items": [
+    {
+      "count": 4,
+      "id": "mekanismgenerators:fission_reactor_casing"
+    }
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 95002
+}

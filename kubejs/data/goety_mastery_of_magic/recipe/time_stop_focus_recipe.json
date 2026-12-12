@@ -1,0 +1,21 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety:weakening_focus"
+  },
+  "craftType": "frost",
+  "soulCost": 500,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "elementalcraft:swift_alloy_ingot"
+    },
+    {
+      "item": "goety_mastery_of_magic:glacial_unholy_blood"
+    }
+  ],
+  "result": {
+    "id": "goety_mastery_of_magic:time_stop_focus"
+  }
+}

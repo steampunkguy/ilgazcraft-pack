@@ -1,0 +1,29 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "D": {
+      "tag": "c:storage_blocks/dark_steel"
+    },
+    "W": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "E": {
+      "tag": "c:storage_blocks/energetic_alloy"
+    },
+    "M": {
+      "item": "excessive_utilities:furnace_generator"
+    }
+  },
+  "pattern": [
+    "DWWWD",
+    "E S E",
+    "D M D"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:nether_star_generator"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "GCG",
+    "PMP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:ender_pearls"
+    },
+    "G": {
+      "item": "evilcraft:dark_power_gem"
+    },
+    "C": {
+      "item": "evilcraft:corrupted_tear"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    }
+  },
+  "result": {
+    "id": "evilcraft:blood_pearl_of_teleportation"
+  }
+}

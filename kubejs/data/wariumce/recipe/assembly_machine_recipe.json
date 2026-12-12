@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cMc",
+    "ded"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:steel_spring"
+    },
+    "b": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "c": {
+      "item": "wariumce:steel_cylinder"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "d": {
+      "item": "wariumce:steel_plating_slab"
+    },
+    "e": {
+      "item": "wariumce:steel_gear"
+    }
+  },
+  "result": {
+    "id": "wariumce:assembly_machine",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "botania:runic_altar",
+  "ingredients": [
+    {
+      "item": "elementalcraft:contained_crystal"
+    },
+    {
+      "item": "elementalcraft:contained_crystal"
+    },
+    {
+      "item": "astralsorcery:resonating_gem"
+    },
+    {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    {
+      "item": "undergarden:forgotten_ingot"
+    }
+  ],
+  "mana": 20000,
+  "output": {
+    "count": 1,
+    "id": "elementalcraft:rudimentary_element_extractor"
+  }
+}

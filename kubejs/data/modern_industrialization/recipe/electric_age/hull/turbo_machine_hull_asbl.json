@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PcL",
+    "BCB",
+    "ppp"
+  ],
+  "key": {
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "c": {
+      "item": "modern_industrialization:digital_circuit"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "B": {
+      "item": "modern_industrialization:sodium_battery"
+    },
+    "C": {
+      "item": "modern_industrialization:turbo_machine_casing"
+    },
+    "p": {
+      "item": "modern_industrialization:aluminum_cable"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:turbo_machine_hull"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SNS",
+    "FIF"
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "S": {
+      "tag": "c:strings"
+    },
+    "F": {
+      "item": "alexsmobs:flying_fish"
+    }
+  },
+  "result": {
+    "id": "alexsmobs:flying_fish_boots",
+    "count": 1
+  }
+}

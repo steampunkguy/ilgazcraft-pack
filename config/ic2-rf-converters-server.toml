@@ -1,0 +1,4 @@
+#RF/Forge Energy per EU in both directions. Fixed machine rates are measured in EU/t.
+# Default: 1.0
+# Range: 0.125 ~ 1024.0
+fePerEu = 1.0

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lemons",
+  "pattern": [
+    "ESE",
+    "BBB",
+    "EFE"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:cracked_deepslate_tiles"
+    },
+    "S": {
+      "item": "deeperdarker:soul_crystal"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "F": {
+      "item": "undergarden:forgotten_ingot"
+    }
+  },
+  "result": {
+    "id": "apothic_enchanting:dormant_deepshelf",
+    "count": 1
+  }
+}

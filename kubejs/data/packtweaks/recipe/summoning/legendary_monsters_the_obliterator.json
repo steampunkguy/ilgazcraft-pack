@@ -1,0 +1,45 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_crystal"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:crying_obsidian",
+   "count": 16
+  },
+  {
+   "item": "minecraft:end_stone",
+   "count": 8
+  },
+  {
+   "item": "legendary_monsters:enderitium_ingot",
+   "count": 2
+  },
+  {
+   "item": "ae2:singularity",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:the_obliterator",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    4,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100
+}

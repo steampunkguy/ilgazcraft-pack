@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DID",
+    "IXI",
+    "DID"
+  ],
+  "key": {
+    "D": {
+      "item": "embers:dawnstone_ingot"
+    },
+    "I": {
+      "item": "naturesaura:infused_iron"
+    },
+    "X": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "packtweaks:mining_reinforcement_4",
+    "count": 1
+  }
+}

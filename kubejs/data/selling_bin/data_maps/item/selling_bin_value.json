@@ -1,0 +1,148 @@
+{
+  "values": {
+    "#c:foods": {
+      "base_value": 3,
+      "processors": [
+        {
+          "type": "selling_bin:food_processor"
+        }
+      ]
+    },
+    "#c:crops": {
+      "base_value": 1,
+      "processors": []
+    },
+    "#c:ingots/copper": {
+      "base_value": 1,
+      "processors": []
+    },
+    "#c:ingots/iron": {
+      "base_value": 2,
+      "processors": []
+    },
+    "#c:ingots/tin": {
+      "base_value": 2,
+      "processors": []
+    },
+    "#c:ingots/lead": {
+      "base_value": 2,
+      "processors": []
+    },
+    "#c:ingots/zinc": {
+      "base_value": 2,
+      "processors": []
+    },
+    "#c:ingots/silver": {
+      "base_value": 4,
+      "processors": []
+    },
+    "#c:ingots/gold": {
+      "base_value": 5,
+      "processors": []
+    },
+    "#c:gems/lapis": {
+      "base_value": 1,
+      "processors": []
+    },
+    "#c:gems/quartz": {
+      "base_value": 1,
+      "processors": []
+    },
+    "#c:gems/amethyst": {
+      "base_value": 1,
+      "processors": []
+    },
+    "#c:gems/emerald": {
+      "base_value": 15,
+      "processors": []
+    },
+    "#c:gems/diamond": {
+      "base_value": 30,
+      "processors": []
+    },
+    "#c:ingots/netherite": {
+      "base_value": 300,
+      "processors": []
+    },
+    "minecraft:bone": {
+      "base_value": 1,
+      "processors": []
+    },
+    "minecraft:string": {
+      "base_value": 1,
+      "processors": []
+    },
+    "minecraft:gunpowder": {
+      "base_value": 2,
+      "processors": []
+    },
+    "minecraft:slime_ball": {
+      "base_value": 2,
+      "processors": []
+    },
+    "minecraft:prismarine_shard": {
+      "base_value": 1,
+      "processors": []
+    },
+    "minecraft:phantom_membrane": {
+      "base_value": 5,
+      "processors": []
+    },
+    "minecraft:ender_pearl": {
+      "base_value": 8,
+      "processors": []
+    },
+    "minecraft:blaze_rod": {
+      "base_value": 8,
+      "processors": []
+    },
+    "minecraft:ghast_tear": {
+      "base_value": 30,
+      "processors": []
+    },
+    "minecraft:shulker_shell": {
+      "base_value": 40,
+      "processors": []
+    },
+    "minecraft:dragon_breath": {
+      "base_value": 20,
+      "processors": []
+    },
+    "minecraft:nautilus_shell": {
+      "base_value": 30,
+      "processors": []
+    },
+    "minecraft:echo_shard": {
+      "base_value": 60,
+      "processors": []
+    },
+    "minecraft:heart_of_the_sea": {
+      "base_value": 300,
+      "processors": []
+    },
+    "minecraft:trident": {
+      "base_value": 300,
+      "processors": []
+    },
+    "minecraft:totem_of_undying": {
+      "base_value": 150,
+      "processors": []
+    },
+    "minecraft:enchanted_golden_apple": {
+      "base_value": 1000,
+      "processors": []
+    },
+    "minecraft:nether_star": {
+      "base_value": 1500,
+      "processors": []
+    },
+    "#minecraft:decorated_pot_sherds": {
+      "base_value": 20,
+      "processors": []
+    },
+    "#minecraft:trim_templates": {
+      "base_value": 100,
+      "processors": []
+    }
+  }
+}

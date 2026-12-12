@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_titanium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_titanium",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_titanium",
+      "count": 2
+    },
+    "immersiveengineering:dust_iron",
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 163
+}

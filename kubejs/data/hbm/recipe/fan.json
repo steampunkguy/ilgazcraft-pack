@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:bolts/steel"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    },
+    "P": {
+      "tag": "c:plates/iron"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "BSB",
+    "PRP",
+    "BSB"
+  ],
+  "result": {
+    "id": "hbm:fan"
+  }
+}

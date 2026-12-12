@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "tag": "c:ingots/lead"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "T": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "N": {
+      "item": "immersivetechnology:nuclear_engineering"
+    }
+  },
+  "pattern": [
+    "LSL",
+    "TNT",
+    "LSL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:chassis"
+  }
+}

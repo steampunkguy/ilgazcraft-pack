@@ -1,0 +1,32 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/iron"
+    },
+    {
+      "tag": "c:plates/steel"
+    },
+    {
+      "tag": "c:plates/steel"
+    },
+    {
+      "tag": "c:gems/certus_quartz"
+    },
+    {
+      "tag": "c:gems/certus_quartz"
+    },
+    {
+      "tag": "c:gems/certus_quartz"
+    },
+    {
+      "tag": "c:gems/certus_quartz"
+    }
+  ],
+  "heat_requirement": "heated",
+  "results": [
+    {
+      "id": "ae2:calculation_processor_press"
+    }
+  ]
+}

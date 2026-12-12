@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:book"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "I": {
+      "tag": "c:ingots/dark_steel"
+    },
+    "L": {
+      "item": "minecraft:lectern"
+    },
+    "Z": {
+      "item": "enderio:void_chassis"
+    }
+  },
+  "pattern": [
+    " B ",
+    "DLD",
+    "IZI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio:enchanter"
+  }
+}

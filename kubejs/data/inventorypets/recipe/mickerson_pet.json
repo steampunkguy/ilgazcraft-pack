@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_mickerson"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "G": {
+      "tag": "c:ingots/manasteel"
+    },
+    "O": {
+      "item": "inventorypets:nugget_lapis"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "actuallyadditions"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
+    }
+  ],
+  "type": "actuallyadditions:liquid_fuel",
+  "burn_time": 120,
+  "fuel": {
+    "amount": 50,
+    "id": "nuclearcraft:ethanol"
+  },
+  "total_energy": 12000
+}

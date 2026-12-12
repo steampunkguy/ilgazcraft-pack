@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:dusts/chromium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "c:molten_chromium"
+  },
+  "temperature": 900,
+  "time": 47
+}

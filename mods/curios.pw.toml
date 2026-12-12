@@ -1,0 +1,14 @@
+name = "Curios API"
+filename = "curios-neoforge-9.6.1-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "0655348ff267e114dff016332ea7ed4527b43284"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9806453
+project-id = 309927

@@ -1,0 +1,9 @@
+{
+  "type": "hbm:press",
+  "stamp": "flat",
+  "input": {
+    "ingredient": "#c:dusts/wood"
+  },
+  "output": "hbm:briquette_wood",
+  "order": 10
+}

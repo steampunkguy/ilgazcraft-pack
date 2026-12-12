@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "eternal_starlight:blue_starlight_crystal_shard"
+    },
+    "M": {
+      "item": "irons_spellbooks:mana_upgrade_orb"
+    },
+    "T": {
+      "item": "neovitae:tabula_aetherea"
+    },
+    "H": {
+      "item": "cataclysm:monstrous_horn"
+    }
+  },
+  "pattern": [
+    "GCG",
+    "CMC",
+    "HTH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "eternal_starlight:orb_of_prophecy"
+  }
+}

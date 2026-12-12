@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PBP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/aluminum"
+    },
+    "B": {
+      "tag": "c:storage_blocks/aluminum"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:frostproof_machine_casing"
+  }
+}

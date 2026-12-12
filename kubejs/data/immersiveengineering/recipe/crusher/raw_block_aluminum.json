@@ -1,0 +1,18 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 54000,
+  "input": {
+    "tag": "c:storage_blocks/raw_aluminum"
+  },
+  "result": {
+    "basePredicate": {
+      "tag": "c:dusts/aluminum"
+    },
+    "count": 12
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

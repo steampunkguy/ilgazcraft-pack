@@ -1,0 +1,14 @@
+name = "Alchemistry"
+filename = "alchemistry-1.21.1-2.4.5.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "1d21bf0216a9993f6b50ac27dc80f8dda17976c6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8234610
+project-id = 293425

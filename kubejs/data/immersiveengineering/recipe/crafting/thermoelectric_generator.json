@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "tag": "c:plates/steel"
+    },
+    "e": {
+      "tag": "c:plates/constantan"
+    },
+    "l": {
+      "item": "immersiveengineering:coil_lv"
+    }
+  },
+  "pattern": [
+    "iii",
+    "ele",
+    "eee"
+  ],
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:thermoelectric_generator"
+  }
+}

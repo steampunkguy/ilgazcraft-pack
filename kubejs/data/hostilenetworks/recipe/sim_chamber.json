@@ -1,0 +1,32 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "O": {
+      "tag": "c:obsidians"
+    },
+    "G": {
+      "item": "twilightforest:fiery_tears"
+    },
+    "P": {
+      "item": "oritech:processing_unit"
+    },
+    "L": {
+      "item": "ae2:logic_processor"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    }
+  },
+  "pattern": [
+    "EOGOE",
+    "PLCLP",
+    "OOOOO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "hostilenetworks:sim_chamber"
+  }
+}

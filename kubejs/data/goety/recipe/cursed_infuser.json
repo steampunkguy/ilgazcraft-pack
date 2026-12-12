@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lAl",
+    "bsb",
+    " D "
+  ],
+  "key": {
+    "l": {
+      "tag": "c:gems/lapis"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    },
+    "b": {
+      "tag": "minecraft:stone_bricks"
+    },
+    "s": {
+      "item": "minecraft:cauldron"
+    },
+    "D": {
+      "tag": "c:storage_blocks/deorum"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "goety:cursed_infuser"
+  }
+}

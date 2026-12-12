@@ -1,0 +1,40 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:celestial_manipulator"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:clock"
+    },
+    {
+      "item": "draconicevolution:wyvern_core"
+    },
+    {
+      "tag": "c:storage_blocks/draconium"
+    },
+    {
+      "tag": "c:storage_blocks/draconium"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "cataclysm:essence_of_the_storm"
+    }
+  ],
+  "input": {
+    "item": "minecraft:dragon_egg"
+  },
+  "power_cost": 5000000
+}

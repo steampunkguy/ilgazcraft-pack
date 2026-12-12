@@ -1,0 +1,7 @@
+{
+  "__comment": "Pack fix 2026-12-06: Goety Ominus adds goetyominus:flare_servant here, but that servant only exists with a mod we don't have, so the tag (and goety:garment_heal, built on it) failed to load. Kept as optional.",
+  "replace": true,
+  "values": [
+    {"id": "goetyominus:flare_servant", "required": false}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "D": {
+      "tag": "c:ingots/deorum"
+    },
+    "M": {
+      "item": "irons_artifice:simple_mechanical_components"
+    },
+    "S": {
+      "item": "thaumaturge:mechanism_simple"
+    }
+  },
+  "pattern": [
+    "BCD",
+    "CMC",
+    "DCS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "irons_artifice:mechanical_components"
+  }
+}

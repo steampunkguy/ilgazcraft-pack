@@ -1,0 +1,136 @@
+{
+  "description": "The gravimetric duel between the gas giants Jestefad and Lefrani over Mustafar heated the planet\u0027s core, transforming the world into an imbalanced volcanic hellscape.",
+  "position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "gravitationalMultiplier": 0.9,
+  "earthRadiusMultiplier": 0.9,
+  "rotationAxis": {
+    "x": 0.2,
+    "y": 1.0,
+    "z": 0.0
+  },
+  "parentDimensionId": {
+    "namespace": "adv_rocketry",
+    "path": "jestefad"
+  },
+  "orbitAxis": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0
+  },
+  "orbitalDistanceToParent": 0.02,
+  "orbitalBaseOffsetDegrees": 0.0,
+  "dayTimeReference": {
+    "namespace": "adv_rocketry",
+    "path": "priate"
+  },
+  "radiationIntensity": 0.0,
+  "latitude_len": 400000,
+  "targetDayLength": 24000,
+  "atmosphereComposition": {
+    "nitrogen": {
+      "in_atm": 0.5,
+      "frozen_surface": 0.0,
+      "underground": 0.0,
+      "liquid": 0.0,
+      "worldGenSeaLevel": -1000
+    },
+    "co2": {
+      "in_atm": 0.02,
+      "frozen_surface": 0.0,
+      "underground": 0.0,
+      "liquid": 0.0,
+      "worldGenSeaLevel": -1000
+    },
+    "methane": {
+      "in_atm": 1.0E-4,
+      "frozen_surface": 0.0,
+      "underground": 0.0,
+      "liquid": 0.0,
+      "worldGenSeaLevel": -1000
+    },
+    "oxygen": {
+      "in_atm": 0.2,
+      "frozen_surface": 0.0,
+      "underground": 0.0,
+      "liquid": 0.0,
+      "worldGenSeaLevel": -1000
+    }
+  },
+  "baseEnergyGain": 0.2,
+  "canVisit": false,
+  "isKnown": false,
+  "dataRequiredForUnlock": 2000,
+  "artifactItem": null,
+  "laserOres": {
+    "minecraft:gold_ore": 0.005,
+    "minecraft:redstone_ore": 0.003,
+    "minecraft:nether_quartz_ore": 0.001,
+    "minecraft:iron_ore": 0.02,
+    "minecraft:emerald_ore": 0.01,
+    "minecraft:coal_ore": 0.05,
+    "minecraft:lapis_ore": 0.002,
+    "minecraft:diamond_ore": 0.01
+  },
+  "customSeaFluid": {
+    "namespace": "minecraft",
+    "path": "lava"
+  },
+  "customSeaFluidLevel": 52,
+  "generateStructures": false,
+  "biomePreset": "mustafar.json",
+  "hasCustomSky": true,
+  "texture": {
+    "namespace": "adv_rocketry",
+    "path": "textures/planet/baked_volcanic-1.png"
+  },
+  "skyColor": {
+    "x": 0.45,
+    "y": 0.7,
+    "z": 1.0
+  },
+  "cloudValueOverwrite": 0.7,
+  "skyDarken": 0.7,
+  "cloudColor": {
+    "x": 0.25,
+    "y": 0.22,
+    "z": 0.2
+  },
+  "fogColor": {
+    "x": 0.7,
+    "y": 0.33,
+    "z": 0.25
+  },
+  "sunRiseColor": {
+    "x": 3.0,
+    "y": 1.6,
+    "z": 0.2
+  },
+  "reflectiveTextureTintColor": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  },
+  "emissiveTextureTintColor": {
+    "x": 0.05,
+    "y": 0.05,
+    "z": 0.05
+  },
+  "emissiveLightColor": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "hasRingSystem": false,
+  "dayTime": 0.0,
+  "currentTemp": 300.0,
+  "name": "Mustafar",
+  "type": "PLANET",
+  "dimensionId": {
+    "namespace": "adv_rocketry",
+    "path": "mustafar"
+  }
+}

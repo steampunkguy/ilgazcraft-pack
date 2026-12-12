@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "elementalcraft"
+    }
+  ],
+  "type": "elementalcraft:pureinfusion",
+  "element_amount": 30000,
+  "ingredients": {
+    "pure_infuser": {
+      "tag": "c:ingots/netherite"
+    },
+    "air": {
+      "tag": "c:ingots/swift_alloy"
+    },
+    "earth": {
+      "item": "elementalcraft:springaline_shard"
+    },
+    "fire": {
+      "item": "elementalcraft:firecrystal"
+    },
+    "water": {
+      "tag": "c:ingots/drenched_iron"
+    }
+  },
+  "output": {
+    "count": 1,
+    "id": "elementalcraft:fireite_ingot"
+  }
+}

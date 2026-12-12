@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "tag": "c:clumps/uranium"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "oritech:uranium_dust"
+    },
+    {
+      "chance": 0.25,
+      "id": "oritech:small_plutonium_dust"
+    }
+  ]
+}

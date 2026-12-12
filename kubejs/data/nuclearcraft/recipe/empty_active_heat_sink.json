@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nuclearcraft_fission",
+  "key": {
+    "B": {
+      "item": "nuclearcraft:empty_heat_sink"
+    },
+    "I": {
+      "item": "nuclearcraft:motor"
+    },
+    "Z": {
+      "item": "nuclearcraft:plate_advanced"
+    }
+  },
+  "pattern": [
+    "ZIZ",
+    "IBI",
+    "ZIZ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:empty_active_heat_sink"
+  }
+}

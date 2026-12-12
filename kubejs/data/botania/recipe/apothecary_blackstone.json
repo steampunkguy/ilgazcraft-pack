@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:blackstone"
+    },
+    "P": {
+      "tag": "botania:petals"
+    },
+    "I": {
+      "item": "naturesaura:infused_iron"
+    },
+    "A": {
+      "tag": "c:ingots/arcane_gold"
+    }
+  },
+  "pattern": [
+    "CPC",
+    " I ",
+    "CAC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "botania:apothecary_blackstone"
+  }
+}

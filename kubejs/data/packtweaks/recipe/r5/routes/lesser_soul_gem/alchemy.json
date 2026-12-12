@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "embers"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eidolon_repraised"
+    }
+  ],
+  "type": "embers:alchemy",
+  "tablet": {
+    "tag": "c:gems/lapis"
+  },
+  "inputs": [
+    {
+      "item": "eidolon_repraised:soul_shard"
+    },
+    {
+      "item": "eidolon_repraised:soul_shard"
+    },
+    {
+      "item": "eidolon_repraised:soul_shard"
+    },
+    {
+      "item": "eidolon_repraised:soul_shard"
+    },
+    {
+      "tag": "c:gems/quartz"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    }
+  ],
+  "aspects": [
+    {
+      "tag": "embers:aspectus/lead"
+    },
+    {
+      "tag": "embers:aspectus/silver"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "eidolon_repraised:lesser_soul_gem"
+  }
+}

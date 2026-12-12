@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mahoutsukai:mortar"
+    },
+    {
+      "item": "mahoutsukai:pestle"
+    },
+    {
+      "item": "theurgy:mercury_shard"
+    },
+    {
+      "tag": "c:ingots/drenched_iron"
+    }
+  ],
+  "result": {
+    "id": "mahoutsukai:mortar_and_pestle"
+  }
+}

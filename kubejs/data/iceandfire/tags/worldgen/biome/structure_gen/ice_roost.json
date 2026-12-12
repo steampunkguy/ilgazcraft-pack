@@ -1,0 +1,25 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "macabre:gloom_forest",
+      "required": false
+    },
+    {
+      "id": "macabre:decaying_meadow",
+      "required": false
+    },
+    {
+      "id": "macabre:rotting_field",
+      "required": false
+    },
+    {
+      "id": "macabre:breathing_meadow",
+      "required": false
+    },
+    {
+      "id": "macabre:valley_of_eyes",
+      "required": false
+    }
+  ]
+}

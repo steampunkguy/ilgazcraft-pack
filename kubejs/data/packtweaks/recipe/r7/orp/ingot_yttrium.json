@@ -1,0 +1,21 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:ingots/yttrium"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "modern_industrialization:yttrium_dust"
+    }
+  ],
+  "time": 100,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

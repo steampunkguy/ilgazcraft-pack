@@ -1,0 +1,25 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/beryllium"
+    }
+  ],
+  "time": 100,
+  "results": [
+    {
+      "count": 1,
+      "id": "hbm:powder_beryllium"
+    },
+    {
+      "count": 3,
+      "id": "hbm:nugget_beryllium"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

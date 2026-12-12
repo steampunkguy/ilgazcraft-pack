@@ -1,0 +1,21 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:ingots/sodium"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "hbm:powder_sodium"
+    }
+  ],
+  "time": 100,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

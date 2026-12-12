@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GSG",
+    "ANA",
+    "GSG"
+  ],
+  "key": {
+    "G": {
+      "item": "eternal_starlight:golem_steel_ingot"
+    },
+    "A": {
+      "item": "eternal_starlight:aethersent_ingot"
+    },
+    "S": {
+      "item": "eternal_starlight:starcore"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "result": {
+    "id": "packtweaks:mining_reinforcement_7",
+    "count": 1
+  }
+}

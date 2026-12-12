@@ -1,0 +1,14 @@
+{
+  "type": "hbm:crystallizer",
+  "input": {
+    "ingredient": "#c:dusts/wood"
+  },
+  "acid": {
+    "type": "hbm:nitroglycerin",
+    "amount": 250
+  },
+  "output": "hbm:cordite",
+  "duration": 20,
+  "productivity": 0.25,
+  "order": 67
+}

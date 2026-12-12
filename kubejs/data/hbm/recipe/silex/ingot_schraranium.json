@@ -1,0 +1,24 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:ingot_schraranium"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "hbm:nugget_schrabidium",
+      "weight": 4
+    },
+    {
+      "data": "mekanism:nugget_uranium",
+      "weight": 3
+    },
+    {
+      "data": "hbm:nugget_neptunium",
+      "weight": 2
+    }
+  ],
+  "order": 8
+}

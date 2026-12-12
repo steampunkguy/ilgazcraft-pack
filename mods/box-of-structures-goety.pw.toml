@@ -1,0 +1,14 @@
+name = "Box of Structures: Goety"
+filename = "bosgoety-1.21.1-1.1.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "3ede1207247d58e1611dbe9acbe2361b61b2f97f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8594600
+project-id = 1467540

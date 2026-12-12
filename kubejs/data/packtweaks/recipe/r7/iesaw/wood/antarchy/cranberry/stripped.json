@@ -1,0 +1,32 @@
+{
+  "type": "immersiveengineering:sawmill",
+  "energy": 800,
+  "input": [
+    {
+      "item": "antarchy:stripped_cranberry_log"
+    },
+    {
+      "item": "antarchy:stripped_cranberry_wood"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "antarchy:cranberry_planks"
+  },
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "strippingSecondaries": [],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ]
+}

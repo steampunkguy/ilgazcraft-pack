@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "M": {
+      "tag": "c:storage_blocks/manasteel"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    " B ",
+    "MAM",
+    "IBI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "witchery:iron_witches_oven"
+  }
+}

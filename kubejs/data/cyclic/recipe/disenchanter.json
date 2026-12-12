@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " a ",
+    "HtH",
+    "XRX"
+  ],
+  "key": {
+    "a": {
+      "item": "cyclic:gem_obsidian"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "t": {
+      "item": "minecraft:enchanting_table"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "X": {
+      "item": "deeperdarker:soul_crystal"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:disenchanter"
+  }
+}

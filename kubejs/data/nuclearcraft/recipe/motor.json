@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "G": {
+      "tag": "c:nuggets/gold"
+    },
+    "C": {
+      "item": "nuclearcraft:coil_copper"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "SPG",
+    "CCI",
+    "SPG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:motor"
+  }
+}

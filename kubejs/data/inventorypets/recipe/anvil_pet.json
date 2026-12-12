@@ -1,0 +1,22 @@
+{
+  "result": {
+    "id": "inventorypets:pet_anvil"
+  },
+  "pattern": [
+    "OOO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "O": {
+      "item": "minecraft:iron_ingot"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_sulfur"
+  },
+  "outputs": [
+    {
+      "id": "hbm:sulfur",
+      "count": 4
+    },
+    {
+      "id": "hbm:sulfur",
+      "count": 4
+    },
+    "immersiveengineering:dust_iron",
+    "hbm:nugget_mercury"
+  ],
+  "order": 164
+}

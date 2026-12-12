@@ -1,0 +1,30 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:circuit_basic",
+  "duration": 200,
+  "consumption": 250,
+  "toppings": [
+    {
+      "ingredient": "hbm:circuit_chip",
+      "count": 4
+    },
+    {
+      "ingredient": "ae2:logic_processor",
+      "count": 1
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 4
+    }
+  ],
+  "solder": [
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 4
+    }
+  ],
+  "order": 1
+}

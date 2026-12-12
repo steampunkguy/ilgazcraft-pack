@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "M": {
+      "tag": "c:ingots/deorum"
+    },
+    "R": {
+      "item": "botania:rune_mana"
+    },
+    "L": {
+      "item": "actuallyadditions:lens"
+    },
+    "B": {
+      "item": "actuallyadditions:black_quartz"
+    },
+    "Q": {
+      "tag": "c:gems/quartz"
+    },
+    "P": {
+      "tag": "c:gems/lapis"
+    },
+    "E": {
+      "tag": "c:gems/emerald"
+    }
+  },
+  "pattern": [
+    "DGM",
+    "RLB",
+    "QPE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "actuallyadditions:lens_of_the_miner"
+  }
+}

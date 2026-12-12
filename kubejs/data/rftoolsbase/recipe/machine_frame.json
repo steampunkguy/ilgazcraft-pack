@@ -1,0 +1,29 @@
+{
+  "type": "modern_industrialization:assembler",
+  "item_inputs": [
+    {
+      "amount": 4,
+      "tag": "c:ingots/iron"
+    },
+    {
+      "amount": 1,
+      "item": "rftoolsbase:machine_base"
+    },
+    {
+      "amount": 1,
+      "item": "mekanism:alloy_infused"
+    },
+    {
+      "amount": 1,
+      "tag": "c:circuits/advanced"
+    }
+  ],
+  "eu": 16,
+  "duration": 300,
+  "item_outputs": [
+    {
+      "item": "rftoolsbase:machine_frame",
+      "amount": 1
+    }
+  ]
+}

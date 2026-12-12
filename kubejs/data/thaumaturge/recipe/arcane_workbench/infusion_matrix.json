@@ -1,0 +1,51 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "S": {
+      "item": "thaumaturge:stone_arcane_brick"
+    },
+    "R": {
+      "item": "botania:rune_mana"
+    },
+    "M": {
+      "item": "thaumaturge:mechanism_simple"
+    },
+    "N": {
+      "tag": "thaumaturge:nitors"
+    }
+  },
+  "pattern": [
+    "SRS",
+    "MNM",
+    "S S"
+  ],
+  "research": {
+    "entry": "thaumaturge:infusion",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:infusion_matrix"
+  },
+  "vis": 150
+}

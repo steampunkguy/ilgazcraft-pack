@@ -1,0 +1,45 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "09BD3775C0D5824F"
+	loot_crate: {
+		color: 10263708
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "Tier 2 Cache"
+		string_id: "tier_2"
+	}
+	loot_size: 3
+	order_index: 0
+	rewards: [
+		{ id: "3176FEB993284405", item: { count: 8, id: "immersiveengineering:ingot_steel" }, type: "item", weight: 12.0f }
+		{ id: "3FDFB9BC4B1381B1", item: { count: 8, id: "immersiveengineering:ingot_aluminum" }, type: "item", weight: 10.0f }
+		{ id: "7BFCB2E43BF69E6C", item: { count: 8, id: "mekanism:ingot_lead" }, type: "item", weight: 8.0f }
+		{ id: "2C33EBADEFBDFF91", item: { count: 6, id: "immersiveengineering:ingot_silver" }, type: "item", weight: 8.0f }
+		{ id: "3D22F791F893478E", item: { count: 6, id: "immersiveengineering:ingot_nickel" }, type: "item", weight: 8.0f }
+		{ id: "4A12D2FCB4A0A29C", item: { count: 6, id: "immersiveengineering:ingot_constantan" }, type: "item", weight: 6.0f }
+		{ id: "0143F03B6CD03AB6", item: { count: 4, id: "immersiveengineering:ingot_electrum" }, type: "item", weight: 6.0f }
+		{ id: "7EE7475E591BB66E", item: { count: 16, id: "immersiveengineering:coal_coke" }, type: "item", weight: 10.0f }
+		{ id: "44E2D3155359DF78", item: { count: 4, id: "immersiveengineering:component_iron" }, type: "item", weight: 8.0f }
+		{ id: "0B2CFEB37DB4C4B6", item: { count: 8, id: "immersiveengineering:wire_copper" }, type: "item", weight: 8.0f }
+		{ id: "6995B3DADCB0F090", item: { count: 12, id: "create:brass_ingot" }, type: "item", weight: 10.0f }
+		{ id: "55AC7EA25D4D1097", item: { count: 12, id: "create:zinc_ingot" }, type: "item", weight: 8.0f }
+		{ id: "1B2A4D1D870BFD5A", item: { count: 4, id: "create:electron_tube" }, type: "item", weight: 6.0f }
+		{ id: "62EA46C73B008916", item: { count: 2, id: "create:precision_mechanism" }, type: "item", weight: 4.0f }
+		{ id: "404C8B0CEFA1A7D6", item: { count: 16, id: "modern_industrialization:rubber_sheet" }, type: "item", weight: 8.0f }
+		{ id: "57D11BA6C904A82D", item: { count: 4, id: "tfmg:screw" }, type: "item", weight: 5.0f }
+		{ id: "69FE17A3E43FB5EB", item: { count: 8, id: "tfmg:cast_iron_ingot" }, type: "item", weight: 8.0f }
+		{ id: "3C00719F41AC7864", item: { count: 32, id: "botania:livingrock" }, type: "item", weight: 6.0f }
+		{ id: "5E30A10703127162", item: { count: 8, id: "botania:mana_powder" }, type: "item", weight: 6.0f }
+		{ id: "2872BFCDB4D87A73", item: { count: 8, id: "ars_nouveau:source_gem" }, type: "item", weight: 8.0f }
+		{ id: "70108DB8AC8BA708", item: { count: 8, id: "irons_spellbooks:arcane_essence" }, type: "item", weight: 8.0f }
+		{ id: "4202136A3349B124", item: { count: 4, id: "irons_spellbooks:common_ink" }, type: "item", weight: 5.0f }
+		{ id: "6720345593D6E4D1", item: { count: 4, id: "thaumaturge:amber" }, type: "item", weight: 5.0f }
+		{ id: "4739A6BE1F79062A", item: { count: 4, id: "thaumaturge:quicksilver" }, type: "item", weight: 5.0f }
+		{ id: "26C691C5DAF523F3", item: { count: 4, id: "embers:dawnstone_ingot" }, type: "item", weight: 6.0f }
+		{ id: "356EF4B98F2EDC8F", item: { count: 8, id: "minecraft:experience_bottle" }, type: "item", weight: 6.0f }
+		{ id: "3FA480BF8C7928E2", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item", weight: 4.0f }
+		{ id: "24D30B8158557ED7", item: { count: 1, id: "chancecubes:chance_cube" }, type: "item", weight: 2.0f }
+	]
+	use_title: true
+}

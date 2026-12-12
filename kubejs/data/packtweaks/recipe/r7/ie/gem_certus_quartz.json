@@ -1,0 +1,16 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 3000,
+  "input": {
+    "tag": "c:gems/certus_quartz"
+  },
+  "result": {
+    "tag": "c:dusts/certus_quartz"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ]
+}

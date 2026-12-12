@@ -1,0 +1,14 @@
+name = "L2 Library"
+filename = "l2library-3.0.11.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "0b6e8f06dd3a48d80fa93f655b6450a2bb30b7b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10053454
+project-id = 620203

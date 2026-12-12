@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rlr",
+    "gqg",
+    "SBS"
+  ],
+  "key": {
+    "r": {
+      "tag": "c:storage_blocks/lapis"
+    },
+    "l": {
+      "item": "minecraft:quartz"
+    },
+    "g": {
+      "tag": "c:glass/colorless"
+    },
+    "q": {
+      "tag": "c:storage_blocks/cobblestone"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "B": {
+      "tag": "c:ingots/brass"
+    }
+  },
+  "result": {
+    "id": "cyclic:solidifier"
+  }
+}

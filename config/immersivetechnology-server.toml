@@ -1,0 +1,325 @@
+	[multiblocks.advanced_coke_oven]
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		speed_base = 1.0
+		# Default: 12000
+		# Range: > 1000
+		tank_capacity = 12000
+		# Default: 0.25
+		# Range: 0.0 ~ 5.0
+		baseheater_speed_increase = 0.25
+		# Default: 1.25
+		# Range: 1.0 ~ 5.0
+		baseheater_speed_multiplier = 1.25
+		# Default: 8000
+		# Range: > 1000
+		baseheater_max_energy = 8000
+		# Default: 32
+		# Range: 1 ~ 1024
+		baseheater_energy_consumption = 32
+
+	[multiblocks.alternator]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		alternator_power_factor = 1.0
+		# Default: 1200000
+		# Range: > 1
+		alternator_energy_capacity = 1200000
+		# Default: 2.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		alternator_base_mass = 2.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		alternator_friction = 0.0
+		# Default: 12288
+		# Range: > 0
+		alternator_max_output = 4096
+
+	[multiblocks.boiler_liquid]
+		# Default: 24000
+		# Range: > 1000
+		tank_capacity = 24000
+		# Default: 0.2
+		# Range: 0.0 ~ 1.7976931348623157E308
+		heat_loss_per_tick = 0.2
+		# Default: 20.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		pilot_heat = 20.0
+
+	[multiblocks.boiler_solid]
+		# Default: 0.2
+		# Range: 0.0 ~ 1.7976931348623157E308
+		heat_loss_per_tick = 0.2
+		# Default: 20.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		pilot_heat = 20.0
+		# Default: 15
+		# Range: > 1
+		pilot_multiplier = 15
+		# Default: 0.1
+		# Range: 0.0 ~ 1.7976931348623157E308
+		default_heat_per_tick = 0.1
+		# Default: 10
+		# Range: > 1
+		burn_time_divider = 10
+
+	[multiblocks.boiler_tank]
+		# Default: 24000
+		# Range: > 1000
+		tank_capacity = 24000
+		# Default: 1
+		# Range: > 0
+		progress_loss_per_tick = 1
+
+	[multiblocks.co2_collector]
+		# Default: 64000
+		# Range: > 1000
+		flue_tank_capacity = 64000
+		# Default: 64000
+		# Range: > 1000
+		co2_tank_capacity = 64000
+
+	[multiblocks.cooling_tower]
+		# Default: 24000
+		# Range: > 1000
+		input_tank_capacity = 24000
+		# Default: 24000
+		# Range: > 1000
+		output_tank_capacity = 24000
+		#Biome temperature effect strength on cooling tower speed (0 = disabled). Cold biomes faster, hot slower. Neutral ~0.8.
+		# Default: 0.5
+		# Range: 0.0 ~ 2.0
+		biome_temp_factor = 0.5
+		#Biome humidity effect strength on cooling tower speed (0 = disabled). Drier biomes speed it up, wetter biomes slow it down.
+		# Default: 3.0
+		# Range: 0.0 ~ 10.0
+		biome_humidity_factor = 3.0
+
+	[multiblocks.distiller]
+		# Default: 24000
+		# Range: > 1000
+		input_tank_capacity = 24000
+		# Default: 24000
+		# Range: > 1000
+		output_tank_capacity = 24000
+		# Default: 32000
+		# Range: > 1000
+		energy_capacity = 32000
+		# Default: 512
+		# Range: > 0
+		energy_max_io = 512
+
+	[multiblocks.electrolytic_crucible_battery]
+		# Default: 10000
+		# Range: > 1000
+		input_tank_capacity = 10000
+		# Default: 10000
+		# Range: > 1000
+		output_tank_capacity = 10000
+		# Default: 16000
+		# Range: > 1000
+		energy_capacity = 16000
+		# Default: 4096
+		# Range: > 0
+		energy_max_io = 4096
+
+	[multiblocks.gas_turbine]
+		# Default: 12000
+		# Range: > 1000
+		input_tank_capacity = 12000
+		# Default: 8192
+		# Range: > 1000
+		energy_capacity_hv = 8192
+		# Default: 2048
+		# Range: > 100
+		energy_capacity_mv = 2048
+		# Default: 4096
+		# Range: > 0
+		starter_consumption = 4096
+		# Default: 1024
+		# Range: > 0
+		sparkplug_consumption = 1024
+		# Default: 8.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		base_mass = 8.0
+		# Default: 30.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		drive_torque = 30.0
+		# Default: 60.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		friction = 60.0
+		# Default: 0.5
+		# Range: 0.01 ~ 1.0
+		max_speed_factor = 0.5
+
+	[multiblocks.heat_exchanger]
+		# Default: 10000
+		# Range: > 1000
+		input_tank_capacity = 10000
+		# Default: 10000
+		# Range: > 1000
+		output_tank_capacity = 10000
+		# Default: 2048
+		# Range: > 1000
+		energy_capacity = 2048
+		# Default: 1024
+		# Range: > 0
+		energy_max_io = 1024
+
+	[multiblocks.melting_crucible]
+		# Default: 10000
+		# Range: > 1000
+		input_tank_capacity = 10000
+		# Default: 10000
+		# Range: > 1000
+		output_tank_capacity = 10000
+		# Default: 50000
+		# Range: > 1000
+		energy_capacity = 50000
+		# Default: 1024
+		# Range: > 0
+		energy_max_io = 1024
+		# Default: 1000.0
+		# Range: 100.0 ~ 1.7976931348623157E308
+		working_heat_level = 1000.0
+		# Default: 0.2
+		# Range: 0.0 ~ 1.7976931348623157E308
+		heat_loss_multiplier = 0.2
+		# Default: 0.55
+		# Range: 0.1 ~ 1.7976931348623157E308
+		heat_gain_base = 0.55
+		# Default: 1000
+		# Range: > 32
+		energy_per_tick_heating = 1000
+		# Default: 512
+		# Range: > 16
+		energy_per_tick_maintain = 512
+
+	[multiblocks.radiator]
+		#Biome temperature effect strength on radiator speed (0 = disabled). Cold biomes faster, hot slower. Neutral ~0.8.
+		# Default: 0.5
+		# Range: 0.0 ~ 2.0
+		biome_temp_factor = 0.5
+		#Biome humidity effect strength on radiator speed (0 = disabled). Drier biomes give a bonus, wetter biomes a penalty.
+		# Default: 3.0
+		# Range: 0.0 ~ 10.0
+		biome_humidity_factor = 3.0
+		#Strength of the open-space check around the radiator (0 = disabled). Open air on both sides gives full efficiency; nearby blocks reduce it, worst when something sits right next to it.
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		reflector_factor = 1.0
+
+	[multiblocks.solar_collector]
+		# Default: 32
+		# Range: 0 ~ 26843545
+		solar_collector_energy_per_section = 32
+
+	[multiblocks.solar_melter]
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		day_min_heat_loss = 0.0
+		# Default: 0.035
+		# Range: 0.0 ~ 1.7976931348623157E308
+		loss_per_section_drop = 0.035
+		# Default: 3.6E-4
+		# Range: 0.0 ~ 1.7976931348623157E308
+		temp_dependent_loss_factor = 3.6E-4
+		# Default: 0.00568
+		# Range: 0.0 ~ 1.7976931348623157E308
+		heat_increase_factor = 0.00568
+		# Default: 25.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		temp_to_min_reflectors_divisor = 25.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		reflector_tier_offset = 4.0
+		# Default: 2
+		# Range: > 0
+		progress_loss_off_temp = 2
+		# Default: 1.0
+		# Range: 0.01 ~ 10.0
+		speed_multiplier = 1.0
+		# Default: 12000
+		# Range: > 1000
+		input_tank_capacity = 12000
+		# Default: 12000
+		# Range: > 1000
+		output_tank_capacity = 12000
+
+	[multiblocks.solar_tower]
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		day_min_heat_loss = 0.0
+		# Default: 0.035
+		# Range: 0.0 ~ 1.7976931348623157E308
+		loss_per_section_drop = 0.035
+		# Default: 3.6E-4
+		# Range: 0.0 ~ 1.7976931348623157E308
+		temp_dependent_loss_factor = 3.6E-4
+		# Default: 0.00568
+		# Range: 0.0 ~ 1.7976931348623157E308
+		heat_increase_factor = 0.00568
+		# Default: 25.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		temp_to_min_reflectors_divisor = 25.0
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		reflector_tier_offset = 4.0
+		# Default: 2
+		# Range: > 0
+		progress_loss_off_temp = 2
+		# Default: 1.0
+		# Range: 0.01 ~ 10.0
+		speed_multiplier = 1.0
+		# Default: 12000
+		# Range: > 1000
+		input_tank_capacity = 12000
+		# Default: 12000
+		# Range: > 1000
+		output_tank_capacity = 12000
+
+	[multiblocks.steam_turbine]
+		# Default: 12000
+		# Range: > 1000
+		input_tank_capacity = 12000
+		# Default: 12000
+		# Range: > 1000
+		output_tank_capacity = 12000
+		# Default: 10.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		base_mass = 10.0
+		# Default: 360.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		drive_torque = 360.0
+		# Default: 0.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		friction = 0.0
+		# Default: 1.0
+		# Range: 0.01 ~ 1.0
+		max_speed_factor = 1.0
+
+	[multiblocks.steel_sheetmetal_tank]
+		# Default: 5120000
+		# Range: > 1000
+		capacity = 5120000
+		# Default: 1000
+		# Range: > 1
+		transfer_speed = 1000
+
+	[multiblocks.stylenox]
+		# Default: 48000
+		# Range: > 1000
+		water_tank_capacity = 48000
+		# Default: 96000
+		# Range: > 1000
+		steam_tank_capacity = 96000
+		# Default: 64000
+		# Range: > 1000
+		co2_tank_capacity = 64000
+		# Default: 1000000
+		# Range: > 1000
+		energy_capacity = 1000000
+		#Ticks of powered startup before the reactor goes critical. The recipe's energy is drawn evenly across this time.
+		# Default: 400
+		# Range: > 20
+		startup_time = 400

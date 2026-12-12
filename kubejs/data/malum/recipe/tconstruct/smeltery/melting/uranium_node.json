@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "count": 1,
+    "item": "malum:uranium_node"
+  },
+  "result": {
+    "fluid": "tconstruct:molten_uranium",
+    "amount": 60
+  },
+  "temperature": 830,
+  "time": 41
+}

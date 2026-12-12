@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "evilcraft:dark_ore_deepslate"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "evilcraft:dark_gem",
+      "count": 5
+    },
+    {
+      "chance": 0.25,
+      "id": "evilcraft:dark_gem"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:cobbled_deepslate"
+    }
+  ]
+}

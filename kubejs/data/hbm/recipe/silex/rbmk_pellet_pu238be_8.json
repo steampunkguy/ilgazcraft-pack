@@ -1,0 +1,37 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_pu238be",
+    "stage": 8
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "hbm:powder_xe135_tiny",
+      "weight": 1
+    },
+    {
+      "data": "hbm:nugget_pu238",
+      "weight": 14
+    },
+    {
+      "data": "hbm:nugget_beryllium",
+      "weight": 15
+    },
+    {
+      "data": "mekanism:nugget_lead",
+      "weight": 18
+    },
+    {
+      "data": "hbm:nuclear_waste_tiny",
+      "weight": 17
+    },
+    {
+      "data": "hbm:powder_coal_tiny",
+      "weight": 35
+    }
+  ],
+  "order": 213
+}

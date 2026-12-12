@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ADA",
+    "CNC",
+    "ADA"
+  ],
+  "key": {
+    "A": {
+      "item": "mekanism:alloy_infused"
+    },
+    "D": {
+      "tag": "c:ingots/dark_steel"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "packtweaks:mining_reinforcement_5",
+    "count": 1
+  }
+}

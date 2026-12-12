@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "skarrier_mobs:tunnel_gore_tunnel_2",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 10,
+    "separation": 4,
+    "salt": 970697687
+  }
+}

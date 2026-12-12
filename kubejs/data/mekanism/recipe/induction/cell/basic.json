@@ -1,0 +1,24 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:dusts/sodium"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    },
+    "#": {
+      "item": "mekanism:basic_energy_cube"
+    }
+  },
+  "pattern": [
+    "SES",
+    "E#E",
+    "SES"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:basic_induction_cell"
+  }
+}

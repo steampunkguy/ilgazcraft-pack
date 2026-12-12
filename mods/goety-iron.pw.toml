@@ -1,0 +1,14 @@
+name = "Goety Iron"
+filename = "GoetyIron-1.21.1-NeoForge-3.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "c8529867e798661ed01fb2948abda23735888fc6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8662179
+project-id = 1367643

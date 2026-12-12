@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WEW",
+    "THT"
+  ],
+  "key": {
+    "W": {
+      "item": "alexsmobs:tarantula_hawk_wing"
+    },
+    "E": {
+      "item": "minecraft:elytra"
+    },
+    "T": {
+      "item": "witchery:golden_thread"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    }
+  },
+  "result": {
+    "id": "alexsmobs:tarantula_hawk_elytra",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "oritech:platinum_gem"
+    },
+    {
+      "item": "oritech:platinum_gem"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "oritech:platinum_ingot"
+    }
+  ]
+}

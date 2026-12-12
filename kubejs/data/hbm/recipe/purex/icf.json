@@ -1,0 +1,27 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.icf",
+  "input_items": [
+    {
+      "ingredient": "hbm:icf_pellet_depleted"
+    }
+  ],
+  "output_items": [
+    "hbm:icf_pellet_empty",
+    "hbm:pellet_charged",
+    "immersiveengineering:dust_iron"
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:helium4",
+      "amount": 1250
+    }
+  ],
+  "duration": 300,
+  "power": 10000,
+  "icon": {
+    "id": "hbm:icf_pellet_depleted"
+  },
+  "name_wrapper": "purex.recycle",
+  "order": 44
+}

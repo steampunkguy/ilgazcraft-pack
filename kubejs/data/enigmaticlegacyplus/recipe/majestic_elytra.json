@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:dragon_breath"
+    },
+    "A": {
+      "item": "enigmaticlegacyplus:angel_blessing"
+    },
+    "E": {
+      "item": "enigmaticlegacyplus:etherium_ingot"
+    },
+    "X": {
+      "item": "minecraft:elytra"
+    },
+    "T": {
+      "item": "neovitae:tabula_aetherea"
+    },
+    "V": {
+      "item": "enigmaticlegacyplus:eye_of_nebula"
+    },
+    "O": {
+      "item": "irons_spellbooks:ender_upgrade_orb"
+    }
+  },
+  "pattern": [
+    "BAB",
+    "EXE",
+    "TVO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enigmaticlegacyplus:majestic_elytra"
+  }
+}

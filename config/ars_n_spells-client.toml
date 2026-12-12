@@ -1,0 +1,7 @@
+[spellbook]
+	#How imported Iron's glyphs appear in supported Ars spellbook browsers.
+	#grouped: a separate library with one entry per spell and a level chooser.
+	#flat: individual available levels in the ordinary glyph palette.
+	#hidden: hide imported glyph browsing on this client.
+	#Does not erase knowledge, alter saved spells, or disable casting.
+	iron_glyph_display_mode = "grouped"

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:obsidians"
+    },
+    {
+      "item": "minecraft:redstone_lamp"
+    },
+    {
+      "item": "reliquary:nebulous_heart"
+    },
+    {
+      "item": "reliquary:catalyzing_gland"
+    },
+    {
+      "item": "botania:rune_mana"
+    },
+    {
+      "tag": "c:storage_blocks/deorum"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:alkahestry_altar"
+  }
+}

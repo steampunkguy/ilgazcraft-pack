@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "I": {
+      "tag": "c:storage_blocks/tin"
+    },
+    "B": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "pattern": [
+    "SIS",
+    "IBI",
+    "SIS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanismgenerators:saturating_condenser"
+  }
+}

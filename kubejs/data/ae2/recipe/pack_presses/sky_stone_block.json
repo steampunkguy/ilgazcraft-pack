@@ -1,0 +1,27 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:obsidian"
+    },
+    {
+      "item": "minecraft:obsidian"
+    },
+    {
+      "item": "minecraft:obsidian"
+    },
+    {
+      "item": "minecraft:obsidian"
+    },
+    {
+      "tag": "c:ender_pearls"
+    }
+  ],
+  "heat_requirement": "heated",
+  "results": [
+    {
+      "id": "ae2:sky_stone_block",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gateways"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "L": {
+      "item": "apotheosis:luminous_crystal_shard"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "G": {
+      "item": "apotheosis:gem_dust"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ]
+  },
+  "pattern": [
+    "HLH",
+    "LEL",
+    "GKG"
+  ],
+  "result": {
+    "components": {
+      "gateways:gateway": "apotheosis:tiered/ascent"
+    },
+    "count": 1,
+    "id": "gateways:gate_pearl"
+  }
+}

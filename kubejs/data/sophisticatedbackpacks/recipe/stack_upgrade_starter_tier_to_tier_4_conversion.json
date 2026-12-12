@@ -1,0 +1,86 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": [
+      {
+        "item": "mekanism:alloy_infused"
+      },
+      {
+        "tag": "c:circuits/advanced"
+      },
+      {
+        "item": "mekanism:hdpe_sheet"
+      },
+      {
+        "tag": "c:ingots/energetic_alloy"
+      },
+      {
+        "tag": "c:ingots/dark_steel"
+      },
+      {
+        "item": "oritech:processing_unit"
+      },
+      {
+        "item": "ae2:logic_processor"
+      },
+      {
+        "item": "ae2:engineering_processor"
+      },
+      {
+        "item": "astralsorcery:resonating_gem"
+      },
+      {
+        "item": "neovitae:tabula_animata"
+      },
+      {
+        "item": "neovitae:spiritus_gem_lesser"
+      },
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "malum:hallowed_gold_ingot"
+      },
+      {
+        "item": "witchery:golden_thread"
+      },
+      {
+        "item": "undergarden:forgotten_ingot"
+      },
+      {
+        "item": "undergarden:froststeel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      },
+      {
+        "item": "twilightforest:fiery_ingot"
+      },
+      {
+        "item": "twilightforest:carminite"
+      }
+    ],
+    "N": {
+      "tag": "c:storage_blocks/netherite"
+    },
+    "S": {
+      "item": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion"
+    }
+  },
+  "pattern": [
+    "NNN",
+    "MSM",
+    "NNN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion"
+  }
+}

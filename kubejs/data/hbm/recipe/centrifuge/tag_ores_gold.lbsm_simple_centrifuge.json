@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/gold"
+  },
+  "outputs": [
+    {
+      "id": "immersiveengineering:dust_gold",
+      "count": 2
+    },
+    "immersiveengineering:dust_gold",
+    "hbm:nugget_bismuth",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "lbsm_simple_centrifuge"
+  ],
+  "order": 7
+}

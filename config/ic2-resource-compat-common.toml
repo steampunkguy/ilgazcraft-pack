@@ -1,0 +1,12 @@
+#Connect matching resource tags across c:, forge: and other namespaces before recipes load.
+enabled = true
+#Add missing tags for exact resource IDs such as tin_ingot, ore_tin and deepslate_tin_ore. Distinct materials and forms stay separate.
+inferResourceNames = true
+#Item/block IDs excluded from new automatic memberships; existing tags remain intact.
+excludedResources = []
+#Mod namespaces excluded from new automatic memberships.
+excludedNamespaces = []
+#Tag IDs that this feature must not add members to.
+excludedTags = []
+#Explicit item/block-to-resource-tag mappings for unusual IDs, for example example:shiny_metal=c:ingots/tin. Uses the same exclusions.
+extraMappings = []

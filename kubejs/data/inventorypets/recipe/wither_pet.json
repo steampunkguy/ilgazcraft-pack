@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_wither"
+  },
+  "pattern": [
+    "OFO",
+    "ONO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": {
+      "item": "advanced_ae:quantum_alloy"
+    },
+    "G": {
+      "item": "botania:life_essence"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "O": {
+      "item": "inventorypets:nugget_coal"
+    }
+  }
+}

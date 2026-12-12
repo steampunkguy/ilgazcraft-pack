@@ -1,0 +1,14 @@
+name = "Create: Metalwork"
+filename = "createmetalwork-neoforge-1.21.1-3.2.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "e80ab41aa8654bbd33b39aa570f31c167d07db93"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9978508
+project-id = 966104

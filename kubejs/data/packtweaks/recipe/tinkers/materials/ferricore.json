@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/ferricore"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/ferricore"
+  },
+  "material": "packtweaks:ferricore",
+  "needed": 1,
+  "value": 1
+}

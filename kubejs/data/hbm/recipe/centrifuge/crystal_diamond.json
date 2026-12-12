@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_diamond"
+  },
+  "outputs": [
+    "mekanism:dust_diamond",
+    "mekanism:dust_diamond",
+    "mekanism:dust_diamond",
+    "mekanism:dust_diamond"
+  ],
+  "order": 159
+}

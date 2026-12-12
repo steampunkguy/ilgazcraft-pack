@@ -1,0 +1,49 @@
+{
+  "type": "hbm:rock_mill",
+  "name": "rock.basalt",
+  "input_items": [
+    {
+      "ingredient": "hbm:basalt"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "minecraft:gravel",
+        "weight": 50
+      },
+      {
+        "data": "hbm:powder_ash_misc",
+        "weight": 25
+      },
+      {
+        "data": "mekanism:dust_quartz",
+        "weight": 15
+      },
+      {
+        "data": "hbm:gravel_obsidian",
+        "weight": 10
+      }
+    ]
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:colloid",
+      "amount": 250
+    }
+  ],
+  "duration": 200,
+  "power": 25,
+  "icon": {
+    "id": "hbm:basalt"
+  },
+  "name_wrapper": "rock.crushing",
+  "auto_switch_group": "autoswitch.crushing",
+  "order": 6
+}

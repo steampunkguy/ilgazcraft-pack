@@ -1,0 +1,550 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_astralsorcery"
+	group: "324393B388EDD8EA"
+	icon: { count: 1, id: "astralsorcery:tome" }
+	id: "03F8CCCBB817457B"
+	images: [
+		{ id: "602BAB1D76063095", x: 4d, y: -0.4d, width: 9.9d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "0896E9AF8DE230EE", x: 1.925d, y: -2.8d, width: 3.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "770CBD52DC0032EF", x: 4.6d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1B9BD3F72A44764A", x: 14.675d, y: -0.4d, width: 9.45d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "1B2C4B96027E5CF9", x: 13.125d, y: -2.8d, width: 5.95d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5BD6641CB099AEEA", x: 17.7d, y: -2.75d, width: 2.8d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4FFFB8A6C7DE86D9", x: 24.35d, y: -0.4d, width: 7.9d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "2A468E885417B0BD", x: 23.35d, y: -2.8d, width: 5.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6919A3BF36CBC311", x: 27.15d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "533F8B676F4A411A", x: 34.033d, y: -0.4d, width: 9.467d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "4F663E919A9591BE", x: 32.3d, y: -2.8d, width: 5.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "49D1C936DA60E555", x: 36.883d, y: -2.75d, width: 3.167d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2B19BBEE23115C70", x: 43.492d, y: -1.15d, width: 7.45d, height: 4.2d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "6FFE8DB67765ACA9", x: 43.167d, y: -2.8d, width: 4.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5BA1825EA1BD8331", x: 46.367d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "224F48F8F68BFB7E", x: 52.367d, y: -0.4d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "6DED994D36C89AA3", x: 49.192d, y: -2.8d, width: 1.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6EC04CDA0F1184E5", x: 52.234d, y: -2.75d, width: 4.133d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "263B2288FCAD6533", x: 61.742d, y: -0.4d, width: 7.85d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "14456D213259AD41", x: 61.417d, y: -2.8d, width: 5.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0C9DEE36E41AC926", x: 64.817d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2E4AD8A312C88F06", x: 12.633d, y: 5.55d, width: 7.967d, height: 4.2d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "11A3037EAC7A0E99", x: 12.05d, y: 3.9d, width: 6.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3253776C170CA360", x: 15.883d, y: 3.95d, width: 0.867d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "517CE72A5326BE42", x: 20.65d, y: 5.55d, width: 6.067d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "3265C2F94095FFA6", x: 19.717d, y: 3.9d, width: 3.8d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "19EAD58398F6A5E9", x: 22.6d, y: 3.95d, width: 1.567d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0A4C6788CDBBF64E", x: 0.894d, y: -4.7d, width: 8.189d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 5
+	quest_links: [
+		{ id: "74E3B86654F6A2D6", linked_quest: "1E87624A1242B58D", x: -0.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "588EAEC8E9356BD2", linked_quest: "7CA9D2CF72D74CB4", x: 40.267d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "78210729CAE71FF1", linked_quest: "5F66EE8DC4228ABB", x: 58.317d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "3886D4CB797D27F6", linked_quest: "0F7E7DD79C7C95BF", x: 0d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "486D4F8BDAF0DF8F", linked_quest: "2B35BEE28FF679B8", x: 24.55d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "58B6408B4D4BAA79", linked_quest: "465504EA7643F9D7", x: 14.4d, y: 6.7d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "08FD4DC513CE8406"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "50E58ADD2E61320A", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			dependencies: ["0F7E7DD79C7C95BF"]
+			id: "4602D0E53930DEA5"
+			rewards: [{ count: 4, id: "108E4E294CB1A9EC", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "257C1E4A7E4E8DDA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "17EC8F0AD0FD1193", item: { count: 1, id: "astralsorcery:aquamarine" }, type: "item" }]
+			x: 1.6d
+			y: 0d
+		}
+		{
+			dependencies: ["0F7E7DD79C7C95BF"]
+			id: "0A2ED28E6731E208"
+			rewards: [{ count: 8, id: "4A9B7C3D5CA771DF", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { id: "073194BB1D454492", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "419D950506AD0A0E", item: { count: 1, id: "astralsorcery:constellation_paper" }, type: "item" }]
+			x: 1.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0F7E7DD79C7C95BF"]
+			id: "06A28132DBB993B8"
+			rewards: [{ count: 1, id: "428C9FA99B0851BB", item: { count: 1, id: "minecraft:stone_pickaxe" }, type: "item" }, { id: "36340C53E734E7A5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 32L, id: "02E094AB92E67827", item: { count: 1, id: "astralsorcery:marble_raw" }, type: "item" }]
+			x: 1.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4602D0E53930DEA5"]
+			id: "2FC54D790EA81C48"
+			rewards: [{ count: 4, id: "3C12B31AB64D6B5A", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "06BF02B21D24C2FE", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5CE9B58ECDB27D9C", item: { count: 1, id: "astralsorcery:astrolabe" }, type: "item" }]
+			x: 3.2d
+			y: 0d
+		}
+		{
+			dependencies: ["2FC54D790EA81C48", "0A2ED28E6731E208"]
+			icon: { count: 1, id: "astralsorcery:constellation_paper" }
+			id: "3455266D3CB245F1"
+			rewards: [{ id: "35B963D7686E6152", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:constellation", criterion: "", id: "283FA8D3290A39AC", type: "advancement" }]
+			x: 4.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2FC54D790EA81C48"]
+			icon: { count: 1, id: "minecraft:beacon" }
+			id: "7778CDEAB39C5B77"
+			rewards: [{ count: 16, id: "2D0F981495139561", item: { count: 1, id: "minecraft:torch" }, type: "item" }, { id: "3FEB1B0298A3C8DC", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:focal_point", criterion: "", id: "15835D92DB7249BF", type: "advancement" }]
+			x: 4.8d
+			y: 0d
+		}
+		{
+			dependencies: ["06A28132DBB993B8"]
+			icon: { count: 1, id: "astralsorcery:marble_pillar" }
+			id: "51AF853B085AD1AB"
+			rewards: [{ count: 16, id: "54712CA912A9D980", item: { count: 1, id: "astralsorcery:marble_raw" }, type: "item" }, { id: "109C3B3CC49A30FF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "53535190C296E3D8", item: { count: 1, id: "astralsorcery:marble_runed" }, type: "item" }]
+			x: 3.2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["51AF853B085AD1AB"]
+			id: "0EEAD3FCEF12132D"
+			rewards: [{ count: 16, id: "03AA066A43386BF7", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "59E0E1E7D765DB19", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "72F981D9A257DD56", item: { count: 1, id: "astralsorcery:sooty_marble_raw" }, type: "item" }]
+			x: 4.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7778CDEAB39C5B77"]
+			id: "6D79D1CA80552E77"
+			rewards: [{ count: 2, id: "18AFDD1890214CDC", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }, { id: "306DDB9AC02D64B6", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "42F7297BF02A3BBD", item: { count: 1, id: "astralsorcery:wand" }, type: "item" }]
+			x: 6.4d
+			y: 0d
+		}
+		{
+			dependencies: ["6D79D1CA80552E77"]
+			id: "4496675FF93D6E6E"
+			rewards: [{ count: 8, id: "4D85C3AFB7FCA812", item: { count: 1, id: "minecraft:glowstone_dust" }, type: "item" }, { id: "4804A914506CB8B5", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "465F0FEB3F8ACDC3", item: { count: 1, id: "astralsorcery:altar_illumination" }, type: "item" }]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["4496675FF93D6E6E"]
+			id: "057ADC7D181C57FE"
+			rewards: [{ count: 8, id: "27A99773B849CC43", item: { count: 1, id: "minecraft:raw_iron" }, type: "item" }, { id: "792AB07A826DCF83", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "27941AFB52CA58C5", item: { count: 1, id: "astralsorcery:starmetal_ingot" }, type: "item" }]
+			x: 10.9d
+			y: 0d
+		}
+		{
+			dependencies: ["057ADC7D181C57FE"]
+			id: "0399D5A7FB93F4DC"
+			rewards: [{ id: "781BA8F9A78F450A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4698E4E2DC89CBB5", item: { count: 1, id: "astralsorcery:chisel" }, type: "item" }]
+			x: 12.5d
+			y: 0d
+		}
+		{
+			dependencies: ["0399D5A7FB93F4DC"]
+			id: "524A8347262B00B5"
+			rewards: [{ count: 8, id: "1CB23ACEB476C5B2", item: { count: 1, id: "minecraft:iron_ore" }, type: "item" }, { id: "752047A4C5C2B04A", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "4226E68BC8F764EA", item: { count: 1, id: "astralsorcery:stardust" }, type: "item" }]
+			x: 14.1d
+			y: 0d
+		}
+		{
+			dependencies: ["4496675FF93D6E6E"]
+			icon: { count: 1, id: "astralsorcery:rock_crystal" }
+			id: "0B0F7E5154F9767F"
+			rewards: [{ id: "729B070240E26BDD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:rock_crystal", criterion: "", id: "5EEB12E58BD8BCDB", type: "advancement" }]
+			x: 10.9d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0B0F7E5154F9767F"]
+			id: "24E104D3A36C7933"
+			rewards: [{ count: 8, id: "016F0C61126AB98F", item: { count: 1, id: "astralsorcery:aquamarine" }, type: "item" }, { id: "02D0D43D4FCD25FF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "448FE3E866CB4135", item: { count: 1, id: "astralsorcery:lightwell" }, type: "item" }]
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["24E104D3A36C7933"]
+			id: "0DD11E68C5494BCB"
+			rewards: [{ count: 2, id: "20B688487F0FB789", item: { count: 1, id: "minecraft:bucket" }, type: "item" }, { id: "32426D2167D2E291", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "59600B297036DAD5", item: { count: 1, id: "astralsorcery:liquid_starlight_bucket" }, type: "item" }]
+			x: 14.1d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0DD11E68C5494BCB"]
+			id: "471BA3AD6421DFAE"
+			rewards: [{ count: 16, id: "3112535D040C08B7", item: { count: 1, id: "minecraft:oak_log" }, type: "item" }, { id: "066BD51441E39538", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "3836D40C652F6427", item: { count: 1, id: "astralsorcery:infused_wood_planks" }, type: "item" }]
+			x: 15.7d
+			y: -1.5d
+		}
+		{
+			dependencies: ["524A8347262B00B5", "0DD11E68C5494BCB"]
+			icon: { count: 1, id: "astralsorcery:celestial_crystal" }
+			id: "1BC7ACDCD9E3FB5A"
+			optional: true
+			rewards: [{ id: "4F4FE5E655CB59CC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:celestial_crystal", criterion: "", id: "5961A3924A36B203", type: "advancement" }]
+			x: 15.7d
+			y: 0d
+		}
+		{
+			dependencies: ["4496675FF93D6E6E"]
+			id: "4ABF0BE4CA6F6F05"
+			rewards: [{ count: 8, id: "65754BDE0E2F0F9F", item: { count: 1, id: "minecraft:glowstone_dust" }, type: "item" }, { id: "2A1D1747806959C8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "03BD50888FFC71C8", item: { count: 1, id: "astralsorcery:illumination_powder" }, type: "item" }]
+			x: 10.9d
+			y: 1.5d
+		}
+		{
+			dependencies: ["471BA3AD6421DFAE"]
+			id: "66142EA261D1772B"
+			rewards: [{ count: 16, id: "0FAD39C89F7239DD", item: { count: 1, id: "minecraft:gold_nugget" }, type: "item" }, { id: "7CC0525CEB0CCCF4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "111CC2873D31EE45", item: { count: 1, id: "astralsorcery:focus_relay" }, type: "item" }]
+			x: 17.3d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: { "0EEAD3FCEF12132D": false }
+			dependencies: ["66142EA261D1772B", "0EEAD3FCEF12132D"]
+			id: "7998730A0E584DFD"
+			rewards: [{ count: 16, id: "474473AD601D8851", item: { count: 1, id: "astralsorcery:sooty_marble_raw" }, type: "item" }, { id: "39A59D3F41114339", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "11AC23CE8C002BCF", item: { count: 1, id: "astralsorcery:altar_resonance" }, type: "item" }]
+			x: 21.35d
+			y: 0d
+		}
+		{
+			dependencies: ["7998730A0E584DFD"]
+			icon: { count: 1, id: "astralsorcery:marble_pillar" }
+			id: "23A997B730018C1A"
+			rewards: [{ count: 32, id: "0105ACFD4E97DBA4", item: { count: 1, id: "astralsorcery:marble_raw" }, type: "item" }, { id: "7405DE661DC4E1A2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7B55A6BE2065E436", type: "checkmark" }]
+			x: 22.95d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7998730A0E584DFD"]
+			id: "324A8E03A2D4FD72"
+			rewards: [{ count: 4, id: "3B52745E01422EB3", item: { count: 1, id: "minecraft:bucket" }, type: "item" }, { id: "290701B1B276E064", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "55DDF3FF0862FB02", item: { count: 1, id: "astralsorcery:infuser" }, type: "item" }]
+			x: 22.95d
+			y: 0d
+		}
+		{
+			dependencies: ["2B35BEE28FF679B8"]
+			id: "74440F3609BF19F2"
+			rewards: [{ count: 8, id: "5189C3449ACD2689", item: { count: 1, id: "minecraft:gold_nugget" }, type: "item" }, { id: "0C4004F91C6AB8E9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "683403CE4691FBD9", item: { count: 1, id: "astralsorcery:chalice" }, type: "item" }]
+			x: 26.15d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7998730A0E584DFD"]
+			id: "184C1B4B2601A67F"
+			rewards: [{ count: 32, id: "503C8F1146683B7F", item: { count: 1, id: "astralsorcery:sooty_marble_raw" }, type: "item" }, { id: "268DC046FBFCD7BF", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "25B2E1C20C4579B5", item: { count: 1, id: "astralsorcery:attunement_altar" }, type: "item" }]
+			x: 22.95d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: { "3455266D3CB245F1": false }
+			dependencies: ["184C1B4B2601A67F", "3455266D3CB245F1"]
+			icon: { count: 1, id: "astralsorcery:attunement_altar" }
+			id: "74728991E4D39D8E"
+			rewards: [{ id: "6EDD3FC1E4528DA2", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ advancement: "astralsorcery:attune_player", criterion: "", id: "33858D4B0B8BAC3B", type: "advancement" }]
+			x: 30.25d
+			y: 0d
+		}
+		{
+			dependencies: ["184C1B4B2601A67F"]
+			icon: { count: 1, id: "astralsorcery:attuned_rock_crystal" }
+			id: "39B1680FB23F0D99"
+			rewards: [{ count: 4, id: "7C1332AC6EABD9C5", item: { count: 1, id: "astralsorcery:stardust" }, type: "item" }, { id: "38A352EA1B5E77FE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:attune_crystal", criterion: "", id: "33478F0091F7350E", type: "advancement" }]
+			x: 30.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["74728991E4D39D8E"]
+			icon: { count: 1, id: "astralsorcery:tome" }
+			id: "5C422CE137737939"
+			rewards: [{ id: "237D55E8B06B115E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:perk_level_10", criterion: "", id: "74250627147B24B7", type: "advancement" }]
+			x: 31.85d
+			y: 0d
+		}
+		{
+			dependencies: ["5C422CE137737939"]
+			icon: { count: 1, id: "astralsorcery:tome" }
+			id: "49CCD50AB4CD5186"
+			rewards: [{ id: "70EB9D606C4F10A8", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:perk_level_20", criterion: "", id: "7E0A927D6491211E", type: "advancement" }]
+			x: 33.45d
+			y: 0d
+		}
+		{
+			dependencies: ["5C422CE137737939"]
+			icon: { count: 1, id: "astralsorcery:dynamism_gem_night" }
+			id: "58F558C77C32D3E6"
+			optional: true
+			rewards: [{ id: "409BAA60AAE1F5EE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:socket_gem", criterion: "", id: "52FACFB341DF48D7", type: "advancement" }]
+			x: 31.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5C422CE137737939"]
+			id: "67A6E66C4558E4FC"
+			optional: true
+			rewards: [{ id: "540DDFA5D4AAD273", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "51C04BBE03046DBC", item: { count: 1, id: "astralsorcery:shifting_star" }, type: "item" }]
+			x: 33.45d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: { "2B35BEE28FF679B8": false, "74440F3609BF19F2": false, "23A997B730018C1A": false }
+			dependencies: ["2B35BEE28FF679B8", "74440F3609BF19F2", "23A997B730018C1A"]
+			id: "3C869316D6DFC44F"
+			rewards: [{ count: 8, id: "6E74EE824F81C00E", item: { count: 1, id: "astralsorcery:stardust" }, type: "item" }, { id: "74E211E678A2709F", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "3AC3B9646704C6C9", item: { count: 1, id: "astralsorcery:altar_luminance" }, type: "item" }]
+			x: 40.717d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "39B1680FB23F0D99": false }
+			dependencies: ["3C869316D6DFC44F", "39B1680FB23F0D99"]
+			id: "5908C0B1D060935F"
+			rewards: [{ count: 4, id: "3A8D03471E78B39B", item: { count: 1, id: "astralsorcery:illumination_powder" }, type: "item" }, { id: "150C461B3916B0B7", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4E3D1C1747321A99", item: { count: 1, id: "astralsorcery:starlight_focus_rock_crystal" }, type: "item" }]
+			x: 42.317d
+			y: 0d
+		}
+		{
+			dependencies: ["3C869316D6DFC44F"]
+			id: "60A5E45889E4A738"
+			rewards: [{ id: "58D609187EB3075F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4C1BBB4D0F34079B", item: { count: 1, id: "astralsorcery:linking_tool" }, type: "item" }]
+			x: 42.317d
+			y: -1.5d
+		}
+		{
+			dependencies: ["60A5E45889E4A738"]
+			id: "5F280A3E562B6093"
+			optional: true
+			rewards: [{ id: "1C490DBC559BA412", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "538A8C00BFF27B6B", item: { count: 1, id: "astralsorcery:lens" }, type: "item" }]
+			x: 43.917d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7778CDEAB39C5B77"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "astralsorcery:hyacinth" }
+			id: "474361CB907838A6"
+			rewards: [{ count: 16, id: "49A6144A45ECE213", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }, { id: "49C4434E9F1239FA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2F9BDA0011FD0BD6", type: "checkmark" }]
+			x: 49.167d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "7998730A0E584DFD": false }
+			dependencies: ["474361CB907838A6", "7998730A0E584DFD"]
+			id: "2A325A2F37AC8F92"
+			rewards: [{ count: 8, id: "2AB14D930B09C629", item: { count: 1, id: "astralsorcery:aquamarine" }, type: "item" }, { id: "263F1AB3035FEE1D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3D485880FBC8F364", item: { count: 1, id: "astralsorcery:lumen_array" }, type: "item" }]
+			x: 50.767d
+			y: 0d
+		}
+		{
+			dependencies: ["2A325A2F37AC8F92"]
+			id: "61E7956496B6F904"
+			rewards: [{ id: "0BAAFDC2EA8C4E98", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "34D2FFDD37ECF1D6", item: { count: 1, id: "astralsorcery:lumen_filament" }, type: "item" }]
+			x: 52.367d
+			y: -1.5d
+		}
+		{
+			dependencies: ["61E7956496B6F904"]
+			id: "40BD5AAA17617614"
+			rewards: [{ id: "5AAD674B833957FA", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6237064CCB1EB4D6", item: { count: 1, id: "astralsorcery:lumen_crystallizer" }, type: "item" }]
+			x: 53.967d
+			y: -1.5d
+		}
+		{
+			dependencies: ["40BD5AAA17617614"]
+			id: "353AC063A4F1326A"
+			rewards: [{ count: 8, id: "0B3DCA1FAA7CD407", item: { count: 1, id: "astralsorcery:stardust" }, type: "item" }, { id: "7F512A263C05FCC7", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "470732111C5BCED1", item: { count: 1, id: "astralsorcery:lumen_crystal" }, type: "item" }]
+			x: 55.567d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: { "3C869316D6DFC44F": false }
+			dependencies: ["2A325A2F37AC8F92", "3C869316D6DFC44F"]
+			id: "226679094B37B69C"
+			rewards: [{ id: "43BAB3C450898D6C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3FF04E74325F14D3", item: { count: 1, id: "astralsorcery:lumen_alchemy_array" }, type: "item" }]
+			x: 52.367d
+			y: 1.5d
+		}
+		{
+			dependencies: ["226679094B37B69C"]
+			icon: { count: 1, id: "astralsorcery:lumen_crystal" }
+			id: "57347E95D1F8E780"
+			rewards: [{ id: "04B3215A359A15C7", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "astralsorcery:lumen", criterion: "", id: "2E4A27E1BE7EE180", type: "advancement" }]
+			x: 53.967d
+			y: 1.5d
+		}
+		{
+			dependencies: ["57347E95D1F8E780"]
+			icon: { count: 1, id: "astralsorcery:lumen_crystal_prismatic" }
+			id: "55D9377658AB0327"
+			rewards: [{ id: "261D95B4A634CE6E", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ advancement: "astralsorcery:lumen_prismatic", criterion: "", id: "5843DD0DC3BF79E9", type: "advancement" }]
+			x: 55.567d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3C869316D6DFC44F", "2A325A2F37AC8F92", "5908C0B1D060935F"]
+			hide_dependency_lines: true
+			id: "4EFD658EFF5215F5"
+			rewards: [{ id: "7050F120A2C3984B", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ count: 1L, id: "5FDEE74A34A4CD07", item: { count: 1, id: "astralsorcery:altar_radiance" }, type: "item" }]
+			x: 58.767d
+			y: 0d
+		}
+		{
+			dependencies: ["4EFD658EFF5215F5"]
+			id: "0E5B3EF87B535339"
+			optional: true
+			rewards: [{ id: "7540EDFC4D20EF7A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "3398B06AA678F047", item: { count: 1, id: "astralsorcery:stellar_filament" }, type: "item" }]
+			x: 60.367d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: { "1BCB9FA0EE872FD0": false }
+			dependencies: ["4EFD658EFF5215F5", "1BCB9FA0EE872FD0"]
+			icon: { count: 1, id: "astralsorcery:artifact" }
+			id: "6282CD3BA560BEB9"
+			optional: true
+			rewards: [{ id: "1FB9E3024F66E4AF", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			tasks: [{ id: "660D88835805DD5E", type: "checkmark" }]
+			x: 60.367d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4496675FF93D6E6E"]
+			hide_dependency_lines: true
+			id: "6F52A94829B464B3"
+			optional: true
+			rewards: [{ id: "5F028C1E2767F3EB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "31DD778069EC8DB9", item: { count: 1, id: "astralsorcery:crystal_pickaxe" }, type: "item" }]
+			x: 9.6d
+			y: 5.2d
+		}
+		{
+			dep_line_visibility: { "3C869316D6DFC44F": false }
+			dependencies: ["6F52A94829B464B3", "3C869316D6DFC44F"]
+			id: "3F47C8AA943827C2"
+			optional: true
+			rewards: [{ id: "27617D01117D1E2C", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3E217063EB787465", item: { count: 1, id: "astralsorcery:iridescent_crystal_pickaxe" }, type: "item" }]
+			x: 11.2d
+			y: 5.2d
+		}
+		{
+			dependencies: ["6F52A94829B464B3"]
+			id: "1F93B50E4D4EDAC4"
+			optional: true
+			rewards: [{ id: "6DF81362667DBE51", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2314B1556A400422", item: { count: 1, id: "astralsorcery:iridescent_crystal_sword" }, type: "item" }]
+			x: 11.2d
+			y: 6.7d
+		}
+		{
+			dependencies: ["4496675FF93D6E6E"]
+			hide_dependency_lines: true
+			id: "25CE9DB80BE9F2DD"
+			optional: true
+			rewards: [{ id: "21CB1115C0B7F594", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6AD282CD7B4C6EC7", item: { count: 1, id: "astralsorcery:architect_wand" }, type: "item" }]
+			x: 12.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["2B35BEE28FF679B8"]
+			hide_dependency_lines: true
+			id: "306261054C4C631B"
+			optional: true
+			rewards: [{ id: "190707B310D05F15", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "66ADE0767C8C8378", item: { count: 1, id: "astralsorcery:blink_wand" }, type: "item" }]
+			x: 12.8d
+			y: 6.7d
+		}
+		{
+			dependencies: ["3C869316D6DFC44F"]
+			hide_dependency_lines: true
+			id: "553134599BB9F746"
+			optional: true
+			rewards: [{ id: "6335C0FBBA1D0C06", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "38C4BCCF08A29C78", item: { count: 1, id: "astralsorcery:illumination_wand" }, type: "item" }]
+			x: 14.4d
+			y: 5.2d
+		}
+		{
+			dependencies: ["4496675FF93D6E6E"]
+			hide_dependency_lines: true
+			id: "1BCB9FA0EE872FD0"
+			optional: true
+			rewards: [{ id: "3D91F816478F65C0", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "71A6FFDDEF4F9543", item: { count: 1, id: "astralsorcery:artifact" }, type: "item" }]
+			x: 18.567d
+			y: 5.2d
+		}
+		{
+			dependencies: ["4496675FF93D6E6E"]
+			hide_dependency_lines: true
+			id: "44F3039B60E70EDB"
+			optional: true
+			rewards: [{ id: "3CEBAE614E9F9368", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "7C75D8DDBA0EDAD3", item: { count: 1, id: "astralsorcery:knowledge_share" }, type: "item" }]
+			x: 18.567d
+			y: 6.7d
+		}
+		{
+			dependencies: ["7998730A0E584DFD"]
+			hide_dependency_lines: true
+			id: "189D34173E09CC96"
+			optional: true
+			rewards: [{ id: "4642E490FE39777C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "56CD24D0CFD4E74E", item: { count: 1, id: "astralsorcery:celestial_gateway" }, type: "item" }]
+			x: 20.167d
+			y: 5.2d
+		}
+	]
+}

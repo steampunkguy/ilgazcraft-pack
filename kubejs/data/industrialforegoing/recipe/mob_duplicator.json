@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:mob_duplicator"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "c:plastics"
+    },
+    "H": {
+      "tag": "packtweaks:pit_hearts"
+    },
+    "C": {
+      "item": "minecraft:magma_cream"
+    },
+    "M": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "S": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "L": {
+      "item": "botania:life_essence"
+    }
+  },
+  "pattern": [
+    "PHP",
+    "CMC",
+    "SLS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:mob_duplicator"
+  }
+}

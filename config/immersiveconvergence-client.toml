@@ -1,0 +1,8 @@
+#Rendering settings shared by every mod built on Immersive Convergence
+[rendering]
+	#Disables most lighting code for models rendered dynamically (TESR). May improve FPS. Affects various multiblocks.
+	disable_fancy_tesr = false
+
+[manual]
+	#Use the Immersive Convergence manual even when Immersive Engineering is loaded. Immersive Engineering's own manual keeps every entry either way
+	use_own_book_with_ie = false

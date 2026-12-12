@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "malum:spirit_infusion",
+  "extraInputs": [
+    {
+      "count": 4,
+      "tag": "c:gunpowders"
+    },
+    {
+      "count": 1,
+      "item": "malum:cthonic_gold"
+    },
+    {
+      "count": 6,
+      "tag": "c:ingots/aluminum"
+    }
+  ],
+  "input": {
+    "count": 1,
+    "item": "malum:alchemical_impetus"
+  },
+  "result": {
+    "count": 1,
+    "id": "malum:aluminum_impetus"
+  },
+  "spirits": [
+    {
+      "type": "malum:earthen",
+      "count": 8
+    },
+    {
+      "type": "malum:infernal",
+      "count": 8
+    },
+    {
+      "type": "malum:aqueous",
+      "count": 8
+    }
+  ]
+}

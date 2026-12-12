@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:gems/sal_ammoniac"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "S": {
+      "tag": "theurgy:alchemical_sulfurs"
+    },
+    "s": {
+      "tag": "c:stones"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    }
+  },
+  "pattern": [
+    " a ",
+    "HSH",
+    "sRs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "theurgy:sulfuric_flux_emitter"
+  }
+}

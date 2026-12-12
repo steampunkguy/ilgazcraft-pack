@@ -1,0 +1,14 @@
+name = "BetterNether: New Dawn"
+filename = "BetterNether-21.0.32.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "2c702124a21c4a29e4d19bfd8dcbb0ea559cc8b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10051439
+project-id = 1422293

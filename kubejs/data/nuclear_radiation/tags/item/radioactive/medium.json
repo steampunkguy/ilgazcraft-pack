@@ -1,0 +1,1325 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:block_of_uranium",
+      "required": false
+    },
+    {
+      "id": "alexscaves:fissile_core",
+      "required": false
+    },
+    {
+      "id": "alexscaves:unrefined_waste",
+      "required": false
+    },
+    {
+      "id": "aquaculture:neptunium_ingot",
+      "required": false
+    },
+    {
+      "id": "chemlib:actinium_nugget",
+      "required": false
+    },
+    {
+      "id": "chemlib:polonium_nugget",
+      "required": false
+    },
+    {
+      "id": "chemlib:radium",
+      "required": false
+    },
+    {
+      "id": "chemlib:radium_dust",
+      "required": false
+    },
+    {
+      "id": "chemlib:radium_ingot",
+      "required": false
+    },
+    {
+      "id": "chemlib:radium_plate",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_actinium",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_am241",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_am242",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_am_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_americium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_co60",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_gh336",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_hes",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_les",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_mox_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_nuclear_waste",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_plutonium",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_plutonium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_pu238",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_pu238be",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_pu240",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_pu241",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_pu_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_ra226",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_ra226be",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_schrabidium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_solinium",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_sr90",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_technetium",
+      "required": false
+    },
+    {
+      "id": "hbm:billet_u233",
+      "required": false
+    },
+    {
+      "id": "hbm:block_fallout",
+      "required": false
+    },
+    {
+      "id": "hbm:block_schrabidate",
+      "required": false
+    },
+    {
+      "id": "hbm:block_schraranium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_thorium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_trinitite",
+      "required": false
+    },
+    {
+      "id": "hbm:block_u235",
+      "required": false
+    },
+    {
+      "id": "hbm:block_u238",
+      "required": false
+    },
+    {
+      "id": "hbm:block_uranium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_yellowcake",
+      "required": false
+    },
+    {
+      "id": "hbm:boy_bullet",
+      "required": false
+    },
+    {
+      "id": "hbm:boy_target",
+      "required": false
+    },
+    {
+      "id": "hbm:crystal_schraranium",
+      "required": false
+    },
+    {
+      "id": "hbm:crystal_thorium",
+      "required": false
+    },
+    {
+      "id": "hbm:crystal_uranium",
+      "required": false
+    },
+    {
+      "id": "hbm:debris_metal",
+      "required": false
+    },
+    {
+      "id": "hbm:debris_shrapnel",
+      "required": false
+    },
+    {
+      "id": "hbm:demon_core_open",
+      "required": false
+    },
+    {
+      "id": "hbm:fleija_core",
+      "required": false
+    },
+    {
+      "id": "hbm:fleija_propellant",
+      "required": false
+    },
+    {
+      "id": "hbm:gadget_core",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_am241",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_am242",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_am_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_americium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_gh336",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_hes",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_les",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_mox_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_mud",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_neptunium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_plutonium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_pu238",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_pu240",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_pu_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_ra226",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_schrabidate",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_schrabidium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_schraranium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_solinium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_sr90",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_technetium",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_thorium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_u233",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_u235",
+      "required": false
+    },
+    {
+      "id": "hbm:man_core",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_long_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_long_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_long_thorium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_long_uranium233",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_long_uranium235",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_americium242",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_plutonium239",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_plutonium240",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_plutonium241",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_uranium233",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_depleted_uranium235",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_americium242",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_plutonium239",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_plutonium240",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_plutonium241",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_uranium233",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_short_tiny_uranium235",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "required": false
+    },
+    {
+      "id": "hbm:nuclear_waste_vitrified",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_actinium",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_co60",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_polonium",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_pu238",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_pu241",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_solinium",
+      "required": false
+    },
+    {
+      "id": "hbm:nugget_sr90",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_gneiss_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_nether_plutonium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_nether_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:ore_sellafield_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:pellet_rtg",
+      "required": false
+    },
+    {
+      "id": "hbm:pellet_rtg_americium",
+      "required": false
+    },
+    {
+      "id": "hbm:pellet_rtg_depleted_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:pellet_rtg_radium",
+      "required": false
+    },
+    {
+      "id": "hbm:pellet_rtg_weak",
+      "required": false
+    },
+    {
+      "id": "hbm:pile_rod_mk2_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:pile_rod_mk2_rgp",
+      "required": false
+    },
+    {
+      "id": "hbm:pile_rod_mk2_thorium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:pile_rod_plutonium",
+      "required": false
+    },
+    {
+      "id": "hbm:pile_rod_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_actinium_tiny",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_co60_tiny",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_cs137_tiny",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_neptunium",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_schrabidate",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_sr90_tiny",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_yellowcake",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_bfb_am_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_bfb_pu241",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_depleted_heu235",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_depleted_men",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_depleted_meu",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hea242",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hen237",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hep239",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hes326",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hes327",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_heu233",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_heu235",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hot_heu235",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hot_men",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_hot_meu",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_mea",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_men",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_mep",
+      "required": false
+    },
+    {
+      "id": "hbm:pwr_fuel_mox",
+      "required": false
+    },
+    {
+      "id": "hbm:raw_plutonium",
+      "required": false
+    },
+    {
+      "id": "hbm:raw_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_hen",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_hep",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_heu233",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_heu235",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_lea",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_lep",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_men",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_meu",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_mox",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_thmeu",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_ueu",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_zfb_am_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_zfb_bismuth",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_fuel_zfb_pu241",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_hea241",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_hea242",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_hen",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_hep",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_hep241",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_hes",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_heu233",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_lea",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_lep",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_les",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_mea",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_mep",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_mes",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_mox",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_pu238be",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_ra226be",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_zfb_am_mix",
+      "required": false
+    },
+    {
+      "id": "hbm:rbmk_pellet_zfb_bismuth",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_np237",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_pu238",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_ra226",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_rgp",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_thf",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_u235",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_dual_waste",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_np237",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_pu238",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_quad_np237",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_quad_pu238",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_quad_pu239",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_quad_ra226",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_quad_rgp",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_quad_thf",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_quad_u235",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_ra226",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_rgp",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_thf",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_u235",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_waste",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_zirnox_les_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_zirnox_mox_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_zirnox_plutonium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_zirnox_thorium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_zirnox_u233_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_zirnox_u235_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:rod_zirnox_zfb_mox_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:scrap_nuclear",
+      "required": false
+    },
+    {
+      "id": "hbm:sellafield_1",
+      "required": false
+    },
+    {
+      "id": "hbm:sellafield_2",
+      "required": false
+    },
+    {
+      "id": "hbm:sellafield_3",
+      "required": false
+    },
+    {
+      "id": "hbm:sellafield_4",
+      "required": false
+    },
+    {
+      "id": "hbm:sellafield_5",
+      "required": false
+    },
+    {
+      "id": "hbm:solinium_core",
+      "required": false
+    },
+    {
+      "id": "hbm:tsar_core",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_mox",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_natural_uranium",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_plutonium",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_schrabidium",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_thorium",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_u233",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_u235",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_uranium",
+      "required": false
+    },
+    {
+      "id": "hbm:waste_zfb_mox",
+      "required": false
+    },
+    {
+      "id": "hbm:watz_pellet_du",
+      "required": false
+    },
+    {
+      "id": "hbm:watz_pellet_hen",
+      "required": false
+    },
+    {
+      "id": "hbm:watz_pellet_meu",
+      "required": false
+    },
+    {
+      "id": "hbm:watz_pellet_nqd",
+      "required": false
+    },
+    {
+      "id": "hbm:watz_pellet_nqr",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:fuel_element",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:ingot_enriched_uranium",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:nugget_nuclear_waste",
+      "required": false
+    },
+    {
+      "id": "mekanism:reprocessed_fissile_fragment",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_bk247",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cf251",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cf252",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cm242",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cm243",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cm244",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cm246",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cm_fuel",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_cm_mix",
+      "required": false
+    },
+    {
+      "id": "ntmspace:billet_es253",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_bk247",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_cf251",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_cm242",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_cm243",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_cm244",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_cm246",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_cm_fuel",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_cm_mix",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_es253",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ingot_es255",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_depleted_americium241",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_depleted_berkelium247",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_depleted_curium244",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_depleted_curium245",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_tiny_americium241",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_tiny_berkelium247",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_tiny_curium244",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuclear_waste_short_tiny_curium245",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nugget_bk247",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nugget_cf251",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nugget_cf252",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nugget_cn989",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nugget_es253",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_dres",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_duna",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_eve",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_ike",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_laythe",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_minmus",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_moho",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_mun",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_plutonium_tekto",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_dres",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_duna",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_eve",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_ike",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_laythe",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_minmus",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_moho",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_mun",
+      "required": false
+    },
+    {
+      "id": "ntmspace:ore_schrabidium_tekto",
+      "required": false
+    },
+    {
+      "id": "ntmspace:pellet_rtg_depleted_americium",
+      "required": false
+    },
+    {
+      "id": "ntmspace:rbmk_fuel_lecm",
+      "required": false
+    },
+    {
+      "id": "ntmspace:rbmk_fuel_mecm",
+      "required": false
+    },
+    {
+      "id": "ntmspace:rbmk_pellet_bk247",
+      "required": false
+    },
+    {
+      "id": "ntmspace:rbmk_pellet_hecm",
+      "required": false
+    },
+    {
+      "id": "ntmspace:rbmk_pellet_lecm",
+      "required": false
+    },
+    {
+      "id": "ntmspace:rbmk_pellet_mecm",
+      "required": false
+    },
+    {
+      "id": "ntmspace:watz_pellet_cmf",
+      "required": false
+    },
+    {
+      "id": "oritech:plutonium_pellet",
+      "required": false
+    },
+    {
+      "id": "oritech:small_plutonium_dust",
+      "required": false
+    },
+    {
+      "id": "oritech:small_plutonium_pellet",
+      "required": false
+    },
+    {
+      "id": "oritech:uranium_dust_block",
+      "required": false
+    },
+    {
+      "id": "oritech:uranium_pellet",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rod",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_1",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_2",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_3",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_4",
+      "required": false
+    },
+    {
+      "id": "wariumce:plutonium_ingot",
+      "required": false
+    },
+    {
+      "id": "wariumce:plutonium_nugget",
+      "required": false
+    },
+    {
+      "id": "wariumce:radioactive_ash",
+      "required": false
+    },
+    {
+      "id": "wariumce:radioactive_ash_full_block",
+      "required": false
+    },
+    {
+      "id": "wariumce:raw_uranium_block",
+      "required": false
+    },
+    {
+      "id": "wariumce:uranium_depleted_block",
+      "required": false
+    },
+    {
+      "id": "wariumce:uranium_enriched_dust",
+      "required": false
+    },
+    {
+      "id": "wariumce:uranium_enriched_ingot",
+      "required": false
+    },
+    {
+      "id": "wariumce:uranium_neutral_block",
+      "required": false
+    }
+  ]
+}

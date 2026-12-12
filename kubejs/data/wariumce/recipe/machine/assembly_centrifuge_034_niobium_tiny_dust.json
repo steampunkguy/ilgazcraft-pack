@@ -1,0 +1,46 @@
+{
+  "type": "wariumce:machine",
+  "machine": "assembly_centrifuge",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "wariumce:filtered_pyrochlore_dust"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "wariumce:niobium_tiny_dust",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "wariumce:niobium_tiny_dust",
+        "count": 1
+      },
+      "chance": 0.25
+    },
+    {
+      "stack": {
+        "id": "hbm:sulfur",
+        "count": 1
+      },
+      "chance": 0.1
+    },
+    {
+      "stack": {
+        "id": "minecraft:quartz",
+        "count": 1
+      },
+      "chance": 0.1
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 80,
+  "mode": ""
+}

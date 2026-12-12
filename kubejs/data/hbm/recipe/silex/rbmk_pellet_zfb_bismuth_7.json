@@ -1,0 +1,33 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_zfb_bismuth",
+    "stage": 7
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "hbm:powder_xe135_tiny",
+      "weight": 3
+    },
+    {
+      "data": "mekanism:nugget_uranium",
+      "weight": 30
+    },
+    {
+      "data": "hbm:nugget_pu241",
+      "weight": 30
+    },
+    {
+      "data": "hbm:nugget_bismuth",
+      "weight": 90
+    },
+    {
+      "data": "hbm:nugget_zirconium",
+      "weight": 147
+    }
+  ],
+  "order": 167
+}

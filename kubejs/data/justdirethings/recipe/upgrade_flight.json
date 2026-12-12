@@ -1,0 +1,40 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "justdirethings:upgrade_flight"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "minecraft:end_crystal"
+    },
+    {
+      "item": "minecraft:end_crystal"
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    {
+      "item": "goety:wind_core"
+    }
+  ],
+  "input": {
+    "item": "justdirethings:upgrade_blank"
+  },
+  "power_cost": 1000000
+}

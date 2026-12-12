@@ -1,0 +1,14 @@
+name = "ARLib"
+filename = "arlib-1.0.39.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "dbeaabf11748f9c9c2a342df01242d8e4cf6f264"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10023663
+project-id = 1038780

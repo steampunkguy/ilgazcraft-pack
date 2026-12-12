@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "o": {
+      "tag": "c:ender_pearls"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "X": {
+      "tag": "packtweaks:pit_hearts"
+    }
+  },
+  "pattern": [
+    "ooo",
+    "LFM",
+    "iXi"
+  ],
+  "result": {
+    "count": 1,
+    "id": "rftoolsutility:matter_transmitter"
+  }
+}

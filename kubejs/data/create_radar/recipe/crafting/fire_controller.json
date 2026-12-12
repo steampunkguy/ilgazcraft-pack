@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "K": {
+      "item": "tfmg:capacitor"
+    },
+    "E": {
+      "item": "modern_industrialization:electronic_circuit"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    }
+  },
+  "pattern": [
+    "KEK",
+    "CPC",
+    " B "
+  ],
+  "result": {
+    "id": "create_radar:fire_controller"
+  },
+  "show_notification": true
+}

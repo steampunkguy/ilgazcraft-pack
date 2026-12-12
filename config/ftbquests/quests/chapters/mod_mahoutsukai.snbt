@@ -1,0 +1,374 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_mahoutsukai"
+	group: "61CFD38EF28C4831"
+	icon: { count: 1, id: "mahoutsukai:powdered_gold" }
+	id: "3E2D50B7978E53F4"
+	images: [
+		{ id: "4EEFF9FD26BECDDE", x: 2.4d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "45CCA884524146D3", x: 1.375d, y: -2.8d, width: 4.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4F4659DA5575A6B3", x: 4.55d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6AB6A60DBC54327D", x: 10.55d, y: -0.4d, width: 7.6d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "47CB6FDE8A6F0A6F", x: 10.225d, y: -2.8d, width: 5.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3FFFE7FD214713AE", x: 13.5d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "44A72D6228957FF1", x: 18.625d, y: -0.4d, width: 6.55d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "28F8122473074E7E", x: 17.925d, y: -2.8d, width: 4.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "36EA7F4C54A61F95", x: 21.05d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2EB06E435DEF9EE2", x: 26.9d, y: -1.15d, width: 8d, height: 4.2d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "7200FF4057C8643C", x: 26.575d, y: -2.8d, width: 5.45d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "538A99B370A4FE08", x: 30.05d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4962A1A7AB30ABC2", x: 34.925d, y: -1.15d, width: 6.05d, height: 7.2d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "09824F2FFC31F08E", x: 34.225d, y: -4.3d, width: 4.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7C174855DA657286", x: 37.1d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0E7ABE0ECC0547F0", x: 41.525d, y: -1.15d, width: 5.15d, height: 4.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "431914758E9653F0", x: 40.825d, y: -2.8d, width: 3.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3AC3CE3E368623B5", x: 43.25d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "04E49367644A61A1", x: 14.6d, y: 4.8d, width: 6.7d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "6527AEF1728F091C", x: 12.325d, y: 3.9d, width: 1.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "202C61E2A12F3EE3", x: 14.083d, y: 3.95d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3793C06B138E1FE4", x: 0.272d, y: -6.2d, width: 6.944d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 3
+	quest_links: [
+		{ id: "427001542B54D60D", linked_quest: "71F00B0E1D9AA8CE", x: 7.25d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "1A1920DD440284BE", linked_quest: "5F66EE8DC4228ABB", x: 23.4d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "1E4A051CA02078D4", linked_quest: "3F8C897CC405DD3F", x: 7.7d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "1D8C7DE2D45A2683", linked_quest: "0C68AE2BB94B39B2", x: 7.7d, y: 1.5d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "5383E619CFC70A0B"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "74A92A220FE10E4E", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			id: "5253CDC93C1359D8"
+			rewards: [{ count: 8, id: "1F2C3CD5576AFD51", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { id: "66A94206298F859F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ count: 1L, id: "576D037F62DD701D", item: { count: 1, id: "mahoutsukai:guidebook" }, type: "item" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["5253CDC93C1359D8"]
+			id: "6FBEAE09BD618AAC"
+			rewards: [{ count: 4, id: "5DBEA5B4ED1D9FCF", item: { count: 1, id: "minecraft:white_wool" }, type: "item" }, { id: "0E3465B58499EDF9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "0CD82E93E77B1F99", item: { count: 1, id: "mahoutsukai:dagger" }, type: "item" }]
+			x: 1.6d
+			y: 0d
+		}
+		{
+			dependencies: ["6FBEAE09BD618AAC"]
+			icon: { count: 1, id: "mahoutsukai:dagger" }
+			id: "410B29B945647EF5"
+			rewards: [{ id: "1A5F3F581B66BEEC", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:root", criterion: "", id: "6E55049B922AE1F4", type: "advancement" }]
+			x: 3.2d
+			y: 0d
+		}
+		{
+			dependencies: ["410B29B945647EF5"]
+			id: "55081360F0FC4C43"
+			rewards: [{ count: 8, id: "61953D1E65147A9D", item: { count: 1, id: "minecraft:white_wool" }, type: "item" }, { id: "2F276808170473DB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6EE9BCFF66C37A78", item: { count: 1, id: "mahoutsukai:spell_cloth" }, type: "item" }]
+			x: 4.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["410B29B945647EF5"]
+			icon: { count: 1, id: "mahoutsukai:attuned_emerald" }
+			id: "2B5EA9AEBA57CF26"
+			rewards: [{ count: 8, id: "520479865AB83A87", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }, { id: "5BA168E79614CD19", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "11DE92AD08CE1057", item: { count: 1, id: "mahoutsukai:attuned_diamond" }, type: "item" }]
+			x: 4.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["410B29B945647EF5"]
+			id: "63D301F07F5914E8"
+			rewards: [{ count: 4, id: "4AAAA041C94D83FB", item: { count: 1, id: "minecraft:brick" }, type: "item" }, { id: "77F37AE1FB276A43", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "39A952C7CFD24B0D", item: { count: 1, id: "mahoutsukai:mortar" }, type: "item" }, { count: 1L, id: "2025B2A43570FED2", item: { count: 1, id: "mahoutsukai:pestle" }, type: "item" }]
+			x: 4.8d
+			y: 0d
+		}
+		{
+			dependencies: ["3F8C897CC405DD3F"]
+			id: "6B949FD12412D698"
+			rewards: [{ count: 2, id: "18EB3E65BEEC75AF", item: { count: 1, id: "minecraft:ender_eye" }, type: "item" }, { id: "2D39B8E0AE9A7A66", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "534D3D99A884C666", item: { count: 1, id: "mahoutsukai:powdered_eye" }, type: "item" }]
+			x: 7.7d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F8C897CC405DD3F"]
+			icon: { count: 1, id: "mahoutsukai:powdered_ender" }
+			id: "445B7BB58B4F9F29"
+			rewards: [{ count: 2, id: "65118E575E78E61D", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }, { id: "7ED719ED2D648EA2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "77021A8BD6919380", item: { count: 1, id: "mahoutsukai:powdered_iron" }, type: "item" }, { count: 1L, id: "5BB307EC07536E4E", item: { count: 1, id: "mahoutsukai:powdered_ender" }, type: "item" }]
+			x: 9.3d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F8C897CC405DD3F"]
+			icon: { count: 1, id: "mahoutsukai:powdered_diamond" }
+			id: "158BD9A3F97806C9"
+			rewards: [{ count: 2, id: "42CDAFAF00509385", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { id: "0E2EE8AB59FA2181", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "28F0617BBAFAE07F", item: { count: 1, id: "mahoutsukai:powdered_diamond" }, type: "item" }, { count: 1L, id: "740C50570319CE03", item: { count: 1, id: "mahoutsukai:powdered_emerald" }, type: "item" }]
+			x: 9.3d
+			y: 0d
+		}
+		{
+			dependencies: ["3F8C897CC405DD3F"]
+			icon: { count: 1, id: "mahoutsukai:powdered_gold" }
+			id: "469963225FB6E37E"
+			rewards: [{ count: 2, id: "34BC2483AB93D7C6", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "3601C7DF72F7BDA8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5D8D332B65EB6DE8", item: { count: 1, id: "mahoutsukai:powdered_gold" }, type: "item" }, { count: 1L, id: "5B1A2EE83199F676", item: { count: 1, id: "mahoutsukai:powdered_quartz" }, type: "item" }]
+			x: 9.3d
+			y: 1.5d
+		}
+		{
+			dependencies: ["158BD9A3F97806C9"]
+			id: "6BC1456C84D58B9A"
+			rewards: [{ count: 4, id: "4068218FF82B7D07", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "7BEDEA35916950F3", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "41968C7F30038695", item: { count: 1, id: "mahoutsukai:mana_circuit_magitech" }, type: "item" }]
+			x: 10.9d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "158BD9A3F97806C9": false, "55081360F0FC4C43": false }
+			dependencies: ["158BD9A3F97806C9", "55081360F0FC4C43"]
+			id: "2A11CD1AFE5AA429"
+			rewards: [{ count: 4, id: "583DF0A3B32EE0DD", item: { count: 1, id: "mahoutsukai:spell_cloth" }, type: "item" }, { id: "22FDFE36E101D418", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ count: 1L, id: "7E3C5EB2196BA45C", item: { count: 1, id: "mahoutsukai:scroll_strengthening" }, type: "item" }]
+			x: 16.3d
+			y: 0d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			id: "51763357E9C0E47B"
+			rewards: [{ count: 3, id: "40A95CF8AF93F935", item: { count: 1, id: "mahoutsukai:powdered_gold" }, type: "item" }, { id: "6CBEEE93C9547E80", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "186FB50FD8C5F69D", item: { count: 1, id: "mahoutsukai:mystic_code" }, type: "item" }]
+			x: 17.9d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			icon: { count: 1, id: "mahoutsukai:scroll_gandr" }
+			id: "50A1F4633960D591"
+			rewards: [{ id: "4C44170D55881BE0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:gandr", criterion: "", id: "5337B2FDA63823E8", type: "advancement" }]
+			x: 17.9d
+			y: 0d
+		}
+		{
+			dependencies: ["50A1F4633960D591"]
+			icon: { count: 1, id: "mahoutsukai:mystic_staff" }
+			id: "11ABF4D10FB828C6"
+			optional: true
+			rewards: [{ id: "22E2A74DF32DD42B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:beam", criterion: "", id: "42E5C52C91B41D93", type: "advancement" }]
+			x: 19.5d
+			y: 0d
+		}
+		{
+			dependencies: ["51763357E9C0E47B"]
+			id: "173AFEE04747C2AA"
+			optional: true
+			rewards: [{ id: "62575F322D1EC63A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "0C0C239D6B4DD3E7", item: { count: 1, id: "mahoutsukai:scroll_rho_aias" }, type: "item" }]
+			x: 19.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			id: "42773CB4A142C6C8"
+			rewards: [{ count: 2, id: "2ABADE7CFB3A12AA", item: { count: 1, id: "mahoutsukai:powdered_eye" }, type: "item" }, { id: "6F60EBAD709BF15B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4DD09F750C748EBD", item: { count: 1, id: "mahoutsukai:scroll_fay_sight" }, type: "item" }]
+			x: 17.9d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42773CB4A142C6C8"]
+			id: "3C12BA3166F6BA40"
+			rewards: [{ id: "5A5460989D376DA7", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "0F3641473FE8DBD1", item: { count: 1, id: "mahoutsukai:fae_essence" }, type: "item" }]
+			x: 23.85d
+			y: 0d
+		}
+		{
+			dependencies: ["3C12BA3166F6BA40"]
+			id: "57D25E8EA99FA353"
+			rewards: [{ id: "38B977338A7D8E62", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ count: 1L, id: "43136FA0DE810E07", item: { count: 1, id: "mahoutsukai:mana_circuit" }, type: "item" }]
+			x: 25.45d
+			y: 0d
+		}
+		{
+			dependencies: ["3C12BA3166F6BA40"]
+			id: "1D63734FA0D51806"
+			optional: true
+			rewards: [{ id: "0FDE1AFD0394A730", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "04C09E5908D81151", item: { count: 1, id: "mahoutsukai:faecake" }, type: "item" }]
+			x: 23.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3C12BA3166F6BA40"]
+			id: "283486A7DD246C91"
+			optional: true
+			rewards: [{ id: "0C228C3BFDFEB56C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "482AF7AB4C1FF2B0", item: { count: 1, id: "mahoutsukai:mystic_code_first_sorcery" }, type: "item" }]
+			x: 25.45d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "mahoutsukai:caliburn" }
+			id: "17BD0E66F6EB87B6"
+			rewards: [{ id: "737FF54E0DE7B1B4", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:sword_in_the_lake", criterion: "", id: "39B8E847E565C9F6", type: "advancement" }]
+			x: 32.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17BD0E66F6EB87B6"]
+			icon: { count: 1, id: "mahoutsukai:morgan" }
+			id: "412A5ADF473409BD"
+			optional: true
+			rewards: [{ id: "76328881782DCD77", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:morgan", criterion: "", id: "7F5AC39CA89CDF44", type: "advancement" }]
+			x: 32.85d
+			y: -3d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "mahoutsukai:scroll_strengthening" }
+			id: "60745B4D62A772E5"
+			rewards: [{ id: "62D0A452981E141B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "718C1EA3B17C2892", type: "checkmark" }]
+			x: 32.85d
+			y: 0d
+		}
+		{
+			dependencies: ["60745B4D62A772E5"]
+			icon: { count: 1, id: "mahoutsukai:clarent" }
+			id: "58548850EC820350"
+			rewards: [{ id: "00C6B51CA797B8B6", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:clarent", criterion: "", id: "36EC8999233B9C86", type: "advancement" }]
+			x: 34.45d
+			y: -1.5d
+		}
+		{
+			dependencies: ["60745B4D62A772E5"]
+			icon: { count: 1, id: "mahoutsukai:staff_emrys" }
+			id: "2A1776DF54245E5F"
+			rewards: [{ id: "76D98F51D3CA0B41", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:emrys", criterion: "", id: "79C42CD392E2101B", type: "advancement" }]
+			x: 34.45d
+			y: 0d
+		}
+		{
+			dependencies: ["60745B4D62A772E5"]
+			icon: { count: 1, id: "mahoutsukai:nobu" }
+			id: "23C84A0A6F1B02B6"
+			rewards: [{ id: "645BE869D2CEDEDF", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:nobu", criterion: "", id: "1A6AA41FD90C33C3", type: "advancement" }]
+			x: 34.45d
+			y: 1.5d
+		}
+		{
+			dependencies: ["60745B4D62A772E5"]
+			icon: { count: 1, id: "mahoutsukai:replica" }
+			id: "1CA94106A6DE7785"
+			optional: true
+			rewards: [{ id: "4A27BFAA354C1AE0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:replica", criterion: "", id: "78AA6EF09A390FB6", type: "advancement" }]
+			x: 32.85d
+			y: 1.5d
+		}
+		{
+			dependencies: ["57D25E8EA99FA353"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "mahoutsukai:treasury_projection_gauntlet" }
+			id: "67C03206D0AD6A16"
+			rewards: [{ id: "1B1CA3BA96C35B42", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:treasury_projection", criterion: "", id: "3236A398C9066328", type: "advancement" }]
+			x: 39.9d
+			y: 0d
+		}
+		{
+			dependencies: ["67C03206D0AD6A16"]
+			id: "7E38BF76F0932F7E"
+			rewards: [{ id: "588D8086FEBD5E33", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ count: 1L, id: "4152462B25AB6458", item: { count: 1, id: "mahoutsukai:scroll_reality_marble" }, type: "item" }]
+			x: 41.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7E38BF76F0932F7E"]
+			icon: { count: 1, id: "mahoutsukai:scroll_butterfly_effect" }
+			id: "173285E448784F08"
+			optional: true
+			rewards: [{ id: "0702A764E634574C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:butterfly_effect", criterion: "", id: "5FB1E6F1B9735EF2", type: "advancement" }]
+			x: 43.1d
+			y: 0d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "mahoutsukai:spatial_disorientation_staff" }
+			id: "4FE72FAC59BBA331"
+			optional: true
+			rewards: [{ id: "20CDDDCF50D594D3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:flying_pigs", criterion: "", id: "572AB91B01B47FBF", type: "advancement" }]
+			x: 12.2d
+			y: 5.2d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "mahoutsukai:scroll_selective_displacement" }
+			id: "438201300DFBC5E5"
+			optional: true
+			rewards: [{ id: "4B818A35706CB070", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "mahoutsukai:boogie_woogie", criterion: "", id: "1917F3F825FDBA70", type: "advancement" }]
+			x: 13.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["2A11CD1AFE5AA429"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "mahoutsukai:kodoku" }
+			id: "1C92FC0E82649554"
+			optional: true
+			rewards: [{ id: "5C2E522D52FF45D4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "223D6B5667289EAB", item: { count: 1, id: "mahoutsukai:kodoku" }, type: "item" }, { advancement: "mahoutsukai:kodoku", criterion: "", id: "6508CE4745039F1B", type: "advancement" }]
+			x: 15.4d
+			y: 5.2d
+		}
+		{
+			dependencies: ["469963225FB6E37E"]
+			hide_dependency_lines: true
+			id: "23C10C38655F0138"
+			optional: true
+			rewards: [{ id: "6927AE610C960436", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "344F340FDE9D74C7", item: { count: 1, id: "mahoutsukai:mahoujin_projector" }, type: "item" }]
+			x: 17d
+			y: 5.2d
+		}
+	]
+}

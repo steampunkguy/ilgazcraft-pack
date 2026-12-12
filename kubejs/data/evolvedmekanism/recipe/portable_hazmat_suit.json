@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "curios"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mekanism:hazmat_mask"
+    },
+    {
+      "item": "mekanism:hazmat_gown"
+    },
+    {
+      "item": "mekanism:hazmat_pants"
+    },
+    {
+      "item": "mekanism:hazmat_boots"
+    },
+    {
+      "item": "mekanism:hdpe_sheet"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "evolvedmekanism:portable_hazmat_suit"
+  }
+}

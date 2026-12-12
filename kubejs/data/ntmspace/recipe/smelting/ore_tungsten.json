@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 6.0,
+  "ingredient": {
+    "tag": "ntmspace:ores/ore_tungsten"
+  },
+  "result": {
+    "id": "hbm:ingot_tungsten"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "gateways:gate_recipe",
+  "group": "gateways",
+  "pattern": [
+    "#F#",
+    "#A#",
+    "BKB"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:rods/blaze"
+    },
+    "F": {
+      "item": "twilightforest:fiery_ingot"
+    },
+    "A": {
+      "tag": "c:ender_pearls"
+    },
+    "B": {
+      "item": "minecraft:nether_bricks"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ]
+  },
+  "result": {
+    "id": "gateways:gate_pearl"
+  },
+  "gateway": "gateways:basic/blaze"
+}

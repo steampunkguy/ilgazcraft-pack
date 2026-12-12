@@ -1,0 +1,30 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "06D276EE4DAB4D7A"
+	loot_crate: {
+		color: 16733525
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: true
+		item_name: "Tier 8 Cache"
+		string_id: "tier_8"
+	}
+	loot_size: 5
+	order_index: 6
+	rewards: [
+		{ id: "65A1A053447F194D", item: { count: 16, id: "nuclearcraft:thermoconducting_ingot" }, type: "item", weight: 6.0f }
+		{ id: "0DE517A22CED43B1", item: { count: 16, id: "nuclearcraft:extreme_ingot" }, type: "item", weight: 6.0f }
+		{ id: "48DEA6A56C4578C1", item: { count: 4, id: "mekanism:pellet_antimatter" }, type: "item", weight: 5.0f }
+		{ id: "1528D2A4618417E1", item: { count: 4, id: "draconicevolution:draconium_block" }, type: "item", weight: 5.0f }
+		{ id: "275EA6D98CD2904A", item: { count: 1, id: "draconicevolution:dragon_heart" }, type: "item", weight: 3.0f }
+		{ id: "4017B7409C8C5985", item: { count: 4, id: "draconicevolution:medium_chaos_frag" }, type: "item", weight: 4.0f }
+		{ id: "662F08EACA953943", item: { count: 16, id: "extendedcrafting:crystaltine_ingot" }, type: "item", weight: 5.0f }
+		{ id: "3CA9370DF03F2F1F", item: { count: 4, id: "cataclysm:witherite_ingot" }, type: "item", weight: 3.0f }
+		{ id: "1D10BC646483D4EE", item: { count: 2, id: "minecraft:nether_star" }, type: "item", weight: 4.0f }
+		{ id: "7A16952530102935", item: { count: 1, id: "minecraft:netherite_block" }, type: "item", weight: 3.0f }
+		{ id: "5CCD8A0AB6DDA3DD", item: { count: 64, id: "minecraft:experience_bottle" }, type: "item", weight: 6.0f }
+		{ id: "55734C7FF2DA7990", item: { count: 5, id: "lightmanscurrency:coin_emerald" }, type: "item", weight: 3.0f }
+		{ id: "6776C4E899568FDD", item: { count: 8, id: "chancecubes:chance_cube" }, type: "item", weight: 3.0f }
+	]
+	use_title: true
+}

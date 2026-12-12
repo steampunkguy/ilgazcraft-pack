@@ -1,0 +1,23 @@
+#Far-away mob AI. Mobs with no player within the range only think once every few ticks.
+#They keep moving the way they were going in between. Bosses (#c:bosses), mobs that
+#have a target, leashed or ridden mobs and anything in #packperf:never_throttle always
+#run every tick.
+[far_mob_ai]
+	#Off by default: Immersive Optimization already slows distant entities, and both on together stack.
+	enabled = false
+	#Blocks. Inside this distance of any player, mobs run normally.
+	# Default: 48
+	# Range: 16 ~ 256
+	range = 48
+	#Far mobs think on 1 tick out of this many.
+	# Default: 4
+	# Range: 2 ~ 20
+	interval = 4
+
+#Mobs that pick up junk can still despawn. In vanilla a mob that picks up any item
+#(rotten flesh, cobblestone, arrows) can never despawn again, so they pile up.
+#Items that are damageable, enchanted, named, uncommon or rarer, or in
+##packperf:keeps_mob_persistent (gems, ingots, ores, ...) still keep the mob for good,
+#so a zombie holding a dead player's gear stays around.
+[junk_pickup_despawn]
+	enabled = true

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rlr",
+    "gqg",
+    "SDS"
+  ],
+  "key": {
+    "r": {
+      "item": "minecraft:redstone_block"
+    },
+    "l": {
+      "item": "minecraft:quartz"
+    },
+    "g": {
+      "tag": "c:glass/colorless"
+    },
+    "q": {
+      "item": "minecraft:furnace"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "D": {
+      "item": "embers:dawnstone_ingot"
+    }
+  },
+  "result": {
+    "id": "cyclic:melter"
+  }
+}

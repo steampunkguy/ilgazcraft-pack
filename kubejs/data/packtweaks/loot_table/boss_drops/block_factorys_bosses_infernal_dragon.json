@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:entity",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "iceandfire:fire_dragon_blood"
+    }
+   ]
+  }
+ ]
+}

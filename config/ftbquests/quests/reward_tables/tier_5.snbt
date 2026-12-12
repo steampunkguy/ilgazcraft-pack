@@ -1,0 +1,47 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "677B091E8B7390AF"
+	loot_crate: {
+		color: 10211630
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "Tier 5 Cache"
+		string_id: "tier_5"
+	}
+	loot_size: 4
+	order_index: 3
+	rewards: [
+		{ id: "5999C1292E78B8BF", item: { count: 2, id: "mekanism:elite_control_circuit" }, type: "item", weight: 6.0f }
+		{ id: "59D6315DBA4CD583", item: { count: 4, id: "ae2:printed_calculation_processor" }, type: "item", weight: 6.0f }
+		{ id: "107A408FC9A34604", item: { count: 4, id: "ae2:calculation_processor" }, type: "item", weight: 6.0f }
+		{ id: "5BF2DD811F8A83B0", item: { count: 8, id: "botania:elementium_ingot" }, type: "item", weight: 6.0f }
+		{ id: "35B7A7A7D8F840A3", item: { count: 4, id: "botania:dragonstone" }, type: "item", weight: 5.0f }
+		{ id: "1408931A646FD9F9", item: { count: 4, id: "botania:pixie_dust" }, type: "item", weight: 5.0f }
+		{ id: "091D21184E6C7BEA", item: { count: 16, id: "mekanism:ingot_uranium" }, type: "item", weight: 8.0f }
+		{ id: "747BCDD0B96063AF", item: { count: 16, id: "mekanism:ingot_lead" }, type: "item", weight: 6.0f }
+		{ id: "491FD8C73B05943E", item: { count: 16, id: "mekanism:yellow_cake_uranium" }, type: "item", weight: 6.0f }
+		{ id: "3F4E2DEA3AA06DFA", item: { count: 8, id: "mekanism:substrate" }, type: "item", weight: 6.0f }
+		{ id: "648620691744887E", item: { count: 4, id: "mekanism:alloy_atomic" }, type: "item", weight: 6.0f }
+		{ id: "313BAFB1981945B8", item: { count: 8, id: "mekanism:enriched_diamond" }, type: "item", weight: 5.0f }
+		{ id: "11382E1D2A3A63D0", item: { count: 4, id: "mekanism:alloy_reinforced" }, type: "item", weight: 5.0f }
+		{ id: "635E201A18FB2EFD", item: { count: 8, id: "hbm:ingot_th232" }, type: "item", weight: 6.0f }
+		{ id: "4BA3FE4C7FC324F6", item: { count: 8, id: "nuclearcraft:boron_ingot" }, type: "item", weight: 5.0f }
+		{ id: "0AD6FC94D79B97AA", item: { count: 8, id: "hbm:lithium" }, type: "item", weight: 5.0f }
+		{ id: "68D0512F0799771D", item: { count: 16, id: "hbm:ingot_graphite" }, type: "item", weight: 6.0f }
+		{ id: "36AC1E94CC12C960", item: { count: 8, id: "hbm:ingot_beryllium" }, type: "item", weight: 5.0f }
+		{ id: "12CEAA903D8C1F18", item: { count: 8, id: "hbm:ingot_zirconium" }, type: "item", weight: 5.0f }
+		{ id: "3C797C57F687C133", item: { count: 4, id: "nuclearcraft:hard_carbon_ingot" }, type: "item", weight: 5.0f }
+		{ id: "041ADD3EDB5837A0", item: { count: 8, id: "nuclearcraft:ferroboron_ingot" }, type: "item", weight: 5.0f }
+		{ id: "1DFDF3CD0171E14E", item: { count: 8, id: "nuclearcraft:magnesium_ingot" }, type: "item", weight: 5.0f }
+		{ id: "1F8ADFF538321344", item: { count: 2, id: "modern_industrialization:digital_circuit" }, type: "item", weight: 4.0f }
+		{ id: "22C88655AC66439D", item: { count: 8, id: "extendedcrafting:enhanced_redstone_ingot" }, type: "item", weight: 5.0f }
+		{ id: "529788FA25102EEC", item: { count: 4, id: "extendedcrafting:enhanced_ender_ingot" }, type: "item", weight: 4.0f }
+		{ id: "1C89464F367933B3", item: { count: 1, id: "irons_spellbooks:epic_ink" }, type: "item", weight: 4.0f }
+		{ id: "613BBD7229CAC0FC", item: { count: 1, id: "forbidden_arcanus:stellarite_piece" }, type: "item", weight: 3.0f }
+		{ id: "6DC6ABD74E1DB550", item: { count: 24, id: "minecraft:experience_bottle" }, type: "item", weight: 6.0f }
+		{ id: "0CABFA930FC6B7AD", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item", weight: 3.0f }
+		{ id: "7F252941E7CAE851", item: { count: 2, id: "chancecubes:chance_cube" }, type: "item", weight: 2.0f }
+	]
+	use_title: true
+}

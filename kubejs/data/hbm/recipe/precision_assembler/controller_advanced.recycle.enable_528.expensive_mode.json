@@ -1,0 +1,66 @@
+{
+  "type": "hbm:precision_assembler",
+  "name": "precass.controller_advanced.recycle",
+  "input_items": [
+    {
+      "ingredient": "hbm:broken_item",
+      "exact": true,
+      "item_data": {
+        "broken_item": "hbm:circuit_controller_advanced"
+      }
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:circuit_chip_bismoid",
+      "count": 16,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:circuit_capacitor_tantalium",
+      "count": 48,
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:circuit_atomic_clock",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:circuit_controller_chassis",
+      "chance": 0.5
+    },
+    {
+      "id": "hbm:upgrade_speed_3",
+      "chance": 0.5
+    },
+    {
+      "id": "immersiveengineering:wire_lead",
+      "count": 24,
+      "chance": 0.5
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:perfluoromethyl",
+      "amount": 2000
+    }
+  ],
+  "duration": 600,
+  "power": 25000,
+  "icon": {
+    "id": "hbm:broken_item",
+    "item_data": {
+      "broken_item": "hbm:circuit_controller_advanced"
+    }
+  },
+  "name_wrapper": "precass.recycle",
+  "order": 15,
+  "requires": [
+    "enable_528",
+    "expensive_mode"
+  ],
+  "golem:requires": [
+    "enable_528",
+    "expensive_mode"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "modern_industrialization:cutting_machine",
+  "duration": 100,
+  "eu": 2,
+  "fluid_inputs": [
+    {
+      "amount": 1,
+      "fluid": "modern_industrialization:lubricant"
+    }
+  ],
+  "item_inputs": [
+    {
+      "tag": "antarchy:ouranwood_logs",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 6,
+      "item": "antarchy:ouranwood_planks"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "antarchy"
+    }
+  ]
+}

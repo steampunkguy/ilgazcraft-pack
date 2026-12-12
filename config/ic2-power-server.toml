@@ -1,0 +1,7 @@
+#Expose Forge Energy on IC2 machines, cables and electric items. EU remains available at the same time. 1 RF = 1 EU.
+enableForgeEnergy = true
+#Use shared per-tick cable and machine limits instead of cable melting and overvoltage explosions. Uninsulated live cables still hurt. Reactor overheating is unaffected.
+transferLimitsOnly = true
+#Preferred energy labels; does not convert or erase saved energy.
+#Allowed Values: RF, EU
+displayUnits = "RF"

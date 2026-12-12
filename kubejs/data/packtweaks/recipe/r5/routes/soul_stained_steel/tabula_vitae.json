@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neovitae"
+    }
+  ],
+  "type": "neovitae:alchemytable",
+  "input": [
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "malum:refined_soulstone"
+    },
+    {
+      "item": "malum:refined_soulstone"
+    },
+    {
+      "item": "malum:refined_soulstone"
+    },
+    {
+      "item": "malum:refined_soulstone"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "malum:soul_stained_steel_ingot"
+  },
+  "syphon": 4000,
+  "ticks": 200,
+  "upgradeLevel": 2
+}

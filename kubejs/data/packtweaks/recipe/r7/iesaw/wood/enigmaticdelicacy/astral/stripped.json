@@ -1,0 +1,32 @@
+{
+  "type": "immersiveengineering:sawmill",
+  "energy": 800,
+  "input": [
+    {
+      "item": "enigmaticdelicacy:stripped_astral_log"
+    },
+    {
+      "item": "enigmaticdelicacy:stripped_astral_wood"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "enigmaticdelicacy:astral_planks"
+  },
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "strippingSecondaries": [],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enigmaticdelicacy"
+    }
+  ]
+}

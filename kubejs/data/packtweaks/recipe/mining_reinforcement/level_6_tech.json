@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "QSQ",
+    "PNP",
+    "QSQ"
+  ],
+  "key": {
+    "Q": {
+      "item": "advanced_ae:quantum_alloy"
+    },
+    "S": {
+      "item": "ae2:singularity"
+    },
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "packtweaks:mining_reinforcement_6",
+    "count": 1
+  }
+}

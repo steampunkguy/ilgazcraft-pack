@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "item": "oritech:duratium_ingot"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "c": {
+      "item": "minecraft:dropper"
+    },
+    "b": {
+      "item": "oritech:accelerator_motor"
+    },
+    "X": {
+      "item": "cataclysm:ancient_metal_ingot"
+    }
+  },
+  "pattern": [
+    "fQf",
+    "KcK",
+    "XbX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oritech:accelerator_controller"
+  }
+}

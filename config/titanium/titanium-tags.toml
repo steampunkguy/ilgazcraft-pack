@@ -1,0 +1,3 @@
+[TagConfig]
+	#A list of mod ids sorted by preference when getting an Item for a tag
+	ITEM_PREFERENCE = ["minecraft", "create", "immersiveengineering", "mekanism", "hbm", "ntmspace", "modern_industrialization", "tfmg", "twilightforest", "ae2", "tconstruct", "oritech", "enderio", "industrialforegoing", "occultism", "createmetalwork", "nuclearcraft", "ad_astra", "createbigcannons", "immersivetechnology", "chemlib"]

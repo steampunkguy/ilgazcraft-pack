@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:milk_bucket"
+    },
+    "C": {
+      "item": "reliquary:infernal_claw"
+    },
+    "F": {
+      "item": "reliquary:fertile_essence"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "Z": {
+      "item": "twilightforest:naga_scale"
+    }
+  },
+  "pattern": [
+    "GBG",
+    "GCG",
+    "FZF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:angelheart_vial"
+  }
+}

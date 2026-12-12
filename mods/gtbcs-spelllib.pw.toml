@@ -1,0 +1,14 @@
+name = "GTBC's SpellLib/API"
+filename = "gtbcs_spell_lib-3.1.2-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "c5a996ee83d7d59d46acad4f811f8ceb44822bb8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9943896
+project-id = 1194714

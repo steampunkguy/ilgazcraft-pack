@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "reliquary:angelheart_vial"
+    },
+    {
+      "item": "reliquary:angelheart_vial"
+    },
+    {
+      "item": "reliquary:angelheart_vial"
+    },
+    {
+      "item": "reliquary:angelic_feather"
+    },
+    {
+      "item": "twilightforest:fiery_ingot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:phoenix_down"
+  }
+}

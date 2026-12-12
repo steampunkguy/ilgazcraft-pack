@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "nuclearcraft:wasteland",
+  "features": [
+    "hbm:locked_safe",
+    "hbm:landmine_ap",
+    "hbm:broken_lantern",
+    "hbm:landmine_he",
+    "hbm:corrupted_broadcaster",
+    "hbm:blueprint_chest"
+  ],
+  "step": "vegetal_decoration"
+}

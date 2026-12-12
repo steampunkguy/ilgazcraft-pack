@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "oritech:particle_collision",
+  "ingredients": [
+    {
+      "item": "mekanism:crystal_tin"
+    },
+    {
+      "item": "mekanism:crystal_tin"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "mekanism:dust_tin"
+    }
+  ],
+  "time": 300
+}

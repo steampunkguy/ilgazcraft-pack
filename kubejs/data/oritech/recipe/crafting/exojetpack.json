@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "item": "oritech:ion_thruster"
+    },
+    "H": {
+      "item": "hbm:circuit_advanced"
+    },
+    "D": {
+      "item": "hbm:plate_desh"
+    },
+    "c": {
+      "item": "oritech:exo_chestplate"
+    },
+    "s": {
+      "item": "oritech:small_tank_block"
+    },
+    "b": {
+      "item": "oritech:jetpack"
+    }
+  },
+  "pattern": [
+    "fHf",
+    "DcD",
+    "sbs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oritech:exo_jetpack"
+  }
+}

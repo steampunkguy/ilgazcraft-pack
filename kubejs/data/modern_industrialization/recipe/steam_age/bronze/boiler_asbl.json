@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTP",
+    "SFS",
+    "BMB"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/bronze"
+    },
+    "T": {
+      "item": "modern_industrialization:bronze_tank"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "B": {
+      "item": "modern_industrialization:fire_clay_bricks"
+    },
+    "M": {
+      "item": "tfmg:steel_mechanism"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:bronze_boiler",
+    "count": 1
+  }
+}

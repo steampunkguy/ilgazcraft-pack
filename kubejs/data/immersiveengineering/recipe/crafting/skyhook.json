@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "modern_industrialization:motor"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "i": {
+      "tag": "c:ingots/steel"
+    },
+    "c": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "g": {
+      "item": "immersiveengineering:wooden_grip"
+    }
+  },
+  "pattern": [
+    "iiA",
+    "icT",
+    " gg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:skyhook"
+  }
+}

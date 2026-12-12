@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "eidolon_repraised",
+  "pattern": [
+    "x x",
+    "x x",
+    "xIx"
+  ],
+  "key": {
+    "x": {
+      "item": "eidolon_repraised:pewter_ingot"
+    },
+    "I": {
+      "item": "naturesaura:infused_iron"
+    }
+  },
+  "result": {
+    "id": "eidolon_repraised:crucible"
+  }
+}

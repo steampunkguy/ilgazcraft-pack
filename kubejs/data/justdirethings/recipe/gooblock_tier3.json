@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "justdirethings",
+  "key": {
+    "b": {
+      "item": "minecraft:ender_pearl"
+    },
+    "A": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "w": {
+      "item": "minecraft:dragon_breath"
+    },
+    "g": {
+      "item": "justdirethings:gooblock_tier2"
+    },
+    "C": {
+      "item": "tfmg:capacitor"
+    }
+  },
+  "pattern": [
+    "bAb",
+    "wgw",
+    "bCb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:gooblock_tier3"
+  }
+}

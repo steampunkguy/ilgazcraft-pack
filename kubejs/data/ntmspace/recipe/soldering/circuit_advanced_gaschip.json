@@ -1,0 +1,40 @@
+{
+  "type": "hbm:soldering",
+  "output": "hbm:circuit_advanced",
+  "duration": 300,
+  "consumption": 1000,
+  "fluid": {
+    "type": "ntmspace:polythylene",
+    "amount": 250
+  },
+  "toppings": [
+    {
+      "ingredient": "ntmspace:circuit_gaschip",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:circuit_capacitor",
+      "count": 2
+    },
+    {
+      "ingredient": "advanced_ae:quantum_processor",
+      "count": 1
+    }
+  ],
+  "pcb": [
+    {
+      "ingredient": "hbm:circuit_pcb",
+      "count": 4
+    }
+  ],
+  "solder": [
+    {
+      "material": "lead",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "requires": [
+    "!lbsm_simple_crafting"
+  ]
+}

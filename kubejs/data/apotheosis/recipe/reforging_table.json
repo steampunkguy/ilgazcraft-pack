@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "I": {
+      "tag": "c:ingots/netherite"
+    },
+    "A": {
+      "item": "apotheosis:arcane_sands"
+    },
+    "S": {
+      "item": "apotheosis:simple_reforging_table"
+    },
+    "R": {
+      "item": "botania:rune_mana"
+    },
+    "D": {
+      "tag": "c:storage_blocks/deorum"
+    }
+  },
+  "pattern": [
+    " I ",
+    "ASA",
+    "RDR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apotheosis:reforging_table"
+  }
+}

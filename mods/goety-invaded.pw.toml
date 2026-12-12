@@ -1,0 +1,14 @@
+name = "Goety: Invaded"
+filename = "goety_invaded-1.0.6-neoforge-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "5c84e940ab87e4388e3b47c9ae0b4d934414e56d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9399775
+project-id = 1702827

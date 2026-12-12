@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/lead"
+  },
+  "outputs": [
+    {
+      "id": "mekanism:dust_lead",
+      "count": 2
+    },
+    "hbm:nugget_bismuth",
+    "immersiveengineering:dust_gold",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "lbsm_simple_centrifuge"
+  ],
+  "order": 28
+}

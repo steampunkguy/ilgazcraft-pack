@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/thermoconducting"
+      }
+    }
+  ],
+  "type": "nuclearcraft:alloy_smelter",
+  "energy_per_tick": 55,
+  "item_inputs": [
+    {
+      "count": 3,
+      "tag": "c:dusts/extreme"
+    },
+    {
+      "count": 3,
+      "tag": "c:dusts/boron_arsenide"
+    }
+  ],
+  "item_outputs": [
+    {
+      "count": 2,
+      "tag": "c:ingots/thermoconducting"
+    }
+  ],
+  "process_time": 400
+}

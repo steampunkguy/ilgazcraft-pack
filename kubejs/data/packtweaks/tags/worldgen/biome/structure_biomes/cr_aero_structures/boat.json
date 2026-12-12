@@ -1,0 +1,26 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:ocean",
+                   "minecraft:deep_ocean",
+                   "minecraft:warm_ocean",
+                   "minecraft:lukewarm_ocean",
+                   "minecraft:cold_ocean",
+                   "minecraft:river",
+                   "minecraft:swamp",
+                   "minecraft:mangrove_swamp",
+                   "minecraft:beach",
+                   {
+                       "id":  "#c:is_swamp",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#minecraft:is_deep_ocean",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#minecraft:is_ocean",
+                       "required":  false
+                   }
+               ]
+}

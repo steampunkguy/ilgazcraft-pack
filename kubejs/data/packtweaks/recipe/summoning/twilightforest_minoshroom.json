@@ -1,0 +1,57 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "twilightforest:maze_map_focus"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:red_mushroom",
+   "count": 16
+  },
+  {
+   "item": "twilightforest:mazestone_brick",
+   "count": 8
+  },
+  {
+   "tag": "c:ingots/steel",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilightforest:minoshroom",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "entity_inputs": [
+  {
+   "entity": {
+    "id": "minecraft:cow",
+    "count": 2
+   }
+  }
+ ],
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

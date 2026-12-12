@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "immersiveengineering:arc_furnace",
+  "additives": [],
+  "energy": 51200,
+  "input": {
+    "tag": "c:dusts/tungsten"
+  },
+  "results": [
+    {
+      "tag": "c:ingots/tungsten"
+    }
+  ],
+  "time": 100
+}

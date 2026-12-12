@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": [
+      {
+        "item": "tfmg:transistor"
+      },
+      {
+        "item": "tfmg:capacitor"
+      },
+      {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      {
+        "item": "modern_industrialization:electronic_circuit"
+      },
+      {
+        "item": "modern_industrialization:motor"
+      },
+      {
+        "item": "thaumaturge:mechanism_simple"
+      },
+      {
+        "tag": "c:ingots/manasteel"
+      },
+      {
+        "item": "botania:terrasteel_ingot"
+      },
+      {
+        "item": "botania:rune_mana"
+      },
+      {
+        "item": "occultism:afrit_essence"
+      },
+      {
+        "tag": "c:ingots/deorum"
+      },
+      {
+        "item": "twilightforest:naga_scale"
+      },
+      {
+        "item": "twilightforest:lich_trophy"
+      },
+      {
+        "item": "twilightforest:ironwood_ingot"
+      }
+    ],
+    "O": {
+      "item": "excessive_utilities:ender_infused_obsidian"
+    },
+    "L": {
+      "item": "minecraft:lava_bucket"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "P": {
+      "item": "minecraft:iron_pickaxe"
+    }
+  },
+  "pattern": [
+    "OMO",
+    "LEW",
+    "OPO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:ender_thermic_pump"
+  }
+}

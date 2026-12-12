@@ -1,0 +1,47 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.watzlead",
+  "input_items": [
+    {
+      "ingredient": "hbm:watz_pellet_depleted_lead"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "mekanism:nugget_lead",
+      "count": 6
+    },
+    {
+      "id": "hbm:nugget_bismuth",
+      "count": 12
+    },
+    {
+      "id": "hbm:nuclear_waste",
+      "count": 2
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:watz",
+      "amount": 1000
+    }
+  ],
+  "duration": 60,
+  "power": 10000,
+  "icon": {
+    "id": "hbm:watz_pellet_depleted_lead"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.watz",
+  "order": 39
+}

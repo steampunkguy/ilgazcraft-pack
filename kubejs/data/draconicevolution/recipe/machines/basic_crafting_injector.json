@@ -1,0 +1,77 @@
+{
+  "type": "astralsorcery:altar_crafting",
+  "base_focus_shatter_chance": 0.0,
+  "duration": 200,
+  "effects": [
+    "astralsorcery:default_altar_sparkle",
+    "astralsorcery:default_central_beam",
+    "astralsorcery:default_lumen_input",
+    "astralsorcery:default_relay_input"
+  ],
+  "grid": {
+    "key": {
+      "A": {
+        "type": "item",
+        "ingredient": {
+          "tag": "c:gems/diamond"
+        }
+      },
+      "B": {
+        "type": "item",
+        "ingredient": {
+          "item": "draconicevolution:draconium_core"
+        }
+      },
+      "C": {
+        "type": "item",
+        "ingredient": {
+          "tag": "c:stones"
+        }
+      },
+      "D": {
+        "type": "item",
+        "ingredient": {
+          "tag": "c:storage_blocks/iron"
+        }
+      },
+      "X": {
+        "type": "item",
+        "ingredient": {
+          "tag": "c:gems/starcore"
+        }
+      },
+      "S": {
+        "type": "item",
+        "ingredient": {
+          "item": "astralsorcery:stardust"
+        }
+      }
+    },
+    "pattern": [
+      "ABA",
+      "CDC",
+      "CXC"
+    ],
+    "relay_pattern": [
+      "S   S",
+      "     ",
+      "     ",
+      "     ",
+      "S   S"
+    ]
+  },
+  "may_chain": false,
+  "only_night": false,
+  "output_modifiers": [],
+  "outputs": [
+    {
+      "count": 1,
+      "id": "draconicevolution:basic_crafting_injector"
+    }
+  ],
+  "required_additional_inputs": [],
+  "required_fluid": [],
+  "required_lumen": [],
+  "required_starlight": [],
+  "required_type": "radiance"
+}

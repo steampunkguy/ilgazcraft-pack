@@ -1,0 +1,221 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_etlunar"
+	group: "7B228C1E6A0F7D64"
+	icon: { count: 1, id: "etlunar:lunar_cont_1" }
+	id: "072A700ADEDFE6AD"
+	images: [
+		{ id: "6B6F4251623C99AC", x: 1.6d, y: -0.4d, width: 5.1d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "3F7549AFBA07CE36", x: 0.75d, y: -2.8d, width: 3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6F7EA1CE2A4034B3", x: 3d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7F06291B65022467", x: 8.5d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "2FF7F8F3970BF730", x: 8.175d, y: -2.8d, width: 4.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "69753909399F3A0F", x: 11d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5BCE29056C4942FB", x: 17d, y: 0.35d, width: 8.3d, height: 4.2d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "2FFD6E1EEA3053DA", x: 15.3d, y: -1.3d, width: 4.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2D19019D5030A402", x: 18.3d, y: -1.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "618F6A31B1679506", x: 24.058d, y: -0.4d, width: 3.817d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "08CB5A3CF15E1872", x: 23.225d, y: -1.3d, width: 1.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5D4CD9C040405F9A", x: 24.983d, y: -1.25d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "74A5D5E5AB5E42CD", x: 0.494d, y: -4.7d, width: 7.389d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 6
+	quest_links: [
+		{ id: "6F9EDFEBAAE6BF5D", linked_quest: "6F0530C76D61AAF0", x: 5.65d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "04A31C02F8B6CCCD", linked_quest: "49EA4E99BDE9C60B", x: 0d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "38793086BD2C7FCB", linked_quest: "7652931ADE99E553", x: 7.7d, y: 0d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "264F687823AABB8E"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "1EACD01E06E8F133", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			id: "0BC35B1BEA7FA95A"
+			rewards: [{ count: 12, id: "24350525F8D9EFF5", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }, { id: "2C6083B481B3E8AE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ count: 3L, id: "3156244E24BDB2FB", item: { count: 1, id: "etlunar:lunarvoltaic_cell" }, type: "item" }]
+			x: 1.6d
+			y: 0d
+		}
+		{
+			id: "065CB56CBC9FD050"
+			rewards: [{ count: 16, id: "0E1521E3D1A6720E", item: { count: 1, id: "minecraft:quartz" }, type: "item" }, { id: "6955AAF81BD38CDF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 16L, id: "109750AB2C874FFF", item: { count: 1, id: "envirocore:litherite_crystal" }, type: "item" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["065CB56CBC9FD050"]
+			id: "7B2EF4BE57727C39"
+			rewards: [{ count: 8, id: "3B6E0732540CDCA2", item: { count: 1, id: "minecraft:obsidian" }, type: "item" }, { id: "107F5C48A9C6FBF9", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "244C5D4CF816BCE1", item: { count: 1, id: "envirocore:assembler" }, type: "item" }]
+			x: 1.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B2EF4BE57727C39"]
+			id: "58211789C15DCF3C"
+			rewards: [{ count: 16, id: "18A7B5F60EFF611D", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "3ADE8387731722EC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "1C720BF6561062DB", item: { count: 1, id: "envirocore:litherite_interconnect" }, type: "item" }]
+			x: 3.2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49EA4E99BDE9C60B"]
+			id: "7E83386CD8DA2499"
+			rewards: [{ id: "6EA290770E567A3E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 5L, id: "5E2604AFF17243C2", item: { count: 1, id: "envirocore:mica" }, type: "item" }]
+			x: 1.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0BC35B1BEA7FA95A", "7E83386CD8DA2499", "58211789C15DCF3C"]
+			id: "73528FAAF733BCD6"
+			rewards: [{ id: "1404DF561D46470B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5B1A85D9E26A0AFD", item: { count: 1, id: "etlunar:lunar_cell_mica" }, type: "item" }]
+			x: 3.2d
+			y: 0d
+		}
+		{
+			icon: { count: 1, id: "eternal_starlight:tenacious_petal" }
+			id: "586CDCDB058F7F92"
+			rewards: [{ id: "355189B3008F7B3C", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "346A7AB99AD595DF", item: { count: 1, id: "eternal_starlight:starcore" }, type: "item" }, { count: 1L, id: "40B88E44CFDD177C", item: { count: 1, id: "eternal_starlight:tenacious_petal" }, type: "item" }]
+			x: 6.1d
+			y: -1.5d
+		}
+		{
+			dependencies: ["065CB56CBC9FD050"]
+			hide_dependency_lines: true
+			id: "160B0006E3015178"
+			rewards: [{ id: "40FF9AE98DF724FD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "74D7F9B068BBDF06", item: { count: 1, id: "envirocore:litherite" }, type: "item" }]
+			x: 6.1d
+			y: 1.5d
+		}
+		{
+			dependencies: ["58211789C15DCF3C"]
+			hide_dependency_lines: true
+			id: "1C217AE749D9191D"
+			rewards: [{ count: 8, id: "4695890DC328A869", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "774C92AC376E9121", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "22958033D106EDB9", item: { count: 1, id: "envirocore:litherite_frame" }, type: "item" }]
+			x: 7.7d
+			y: 1.5d
+		}
+		{
+			id: "5EC530D65F49D7ED"
+			rewards: [{ count: 8, id: "42C6BE04A5CF184B", item: { count: 1, id: "minecraft:glass" }, type: "item" }, { id: "229BB690DA452A13", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "548F70CB743F8474", item: { count: 1, id: "envirocore:null_modifier" }, type: "item" }]
+			x: 7.7d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7652931ADE99E553", "1C217AE749D9191D", "5EC530D65F49D7ED"]
+			id: "6103F3CC246A18F0"
+			rewards: [{ id: "0DF079AAB6BF81DC", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{ id: "581D5A842F46FFEB", type: "checkmark" }]
+			x: 9.3d
+			y: 0d
+		}
+		{
+			dependencies: ["6103F3CC246A18F0"]
+			hide_dependency_lines: true
+			id: "4B83D2114BEF8D07"
+			rewards: [{ count: 8, id: "5D1305A3CB3AF875", item: { count: 1, id: "envirocore:litherite_crystal" }, type: "item" }, { id: "7A0E5F70653C3864", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "26EE2F0A67093A54", item: { count: 1, id: "etlunar:lunar_cont_2" }, type: "item" }]
+			x: 13.8d
+			y: 0d
+		}
+		{
+			dependencies: ["4B83D2114BEF8D07"]
+			id: "32913A62C1868749"
+			rewards: [{ id: "11371FCB1D627ADC", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "7A6184EC4806FBB3", item: { count: 1, id: "etlunar:lunar_cont_3" }, type: "item" }]
+			x: 15.4d
+			y: 0d
+		}
+		{
+			dependencies: ["32913A62C1868749"]
+			id: "4C3118F387F7714B"
+			rewards: [{ id: "2702148BB5B2876A", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "678DF9B699DAF1E8", item: { count: 1, id: "etlunar:lunar_cont_4" }, type: "item" }]
+			x: 17d
+			y: 0d
+		}
+		{
+			dependencies: ["4C3118F387F7714B"]
+			id: "78DEF78E362C34B4"
+			rewards: [{ id: "4E60F031A786DE0F", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "42DA780B03F6C47F", item: { count: 1, id: "etlunar:lunar_cont_5" }, type: "item" }]
+			x: 18.6d
+			y: 0d
+		}
+		{
+			dependencies: ["78DEF78E362C34B4"]
+			id: "23FC4A92DF4E9F10"
+			rewards: [{ id: "02D7A05F5A54D444", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			shape: "gear"
+			size: 1.4d
+			tasks: [{ count: 1L, id: "549B144D5649175A", item: { count: 1, id: "etlunar:lunar_cont_6" }, type: "item" }]
+			x: 20.2d
+			y: 0d
+		}
+		{
+			dependencies: ["4B83D2114BEF8D07"]
+			id: "142EEF0DFFBEF730"
+			rewards: [{ id: "5324BFF54B3B2FD7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "22D1D076D4DB32F2", item: { count: 1, id: "envirocore:erodium_frame" }, type: "item" }]
+			x: 13.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["32913A62C1868749", "142EEF0DFFBEF730"]
+			id: "10481011AF9C4C29"
+			rewards: [{ id: "3FA58D7CE2A8F01D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "50539A8E7F88BC8A", item: { count: 1, id: "envirocore:kyronite_frame" }, type: "item" }]
+			x: 15.4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4C3118F387F7714B", "10481011AF9C4C29"]
+			id: "56E7C2D48A8B5022"
+			rewards: [{ id: "5BA13B39A8811C08", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1B53347D399C2516", item: { count: 1, id: "envirocore:pladium_frame" }, type: "item" }]
+			x: 17d
+			y: 1.5d
+		}
+		{
+			dependencies: ["78DEF78E362C34B4", "56E7C2D48A8B5022"]
+			id: "6BF66DBACA48A1D9"
+			rewards: [{ id: "0F27AEDB2077E126", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "66AA216C0C91D9E5", item: { count: 1, id: "envirocore:ionite_frame" }, type: "item" }]
+			x: 18.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["23FC4A92DF4E9F10", "6BF66DBACA48A1D9"]
+			id: "0F3F684AA0CC1942"
+			rewards: [{ id: "6C27163EFC10F324", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "330B557E21FEBD8D", item: { count: 1, id: "envirocore:aethium_frame" }, type: "item" }]
+			x: 20.2d
+			y: 1.5d
+		}
+		{
+			id: "39356B55E83580F6"
+			optional: true
+			rewards: [{ id: "48A298E22D4FE74C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "7DFBD2E311C9F03A", item: { count: 1, id: "envirocore:piezo_modifier" }, type: "item" }]
+			x: 23.1d
+			y: 0d
+		}
+	]
+}

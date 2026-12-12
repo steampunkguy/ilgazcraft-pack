@@ -1,0 +1,49 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "mekanism:module_gravitational_modulating_unit"
+  },
+  "ingredients": [
+    {
+      "tag": "c:alloys/ultimate"
+    },
+    {
+      "tag": "c:alloys/ultimate"
+    },
+    {
+      "tag": "c:nether_stars"
+    },
+    {
+      "tag": "c:nether_stars"
+    },
+    {
+      "item": "mekanism:ultimate_induction_provider"
+    },
+    {
+      "item": "mekanism:ultimate_induction_provider"
+    },
+    {
+      "tag": "c:pellets/antimatter"
+    },
+    {
+      "tag": "c:pellets/antimatter"
+    },
+    {
+      "tag": "c:pellets/antimatter"
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    }
+  ],
+  "input": {
+    "item": "mekanism:module_base"
+  },
+  "power_cost": 2000000
+}

@@ -1,0 +1,283 @@
+		[mobs.attributes.provoker_servant]
+			#The amount of health Provoker Servants have, default = 24.0
+			# Default: 24.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			provoker_servant_health = 24.0
+			#The amount of natural armor points Provoker Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			provoker_servant_armor = 0.0
+			#The range Provoker Servants can follow entities, default = 16.0
+			# Default: 16.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			provoker_servant_follow_range = 16.0
+			#The amount of extra ranged attack damage Provoker Servants deal, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			provoker_servant_ranged_damage = 0.0
+
+		[mobs.attributes.basher_servant]
+			#The amount of health Basher Servants have, default = 32.0
+			# Default: 32.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			basher_servant_health = 32.0
+			#The amount of natural armor points Basher Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			basher_servant_armor = 0.0
+			#The amount of attack damage Basher Servants deal, default = 3.0
+			# Default: 3.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			basher_servant_damage = 3.0
+
+		[mobs.attributes.sorcerer_servant]
+			#The amount of health Sorcerer Servants have, default = 32.0
+			# Default: 32.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			sorcerer_servant_health = 32.0
+			#The amount of natural armor points Sorcerer Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			sorcerer_servant_armor = 0.0
+			#The range Sorcerer Servants can follow entities, default = 16.0
+			# Default: 16.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			sorcerer_servant_follow_range = 16.0
+
+		[mobs.attributes.archivist_servant]
+			#The amount of health Archivist Servants have, default = 24.0
+			# Default: 24.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			archivist_servant_health = 24.0
+			#The amount of natural armor points Archivist Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			archivist_servant_armor = 0.0
+			#The range Archivist Servants can follow entities, default = 16.0
+			# Default: 16.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			archivist_servant_follow_range = 16.0
+
+		[mobs.attributes.inquisitor_servant]
+			#The amount of health Inquisitor Servants have, default = 80.0
+			# Default: 80.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			inquisitor_servant_health = 80.0
+			#The amount of natural armor points Inquisitor Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			inquisitor_servant_armor = 0.0
+			#The amount of attack damage Inquisitor Servants deal, default = 10.0
+			# Default: 10.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			inquisitor_servant_damage = 10.0
+
+		[mobs.attributes.marauder_servant]
+			#The amount of health Marauder Servants have, default = 24.0
+			# Default: 24.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			marauder_servant_health = 24.0
+			#The amount of natural armor points Marauder Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			marauder_servant_armor = 0.0
+			#The amount of extra armor Marauder Servants gain from their Platinum helmet, default = 6.0
+			# Default: 6.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			marauder_servant_platinum_armor = 6.0
+
+		[mobs.attributes.invoker_servant]
+			#The amount of health Invoker Servants have, default = 250.0
+			# Default: 250.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			invoker_servant_health = 250.0
+			#The amount of natural armor points Invoker Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			invoker_servant_armor = 0.0
+			#The range Invoker Servants can follow entities, default = 16.0
+			# Default: 16.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			invoker_servant_follow_range = 16.0
+			#Number of Invoker Servants that an individual player can have in total, default = 2
+			# Default: 2
+			# Range: > 1
+			invoker_servant_limit = 2
+			#Whether owned Invoker Servants drop Primal Souls, default = true
+			invoker_servant_primal_soul = true
+
+		[mobs.attributes.alchemist_servant]
+			#The amount of health Alchemist Servants have, default = 24.0
+			# Default: 24.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			alchemist_servant_health = 24.0
+			#The amount of natural armor points Alchemist Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			alchemist_servant_armor = 0.0
+			#The amount of extra ranged attack Alchemist Servants deal, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			alchemist_servant_ranged_damage = 0.0
+
+		[mobs.attributes.firecaller_servant]
+			#The amount of health Firecaller Servants have, default = 32.0
+			# Default: 32.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			firecaller_servant_health = 32.0
+			#The amount of natural armor points Firecaller Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			firecaller_servant_armor = 0.0
+			#The range Firecaller Servants can follow entities, default = 16.0
+			# Default: 16.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			firecaller_servant_follow_range = 16.0
+
+		[mobs.attributes.necromancer_servant]
+			#The amount of health Necromancer Servants have, default = 32.0
+			# Default: 32.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			necromancer_servant_health = 32.0
+			#The amount of natural armor points Necromancer Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			necromancer_servant_armor = 0.0
+			#The range Necromancer Servants can follow entities, default = 16.0
+			# Default: 16.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			necromancer_servant_follow_range = 16.0
+
+		[mobs.attributes.surrendered_servant]
+			#The amount of health Surrendered Servants have, default = 14.0
+			# Default: 14.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			surrendered_servant_health = 14.0
+			#The amount of natural armor points Surrendered Servants have, default = 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			surrendered_servant_armor = 0.0
+			#The amount of attack damage Surrendered Servants deal, default = 5.0
+			# Default: 5.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			surrendered_servant_damage = 5.0
+
+	[mobs.textures]
+		#If Provoker Servants have custom textures, default: true
+		provoker_servant_texture = true
+		#If Basher Servants have custom textures, default: true
+		basher_servant_texture = true
+		#If Sorcerer Servants have custom textures, default: true
+		sorcerer_servant_texture = true
+		#If Archivist Servants have custom textures, default: true
+		archivist_servant_texture = true
+		#If Inquisitor Servants have custom textures, default: true
+		inquisitor_servant_texture = true
+		#If Marauder Servants have custom textures, default: true
+		marauder_servant_texture = true
+		#If Invoker Servants have custom textures, default: true
+		invoker_servant_texture = true
+		#If Alchemist Servants have custom textures, default: true
+		alchemist_servant_texture = true
+		#If Firecaller Servants have custom textures, default: true
+		firecaller_servant_texture = true
+		#If Necromancer Servants have custom textures, default: true
+		necromancer_servant_texture = true
+		#If Surrendered Servants have custom textures, default: true
+		surrendered_servant_texture = true
+
+	[spells.archiving_spell]
+		#Archiving Spell Cost, default = 30
+		# Default: 30
+		# Range: > 0
+		archiving_cost = 30
+		#Time to cast Archiving Spell, default = 50
+		# Default: 50
+		# Range: 0 ~ 72000
+		archiving_duration = 50
+		#Archiving Spell Cooldown, default = 220
+		# Default: 220
+		# Range: > 0
+		archiving_cooldown = 220
+
+	[spells.ashen_field_spell]
+		#Ashen Field Spell Cost, default = 45
+		# Default: 45
+		# Range: > 0
+		ashen_field_cost = 45
+		#Time to cast Ashen Field Spell, default = 50
+		# Default: 50
+		# Range: 0 ~ 72000
+		ashen_field_duration = 50
+		#Ashen Field Spell Cooldown, default = 300
+		# Default: 300
+		# Range: > 0
+		ashen_field_cooldown = 300
+
+	[spells.magic_fire_spell]
+		#Magic Fire Spell Cost, default = 20
+		# Default: 20
+		# Range: > 0
+		magic_fire_cost = 20
+		#Time to cast Magic Fire Spell, default = 60
+		# Default: 60
+		# Range: 0 ~ 72000
+		magic_fire_duration = 60
+		#Magic Fire Spell Cooldown, default = 120
+		# Default: 120
+		# Range: > 0
+		magic_fire_cooldown = 120
+
+	[spells.surrendering_spell]
+		#Surrendering Spell Cost, default = 24
+		# Default: 30
+		# Range: > 0
+		surrendering_cost = 30
+		#Time to cast Surrendering Spell, default = 50
+		# Default: 50
+		# Range: 0 ~ 72000
+		surrendering_duration = 50
+		#Surrendering Spell Cooldown, default = 340
+		# Default: 340
+		# Range: > 0
+		surrendering_cooldown = 340
+		#Surrendering Spell Summon Down, default = 340
+		# Default: 340
+		# Range: 0 ~ 72000
+		surrendering_summon_down = 340
+		#Number of Surrendered Servants that an individual player can have in total, default = 8
+		# Default: 8
+		# Range: > 1
+		surrendering_limit = 8
+
+	[spells.skull_bolt_spell]
+		#Skull Bolt Spell Cost, default = 16
+		# Default: 16
+		# Range: > 0
+		skull_bolt_cost = 16
+		#Time to cast Skull Bolt Spell, default = 40
+		# Default: 40
+		# Range: 0 ~ 72000
+		skull_bolt_duration = 40
+		#Skull Bolt Spell Cooldown, default = 100
+		# Default: 100
+		# Range: > 0
+		skull_bolt_cooldown = 100
+
+	[spells.airborne_magma_spell]
+		#Airborne Magma Spell Cost, default = 24
+		# Default: 24
+		# Range: > 0
+		airborne_magma_cost = 24
+		#Time to cast Airborne Magma Spell, default = 60
+		# Default: 60
+		# Range: 0 ~ 72000
+		airborne_magma_duration = 60
+		#Airborne Magma Spell Cooldown, default = 160
+		# Default: 160
+		# Range: > 0
+		airborne_magma_cooldown = 160
+		#How much base damage Flying Magma deals when directly hitting a mob, default = 12.0
+		# Default: 12.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		airborne_magma_damage = 12.0

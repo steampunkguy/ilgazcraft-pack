@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "immersiveengineering:hammer_crushing",
+  "input": {
+    "tag": "c:ores/platinum"
+  },
+  "result": {
+    "tag": "c:dusts/platinum"
+  }
+}

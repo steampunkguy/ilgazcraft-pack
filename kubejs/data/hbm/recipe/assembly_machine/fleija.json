@@ -1,0 +1,37 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fleija",
+  "input_items": [
+    {
+      "material": "aluminium",
+      "shape": "shell"
+    },
+    {
+      "ingredient": "hbm:fins_quad_titanium"
+    },
+    {
+      "ingredient": "hbm:circuit_controller"
+    },
+    {
+      "ingredient": "#c:dyes/white",
+      "count": 4
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_fleija"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 54272,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

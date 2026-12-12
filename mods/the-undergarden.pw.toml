@@ -1,0 +1,14 @@
+name = "The Undergarden"
+filename = "The_Undergarden-1.21.1-0.9.7.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "394e6cde05cb6894e90786df2c9a09ce668ed421"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9627936
+project-id = 379849

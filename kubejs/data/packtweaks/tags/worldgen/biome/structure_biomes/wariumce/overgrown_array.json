@@ -1,0 +1,44 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:plains",
+                   "minecraft:meadow",
+                   "minecraft:cherry_grove",
+                   "minecraft:mangrove_swamp",
+                   "minecraft:swamp",
+                   "minecraft:bamboo_jungle",
+                   "minecraft:jungle",
+                   "minecraft:sparse_jungle",
+                   "minecraft:birch_forest",
+                   "minecraft:crimson_forest",
+                   "minecraft:dark_forest",
+                   "minecraft:flower_forest",
+                   "minecraft:forest",
+                   "minecraft:old_growth_birch_forest",
+                   "minecraft:windswept_forest",
+                   {
+                       "id":  "#c:is_birch_forest",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#c:is_flower_forest",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#c:is_plains",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#c:is_swamp",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#minecraft:is_forest",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#minecraft:is_jungle",
+                       "required":  false
+                   }
+               ]
+}

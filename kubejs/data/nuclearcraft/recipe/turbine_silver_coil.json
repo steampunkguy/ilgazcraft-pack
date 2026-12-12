@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nuclearcraft_turbine",
+  "key": {
+    "S": {
+      "tag": "c:storage_blocks/stainless_steel"
+    },
+    "B": {
+      "tag": "c:storage_blocks/silver"
+    }
+  },
+  "pattern": [
+    "SBS",
+    "SBS",
+    "SBS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "nuclearcraft:turbine_silver_coil"
+  }
+}

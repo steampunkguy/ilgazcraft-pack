@@ -1,0 +1,139 @@
+["Servant Limits"]
+	#Maximum number of Murmur Servants that can be summoned (Default: 16)
+	# Default: 16
+	# Range: 1 ~ 100
+	murmurServantLimit = 16
+	#Maximum number of Urbhadhach Servants that can be summoned (Default: 8)
+	# Default: 8
+	# Range: 1 ~ 100
+	urbhadhachServantLimit = 8
+	#Maximum number of Heresiarch Servants that can be summoned (Default: 3)
+	# Default: 3
+	# Range: 1 ~ 100
+	heresiarchServantLimit = 3
+	#Maximum number of Thrasher Servants that can be summoned (Default: 10)
+	# Default: 10
+	# Range: 1 ~ 100
+	thrasherServantLimit = 10
+	#Maximum number of Great Thrasher Servants that can be summoned (Default: 7)
+	# Default: 3
+	# Range: 1 ~ 100
+	greatThrasherServantLimit = 3
+	#Maximum number of Mutant Wither Skeleton Servants that can be summoned (Default: 2)
+	# Default: 2
+	# Range: 1 ~ 100
+	mutantWitherSkeletonServantLimit = 2
+	#Maximum number of Mutant Hoglin Servants that can be summoned (Default: 2)
+	# Default: 2
+	# Range: 1 ~ 100
+	mutantHoglinServantLimit = 2
+	#Maximum number of Overgrown Colossus Servants that can be summoned (Default: 2)
+	# Default: 2
+	# Range: 1 ~ 100
+	overgrownColossusServantLimit = 2
+
+[Mechanics]
+	#Whether Apostles spawn with Acolyte servants in the Nether Sabbath Ritual (Default: false)
+	apostleSpawnAcolyte = false
+	#Whether Heresiarch Servants can apply Hysteria effect to nearby cultist servants (Default: true)
+	heresiarchHysteriaEnabled = true
+	#Whether Villagers are able to become secret Cultists (Default: true)
+	cultistSpread = false
+	#Maximum health for mobs that Channeller can steal/control (Default: 40)
+	# Default: 40
+	# Range: 1 ~ 1000
+	channellerMaxStealHealth = 40
+	#Whether Obsidian Monolith can convert nearby villagers/witches/wandering traders into cultists (Default: true)
+	monolithConversionEnabled = true
+	#How many seconds it takes for a villager to be converted near an Obsidian Monolith (Default: 300)
+	# Default: 300
+	# Range: 10 ~ 3600
+	monolithConversionTime = 300
+	#Natural spawn weight for Beldam/Fanatic/Zealot (0 to disable, Default: 5)
+	# Default: 5
+	# Range: 0 ~ 100
+	cultistSpawnWeight = 5
+	#Minimum group size for cultist natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	cultistSpawnMinCount = 1
+	#Maximum group size for cultist natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	cultistSpawnMaxCount = 1
+	#Natural spawn weight for Beldam (0 to disable, Default: 5)
+	# Default: 5
+	# Range: 0 ~ 100
+	beldamSpawnWeight = 5
+	#Minimum group size for Beldam natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	beldamSpawnMinCount = 1
+	#Maximum group size for Beldam natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	beldamSpawnMaxCount = 1
+	#Natural spawn weight for Fanatic (0 to disable, Default: 10)
+	# Default: 10
+	# Range: 0 ~ 100
+	fanaticSpawnWeight = 10
+	#Minimum group size for Fanatic natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	fanaticSpawnMinCount = 1
+	#Maximum group size for Fanatic natural spawn (Default: 4)
+	# Default: 4
+	# Range: 1 ~ 10
+	fanaticSpawnMaxCount = 4
+	#Natural spawn weight for Zealot (0 to disable, Default: 7)
+	# Default: 7
+	# Range: 0 ~ 100
+	zealotSpawnWeight = 7
+	#Minimum group size for Zealot natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	zealotSpawnMinCount = 1
+	#Maximum group size for Zealot natural spawn (Default: 2)
+	# Default: 2
+	# Range: 1 ~ 10
+	zealotSpawnMaxCount = 2
+	#Natural spawn weight for Urbhadhach (0 to disable, Default: 12)
+	# Default: 12
+	# Range: 0 ~ 100
+	urbhadhachSpawnWeight = 12
+	#Minimum group size for Urbhadhach natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	urbhadhachSpawnMinCount = 1
+	#Maximum group size for Urbhadhach natural spawn (Default: 1)
+	# Default: 1
+	# Range: 1 ~ 10
+	urbhadhachSpawnMaxCount = 1
+	#How many ticks it takes for a baby Piglin Servant to grow up, Default: 12000 (10 minutes)
+	# Default: 12000
+	# Range: > 1
+	piglinServantBabyGrowthTime = 12000
+	#How much melee damage a Piglin Servant needs to evolve into a Brute, Default: 100
+	# Default: 100
+	# Range: > 1
+	piglinServantEvolutionDamage = 100
+	#How much melee damage a Brute needs to evolve into Strong, Default: 180
+	# Default: 180
+	# Range: > 1
+	piglinBruteServantEvolutionDamage = 180
+	#How much melee damage a Strong Brute needs to evolve into Elite, Default: 260
+	# Default: 260
+	# Range: > 1
+	strongPiglinBruteServantEvolutionDamage = 260
+	#How much ranged damage a Piglin Servant needs to evolve into a Hunter, Default: 60
+	# Default: 60
+	# Range: > 1
+	piglinServantRangedEvolutionDamage = 60
+	#How much ranged damage a Hunter needs to evolve into Strong, Default: 80
+	# Default: 80
+	# Range: > 1
+	piglinHunterServantEvolutionDamage = 80
+	#How much ranged damage a Strong Hunter needs to evolve into Elite, Default: 160
+	# Default: 160
+	# Range: > 1
+	strongPiglinHunterServantEvolutionDamage = 160

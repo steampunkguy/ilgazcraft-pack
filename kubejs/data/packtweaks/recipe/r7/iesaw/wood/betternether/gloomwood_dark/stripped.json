@@ -1,0 +1,32 @@
+{
+  "type": "immersiveengineering:sawmill",
+  "energy": 800,
+  "input": [
+    {
+      "item": "betternether:gloomwood_dark_stripped_bark"
+    },
+    {
+      "item": "betternether:gloomwood_dark_stripped_log"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "betternether:gloomwood_dark_planks"
+  },
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "strippingSecondaries": [],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "betternether"
+    }
+  ]
+}

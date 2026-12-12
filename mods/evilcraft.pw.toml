@@ -1,0 +1,14 @@
+name = "EvilCraft"
+filename = "evilcraft-1.21.1-neoforge-1.2.103.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "3b5ea325ce2d82e5882b4d104d341ca80637ff46"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9775993
+project-id = 74610

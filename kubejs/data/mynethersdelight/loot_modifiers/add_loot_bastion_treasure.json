@@ -1,0 +1,11 @@
+{
+  "__comment": "Pack fix 2026-12-06: Farmer's Delight 1.3.4 renamed this modifier's \"lootTable\" key to \"table\", so the mod's own copy was rejected and its chest loot never got added.",
+  "type": "farmersdelight:add_loot_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/bastion_treasure"
+    }
+  ],
+  "table": "mynethersdelight:chests/mnd_bastion_treasure"
+}

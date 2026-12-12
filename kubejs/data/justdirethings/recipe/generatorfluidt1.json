@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "justdirethings",
+  "key": {
+    "g": {
+      "item": "justdirethings:blazegold_ingot"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "b": {
+      "item": "minecraft:bucket"
+    },
+    "f": {
+      "item": "minecraft:blast_furnace"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    "gEg",
+    "bfb",
+    "gSg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:generatorfluidt1"
+  }
+}

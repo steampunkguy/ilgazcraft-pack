@@ -1,0 +1,28 @@
+{
+  "result": {
+    "id": "inventorypets:pet_pixie"
+  },
+  "pattern": [
+    "OFO",
+    "EDE",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:ingots/manasteel"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "F": {
+      "item": "inventorypets:nugget_emerald"
+    },
+    "G": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "O": {
+      "item": "minecraft:gold_ingot"
+    }
+  }
+}

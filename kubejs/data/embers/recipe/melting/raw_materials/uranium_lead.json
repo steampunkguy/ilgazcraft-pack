@@ -1,0 +1,19 @@
+{
+  "type": "embers:melting",
+  "bonus": {
+    "amount": 10,
+    "tag": "c:molten_lead"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "input": {
+    "tag": "c:raw_materials/uranium"
+  },
+  "output": {
+    "amount": 120,
+    "tag": "c:molten_uranium"
+  }
+}

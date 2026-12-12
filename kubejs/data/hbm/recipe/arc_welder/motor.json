@@ -1,0 +1,25 @@
+{
+  "type": "hbm:arc_welder",
+  "ingredients": [
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 2
+    },
+    {
+      "material": "red_copper",
+      "shape": "densewire",
+      "count": 2
+    },
+    {
+      "ingredient": "oritech:motor",
+      "count": 1
+    }
+  ],
+  "output": {
+    "id": "hbm:motor",
+    "count": 2
+  },
+  "duration": 100,
+  "consumption": 400,
+  "order": 0
+}

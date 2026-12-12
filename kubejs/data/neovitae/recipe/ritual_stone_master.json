@@ -1,0 +1,33 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "o": {
+      "tag": "c:obsidians"
+    },
+    "T": {
+      "item": "neovitae:tabula_animata"
+    },
+    "s": {
+      "item": "neovitae:ritual_stone"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "X": {
+      "item": "deeperdarker:soul_crystal"
+    },
+    "c": {
+      "type": "neovitae:orb_tier",
+      "tier": 2
+    }
+  },
+  "pattern": [
+    "oTsTo",
+    "sHcHs",
+    "XsTsX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "neovitae:master_ritual_stone"
+  }
+}

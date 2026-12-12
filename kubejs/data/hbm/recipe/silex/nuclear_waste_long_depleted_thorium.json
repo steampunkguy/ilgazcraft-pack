@@ -1,0 +1,28 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:nuclear_waste_long_depleted_thorium"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "mekanism:nugget_lead",
+      "weight": 35
+    },
+    {
+      "data": "hbm:nugget_bismuth",
+      "weight": 40
+    },
+    {
+      "data": "hbm:dust_tiny",
+      "weight": 15
+    },
+    {
+      "data": "hbm:nuclear_waste_tiny",
+      "weight": 10
+    }
+  ],
+  "order": 289
+}

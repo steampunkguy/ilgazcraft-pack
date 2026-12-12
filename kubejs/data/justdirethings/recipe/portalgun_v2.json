@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "justdirethings",
+  "key": {
+    "b": {
+      "item": "justdirethings:blazegold_ingot"
+    },
+    "c": {
+      "item": "justdirethings:celestigem"
+    },
+    "e": {
+      "item": "justdirethings:portal_fluid_catalyst"
+    },
+    "f": {
+      "item": "justdirethings:fluid_canister"
+    },
+    "Z": {
+      "item": "theurgy:mercury_shard"
+    }
+  },
+  "pattern": [
+    " Zc",
+    "beb",
+    "bf "
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:portalgun_v2"
+  }
+}

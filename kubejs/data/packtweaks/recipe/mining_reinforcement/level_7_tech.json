@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ETE",
+    "QNQ",
+    "ETE"
+  ],
+  "key": {
+    "E": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "T": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "result": {
+    "id": "packtweaks:mining_reinforcement_7",
+    "count": 1
+  }
+}

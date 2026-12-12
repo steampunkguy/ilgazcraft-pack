@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gateways"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "G": {
+      "item": "minecraft:ghast_tear"
+    },
+    "A": {
+      "item": "apotheosis:arcane_sands"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "F": {
+      "item": "twilightforest:fiery_ingot"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ],
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    }
+  },
+  "pattern": [
+    "BGB",
+    "AEA",
+    "FKR"
+  ],
+  "result": {
+    "components": {
+      "gateways:gateway": "apotheosis:tiered/summit"
+    },
+    "count": 1,
+    "id": "gateways:gate_pearl"
+  }
+}

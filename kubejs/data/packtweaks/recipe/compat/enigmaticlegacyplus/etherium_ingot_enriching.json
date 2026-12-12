@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enigmaticlegacyplus"
+    }
+  ],
+  "type": "mekanism:enriching",
+  "input": {
+    "count": 1,
+    "item": "enigmaticlegacyplus:raw_etherium"
+  },
+  "output": {
+    "count": 1,
+    "id": "enigmaticlegacyplus:etherium_ingot"
+  }
+}

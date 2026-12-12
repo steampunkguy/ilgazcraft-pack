@@ -1,0 +1,142 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "path_9_bragging"
+	group: "42E6813E585CDC54"
+	icon: { count: 1, id: "packtweaks:mythic_sigil_3" }
+	id: "09EB4123E0C0ADEF"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["432765DDE7100B1B"]
+			id: "2D7C8BFB141BC3C8"
+			rewards: [{ id: "3BF50CD85CBD0534", type: "xp", xp: 50 }]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{ id: "7ADFCBF40F55EDDF", type: "checkmark" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "0C994F5B6A191AA0"
+			rewards: [{ id: "0D095C1E6176C688", type: "xp", xp: 500 }, { id: "39568493ABDDF260", item: { count: 1, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ id: "53918D328AACD494", item: { count: 1, id: "packtweaks:mythic_sigil_1" }, type: "item" }]
+			x: -4d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0C994F5B6A191AA0"]
+			id: "1A29275C45063676"
+			rewards: [{ id: "52EBFC5651A038E9", type: "xp", xp: 500 }, { id: "098CD7B618C1D14F", item: { count: 2, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ id: "5D7B5914C70A010D", item: { count: 1, id: "packtweaks:mythic_sigil_2" }, type: "item" }]
+			x: -4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1A29275C45063676"]
+			id: "768EBCCF79742801"
+			rewards: [{ id: "29FC590C5E570E07", type: "xp", xp: 500 }, { id: "7F64D93B91BF310A", item: { count: 5, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "hexagon"
+			tasks: [{ id: "1FAA9C7074132349", item: { count: 1, id: "packtweaks:mythic_sigil_3" }, type: "item" }]
+			x: -4d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "775D3F51C300FDEA"
+			rewards: [{ id: "7F3E1259A672C1B3", type: "xp", xp: 500 }, { id: "451828458BE255F3", item: { count: 1, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ entity: "cataclysm:the_harbinger", id: "6A687B8CD70A31B2", type: "kill", value: 1L }, { entity: "cataclysm:the_leviathan", id: "7C5466C187B72AC4", type: "kill", value: 1L }, { entity: "cataclysm:ancient_remnant", id: "2A1ED523BEB33497", type: "kill", value: 1L }, { entity: "cataclysm:maledictus", id: "0BA3037299B78623", type: "kill", value: 1L }]
+			x: 0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["775D3F51C300FDEA"]
+			id: "028791105C1E0437"
+			rewards: [{ id: "22236AFF8BAF8D09", type: "xp", xp: 500 }, { id: "65A4DC42BD3CE698", item: { count: 5, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ entity: "draconicevolution:draconic_guardian", id: "1C5CEAD45B648878", type: "kill", value: 1L }, { entity: "legendary_monsters:the_obliterator", id: "63BE3B8E01251FD8", type: "kill", value: 1L }, { entity: "legendary_monsters:annihilation_pursuer", id: "7BBFF898048D1EC3", type: "kill", value: 1L }, { entity: "twilight_endgame:ruler_of_the_land", id: "0E5A28B9A2D3B69A", type: "kill", value: 1L }, { entity: "macabre:baal", id: "12515D47884EFA7C", type: "kill", value: 1L }]
+			x: 0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["028791105C1E0437"]
+			id: "4698DC3F76C47E57"
+			rewards: [{ id: "5705E7F4DED59D9A", type: "xp", xp: 500 }, { id: "0181DB1749F34071", item: { count: 2, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ count: 30L, id: "4A24265CCDAE1543", item: { count: 1, id: "lidgazcraft:boss_trophy" }, type: "item" }]
+			x: 0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "1A532EB17EC252D0"
+			rewards: [{ id: "17374A3E61B69109", type: "xp", xp: 500 }, { id: "56440FBF485322E2", item: { count: 2, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ id: "510522256BAD0152", item: { count: 1, id: "draconicevolution:chaotic_chestpiece" }, type: "item" }, { id: "209C52E2F73B0331", item: { count: 1, id: "draconicevolution:chaotic_sword" }, type: "item" }, { id: "26A1608B0A3B4298", item: { count: 1, id: "draconicevolution:chaotic_pickaxe" }, type: "item" }]
+			x: 4d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "3180F16A02862864"
+			rewards: [{ id: "668421211B0F506E", type: "xp", xp: 500 }, { id: "78815896F4077DE6", item: { count: 2, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ id: "4C6CD69F67AEC035", item: { count: 1, id: "cataclysm:cursium_helmet" }, type: "item" }, { id: "5D326A27CD957461", item: { count: 1, id: "cataclysm:cursium_chestplate" }, type: "item" }, { id: "4A18830AEF86BEDF", item: { count: 1, id: "cataclysm:cursium_leggings" }, type: "item" }, { id: "7B090A3DDEC0184D", item: { count: 1, id: "cataclysm:cursium_boots" }, type: "item" }]
+			x: 4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "17C49142FE34A6F9"
+			rewards: [{ id: "401DC9F1CAFBDC65", type: "xp", xp: 500 }, { id: "23AAC3A696E6381A", item: { count: 2, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ id: "0497171AEBE29745", item: { count: 1, id: "draconicevolution:reactor_core" }, type: "item" }]
+			x: 6d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "3E760DACB15B48E0"
+			rewards: [{ id: "7A98A04133E86B53", type: "xp", xp: 500 }, { id: "7298AD14E11BC1A6", item: { count: 2, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ id: "4E06A45623932C8F", item: { count: 1, id: "elementalcraft:fireite_block" }, type: "item" }]
+			x: 6d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "4EF2F95CE4E9C247"
+			rewards: [{ id: "54B7651BFADDE330", type: "xp", xp: 500 }, { id: "5C0B47564D2A65B7", item: { count: 2, id: "lightmanscurrency:coin_diamond" }, type: "item" }]
+			shape: "circle"
+			tasks: [{ id: "0295AAF49242AF40", item: { count: 1, id: "extendedcrafting:ultimate_auto_table" }, type: "item" }]
+			x: 4d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2D7C8BFB141BC3C8"]
+			id: "03BC77505AA88BB0"
+			rewards: [{ id: "41EEB5CC571E288C", type: "xp", xp: 500 }]
+			shape: "circle"
+			tasks: [{ count: 2L, id: "5D677FAC50289B5B", item: { count: 1, id: "lightmanscurrency:coin_netherite" }, type: "item" }]
+			x: -6d
+			y: 3.5d
+		}
+		{
+			dependencies: ["768EBCCF79742801", "4698DC3F76C47E57", "1A532EB17EC252D0", "3180F16A02862864", "17C49142FE34A6F9", "3E760DACB15B48E0", "4EF2F95CE4E9C247", "03BC77505AA88BB0"]
+			dependency_requirement: "all_completed"
+			id: "51A653FC80C6EA55"
+			rewards: [{ id: "08147983088A9E91", type: "xp", xp: 500 }]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{ id: "52334FEDC835EE4A", type: "checkmark" }]
+			x: 0d
+			y: 9d
+		}
+	]
+}

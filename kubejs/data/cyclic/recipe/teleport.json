@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "vvv",
+    "ege",
+    "ccc"
+  ],
+  "key": {
+    "v": {
+      "item": "cyclic:conveyor"
+    },
+    "c": {
+      "item": "minecraft:calcite"
+    },
+    "e": {
+      "tag": "c:end_stones"
+    },
+    "g": {
+      "item": "theurgy:mercury_shard"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:teleport"
+  }
+}

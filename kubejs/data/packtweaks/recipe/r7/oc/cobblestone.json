@@ -1,0 +1,18 @@
+{
+  "type": "occultism:crushing",
+  "ingredient": {
+    "item": "minecraft:cobblestone"
+  },
+  "ignore_crushing_multiplier": true,
+  "result": {
+    "type": "occultism:item",
+    "count": 1,
+    "id": "minecraft:gravel"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    }
+  ]
+}

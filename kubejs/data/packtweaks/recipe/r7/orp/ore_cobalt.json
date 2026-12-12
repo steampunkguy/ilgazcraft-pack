@@ -1,0 +1,21 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:ores/cobalt"
+    }
+  ],
+  "time": 100,
+  "results": [
+    {
+      "count": 2,
+      "id": "tconstruct:raw_cobalt"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

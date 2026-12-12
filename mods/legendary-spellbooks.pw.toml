@@ -1,0 +1,14 @@
+name = "Legendary Spellbooks"
+filename = "legendary_spellbooks-neo-1.21.1-0.4.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "b25e711442bd6c7754c6c57dbc153b84fd61910a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10053502
+project-id = 1478875

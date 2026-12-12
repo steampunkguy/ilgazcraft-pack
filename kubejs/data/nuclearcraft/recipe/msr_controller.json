@@ -1,0 +1,35 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "L": {
+      "item": "nuclearcraft:fission_reactor_casing"
+    },
+    "P": {
+      "item": "nuclearcraft:plate_advanced"
+    },
+    "T": {
+      "item": "nuclearcraft:chemical_reactor"
+    },
+    "D": {
+      "item": "nuclearcraft:decay_hastener"
+    },
+    "X": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "Z": {
+      "item": "minecraft:cauldron"
+    },
+    "H": {
+      "item": "cataclysm:monstrous_horn"
+    }
+  },
+  "pattern": [
+    "LLPLPLL",
+    "TXHDHXT",
+    "LLXZXLL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:msr_controller"
+  }
+}

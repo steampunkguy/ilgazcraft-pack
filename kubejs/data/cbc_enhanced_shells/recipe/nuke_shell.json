@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HKH",
+    "QSQ",
+    "HKH"
+  ],
+  "key": {
+    "H": {
+      "item": "cbc_enhanced_shells:he_shell_mk5"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cbc_enhanced_shells:nuke_shell"
+  }
+}

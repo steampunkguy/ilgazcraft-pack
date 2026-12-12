@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C C",
+    "Z Z"
+  ],
+  "key": {
+    "C": {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    "Z": {
+      "tag": "c:ingots/deorum"
+    }
+  },
+  "result": {
+    "id": "irons_spellbooks:wizard_boots",
+    "count": 1
+  }
+}

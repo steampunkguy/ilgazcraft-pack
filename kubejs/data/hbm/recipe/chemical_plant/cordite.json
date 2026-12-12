@@ -1,0 +1,35 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.cordite",
+  "input_items": [
+    {
+      "ingredient": "#c:dusts/niter",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:dusts/wood",
+      "count": 2
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:gas",
+      "amount": 200
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:cordite",
+      "count": 4
+    }
+  ],
+  "duration": 40,
+  "power": 100,
+  "order": 70,
+  "requires": [
+    "!lbsm_simple_chemistry"
+  ],
+  "golem:requires": [
+    "!lbsm_simple_chemistry"
+  ]
+}

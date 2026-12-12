@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LWL",
+    "DND",
+    "LWL"
+  ],
+  "key": {
+    "L": {
+      "item": "botania:life_essence"
+    },
+    "W": {
+      "item": "elementalcraft:swift_alloy_ingot"
+    },
+    "D": {
+      "item": "elementalcraft:drenched_iron_ingot"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "packtweaks:mining_reinforcement_6",
+    "count": 1
+  }
+}

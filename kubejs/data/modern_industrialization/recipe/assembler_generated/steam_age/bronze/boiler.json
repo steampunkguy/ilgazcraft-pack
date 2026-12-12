@@ -1,0 +1,37 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 200,
+  "eu": 8,
+  "item_inputs": [
+    {
+      "amount": 2,
+      "tag": "c:plates/bronze"
+    },
+    {
+      "amount": 1,
+      "item": "modern_industrialization:bronze_tank"
+    },
+    {
+      "amount": 2,
+      "tag": "c:plates/steel"
+    },
+    {
+      "amount": 1,
+      "item": "minecraft:furnace"
+    },
+    {
+      "amount": 2,
+      "item": "modern_industrialization:fire_clay_bricks"
+    },
+    {
+      "amount": 1,
+      "item": "tfmg:steel_mechanism"
+    }
+  ],
+  "item_outputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:bronze_boiler"
+    }
+  ]
+}

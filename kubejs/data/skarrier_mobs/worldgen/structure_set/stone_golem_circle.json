@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "skarrier_mobs:stone_golem_circle",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 22,
+    "separation": 9,
+    "salt": 518608786
+  }
+}

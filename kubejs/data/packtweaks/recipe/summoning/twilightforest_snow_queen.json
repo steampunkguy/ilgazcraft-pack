@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:blue_ice"
+ },
+ "item_inputs": [
+  {
+   "item": "twilightforest:aurora_block",
+   "count": 16
+  },
+  {
+   "item": "minecraft:packed_ice",
+   "count": 8
+  },
+  {
+   "item": "minecraft:diamond",
+   "count": 4
+  },
+  {
+   "tag": "c:ingots/manasteel",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilightforest:snow_queen",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

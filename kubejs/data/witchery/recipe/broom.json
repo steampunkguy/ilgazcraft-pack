@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "witchery:alder_log"
+    },
+    "T": {
+      "item": "witchery:golden_thread"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "B": {
+      "item": "minecraft:hay_block"
+    }
+  },
+  "pattern": [
+    " L ",
+    "TLH",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "witchery:broom"
+  }
+}

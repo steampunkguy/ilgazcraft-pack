@@ -1,0 +1,288 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fg_acc_spellbooks"
+	group: "68396BDE04F8AA65"
+	icon: { count: 1, id: "minecraft:enchanted_book" }
+	id: "2AFC2C662DC78265"
+	images: [
+		{ id: "4E283185A527553F", x: 9.3d, y: 0d, width: 2.433d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1EE2ABE4FA2A6CB3", x: 13.1d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "290A624D69AAE6E8", x: 16.9d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "083C7126550240F1", x: 19.833d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5E353AE5260C1B93", x: 21.9d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6A902953AA2F975C", x: 25.772d, y: 0d, width: 5.378d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5A12147D723D1A5D", x: 14.106d, y: 1.2d, width: 29.411d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "34228ABDC7CE0AE4", x: 2.939d, y: 1.2d, width: 5.878d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1297C2DBC1AA6D0A", x: 14.106d, y: 4.8d, width: 29.411d, height: 5.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "1D1E8A8B82AAD2D0", x: 3.65d, y: 2.8d, width: 7.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "19BE6B653E433905", x: 14.106d, y: 8.9d, width: 29.411d, height: 2.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "557CC9C57569A738", x: 2.517d, y: 8.4d, width: 5.033d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "02CD12BC3291AE45", x: 14.106d, y: 11d, width: 29.411d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "248D0D1AC88EDFF6", x: 0.65d, y: 11d, width: 1.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "55716922DB3B74AE", x: 14.106d, y: 12.6d, width: 29.411d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "07F1A5BE93675716", x: 2.961d, y: 12.6d, width: 5.922d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3968915BD4584D85", x: 14.106d, y: 14.2d, width: 29.411d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "1EF63A517BFD4F37", x: 3.25d, y: 14.2d, width: 6.5d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7D5A3F0F94A91ECA"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "7A11D628563A212B", type: "checkmark" }]
+			x: 3.5999999999999996d
+			y: -0.2d
+		}
+		{
+			id: "03E8D950BC16046C"
+			optional: true
+			rewards: [{ id: "6DCB11194316024D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7833C9B4CC9D4669", item: { count: 1, id: "gtbcs_geomancy_plus:bluff_instruction_manual" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 1.2d
+		}
+		{
+			id: "4091BFC6DBF651CB"
+			optional: true
+			rewards: [{ id: "1631B2E89C357DC9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "558589FCFD920336", item: { count: 1, id: "gtbcs_geomancy_plus:codex_of_shattered_horizons" }, type: "item" }]
+			x: 9.299999999999999d
+			y: 1.2d
+		}
+		{
+			id: "38CCA7EEEA7B234D"
+			optional: true
+			rewards: [{ id: "19D668386004CA6F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3ECD02790CA2E0A5", item: { count: 1, id: "irons_spellbooks:netherite_spell_book" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 2.8d
+		}
+		{
+			id: "3C9DCE0A0B17FE4C"
+			optional: true
+			rewards: [{ id: "70B690DA3FC2C948", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0F5DAFC90201B86B", item: { count: 1, id: "irons_spellbooks:gold_spell_book" }, type: "item" }]
+			x: 9.299999999999999d
+			y: 2.8d
+		}
+		{
+			id: "0118D6D3C5FDC06F"
+			optional: true
+			rewards: [{ id: "2BBAE34D26F665B9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0607EF2848BF7AC7", item: { count: 1, id: "irons_spellbooks:blaze_spell_book" }, type: "item" }]
+			x: 10.299999999999999d
+			y: 2.8d
+		}
+		{
+			id: "3B2622A0AB54A769"
+			optional: true
+			rewards: [{ id: "2B2ED1A19F0FE9D9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "6B5A0834BADC7180", item: { count: 1, id: "irons_spellbooks:dragonskin_spell_book" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 3.8d
+		}
+		{
+			id: "3ADD8D9950375B13"
+			optional: true
+			rewards: [{ id: "5DB8D7FB541EB087", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "6085C0D04C2814C0", item: { count: 1, id: "irons_spellbooks:druidic_spell_book" }, type: "item" }]
+			x: 9.299999999999999d
+			y: 3.8d
+		}
+		{
+			id: "551EECD841B3B946"
+			optional: true
+			rewards: [{ id: "786737346047633E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2E9C0960E106A657", item: { count: 1, id: "irons_spellbooks:diamond_spell_book" }, type: "item" }]
+			x: 10.299999999999999d
+			y: 3.8d
+		}
+		{
+			id: "45DD38F11CDAFE97"
+			optional: true
+			rewards: [{ id: "67C5BB6744F35823", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0E035E3D3CFCD9E2", item: { count: 1, id: "irons_spellbooks:copper_spell_book" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 4.8d
+		}
+		{
+			id: "303B92F5D0952C94"
+			optional: true
+			rewards: [{ id: "5C63ED29ED5BA2F7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0534129F576C15D8", item: { count: 1, id: "irons_spellbooks:ice_spell_book" }, type: "item" }]
+			x: 9.299999999999999d
+			y: 4.8d
+		}
+		{
+			id: "6E2FC5E4D8AA60DE"
+			optional: true
+			rewards: [{ id: "07A0138E65CEDB01", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "62B0070372CF7DD9", item: { count: 1, id: "irons_spellbooks:evoker_spell_book" }, type: "item" }]
+			x: 10.299999999999999d
+			y: 4.8d
+		}
+		{
+			id: "2ED964D8623235E2"
+			optional: true
+			rewards: [{ id: "70943EF3DF4E07A4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "39A0DC810485C081", item: { count: 1, id: "irons_spellbooks:iron_spell_book" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 5.8d
+		}
+		{
+			id: "651C6ECA2B77D01E"
+			optional: true
+			rewards: [{ id: "4024FABB4139E969", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "39024BDAC1385D22", item: { count: 1, id: "irons_spellbooks:rotten_spell_book" }, type: "item" }]
+			x: 9.299999999999999d
+			y: 5.8d
+		}
+		{
+			id: "1B6C5D9909E4E02C"
+			optional: true
+			rewards: [{ id: "51CFC4639984C708", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7B3275598FF855B7", item: { count: 1, id: "irons_spellbooks:cursed_doll_spell_book" }, type: "item" }]
+			x: 10.299999999999999d
+			y: 5.8d
+		}
+		{
+			id: "7986E6B594E354BC"
+			optional: true
+			rewards: [{ id: "41A5CD15DBFF9AD1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3080E5B39DA07A4A", item: { count: 1, id: "irons_spellbooks:villager_spell_book" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 6.8d
+		}
+		{
+			id: "0694FD8EB3B58CA5"
+			optional: true
+			rewards: [{ id: "1E61A9B66B08FB8E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5EFE3229AEEE2C74", item: { count: 1, id: "irons_spellbooks:necronomicon_spell_book" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 2.8d
+		}
+		{
+			id: "72454AF0B2EBFB77"
+			optional: true
+			rewards: [{ id: "16F86361E5821208", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "678A9B364C05CA2B", item: { count: 1, id: "twilight_spellbooks:lichs_secret" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 8.399999999999999d
+		}
+		{
+			id: "013BD42EB444E746"
+			optional: true
+			rewards: [{ id: "121702B4B055C6B0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3A3E24E0BF610FAB", item: { count: 1, id: "twilight_spellbooks:minoshroom_fury" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 8.399999999999999d
+		}
+		{
+			id: "5B022459A00B31DC"
+			optional: true
+			rewards: [{ id: "477EFFD22796817E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7DE04246DB4649E9", item: { count: 1, id: "twilight_spellbooks:nagas_grimoire" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 8.399999999999999d
+		}
+		{
+			id: "752EEBD0096BB22F"
+			optional: true
+			rewards: [{ id: "2577D8DC582F6CE2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "77AB7EB0615F88F1", item: { count: 1, id: "twilight_spellbooks:steeleaf_spell_book" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 9.399999999999999d
+		}
+		{
+			id: "57D917B22FFF869F"
+			optional: true
+			rewards: [{ id: "18177BF65F676607", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1C114E7E53FF465C", item: { count: 1, id: "twilight_spellbooks:hydra_codex" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 8.399999999999999d
+		}
+		{
+			id: "4B92A1120F1C1C42"
+			optional: true
+			rewards: [{ id: "1A5189D368E83466", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0FC4294F52952CBF", item: { count: 1, id: "twilight_spellbooks:ironwood_spell_book" }, type: "item" }]
+			x: 16.9d
+			y: 8.399999999999999d
+		}
+		{
+			id: "72DCE48CC8314536"
+			optional: true
+			rewards: [{ id: "7ED7B72C023DCBCE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0E1130D386BC30A0", item: { count: 1, id: "twilight_spellbooks:knights_memories" }, type: "item" }]
+			x: 17.9d
+			y: 8.399999999999999d
+		}
+		{
+			id: "40AE559CD591CAA3"
+			optional: true
+			rewards: [{ id: "404D15458CAD8A24", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2215FFFA7313D32F", item: { count: 1, id: "twilight_spellbooks:queens_diary" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 9.399999999999999d
+		}
+		{
+			id: "692F68F61A5EF783"
+			optional: true
+			rewards: [{ id: "23B152C3BE92B4DF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "132D2F34B8C149F4", item: { count: 1, id: "twilight_spellbooks:urghast_chronicle" }, type: "item" }]
+			x: 16.9d
+			y: 9.399999999999999d
+		}
+		{
+			id: "2F5D66249CE08BD2"
+			optional: true
+			rewards: [{ id: "42F996ED27364F96", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "65832A65C6EF44F1", item: { count: 1, id: "twilight_spellbooks:yetis_scream" }, type: "item" }]
+			x: 17.9d
+			y: 9.399999999999999d
+		}
+		{
+			id: "096316C864E3042D"
+			optional: true
+			rewards: [{ id: "0161A95189461B8C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "413F2EC195532B75", item: { count: 1, id: "twilight_spellbooks:fiery_spell_book" }, type: "item" }]
+			x: 19.7d
+			y: 8.399999999999999d
+		}
+		{
+			id: "00D1C714DD217157"
+			optional: true
+			rewards: [{ id: "74A24CE495654794", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7EFDD6B2255D7A66", item: { count: 1, id: "gaze:encyclopedia_unveiled" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 10.999999999999998d
+		}
+		{
+			id: "5364BFF93A45BB65"
+			optional: true
+			rewards: [{ id: "11FB7B7EE153F194", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3D86B8E9113D202B", item: { count: 1, id: "legendary_spellbooks:stormbound_grimoire" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 12.599999999999998d
+		}
+		{
+			id: "5F3C81F1326E04CF"
+			optional: true
+			rewards: [{ id: "53ED0D50CF1FCFA2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "157BC3BCA6EE1C0B", item: { count: 1, id: "legendary_spellbooks:annihilators_protocol" }, type: "item" }]
+			x: 21.766666666666666d
+			y: 12.599999999999998d
+		}
+		{
+			id: "1B7DD296AFF0BC5D"
+			optional: true
+			rewards: [{ id: "672F33C3FF348CE6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4DF26B8F2E2EF95E", item: { count: 1, id: "alexs_caves_spellbooks:dinosaurium" }, type: "item" }]
+			x: 23.833333333333332d
+			y: 14.199999999999998d
+		}
+	]
+}

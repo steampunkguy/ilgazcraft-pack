@@ -1,0 +1,14 @@
+name = "Enigmatic Legacy Plus"
+filename = "enigmaticlegacyplus-1.21.1-1.1.2.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "717add3fabab571b88d97eadcfabafe6a27ad1e8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9141458
+project-id = 1391021

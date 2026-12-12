@@ -1,0 +1,22 @@
+{
+  "type": "nuclearcraft:manufactory",
+  "energy_per_tick": 50,
+  "item_inputs": [
+    {
+      "count": 1,
+      "tag": "c:ingots/silicon"
+    }
+  ],
+  "item_outputs": [
+    {
+      "tag": "c:dusts/silicon"
+    }
+  ],
+  "process_time": 240,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
+    }
+  ]
+}

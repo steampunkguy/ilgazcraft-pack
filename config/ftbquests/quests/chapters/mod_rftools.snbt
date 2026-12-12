@@ -1,0 +1,525 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_rftools"
+	group: "7CBB50AB2FEC3FBF"
+	icon: { count: 1, id: "rftoolsbase:machine_frame" }
+	id: "494E3781B21B65DE"
+	images: [
+		{ id: "1C2FCCFF2B27A731", x: 2.625d, y: -0.4d, width: 7.15d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "5E24D8DA60712FF3", x: 1.625d, y: -2.8d, width: 4.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5D9A9FDB7E15AC7B", x: 5.05d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "38A2EB71E7E02398", x: 10.9d, y: -0.4d, width: 7.4d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "2836954076C46772", x: 10.575d, y: -2.8d, width: 4.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "661523A92992F1DD", x: 13.75d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2F435B2373560061", x: 18.15d, y: -0.4d, width: 5.1d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "79B4BB5455DB464B", x: 16.875d, y: -2.8d, width: 2.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "174E800EED7B3048", x: 18.7d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3DAAAB27F9E828DB", x: 26.775d, y: -0.4d, width: 8.75d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "3A5AFF6D265DA5E0", x: 25.775d, y: -2.8d, width: 6.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "36EDF194B01FA089", x: 30d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "33D3BE3EBBD25A98", x: 34.7d, y: -0.4d, width: 5.1d, height: 2.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "21E85A8A161E7C6D", x: 34d, y: -1.3d, width: 3.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "324E8517608C267C", x: 36.4d, y: -1.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7D23A6E65E87B25C", x: 41.6d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "4455A434A4691231", x: 40.9d, y: -2.8d, width: 3.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "444927BB961F1C33", x: 43.35d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4E8618F63EBF969A", x: 49.6d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "3B65E2FFC4A0629D", x: 47.3d, y: -2.8d, width: 1.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1BF59EEEF4B5423A", x: 49.717d, y: -2.75d, width: 2.733d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1FC292B3C1CA61E8", x: 60d, y: -0.4d, width: 11.5d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "2198DAC29248154A", x: 57.35d, y: -2.8d, width: 4.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "72F299C565806B16", x: 60.25d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "55A05240985B288F", x: -1.15d, y: -4.7d, width: 4.1d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 0
+	quest_links: [
+		{ id: "7DC3258BC5B2AF31", linked_quest: "7CA9D2CF72D74CB4", x: 7.7d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "2C9296DA17AE254E", linked_quest: "71F00B0E1D9AA8CE", x: 38.75d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "33A1C8630962C9AE", linked_quest: "6F0530C76D61AAF0", x: 54.75d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "79D483615D60EC0C", linked_quest: "43216F8838CF6019", x: 8.15d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "2606FCE1CBA58F5C", linked_quest: "4C3A978CCF09DDAE", x: 39.2d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "183E066942FC19F1", linked_quest: "1AFB00BF985177E5", x: 39.2d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "67AEE3185980BBB7", linked_quest: "0932EC70EEA51C62", x: 39.2d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "25FF69FB2386BE57", linked_quest: "2038D25779F42880", x: 58.4d, y: -1.5d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "766FB4920282A373"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "16BF4A93034DCDCF", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			id: "33FFD487A8AFB887"
+			rewards: [{ count: 8, id: "0D66AC6BF3909A92", item: { count: 1, id: "minecraft:glowstone_dust" }, type: "item" }, { id: "2DA2812E7FA38A65", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ count: 8L, id: "368547887A1867DF", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, type: "item" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["33FFD487A8AFB887"]
+			id: "4C0FFA5DD2024CB0"
+			rewards: [{ count: 4, id: "3461386C868465B1", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "1DC509A1F0AD682E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "412FFEFC00D76DDD", item: { count: 1, id: "rftoolsbase:smartwrench" }, type: "item" }]
+			x: 1.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["33FFD487A8AFB887"]
+			id: "2C47487810FBCC0C"
+			rewards: [{ count: 9, id: "05F93138285595C8", item: { count: 1, id: "minecraft:gold_nugget" }, type: "item" }, { id: "75944E50D852C190", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "4D8461859FCFC46C", item: { count: 1, id: "rftoolsbase:machine_base" }, type: "item" }]
+			x: 1.6d
+			y: 0d
+		}
+		{
+			dependencies: ["33FFD487A8AFB887"]
+			icon: { count: 1, id: "rftoolsbase:infused_diamond" }
+			id: "5862383E0BA50974"
+			rewards: [{ count: 8, id: "1EC48BB1FFCDECA6", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, type: "item" }, { id: "1FA5F2C8F790A9B3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "09DDF573F9F61975", item: { count: 1, id: "rftoolsbase:infused_diamond" }, type: "item" }, { count: 1L, id: "2FDE1B944B69F87F", item: { count: 1, id: "rftoolsbase:infused_enderpearl" }, type: "item" }]
+			x: 1.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2C47487810FBCC0C"]
+			id: "032C92C5FA232FAE"
+			optional: true
+			rewards: [{ id: "2167D4D0864D4769", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "7EF5A4D9D56BB5EF", item: { count: 1, id: "rftoolsbase:information_screen" }, type: "item" }]
+			x: 3.2d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2C47487810FBCC0C"]
+			icon: { count: 1, id: "rftoolsutility:redstone_transmitter" }
+			id: "3213CDD1235AECD5"
+			rewards: [{ count: 2, id: "3D4D6D49EA280476", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }, { id: "6B70524FC752F985", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4390EA910EAF775F", item: { count: 1, id: "rftoolsutility:redstone_transmitter" }, type: "item" }, { count: 1L, id: "3A210DDFBCA7520B", item: { count: 1, id: "rftoolsutility:redstone_receiver" }, type: "item" }]
+			x: 3.2d
+			y: 0d
+		}
+		{
+			dependencies: ["2C47487810FBCC0C"]
+			icon: { count: 1, id: "rftoolsutility:sequencer" }
+			id: "585327D4C7A8247B"
+			optional: true
+			rewards: [{ id: "20F793C34689BEAB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "537209D58539C73F", item: { count: 1, id: "rftoolsutility:timer" }, type: "item" }]
+			x: 3.2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3213CDD1235AECD5"]
+			icon: { count: 1, id: "rftoolsbase:tablet" }
+			id: "1164BF2A42DD3033"
+			optional: true
+			rewards: [{ id: "63F4A69F78BE592D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "11C555F2567A9CDB", item: { count: 1, id: "rftoolsutility:redstone_information" }, type: "item" }, { count: 1L, id: "1A55EFFCD885AC0F", item: { count: 1, id: "rftoolsbase:tablet" }, type: "item" }]
+			x: 4.8d
+			y: 0d
+		}
+		{
+			dependencies: ["43216F8838CF6019"]
+			id: "15A09287D1A78782"
+			rewards: [{ count: 16, id: "4EC144730B6D875C", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, type: "item" }, { id: "183032298CEE5627", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "133CB9A3960AE3B4", item: { count: 1, id: "rftoolsbase:machine_infuser" }, type: "item" }]
+			x: 9.75d
+			y: 0d
+		}
+		{
+			dependencies: ["43216F8838CF6019"]
+			id: "65107C7C7867CF2D"
+			optional: true
+			rewards: [{ id: "7F25933BBEE6DB47", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3FC4A0F036D2FB61", item: { count: 1, id: "rftoolsutility:tank" }, type: "item" }]
+			x: 9.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["43216F8838CF6019"]
+			id: "18B68CC69D9FE915"
+			rewards: [{ count: 4, id: "2C6655C92A4924F3", item: { count: 1, id: "minecraft:redstone_torch" }, type: "item" }, { id: "28C98641062D3898", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "0AE6F85F57725944", item: { count: 1, id: "rftoolsutility:crafter1" }, type: "item" }]
+			x: 9.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["18B68CC69D9FE915"]
+			id: "326591D414C924D4"
+			optional: true
+			rewards: [{ id: "28C4C5099E8433D2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "260E2E5F56AD5DF5", item: { count: 1, id: "rftoolsutility:crafter2" }, type: "item" }]
+			x: 11.35d
+			y: 1.5d
+		}
+		{
+			dependencies: ["326591D414C924D4"]
+			id: "7DA37A7AA1B8CF3B"
+			optional: true
+			rewards: [{ id: "4126EA927455D3C5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2EE6C83117CFBB96", item: { count: 1, id: "rftoolsutility:crafter3" }, type: "item" }]
+			x: 12.95d
+			y: 1.5d
+		}
+		{
+			dependencies: ["43216F8838CF6019"]
+			hide_dependency_lines: true
+			id: "7D38C6851C81A50E"
+			rewards: [{ count: 16, id: "6AF1D912A7FDF81F", item: { count: 1, id: "minecraft:glass" }, type: "item" }, { id: "3DBAF7FDC68E19D0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4EE54DF85F11286C", item: { count: 1, id: "rftoolsutility:screen_controller" }, type: "item" }]
+			x: 16.55d
+			y: 0d
+		}
+		{
+			dependencies: ["7D38C6851C81A50E"]
+			id: "57B47DC58B2204CD"
+			rewards: [{ count: 2, id: "2C471D278E987895", item: { count: 1, id: "rftoolsbase:machine_base" }, type: "item" }, { id: "3D17CCF45E5C3DD4", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6DB6BF9C0D1E462A", item: { count: 1, id: "rftoolsutility:screen" }, type: "item" }]
+			x: 18.15d
+			y: 0d
+		}
+		{
+			dependencies: ["57B47DC58B2204CD"]
+			id: "440CBCEEC04C9C32"
+			rewards: [{ count: 8, id: "3F4F83492E521881", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "23AF9A7FC4B4C78C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "30CD05F4483FFD4C", item: { count: 1, id: "rftoolsutility:energy_module" }, type: "item" }]
+			x: 19.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["57B47DC58B2204CD"]
+			id: "5A312A6521D22053"
+			optional: true
+			rewards: [{ id: "5347197E5C924279", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "021C3F95AAE5968F", item: { count: 1, id: "rftoolsutility:machineinformation_module" }, type: "item" }]
+			x: 19.75d
+			y: 0d
+		}
+		{
+			dependencies: ["57B47DC58B2204CD"]
+			id: "4F9E28CB59E44FF7"
+			optional: true
+			rewards: [{ id: "335967DD732F089C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "235244F34D2F151B", item: { count: 1, id: "rftoolsutility:button_module" }, type: "item" }]
+			x: 19.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["57B47DC58B2204CD"]
+			id: "77CF983FA49387A7"
+			optional: true
+			rewards: [{ id: "0AB840D8146F0F46", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "08009B84B8914167", item: { count: 1, id: "rftoolsutility:screen_link" }, type: "item" }]
+			x: 18.15d
+			y: 1.5d
+		}
+		{
+			dependencies: ["43216F8838CF6019"]
+			hide_dependency_lines: true
+			id: "456B60A866C23FC0"
+			rewards: [{ count: 4, id: "02C69011D740DB74", item: { count: 1, id: "minecraft:glass_bottle" }, type: "item" }, { id: "017EA8ED93178473", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4E56E373FF6E4C97", item: { count: 1, id: "rftoolsutility:syringe" }, type: "item" }]
+			x: 23.35d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5862383E0BA50974"]
+			hide_dependency_lines: true
+			id: "0433BA0FAC895A63"
+			rewards: [{ count: 8, id: "76A54A7FF48990DF", item: { count: 1, id: "rftoolsbase:dimensionalshard" }, type: "item" }, { id: "5D442ED194AC73E9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 2L, id: "6200E55972378719", item: { count: 1, id: "rftoolsutility:module_template" }, type: "item" }]
+			x: 23.35d
+			y: 1.5d
+		}
+		{
+			dependencies: ["456B60A866C23FC0", "0433BA0FAC895A63"]
+			id: "0E32831100073EFC"
+			rewards: [{ count: 2, id: "681997C9DE8D8928", item: { count: 1, id: "minecraft:powered_rail" }, type: "item" }, { id: "44F540B8E151FD8F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3BC9BB474ADE2A9D", item: { count: 1, id: "rftoolsutility:speed_module" }, type: "item" }]
+			x: 24.95d
+			y: 0d
+		}
+		{
+			dependencies: ["0E32831100073EFC"]
+			id: "5BFBE32A2A5C7EDD"
+			rewards: [{ count: 8, id: "4A470C61B2A9905C", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }, { id: "0EAB2F99462518ED", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "126E4D3420235E8A", item: { count: 1, id: "rftoolsutility:environmental_controller" }, type: "item" }]
+			x: 26.55d
+			y: 0d
+		}
+		{
+			dependencies: ["0433BA0FAC895A63"]
+			id: "07E9485CC4F02E9E"
+			rewards: [{ id: "47EDD2E4AE48A292", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1B650B0C2F8A6064", item: { count: 1, id: "rftoolsutility:moduleplus_template" }, type: "item" }]
+			x: 26.55d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07E9485CC4F02E9E"]
+			id: "2A637F545F714ECD"
+			rewards: [{ id: "1728C2E201810AE0", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6D94C806DC50165E", item: { count: 1, id: "rftoolsutility:peaceful_module" }, type: "item" }]
+			x: 28.15d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07E9485CC4F02E9E", "5BFBE32A2A5C7EDD"]
+			id: "5D92418B9A90E551"
+			rewards: [{ id: "0DE4E1E4B0BBCF73", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3855E233E2516CC8", item: { count: 1, id: "rftoolsutility:flight_module" }, type: "item" }]
+			x: 28.15d
+			y: 0d
+		}
+		{
+			dependencies: ["456B60A866C23FC0"]
+			hide_dependency_lines: true
+			id: "7FC4416B35C6E61C"
+			rewards: [{ count: 16, id: "14178614402B22C3", item: { count: 1, id: "minecraft:rotten_flesh" }, type: "item" }, { id: "02DAD8B7BF5488D8", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "114A2C65FEF21B52", item: { count: 1, id: "rftoolsutility:spawner" }, type: "item" }]
+			x: 33.1d
+			y: 0d
+		}
+		{
+			dependencies: ["7FC4416B35C6E61C"]
+			id: "46B2D6B5C4497D6E"
+			rewards: [{ count: 4, id: "276FC69E81D2B600", item: { count: 1, id: "minecraft:glowstone" }, type: "item" }, { id: "6EB00C7F41FF00D7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5BBB1A4113DA6D6A", item: { count: 1, id: "rftoolsutility:matter_beamer" }, type: "item" }]
+			x: 34.7d
+			y: 0d
+		}
+		{
+			dependencies: ["46B2D6B5C4497D6E"]
+			icon: { count: 1, id: "minecraft:zombie_head" }
+			id: "0B9B516702E8D5D3"
+			rewards: [{ id: "636B202AC0C91B16", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "39AEC853B5F4D508", type: "checkmark" }]
+			x: 36.3d
+			y: 0d
+		}
+		{
+			dependencies: ["4C3A978CCF09DDAE", "1AFB00BF985177E5", "0932EC70EEA51C62"]
+			icon: { count: 1, id: "rftoolsutility:matter_transmitter" }
+			id: "001FCAD0527097CB"
+			rewards: [{ id: "20DADDD05C80843B", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7D0AFD02F49B2744", type: "checkmark" }]
+			x: 40.8d
+			y: 0d
+		}
+		{
+			dependencies: ["001FCAD0527097CB"]
+			id: "5086A5524567BCBB"
+			optional: true
+			rewards: [{ id: "669F6374451FF414", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4A112A994F718879", item: { count: 1, id: "rftoolsutility:matter_booster" }, type: "item" }]
+			x: 42.4d
+			y: -1.5d
+		}
+		{
+			dependencies: ["001FCAD0527097CB"]
+			id: "700D77F2E1E62311"
+			rewards: [{ count: 4, id: "043BD521F57F62D2", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }, { id: "4A9392B93F77AE2D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5BC7FAEA5CEF4287", item: { count: 1, id: "rftoolsutility:charged_porter" }, type: "item" }]
+			x: 42.4d
+			y: 0d
+		}
+		{
+			dependencies: ["700D77F2E1E62311"]
+			id: "5DC286BA5E0DDBB7"
+			optional: true
+			rewards: [{ id: "14EABBCBBCEB6A0C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "239430B112855E78", item: { count: 1, id: "rftoolsutility:advanced_charged_porter" }, type: "item" }]
+			x: 44d
+			y: 0d
+		}
+		{
+			dependencies: ["001FCAD0527097CB"]
+			id: "2E0637B98DD1697A"
+			optional: true
+			rewards: [{ id: "47FA5F93F395B7DA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "46589FA856A2EA12", item: { count: 1, id: "rftoolsutility:destination_analyzer" }, type: "item" }]
+			x: 42.4d
+			y: 1.5d
+		}
+		{
+			dependencies: ["001FCAD0527097CB"]
+			id: "3D0313DFB90703E2"
+			optional: true
+			rewards: [{ id: "53CF33C49ECF9C29", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "369D7E1A6B14451F", item: { count: 1, id: "rftoolsutility:simple_dialer" }, type: "item" }]
+			x: 40.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["33FFD487A8AFB887"]
+			hide_dependency_lines: true
+			id: "5A82FE7FEBA354CC"
+			rewards: [{ count: 16, id: "28C20D52E9F7A17D", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { id: "76570117FA2EEB1D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "2614433EE8DEA6C9", item: { count: 1, id: "rftoolsdim:empty_dimlet" }, type: "item" }]
+			x: 47.2d
+			y: 0d
+		}
+		{
+			dependencies: ["5A82FE7FEBA354CC"]
+			id: "5F70DD140807F24C"
+			rewards: [{ count: 2, id: "175C18F9A822294E", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }, { id: "60D30BC0D5E28129", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "0C30DD1D69EE7156", item: { count: 1, id: "rftoolsdim:common_lost_knowledge" }, type: "item" }]
+			x: 47.2d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5F70DD140807F24C"]
+			id: "4099188FAA123C88"
+			rewards: [{ count: 8, id: "76E2A5DA1CC5C74A", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }, { id: "2B24083238654D43", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "349AE815609C971B", item: { count: 1, id: "rftoolsdim:researcher" }, type: "item" }]
+			x: 48.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4099188FAA123C88"]
+			id: "58284D978C386F91"
+			rewards: [{ id: "6B8822B07174FB40", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "4C1CE3411848B7E5", item: { count: 1, id: "rftoolsdim:knowledge_holder" }, type: "item" }]
+			x: 50.4d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A82FE7FEBA354CC"]
+			icon: { count: 1, id: "rftoolsdim:part_memory_0" }
+			id: "3B070F071957C41E"
+			rewards: [{ count: 4, id: "070D71E4B7DE3E81", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }, { count: 2, id: "05A5717F8F14D9BA", item: { count: 1, id: "minecraft:lapis_block" }, type: "item" }, { id: "562C949E1231A027", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "2C2519DE8293EA25", item: { count: 1, id: "rftoolsdim:part_energy_0" }, type: "item" }, { count: 1L, id: "43550C3CF7F1A4A8", item: { count: 1, id: "rftoolsdim:part_memory_0" }, type: "item" }]
+			x: 48.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["58284D978C386F91", "3B070F071957C41E"]
+			id: "22AE33F7A955594E"
+			rewards: [{ id: "65FA814031D55815", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "33E1D41D8139C9E4", item: { count: 1, id: "rftoolsdim:dimlet_workbench" }, type: "item" }]
+			x: 50.4d
+			y: 0d
+		}
+		{
+			dependencies: ["22AE33F7A955594E"]
+			icon: { count: 1, id: "rftoolsdim:empty_terrain_dimlet" }
+			id: "7DAAF55937FA927B"
+			rewards: [{ id: "4CCF7062861D2649", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3734E5318B9C65E7", type: "checkmark" }]
+			x: 52d
+			y: 0d
+		}
+		{
+			dependencies: ["22AE33F7A955594E"]
+			id: "296CBB2848F76E31"
+			optional: true
+			rewards: [{ id: "0F6254A8761CF9B5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5825CF8F4382660F", item: { count: 1, id: "rftoolsdim:block_absorber" }, type: "item" }]
+			x: 52d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7DAAF55937FA927B"]
+			hide_dependency_lines: true
+			id: "59595A56A6E7FA35"
+			rewards: [{ count: 8, id: "5E846B81070A4945", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { id: "57C83EF5FEF9C3DE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3926BB1C5AA2AE04", item: { count: 1, id: "rftoolsdim:empty_dimension_tab" }, type: "item" }]
+			x: 55.2d
+			y: 0d
+		}
+		{
+			dependencies: ["59595A56A6E7FA35"]
+			id: "0190E942D64A561E"
+			rewards: [{ id: "155965E58502C77E", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "195EB61EE8E43636", item: { count: 1, id: "rftoolsdim:enscriber" }, type: "item" }]
+			x: 56.8d
+			y: 0d
+		}
+		{
+			dependencies: ["0190E942D64A561E", "2038D25779F42880"]
+			id: "56C9B89B6C9746DA"
+			rewards: [{ id: "40360B858DE3830B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "7D9331CE2286F54B", item: { count: 1, id: "rftoolsdim:realized_dimension_tab" }, type: "item" }]
+			x: 58.4d
+			y: 0d
+		}
+		{
+			dependencies: ["2038D25779F42880"]
+			id: "4274CD6BC577EC75"
+			rewards: [{ count: 1, id: "0B2D729C63A1A8B9", item: { count: 1, id: "minecraft:ender_eye" }, type: "item" }, { id: "63465D8F4B3EB1E8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "72F73563265A8903", item: { count: 1, id: "rftoolsdim:phased_field_generator" }, type: "item" }]
+			x: 60d
+			y: -1.5d
+		}
+		{
+			dependencies: ["56C9B89B6C9746DA"]
+			icon: { count: 1, id: "rftoolsutility:matter_receiver" }
+			id: "7180EB6C682B3B97"
+			rewards: [{ id: "58342084E00F8352", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "099AD1C06500E2D3", type: "checkmark" }]
+			x: 60d
+			y: 0d
+		}
+		{
+			dependencies: ["56C9B89B6C9746DA"]
+			id: "3EAAE9FEC54FF799"
+			optional: true
+			rewards: [{ id: "19565E38B5BA7B63", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "14A4B1604FBA9110", item: { count: 1, id: "rftoolsdim:dimension_monitor" }, type: "item" }]
+			x: 60d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7180EB6C682B3B97"]
+			id: "098859E284D798EB"
+			rewards: [{ count: 1, id: "726117F7B656C839", item: { count: 1, id: "minecraft:milk_bucket" }, type: "item" }, { id: "1E253F82D6465B18", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6392E819948D4C80", item: { count: 1, id: "rftoolsdim:common_essence" }, type: "item" }]
+			x: 61.6d
+			y: 0d
+		}
+		{
+			dependencies: ["098859E284D798EB"]
+			id: "1B5703898D0AF6DA"
+			optional: true
+			rewards: [{ id: "507945894E7D6CE7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "21D6143E0B3E5E97", item: { count: 1, id: "rftoolsdim:rare_essence" }, type: "item" }]
+			x: 61.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7180EB6C682B3B97"]
+			id: "2BDFAAFEBEBC867B"
+			optional: true
+			rewards: [{ id: "161A7DB7CC37A27C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6E8A8F8808210B7F", item: { count: 1, id: "rftoolsdim:dimension_editor" }, type: "item" }]
+			x: 61.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["098859E284D798EB"]
+			icon: { count: 1, id: "rftoolsdim:part_energy_1" }
+			id: "6708E1CF2007FD0E"
+			rewards: [{ count: 4, id: "54F132AC1A0CC723", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }, { id: "67041D96AF705216", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "64F3B174DA786D57", item: { count: 1, id: "rftoolsdim:part_energy_1" }, type: "item" }, { count: 1L, id: "1DE9553C5A817D8D", item: { count: 1, id: "rftoolsdim:part_memory_1" }, type: "item" }]
+			x: 63.2d
+			y: 0d
+		}
+		{
+			dependencies: ["6708E1CF2007FD0E"]
+			icon: { count: 1, id: "rftoolsdim:dimension_builder" }
+			id: "240E163DD579A2C0"
+			rewards: [{ id: "092E1E5F41C45F0B", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "401D62FD8FBCF347", type: "checkmark" }]
+			x: 64.8d
+			y: 0d
+		}
+	]
+}

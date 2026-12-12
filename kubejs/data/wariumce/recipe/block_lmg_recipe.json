@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aI ",
+    "bc ",
+    "M d"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:medium_bored_barrel"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "b": {
+      "item": "wariumce:steel_component"
+    },
+    "c": {
+      "item": "wariumce:mg_receiver"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "d": {
+      "item": "wariumce:steel_plating"
+    }
+  },
+  "result": {
+    "id": "wariumce:light_machine_gun",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "industrialforegoing:machine_frame_pity"
+    }
+  ],
+  "type": "oritech:assembler",
+  "ingredients": [
+    {
+      "tag": "minecraft:logs"
+    },
+    {
+      "item": "mekanism:alloy_infused"
+    },
+    {
+      "tag": "c:storage_blocks/redstone"
+    },
+    {
+      "tag": "c:ingots/dark_steel"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "industrialforegoing:machine_frame_pity"
+    }
+  ],
+  "time": 200
+}

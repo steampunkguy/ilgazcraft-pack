@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/iron"
+  },
+  "outputs": [
+    "immersiveengineering:dust_iron",
+    "immersiveengineering:dust_iron",
+    "immersiveengineering:dust_iron",
+    "minecraft:gravel"
+  ],
+  "order": 3
+}

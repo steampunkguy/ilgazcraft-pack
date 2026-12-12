@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "b": {
+      "item": "ae2:fluix_glass_cable"
+    },
+    "c": {
+      "item": "ae2:io_port"
+    },
+    "Q": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "e": {
+      "item": "ae2:engineering_processor"
+    },
+    "S": {
+      "item": "ae2:singularity"
+    },
+    "D": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "pattern": [
+    "aDa",
+    "bcb",
+    "QeS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:spatial_io_port"
+  }
+}

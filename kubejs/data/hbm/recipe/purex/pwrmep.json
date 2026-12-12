@@ -1,0 +1,45 @@
+{
+  "type": "hbm:purex",
+  "name": "purex.pwrmep",
+  "input_items": [
+    {
+      "ingredient": "hbm:pwr_fuel_depleted_mep"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:kerosene",
+      "amount": 500
+    },
+    {
+      "type": "hbm:nitric_acid",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    {
+      "id": "mekanism:nugget_lead",
+      "count": 2
+    },
+    {
+      "id": "hbm:nugget_pu_mix",
+      "count": 4
+    },
+    {
+      "id": "hbm:nugget_technetium",
+      "count": 2
+    },
+    {
+      "id": "hbm:nuclear_waste_tiny",
+      "count": 3
+    }
+  ],
+  "duration": 100,
+  "power": 2500,
+  "icon": {
+    "id": "hbm:pwr_fuel_depleted_mep"
+  },
+  "name_wrapper": "purex.recycle",
+  "auto_switch_group": "autoswitch.pwr",
+  "order": 22
+}

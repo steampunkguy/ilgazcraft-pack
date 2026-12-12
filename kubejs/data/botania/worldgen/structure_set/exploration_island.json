@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "botania:module_enabled",
+      "module": "exploration"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "botania:exploration_island",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5612357,
+    "spacing": 13,
+    "separation": 5
+  }
+}

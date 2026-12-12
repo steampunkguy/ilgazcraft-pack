@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "oritech:magnetic_coil"
+    },
+    "s": {
+      "tag": "c:ingots/nickel"
+    },
+    "w": {
+      "tag": "c:ingots/steel"
+    },
+    "Z": {
+      "item": "modern_industrialization:motor"
+    }
+  },
+  "pattern": [
+    " s ",
+    "wZw",
+    "wcw"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oritech:motor"
+  }
+}

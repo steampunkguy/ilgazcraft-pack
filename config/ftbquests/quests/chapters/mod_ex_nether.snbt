@@ -1,0 +1,334 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_ex_nether"
+	group: "4184148C32F69677"
+	icon: { count: 1, id: "minecraft:netherite_ingot" }
+	id: "243378FE7AA40AAF"
+	images: [
+		{ id: "6177420FA43C110F", x: 2.575d, y: -0.4d, width: 7.05d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "0B87656191978359", x: 1.275d, y: -2.8d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2E3E748BC456E11B", x: 4.65d, y: -2.75d, width: 2.3d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "699DE3CA2F5981EC", x: 11.25d, y: -0.4d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "2093256866F79B97", x: 9.1d, y: -2.8d, width: 3.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3EF729BFA733A42D", x: 13.1d, y: -2.75d, width: 4d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3E66C5909CBCE872", x: 21.392d, y: -0.4d, width: 9.983d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "45E4FD9A03BEAA82", x: 19.225d, y: -2.8d, width: 5.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "50C392A648BE7415", x: 24.067d, y: -2.75d, width: 4.033d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "497825C9FFD4D7FC", x: 32.541d, y: -0.4d, width: 10.317d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "7FC76DAC7849B692", x: 30.508d, y: -2.8d, width: 5.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "606CE49A9AE294D8", x: 35.516d, y: -2.75d, width: 3.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3E08D54A7BE28A58", x: 42.517d, y: 0.35d, width: 7.633d, height: 7.2d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "5A486FCD5E858285", x: 40.8d, y: -2.8d, width: 3.8d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5B45287A8E1E1CBC", x: 44.467d, y: -2.75d, width: 3.133d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5033477AFFD235D1", x: 51.933d, y: -0.4d, width: 9.2d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "2574E86B6C73491D", x: 50.758d, y: -2.8d, width: 4.95d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "45E464872802AC9D", x: 54.833d, y: -2.75d, width: 2.8d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7E64827B94676B8F", x: -0.217d, y: -4.7d, width: 5.967d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 0
+	quest_links: [
+		{ id: "1797751E74445598", linked_quest: "5F66EE8DC4228ABB", x: 47.833d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "4741C0DF510C5926", linked_quest: "5BBB13F5B24B7425", x: 20.55d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "3552730D208DA090", linked_quest: "63DC9F22A35F0C5E", x: 41.25d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "54AF0D5D272C27EE", linked_quest: "43A86F64C611D936", x: 41.25d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "68E7BE65A7292458", linked_quest: "4AC5CF22297CC850", x: 41.25d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "488B6A872EA207B5", linked_quest: "1688A80A63C6C865", x: 41.25d, y: 3d, shape: "rsquare", size: 1.35d }
+		{ id: "0578F52B94BC6C7F", linked_quest: "3EB5CE5F68E08630", x: 51.483d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "2CC3622393E03635", linked_quest: "42250430ACBE7FCE", x: 53.083d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "0752D7F378A9C509", linked_quest: "6136EBAF16DD3949", x: 49.883d, y: 1.5d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "000FC90A0B6E2B06"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "52EDDE53CB134BE9", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			icon: { count: 1, id: "minecraft:obsidian" }
+			id: "215157CE1EDA6E0B"
+			rewards: [{ count: 16, id: "5586880B00814C30", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { count: 1, id: "29CA961EDBF0105C", item: { count: 1, id: "minecraft:golden_helmet" }, type: "item" }, { id: "6822EFB9E2E5251D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ advancement: "minecraft:story/enter_the_nether", criterion: "", id: "250EDDF57066F65B", type: "advancement" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["215157CE1EDA6E0B"]
+			icon: { count: 1, id: "minecraft:gold_ingot" }
+			id: "3ED8E377966C7A43"
+			optional: true
+			rewards: [{ count: 8, id: "2A912A41AACC5304", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "5FE441FF1E4153D2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/distract_piglin", criterion: "", id: "01B830B023197283", type: "advancement" }]
+			x: 1.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["215157CE1EDA6E0B"]
+			icon: { count: 1, id: "betternether:cincinnasite_forged" }
+			id: "7F438D13A1A2C9F2"
+			optional: true
+			rewards: [{ id: "260E90EB48647640", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "betternether:city", criterion: "", id: "642500B3652E92B9", type: "advancement" }]
+			x: 1.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["215157CE1EDA6E0B"]
+			icon: { count: 1, id: "betternether:cincinnasite_ingot" }
+			id: "561D82A1222C8FB8"
+			rewards: [{ count: 16, id: "068F4FC9EDC9C621", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "42962B37AF8769E3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "betternether:cincinnasite_ore", criterion: "", id: "376F309E98FD4897", type: "advancement" }]
+			x: 8.05d
+			y: 0d
+		}
+		{
+			dependencies: ["561D82A1222C8FB8"]
+			icon: { count: 1, id: "betternether:cincinnasite_forge" }
+			id: "7345284FCA5659FF"
+			optional: true
+			rewards: [{ id: "090695B43F8CEF30", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "betternether:cincinnasite_forge", criterion: "", id: "11BD185FDA613FBD", type: "advancement" }]
+			x: 9.65d
+			y: -1.5d
+		}
+		{
+			dependencies: ["561D82A1222C8FB8"]
+			icon: { count: 1, id: "betternether:nether_ruby" }
+			id: "07245FB856F7AEA9"
+			rewards: [{ id: "7666B314F0856ED4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "betternether:ruby_ore", criterion: "", id: "0919C20982968572", type: "advancement" }]
+			x: 9.65d
+			y: 0d
+		}
+		{
+			dependencies: ["561D82A1222C8FB8"]
+			icon: { count: 1, id: "betternether:cincinnasite_diamond_upgrade_smithing_template" }
+			id: "7DD1BFEB72B04FED"
+			optional: true
+			rewards: [{ id: "1196F69DB7697381", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "betternether:cincinnasite_diamond", criterion: "", id: "74068E0E0A3440B9", type: "advancement" }]
+			x: 9.65d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07245FB856F7AEA9"]
+			icon: { count: 1, id: "betternether:nether_ruby_chestplate" }
+			id: "0106510F7E7AE5B9"
+			rewards: [{ count: 4, id: "1D45F07ABE3683A7", item: { count: 1, id: "betternether:nether_ruby" }, type: "item" }, { id: "5A1F1F625492C742", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "betternether:ruby_gear", criterion: "", id: "20A117BF7BA97E9B", type: "advancement" }]
+			x: 11.25d
+			y: 0d
+		}
+		{
+			dependencies: ["215157CE1EDA6E0B"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "minecraft:nether_bricks" }
+			id: "47787E33DF6EBFFE"
+			rewards: [{ id: "2BC1BEC678EA99F0", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/find_fortress", criterion: "", id: "357B6FF4E2547320", type: "advancement" }]
+			x: 17.35d
+			y: 0d
+		}
+		{
+			dependencies: ["47787E33DF6EBFFE"]
+			icon: { count: 1, id: "minecraft:blaze_rod" }
+			id: "24442C4A62FA80CE"
+			rewards: [{ count: 16, id: "382B43CF4B45971B", item: { count: 1, id: "minecraft:snowball" }, type: "item" }, { id: "4BD138D2A0D99EBD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/obtain_blaze_rod", criterion: "", id: "1421FD7E4BA17177", type: "advancement" }]
+			x: 18.95d
+			y: -1.5d
+		}
+		{
+			dependencies: ["47787E33DF6EBFFE"]
+			icon: { count: 1, id: "minecraft:wither_skeleton_skull" }
+			id: "25AB08C53A5C284C"
+			rewards: [{ id: "2BF303F609E7972B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/get_wither_skull", criterion: "", id: "2DB3A9D7BDCFFD3C", type: "advancement" }]
+			x: 18.95d
+			y: 0d
+		}
+		{
+			dependencies: ["47787E33DF6EBFFE"]
+			id: "3AD185DE2E25FE69"
+			rewards: [{ id: "1D08D2BC2DCA8CCA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 8L, id: "17EEF61A10EFC4C1", item: { count: 1, id: "minecraft:nether_wart" }, type: "item" }]
+			x: 18.95d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3AD185DE2E25FE69"]
+			icon: { count: 1, id: "minecraft:brewing_stand" }
+			id: "64C6A8FC27C6713A"
+			rewards: [{ count: 4, id: "31296992185CB388", item: { count: 1, id: "minecraft:magma_cream" }, type: "item" }, { id: "235715D22A26A0FC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/brew_potion", criterion: "", id: "24676DC033355CF9", type: "advancement" }]
+			x: 20.55d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5BBB13F5B24B7425"]
+			id: "4CD65CCE9209A2B8"
+			rewards: [{ id: "3E6CA5829F301F1D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "42AFC261076E47D9", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
+			x: 22.15d
+			y: 0d
+		}
+		{
+			dependencies: ["4CD65CCE9209A2B8"]
+			icon: { count: 1, id: "minecraft:beacon" }
+			id: "1E57B95BE0293C16"
+			rewards: [{ id: "33D385C106914924", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/create_beacon", criterion: "", id: "1A5CDC78628F22FC", type: "advancement" }]
+			x: 23.75d
+			y: 0d
+		}
+		{
+			dependencies: ["215157CE1EDA6E0B"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "minecraft:gilded_blackstone" }
+			id: "3741FEFFD6C6D2C6"
+			rewards: [{ id: "28969730B4DFF37C", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/find_bastion", criterion: "", id: "1CC4B0D6E205EC8C", type: "advancement" }]
+			x: 28.333d
+			y: 0d
+		}
+		{
+			dependencies: ["3741FEFFD6C6D2C6"]
+			icon: { count: 1, id: "minecraft:respawn_anchor" }
+			id: "37C758A1968F445C"
+			optional: true
+			rewards: [{ id: "3356407CAA284721", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/charge_respawn_anchor", criterion: "", id: "4693A3C0D2397A50", type: "advancement" }]
+			x: 28.333d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3741FEFFD6C6D2C6"]
+			id: "700B03D0B949EF69"
+			rewards: [{ id: "3B9AEE11A54C0C66", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "08A743255C74D13F", item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }, type: "item" }]
+			x: 29.933d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3741FEFFD6C6D2C6"]
+			icon: { count: 1, id: "minecraft:ancient_debris" }
+			id: "6AB3DA52A8AA0EEE"
+			rewards: [{ count: 4, id: "565A256499059E9B", item: { count: 1, id: "minecraft:tnt" }, type: "item" }, { id: "350F126AAD9C36A5", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/obtain_ancient_debris", criterion: "", id: "38CE23ABC7916DEA", type: "advancement" }]
+			x: 29.933d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6AB3DA52A8AA0EEE"]
+			id: "4C05134E65490AF8"
+			rewards: [{ count: 8, id: "45DD61AA1B42FB4D", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "59802B7F19BB5A09", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "53C0FCB7B17F87C5", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }]
+			x: 31.533d
+			y: 1.5d
+		}
+		{
+			dependencies: ["700B03D0B949EF69", "4C05134E65490AF8"]
+			icon: { count: 1, id: "minecraft:netherite_chestplate" }
+			id: "697E7304C4DC6398"
+			rewards: [{ id: "469084E1EA910347", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "minecraft:nether/netherite_armor", criterion: "", id: "00C41E46C09D9BCE", type: "advancement" }]
+			x: 33.133d
+			y: 0d
+		}
+		{
+			dependencies: ["697E7304C4DC6398"]
+			icon: { count: 1, id: "legendary_monsters:eye_of_magma" }
+			id: "5929C905AD7B7641"
+			rewards: [{ id: "32D108A8D347FD2A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "legendary_monsters:locate_lava_eater", criterion: "", id: "663F6F72405C10CE", type: "advancement" }]
+			x: 39.65d
+			y: -1.5d
+		}
+		{
+			dependencies: ["697E7304C4DC6398"]
+			icon: { count: 1, id: "bosses_of_mass_destruction:gauntlet_blackstone" }
+			id: "35C4A02763E9620A"
+			rewards: [{ id: "5B86FB32E17284FC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "27928B233E0C3640", structure: "bosses_of_mass_destruction:gauntlet_arena", type: "structure" }]
+			x: 39.65d
+			y: 0d
+		}
+		{
+			dependencies: ["697E7304C4DC6398"]
+			icon: { count: 1, id: "legendary_monsters:eye_of_soul" }
+			id: "4B5A91058592A06A"
+			rewards: [{ id: "495B89A567926D88", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "01DC2D3D4FADE7C5", structure: "legendary_monsters:soul_fortress_remains", type: "structure" }]
+			x: 39.65d
+			y: 1.5d
+		}
+		{
+			dependencies: ["697E7304C4DC6398"]
+			icon: { count: 1, id: "block_factorys_bosses:underworld_arena_key" }
+			id: "4AAFFFF0B95D9AF5"
+			rewards: [{ id: "7E76E7E5DAC9B5D0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "27F90A566A6C0CA6", structure: "block_factorys_bosses:underworld_arena", type: "structure" }]
+			x: 39.65d
+			y: 3d
+		}
+		{
+			dependencies: ["697E7304C4DC6398"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "cataclysm:flame_eye" }
+			id: "2F96007291945C70"
+			rewards: [{ id: "7E023881C5B69CA5", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "cataclysm:find_burning_arena", criterion: "", id: "30F243498135CE91", type: "advancement" }]
+			x: 48.283d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2F96007291945C70"]
+			icon: { count: 1, id: "cataclysm:burning_ashes" }
+			id: "04A69DC32F8771F1"
+			rewards: [{ id: "056042FE557695C8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "cataclysm:kill_revenant", criterion: "", id: "0BAF8F050D6FC8EB", type: "advancement" }]
+			x: 49.883d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42250430ACBE7FCE"]
+			id: "0ED7B501B2E0CBB0"
+			rewards: [{ id: "2243DD0523C854CA", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3B6CA8DCA54C510D", item: { count: 1, id: "cataclysm:ignitium_chestplate" }, type: "item" }]
+			x: 54.683d
+			y: -1.5d
+		}
+		{
+			dependencies: ["697E7304C4DC6398"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "cataclysm:monstrous_eye" }
+			id: "5E6CAE6900C11EC5"
+			rewards: [{ id: "0952C0378C8BF608", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "cataclysm:find_soul_black_smith", criterion: "", id: "1A16F121304B6B9B", type: "advancement" }]
+			x: 48.283d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6136EBAF16DD3949"]
+			id: "3061D10D03801BE3"
+			rewards: [{ id: "2C8FD85FF687D9D6", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5E5B71093C899EBA", item: { count: 1, id: "cataclysm:monstrous_horn" }, type: "item" }]
+			x: 51.483d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3061D10D03801BE3"]
+			id: "3C7B37E0815D1CE5"
+			optional: true
+			rewards: [{ id: "3AA85A41A938D2C0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "221067EFA911D13D", item: { count: 1, id: "cataclysm:infernal_forge" }, type: "item" }]
+			x: 53.083d
+			y: 1.5d
+		}
+	]
+}

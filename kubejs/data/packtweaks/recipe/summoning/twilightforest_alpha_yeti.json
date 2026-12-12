@@ -1,0 +1,61 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:powder_snow_bucket"
+ },
+ "item_inputs": [
+  {
+   "item": "twilightforest:arctic_fur",
+   "count": 8
+  },
+  {
+   "item": "minecraft:packed_ice",
+   "count": 16
+  },
+  {
+   "item": "minecraft:snow_block",
+   "count": 8
+  },
+  {
+   "item": "twilightforest:ironwood_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilightforest:alpha_yeti",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "entity_inputs": [
+  {
+   "entity": {
+    "id": "minecraft:goat",
+    "count": 1
+   }
+  }
+ ],
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

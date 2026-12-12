@@ -1,0 +1,20 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.steelWithFlux",
+  "input_items": [
+    {
+      "ingredient": "#c:ores/iron"
+    },
+    {
+      "ingredient": "hbm:powder_flux"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "immersiveengineering:ingot_steel",
+      "count": 3
+    }
+  ],
+  "duration": 400,
+  "order": 4
+}

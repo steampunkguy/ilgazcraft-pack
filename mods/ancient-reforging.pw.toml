@@ -1,0 +1,14 @@
+name = "Ancient Reforging"
+filename = "ancientreforging-1.8.6.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "01de749206d67529a01081e1166b5f38cf061ede"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8995287
+project-id = 985468

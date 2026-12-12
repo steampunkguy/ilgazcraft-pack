@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "g": {
+      "tag": "c:ingots/gold"
+    },
+    "A": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "b": {
+      "item": "occultism:sacrificial_bowl"
+    },
+    "S": {
+      "item": "eidolon_repraised:lesser_soul_gem"
+    }
+  },
+  "pattern": [
+    "gAg",
+    "gbg",
+    "gSg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "occultism:golden_sacrificial_bowl"
+  }
+}

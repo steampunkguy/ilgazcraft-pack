@@ -1,0 +1,44 @@
+{
+  "replace": false,
+  "values": {
+    "oritech:still_fuel": {
+      "burnTime": 60
+    },
+    "modern_industrialization:boosted_diesel": {
+      "burnTime": 60
+    },
+    "immersiveengineering:high_power_biodiesel": {
+      "burnTime": 26
+    },
+    "immersiveengineering:biodiesel": {
+      "burnTime": 22
+    },
+    "modern_industrialization:biodiesel": {
+      "burnTime": 22
+    },
+    "oritech:still_biofuel": {
+      "burnTime": 22
+    },
+    "mekanismgenerators:bioethanol": {
+      "burnTime": 18
+    },
+    "industrialforegoing:biofuel": {
+      "burnTime": 18
+    },
+    "modern_industrialization:heavy_fuel": {
+      "burnTime": 18
+    },
+    "modern_industrialization:light_fuel": {
+      "burnTime": 15
+    },
+    "immersiveengineering:ethanol": {
+      "burnTime": 15
+    },
+    "modern_industrialization:ethanol": {
+      "burnTime": 15
+    },
+    "nuclearcraft:ethanol": {
+      "burnTime": 15
+    }
+  }
+}

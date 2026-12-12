@@ -1,0 +1,39 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.meatprocessing",
+  "input_items": [
+    {
+      "ingredient": "#c:glyphid_meats",
+      "count": 3
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    {
+      "id": "hbm:sulfur",
+      "count": 4
+    },
+    {
+      "id": "immersiveengineering:dust_saltpeter",
+      "count": 3
+    }
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:salient",
+      "amount": 250
+    }
+  ],
+  "duration": 200,
+  "power": 200,
+  "icon": {
+    "id": "hbm:glyphid_meat"
+  },
+  "custom_localization": true,
+  "order": 55
+}

@@ -1,0 +1,569 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "aether:sentry",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:bone_serpent",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:bone_serpent_part",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:abjuration_turret_1",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:abjuration_turret_2",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:abjuration_turret_3",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:air_turret_1",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:air_turret_2",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:air_turret_3",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:conjuration_turret_1",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:conjuration_turret_2",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:conjuration_turret_3",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:earth_turret_1",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:earth_turret_2",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:earth_turret_3",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:fire_turret_1",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:fire_turret_2",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:fire_turret_3",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:manipulation_turret_1",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:manipulation_turret_2",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:manipulation_turret_3",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:water_turret_1",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:water_turret_2",
+   "required": false
+  },
+  {
+   "id": "ars_artillery:water_turret_3",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:summon_wskeleton",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:amethyst_golem",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:familiar_amethyst_golem",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:summon_skeleton",
+   "required": false
+  },
+  {
+   "id": "ars_zero:bone_golem",
+   "required": false
+  },
+  {
+   "id": "ars_zero:lich",
+   "required": false
+  },
+  {
+   "id": "betternether:jungle_skeleton",
+   "required": false
+  },
+  {
+   "id": "betternether:skull",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:flaming_skeleton_guard_fireball",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:flaming_skeleton_guard_sword",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:frozen_skeleton",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:pile_of_bones",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:soul_knight_wither_skeleton",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:soul_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:baby_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:baby_skeleton_minion",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:bone_imp",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:bone_imp_minion",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:controlled_baby_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:decrepit_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:siamese_skeletons",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:siamese_skeletonsleft",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:siamese_skeletonsright",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:skeleton_demoman",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:skeleton_thrasher",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:skeleton_thrasher_not_despawn",
+   "required": false
+  },
+  {
+   "id": "bosses_of_mass_destruction:lich",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:giant_skeleton",
+   "required": false
+  },
+  {
+   "id": "embers:ancient_golem",
+   "required": false
+  },
+  {
+   "id": "enigmaticlegacyplus:ultimate_wither_skull",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:aethersent_golem",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:astral_golem",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:grimstone_golem",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:lonestar_skeleton",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:starlight_golem",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:tangled_skull",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:copper_golem",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:tuff_golem",
+   "required": false
+  },
+  {
+   "id": "goety:bone_lord",
+   "required": false
+  },
+  {
+   "id": "goety:bone_spider",
+   "required": false
+  },
+  {
+   "id": "goety:bone_spider_servant",
+   "required": false
+  },
+  {
+   "id": "goety:flame_construct",
+   "required": false
+  },
+  {
+   "id": "goety:grave_golem",
+   "required": false
+  },
+  {
+   "id": "goety:haunted_armor",
+   "required": false
+  },
+  {
+   "id": "goety:haunted_armor_servant",
+   "required": false
+  },
+  {
+   "id": "goety:haunted_armor_stand",
+   "required": false
+  },
+  {
+   "id": "goety:haunted_skull",
+   "required": false
+  },
+  {
+   "id": "goety:hostile_redstone_golem",
+   "required": false
+  },
+  {
+   "id": "goety:hostile_skeleton_pillager",
+   "required": false
+  },
+  {
+   "id": "goety:ice_golem",
+   "required": false
+  },
+  {
+   "id": "goety:mossy_skeleton_servant",
+   "required": false
+  },
+  {
+   "id": "goety:redstone_golem",
+   "required": false
+  },
+  {
+   "id": "goety:skeletal_warg",
+   "required": false
+  },
+  {
+   "id": "goety:skeleton_pillager",
+   "required": false
+  },
+  {
+   "id": "goety:skeleton_servant",
+   "required": false
+  },
+  {
+   "id": "goety:skeleton_villager_servant",
+   "required": false
+  },
+  {
+   "id": "goety:skeleton_wolf",
+   "required": false
+  },
+  {
+   "id": "goety:skull_lord",
+   "required": false
+  },
+  {
+   "id": "goety:squall_golem",
+   "required": false
+  },
+  {
+   "id": "goety:sunken_skeleton_servant",
+   "required": false
+  },
+  {
+   "id": "goety:wither_skeleton_servant",
+   "required": false
+  },
+  {
+   "id": "goety:wither_skull",
+   "required": false
+  },
+  {
+   "id": "goety_cataclysm:coral_golem",
+   "required": false
+  },
+  {
+   "id": "goety_cataclysm:ender_golem",
+   "required": false
+  },
+  {
+   "id": "goetydelight:soul_lich",
+   "required": false
+  },
+  {
+   "id": "goetyhostility:hostile_squall_golem",
+   "required": false
+  },
+  {
+   "id": "goetyhostility:mossy_skeleton",
+   "required": false
+  },
+  {
+   "id": "goetyhostility:sunken_skeleton",
+   "required": false
+  },
+  {
+   "id": "goetyominus:mutant_wither_skeleton_servant",
+   "required": false
+  },
+  {
+   "id": "goetyominus:skeleton_villager_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:carminite_golem_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:knight_phantom_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:lich_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:skeleton_druid_servant",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_delivery_drone",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_fbi_drone",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_request_drone",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dread_lich",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dread_lich_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:mob_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:stone_statue",
+   "required": false
+  },
+  {
+   "id": "infinity:chaos_skeleton",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:frostbitten_golem",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:knights_armor",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:mossy_golem",
+   "required": false
+  },
+  {
+   "id": "macabre:sickle_bone_spike",
+   "required": false
+  },
+  {
+   "id": "macabre:skeletal_raven",
+   "required": false
+  },
+  {
+   "id": "macabre:skeletalllump",
+   "required": false
+  },
+  {
+   "id": "macabre:skeletalllump_night",
+   "required": false
+  },
+  {
+   "id": "macabre:valamon_bone_spike",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:skull_spirit",
+   "required": false
+  },
+  {
+   "id": "neovitae:necromancy_summon_skeleton",
+   "required": false
+  },
+  {
+   "id": "occultism:iesnium_golem",
+   "required": false
+  },
+  {
+   "id": "occultism:possessed_skeleton",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_hunt_skeleton",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_hunt_wither_skeleton",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_skeleton",
+   "required": false
+  },
+  {
+   "id": "rootsclassic:skeleton_phantom",
+   "required": false
+  },
+  {
+   "id": "skarrier_mobs:grave_construct",
+   "required": false
+  },
+  {
+   "id": "skarrier_mobs:grave_construct_phase_melee",
+   "required": false
+  },
+  {
+   "id": "skarrier_mobs:grave_construct_phase_ranged",
+   "required": false
+  },
+  {
+   "id": "skarrier_mobs:grave_skull",
+   "required": false
+  },
+  {
+   "id": "skarrier_mobs:grave_skull_big",
+   "required": false
+  },
+  {
+   "id": "skarrier_mobs:stone_golem",
+   "required": false
+  },
+  {
+   "id": "tconstruct:armor_stand",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eldritch_golem",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:golem",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:turret_crossbow",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:turret_crossbow_advanced",
+   "required": false
+  },
+  {
+   "id": "twilightforest:carminite_golem",
+   "required": false
+  },
+  {
+   "id": "twilightforest:knight_phantom",
+   "required": false
+  },
+  {
+   "id": "twilightforest:lich",
+   "required": false
+  },
+  {
+   "id": "twilightforest:lich_minion",
+   "required": false
+  },
+  {
+   "id": "twilightforest:skeleton_druid",
+   "required": false
+  },
+  {
+   "id": "wario:steel_golem",
+   "required": false
+  }
+ ]
+}

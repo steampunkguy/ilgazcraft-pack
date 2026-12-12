@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "A": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "G": {
+      "item": "apotheosis:gem_dust"
+    },
+    "E": {
+      "item": "minecraft:enchanting_table"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "P": {
+      "item": "minecraft:smooth_stone"
+    }
+  },
+  "pattern": [
+    " A ",
+    "GEG",
+    "SPS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apotheosis:simple_reforging_table"
+  }
+}

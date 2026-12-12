@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "macabre:brain"
+ },
+ "item_inputs": [
+  {
+   "item": "macabre:flesh",
+   "count": 16
+  },
+  {
+   "item": "macabre:raw_marrow",
+   "count": 8
+  },
+  {
+   "item": "macabre:blood_clot_ingot",
+   "count": 8
+  },
+  {
+   "item": "malum:soul_stained_steel_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "macabre:the_hollow_man",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "macabre:the_pit"
+   }
+  }
+ ]
+}

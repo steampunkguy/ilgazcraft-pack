@@ -1,0 +1,14 @@
+name = "Nuclear Radiation"
+filename = "NuclearRadiation-1.21.1-1.0.24.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "44c31317eadeaf8b10afd7297760770129b7c5f9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9918028
+project-id = 1148833

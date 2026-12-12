@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:gems/amethyst"
+    },
+    "m": {
+      "tag": "quarryplus:markers"
+    },
+    "p": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "w": {
+      "item": "minecraft:dragon_breath"
+    }
+  },
+  "pattern": [
+    "apa",
+    "pwp",
+    "apm"
+  ],
+  "result": {
+    "count": 1,
+    "id": "quarryplus:repeat_tick_module"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

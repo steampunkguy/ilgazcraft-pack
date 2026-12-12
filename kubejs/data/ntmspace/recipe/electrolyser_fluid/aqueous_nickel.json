@@ -1,0 +1,20 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "ntmspace:aqueous_nickel",
+  "amount": 300,
+  "duration": 40,
+  "byproducts": [
+    {
+      "id": "immersiveengineering:dust_nickel",
+      "count": 2
+    },
+    {
+      "id": "immersiveengineering:dust_iron",
+      "count": 2
+    },
+    {
+      "id": "hbm:sulfur",
+      "count": 4
+    }
+  ]
+}

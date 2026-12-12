@@ -1,0 +1,25 @@
+{
+  "type": "hbm:electrolyser_metal",
+  "input": "hbm:crystal_beryllium",
+  "molten": [
+    {
+      "material": "beryllium",
+      "amount": 432
+    },
+    {
+      "material": "lead",
+      "amount": 32
+    }
+  ],
+  "byproducts": [
+    {
+      "id": "hbm:powder_lithium_tiny",
+      "count": 3
+    },
+    {
+      "id": "mekanism:dust_quartz",
+      "count": 2
+    }
+  ],
+  "order": 9
+}

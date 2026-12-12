@@ -1,0 +1,365 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adamsarsplus:frozen_library",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:nimbostratic_ruins",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:overgrown_barracks",
+      "required": false
+    },
+    {
+      "id": "ars_additions:arcane_library",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:starbuncle_shrine",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:guardian_wilden_den",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:hunter_wilden_den",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:stalker_wilden_den",
+      "required": false
+    },
+    {
+      "id": "ars_zero:necropolis",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:column",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:dig_site",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:focal_point",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:moon_dial",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:obliteration",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:rotunda_1",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:rotunda_2",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:dragon_tower",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:sandworm_nest",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:yeti_hideout",
+      "required": false
+    },
+    {
+      "id": "bosgoety:adventure_tents",
+      "required": false
+    },
+    {
+      "id": "bosgoety:behemoth_graveyard",
+      "required": false
+    },
+    {
+      "id": "bosgoety:foregone_home",
+      "required": false
+    },
+    {
+      "id": "bosgoety:light_pillager_outpost",
+      "required": false
+    },
+    {
+      "id": "bosgoety:preachers_chapel",
+      "required": false
+    },
+    {
+      "id": "bosgoety:raider_camp",
+      "required": false
+    },
+    {
+      "id": "bosgoety:rotten_shed",
+      "required": false
+    },
+    {
+      "id": "bosgoety:ruined_monument",
+      "required": false
+    },
+    {
+      "id": "bosgoety:snow_fort",
+      "required": false
+    },
+    {
+      "id": "bosgoety:stone_resting",
+      "required": false
+    },
+    {
+      "id": "bosgoety:strange_portal",
+      "required": false
+    },
+    {
+      "id": "bosgoety:trampler_stable",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:lich_tower",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:void_blossom",
+      "required": false
+    },
+    {
+      "id": "botania:exploration_broken_tree",
+      "required": false
+    },
+    {
+      "id": "botania:exploration_island",
+      "required": false
+    },
+    {
+      "id": "botania:exploration_lake",
+      "required": false
+    },
+    {
+      "id": "botania:exploration_mushroom",
+      "required": false
+    },
+    {
+      "id": "botania:exploration_plant",
+      "required": false
+    },
+    {
+      "id": "botania:exploration_ruin",
+      "required": false
+    },
+    {
+      "id": "create_thaumaturgy:colossus_foundry",
+      "required": false
+    },
+    {
+      "id": "create_thaumaturgy:engineers_workshop_greatwood",
+      "required": false
+    },
+    {
+      "id": "create_thaumaturgy:engineers_workshop_oak",
+      "required": false
+    },
+    {
+      "id": "create_thaumaturgy:engineers_workshop_sandstone",
+      "required": false
+    },
+    {
+      "id": "create_thaumaturgy:engineers_workshop_spruce",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:catacomb",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:lab",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:stray_tower",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:source_altar",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:spellstone_hut",
+      "required": false
+    },
+    {
+      "id": "evilcraft:dark_temple",
+      "required": false
+    },
+    {
+      "id": "goety:black_assembly",
+      "required": false
+    },
+    {
+      "id": "goety:blighted_shack",
+      "required": false
+    },
+    {
+      "id": "goety:buried_ritual",
+      "required": false
+    },
+    {
+      "id": "goety:crypt",
+      "required": false
+    },
+    {
+      "id": "goety:dark_manor",
+      "required": false
+    },
+    {
+      "id": "goety:graveyard",
+      "required": false
+    },
+    {
+      "id": "goety:mangrove_tower",
+      "required": false
+    },
+    {
+      "id": "goety:ominous_blacksmith",
+      "required": false
+    },
+    {
+      "id": "goety:royal_tribute",
+      "required": false
+    },
+    {
+      "id": "goety:ruined_monastery",
+      "required": false
+    },
+    {
+      "id": "goety:secluded_igloo",
+      "required": false
+    },
+    {
+      "id": "goety:sorcerous_keep",
+      "required": false
+    },
+    {
+      "id": "goety:spider_den",
+      "required": false
+    },
+    {
+      "id": "goety:wind_shrine",
+      "required": false
+    },
+    {
+      "id": "goety:wrecked_mansion",
+      "required": false
+    },
+    {
+      "id": "goetydelight:ectoplasmic_melon_field",
+      "required": false
+    },
+    {
+      "id": "iceandfire:cyclops_cave",
+      "required": false
+    },
+    {
+      "id": "iceandfire:gorgon_temple",
+      "required": false
+    },
+    {
+      "id": "iceandfire:hydra_cave",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:catacombs",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:evoker_fort",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_spider_den",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:impaled_icebreaker",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:mangrove_hut",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:mountain_tower",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:pyromancer_tower",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ancient_stronghold",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:cloudy_temple",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:collapsed_kingdom",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:frostbitten_temple",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:mossy_temple",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ruined_pyramid",
+      "required": false
+    },
+    {
+      "id": "malum:weeping_well",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:stone_golem_circle",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:tunnel_gore_lair_x",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:eldritch_obelisk",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mound",
+      "required": false
+    },
+    {
+      "id": "witchery:hobgoblin_hut",
+      "required": false
+    },
+    {
+      "id": "witchery:small_well",
+      "required": false
+    },
+    {
+      "id": "witchery:well",
+      "required": false
+    }
+  ]
+}

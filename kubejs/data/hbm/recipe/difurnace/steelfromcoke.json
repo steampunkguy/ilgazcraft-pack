@@ -1,0 +1,31 @@
+{
+  "type": "hbm:difurnace",
+  "name": "difurnace.steelFromCoke",
+  "input_items": [
+    {
+      "type": "hbm:any_of",
+      "of": [
+        {
+          "ingredient": "#c:ingots/iron"
+        },
+        {
+          "ingredient": "#c:plates/iron"
+        },
+        {
+          "ingredient": "#c:gems/iron"
+        },
+        {
+          "ingredient": "#c:dusts/iron"
+        }
+      ]
+    },
+    {
+      "ingredient": "#c:cokes"
+    }
+  ],
+  "output_items": [
+    "immersiveengineering:ingot_steel"
+  ],
+  "duration": 400,
+  "order": 1
+}

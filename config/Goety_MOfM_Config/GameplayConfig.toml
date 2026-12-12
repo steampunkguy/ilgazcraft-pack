@@ -1,0 +1,32 @@
+[soul_energy_chalice]
+	#Whether the Soul Energy Chalice permanently regenerates Soul Energy for Liches that drank it.
+	soulEnergyChaliceRegenerationEnabled = true
+	#Soul Energy restored at each regeneration interval.
+	# Default: 5
+	# Range: > 0
+	soulEnergyChaliceRegenerationAmount = 5
+	#Delay between Soul Energy regeneration pulses, in ticks (20 ticks = 1 second).
+	# Default: 20
+	# Range: > 1
+	soulEnergyChaliceRegenerationInterval = 20
+
+[improved_forging_ring]
+	#Weapons and armor that cannot be stored in the improved forging ring.
+	#Supported formats: exact item IDs (modid:item), namespace wildcards (modid:*),
+	#path wildcards (modid:*sword* or modid:dark_*), and item tags (#namespace:tag).
+	#Matching uses only the registered item ID or item tags; name, durability, enchantments and NBT are ignored.
+	#Invalid entries are ignored and logged as warnings.
+	improvedForgingRingBlacklist = ["#goety_mastery_of_magic:improved_forging_ring_blacklist"]
+
+[animal_shape]
+	#Entity IDs that players cannot copy or assume as animal forms.
+	#Use exact registered IDs such as minecraft:parrot or goety:brood_mother.
+	#Invalid entries are ignored and logged as warnings.
+	animalShapeBlacklist = []
+
+[master_staff]
+	#Number of wand slots available in the Master Staff.
+	#Changing this value does not delete wands stored in temporarily disabled slots.
+	# Default: 7
+	# Range: 1 ~ 12
+	masterStaffSlotCount = 7

@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/aluminium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:chunk_ore_cryolite",
+      "count": 2
+    },
+    "hbm:powder_titanium",
+    "immersiveengineering:dust_iron",
+    "minecraft:gravel"
+  ],
+  "order": 24
+}

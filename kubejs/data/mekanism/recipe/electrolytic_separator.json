@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "#": {
+      "item": "mekanism:electrolytic_core"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "A#A",
+    "ICI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:electrolytic_separator"
+  }
+}

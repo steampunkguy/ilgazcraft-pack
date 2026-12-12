@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DZ ",
+    "A A",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "Z": {
+      "tag": "c:ingots/deorum"
+    }
+  },
+  "result": {
+    "id": "irons_spellbooks:mana_ring",
+    "count": 1
+  }
+}

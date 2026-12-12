@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "m": {
+      "item": "theurgy:mercury_shard"
+    },
+    "i": {
+      "tag": "c:ingots/swift_alloy"
+    },
+    "c": {
+      "item": "elementalcraft:contained_crystal"
+    }
+  },
+  "pattern": [
+    "mim",
+    "ici",
+    "mim"
+  ],
+  "result": {
+    "count": 1,
+    "id": "elementalcraft:shrine_upgrade_core"
+  }
+}

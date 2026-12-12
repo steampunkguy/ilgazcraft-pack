@@ -1,0 +1,178 @@
+// Mob health follows progression (2026-12-09, user: "we don't want to be one-shotting everything").
+// When a hostile mob spawns, its max health is raised by the highest of:
+//   - the tier of the dimension it's in (tier-locked dimensions, copy of tinkers_leveling.js TKL_DIM_TIERS),
+//   - the nearest player's tier within MS_RANGE blocks: max of tier stage, gear and playtime (msPlayerTier),
+//   - past the earth map, a distance tier (msOffMapTier),
+//   - in the Veil (packtweaks:the_veil, the magic dimension), the tier of the biome it spawns in (msVeilTier; the table
+//     is VEIL_BIOME_TIERS in veil.js, 2026-12-12, user: difficulty by biome).
+// Health x (1 + MS_PER_TIER per tier above 1): T2 x1.3, T3 x1.6, T4 x1.9, T5 x2.2, T6 x2.5, T7 x2.8, T8 x3.1.
+// Attack damage x (1 + MS_DMG_PER_TIER per tier above 1): T2 x1.2 ... T8 x2.4 (added 2026-12-09: health alone left
+// late mobs harmless against Protection 5+, Apotheosis armor affixes and gems).
+// Tier 0-1 stays vanilla, so the start is still easy. Apotheosis world tiers stack on top of this.
+// Bosses scale too (2026-12-12, user: "are bosses and mobs buffed enough to not make it too easy? accounting for apoth,
+// tinker and the gear buff"): before, they were skipped, so a boss hit as hard against Tier 8 Tinkers/Apotheosis gear
+// as against iron. The minimum fight length (startup_scripts/combat_rules.js) still applies on top.
+// Damage the attribute can't reach (arrows, spells, explosions, boss abilities) is scaled by the same factor in
+// startup_scripts/combat_rules.js, which reads this mob's packtweaks:tier_health modifier.
+// The modifier is saved with the mob, so it is applied once (reloaded chunks keep it, no double scaling).
+
+var MS_PER_TIER = 0.3
+var MS_DMG_PER_TIER = 0.2
+var MS_RANGE = 64
+var MS_DIM_TIERS = {
+  'twilightforest:twilight_forest': 2, 'undergarden:undergarden': 3, 'deeperdarker:otherside': 3,
+  'eternal_starlight:starlight': 6, 'nuclearcraft:wasteland': 5, 'thaumaturge_tinkerer:bedrock': 5,
+  'mahoutsukai:reality_marble': 6, 'thaumaturge:outer_lands': 6, 'macabre:the_pit': 4, 'macabre:limbo': 4,
+  'ntmspace:orbit': 5, 'ntmspace:mun': 5, 'ntmspace:minmus': 5, 'ntmspace:duna': 6, 'ntmspace:ike': 6, 'ntmspace:moho': 6,
+  'ntmspace:eve': 7, 'ntmspace:dres': 7, 'ntmspace:laythe': 7, 'ntmspace:tekto': 7, 'ntmspace:thatmo': 7,
+  'packtweaks:the_veil': 2
+}
+var MS_NS_TIERS = { 'ntmspace': 7, 'infinity': 7, 'antarchy': 2 }
+
+var MS_Enemy = Java.loadClass('net.minecraft.world.entity.monster.Enemy')
+var MS_Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+var MS_Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+var MS_Op = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
+var MS_RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+var MS_Stats = Java.loadClass('net.minecraft.stats.Stats')
+var MS_TagKey = Java.loadClass('net.minecraft.tags.TagKey')
+var MS_Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+var MS_ID = MS_RL.parse('packtweaks:tier_health')
+var MS_DMG_ID = MS_RL.parse('packtweaks:tier_damage')
+var MS_BOSSES = MS_TagKey.create(MS_Registries.ENTITY_TYPE, MS_RL.parse('packtweaks:bosses'))
+var MS_C_BOSSES = MS_TagKey.create(MS_Registries.ENTITY_TYPE, MS_RL.parse('c:bosses'))
+
+var MS_WARNED = {}
+function msWarn(key, e) {
+  if (MS_WARNED[key]) return
+  MS_WARNED[key] = true
+  console.error('[packtweaks] mob scaling "' + key + '" failed and will be skipped silently from now on: ' + e)
+}
+
+// Player difficulty (2026-12-10, user: "make players' playtime/gear the main thing that affects difficulty"):
+// the highest of the player's progression tier stage, a gear tier and a playtime tier.
+// Gear score = armor + armor toughness + attack damage (attributes, so held weapon and all modifiers count).
+// Iron kit ~21 -> T2, diamond ~35 -> T3, netherite ~40 -> T4, then modded gear climbs to T8 at 140+.
+var MS_GEAR_STEPS = [[20, 2], [30, 3], [40, 4], [55, 5], [75, 6], [100, 7], [140, 8]]
+// Playtime: T2 after 10 hours, then one tier per 60 hours (T8 at 370 h; the pack is paced for ~500 h).
+var MS_TIME_START_H = 10, MS_TIME_STEP_H = 60
+// L2 Hostility's distance-from-spawn levels are off (config/l2configs/l2hostility-server.toml distanceFactor 0):
+// the earth map is ~140,000 blocks wide, so that scaling made the far side of the world brutal for no reason.
+// Past the earth map (x -69,952..70,080, z -10,656..58,560, + 6,000 blocks of fade into vanilla) the old idea comes
+// back: tier 3, +1 per 4,000 blocks further out.
+var MS_MAP = { x0: -69952 - 6000, x1: 70080 + 6000, z0: -10656 - 6000, z1: 58560 + 6000 }
+
+function msGearTier(player) {
+  try {
+    var score = player.getAttributeValue(MS_Attributes.ARMOR) + player.getAttributeValue(MS_Attributes.ARMOR_TOUGHNESS)
+      + player.getAttributeValue(MS_Attributes.ATTACK_DAMAGE)
+    // extra max health (Spice of Life, heart canisters, set bonuses, class stats) counts at half weight (2026-12-12):
+    // every 2 health above the normal 20 adds 1 point, so +20 hearts of food variety is about one or two tiers
+    score += Math.max(0, player.getAttributeValue(MS_Attributes.MAX_HEALTH) - 20) / 2
+    var t = 0
+    for (var i = 0; i < MS_GEAR_STEPS.length; i++) if (score >= MS_GEAR_STEPS[i][0]) t = MS_GEAR_STEPS[i][1]
+    return t
+  } catch (e) { msWarn('gear', e) }
+  return 0
+}
+
+function msTimeTier(player) {
+  try {
+    var ticks = 0
+    try { ticks = player.stats.getPlayTime() } catch (x) {
+      ticks = player.getStats().getValue(MS_Stats.CUSTOM.get(MS_Stats.PLAY_TIME))
+    }
+    var hours = ticks / 72000
+    if (hours < MS_TIME_START_H) return 0
+    return Math.min(8, 2 + Math.floor((hours - MS_TIME_START_H) / MS_TIME_STEP_H))
+  } catch (e) { msWarn('playtime', e) }
+  return 0
+}
+
+function msPlayerTier(player) {
+  var t = 0
+  try {
+    for (var s = 8; s >= 1; s--) if (player.stages.has('tier_' + s)) { t = s; break }
+  } catch (e) { msWarn('stages', e) }
+  return Math.max(t, msGearTier(player), msTimeTier(player))
+}
+
+function msOffMapTier(entity, level) {
+  try {
+    if (String(level.getDimension()) !== 'minecraft:overworld') return 0
+    var x = entity.x, z = entity.z
+    var dx = Math.max(MS_MAP.x0 - x, 0, x - MS_MAP.x1), dz = Math.max(MS_MAP.z0 - z, 0, z - MS_MAP.z1)
+    var d = Math.sqrt(dx * dx + dz * dz)
+    if (d <= 0) return 0
+    return Math.min(8, 3 + Math.floor(d / 4000))
+  } catch (e) { msWarn('off map', e) }
+  return 0
+}
+
+// The Veil: the tier of the biome at the mob (veilBiomeTier and VEIL_DIM live in veil.js).
+function msVeilTier(entity, level) {
+  try {
+    if (typeof veilBiomeTier !== 'function') return 0
+    if (String(level.getDimension()) !== VEIL_DIM) return 0
+    return veilBiomeTier(level, entity.x, entity.y, entity.z)
+  } catch (e) { msWarn('veil biome', e) }
+  return 0
+}
+
+function msDimTier(level) {
+  try {
+    var id = String(level.getDimension())
+    return MS_DIM_TIERS[id] || MS_NS_TIERS[id.split(':')[0]] || 0
+  } catch (e) { msWarn('dimension', e) }
+  return 0
+}
+
+function msNearestPlayerTier(entity, level) {
+  var best = null, bestD = MS_RANGE
+  try {
+    level.getPlayers().forEach(function (p) {
+      // call it on the player: some modded entities (e.g. the Mimic) lack KubeJS's distanceToEntity (2026-12-12)
+      var d
+      try { d = p.distanceToEntity(entity) } catch (x) {
+        var dx = p.getX() - entity.getX(), dy = p.getY() - entity.getY(), dz = p.getZ() - entity.getZ()
+        d = Math.sqrt(dx * dx + dy * dy + dz * dz)
+      }
+      if (d <= bestD) { bestD = d; best = p }
+    })
+  } catch (e) { msWarn('players', e) }
+  return best ? msPlayerTier(best) : 0
+}
+
+function msIsBoss(entity) {
+  try {
+    var type = entity.getEntityType ? entity.getEntityType() : null
+    if (type == null) return false
+    var holder = type.builtInRegistryHolder()
+    return holder.is(MS_BOSSES) || holder.is(MS_C_BOSSES)
+  } catch (e) { msWarn('boss tag', e) }
+  return false
+}
+
+EntityEvents.spawned(function (event) {
+  var entity = event.entity
+  try {
+    if (!entity || !entity.isLiving() || entity.isPlayer()) return
+    if (!(entity instanceof MS_Enemy)) return
+  } catch (e) { msWarn('kind', e); return }
+  var level = event.level
+  var tier = Math.max(msDimTier(level), msNearestPlayerTier(entity, level))
+  tier = Math.max(tier, msOffMapTier(entity, level), msVeilTier(entity, level))
+  if (tier < 2) return
+  try {
+    var attr = entity.getAttribute(MS_Attributes.MAX_HEALTH)
+    if (attr == null || attr.getModifier(MS_ID) != null) return
+    attr.addPermanentModifier(new MS_Modifier(MS_ID, MS_PER_TIER * (tier - 1), MS_Op.ADD_MULTIPLIED_BASE))
+    entity.setHealth(entity.getMaxHealth())
+  } catch (e) { msWarn('apply', e) }
+  try {
+    // mobs without a melee attack (ghasts, creepers...) have no attack damage attribute and are left alone
+    var dmg = entity.getAttribute(MS_Attributes.ATTACK_DAMAGE)
+    if (dmg != null && dmg.getModifier(MS_DMG_ID) == null)
+      dmg.addPermanentModifier(new MS_Modifier(MS_DMG_ID, MS_DMG_PER_TIER * (tier - 1), MS_Op.ADD_MULTIPLIED_BASE))
+  } catch (e) { msWarn('damage', e) }
+})

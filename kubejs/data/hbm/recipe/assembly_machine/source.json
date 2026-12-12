@@ -1,0 +1,78 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.source",
+  "input_items": [
+    {
+      "ingredient": "hbm:pa_beamline",
+      "count": 3
+    },
+    {
+      "material": "steel",
+      "shape": "castplate",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:magnetron",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_quantum",
+      "count": 1
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 4
+    },
+    {
+      "ingredient": "nuclearcraft:tough_alloy_ingot",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:pa_source"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 41472,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:pa_beamline",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:item_expensive_cmb_tubes",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:magnetron",
+      "count": 16
+    },
+    {
+      "ingredient": "hbm:circuit_quantum",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_advanced",
+      "count": 4
+    },
+    {
+      "ingredient": "nuclearcraft:tough_alloy_ingot",
+      "count": 8
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.chip_quantum"
+  ]
+}

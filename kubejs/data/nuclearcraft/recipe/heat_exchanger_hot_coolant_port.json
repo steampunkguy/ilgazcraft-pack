@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nuclearcraft_heat_exchanger",
+  "key": {
+    "T": {
+      "tag": "c:ingots/gold"
+    },
+    "S": {
+      "tag": "c:plates/hsla_steel"
+    },
+    "B": {
+      "item": "minecraft:cauldron"
+    }
+  },
+  "pattern": [
+    "TST",
+    "SBS",
+    "TST"
+  ],
+  "result": {
+    "count": 2,
+    "id": "nuclearcraft:heat_exchanger_hot_coolant_port"
+  }
+}

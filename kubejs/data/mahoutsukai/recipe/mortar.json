@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AZA",
+    " B "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:brick"
+    },
+    "B": {
+      "item": "minecraft:diamond"
+    },
+    "Z": {
+      "item": "theurgy:alchemical_salt_mineral"
+    }
+  },
+  "result": {
+    "id": "mahoutsukai:mortar"
+  }
+}

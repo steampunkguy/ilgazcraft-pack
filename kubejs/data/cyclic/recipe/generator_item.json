@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pip",
+    "cbc",
+    "pip"
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:hopper"
+    },
+    "i": {
+      "tag": "c:ingots/brass"
+    },
+    "b": {
+      "tag": "c:storage_blocks/ender_eye"
+    },
+    "c": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "id": "cyclic:generator_item"
+  }
+}

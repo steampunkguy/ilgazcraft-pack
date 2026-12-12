@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FNF",
+    "FIF",
+    "SBS"
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "F": {
+      "item": "alexsmobs:roadrunner_feather"
+    },
+    "S": {
+      "item": "minecraft:chiseled_sandstone"
+    },
+    "B": {
+      "item": "minecraft:leather_boots"
+    }
+  },
+  "result": {
+    "id": "alexsmobs:roadrunner_boots",
+    "count": 1
+  }
+}

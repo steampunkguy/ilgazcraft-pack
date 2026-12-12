@@ -1,0 +1,14 @@
+name = "Cubes Without Borders"
+filename = "cwb-5.0.0+1.21.0.neoforge.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "79ac03f9a6928cfb3e4b20b43d4ae1203e73dd2a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9309036
+project-id = 975120

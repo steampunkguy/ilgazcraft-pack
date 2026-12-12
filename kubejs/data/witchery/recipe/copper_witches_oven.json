@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "minecraft:copper_trapdoor"
+    },
+    "M": {
+      "tag": "c:storage_blocks/manasteel"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    " T ",
+    "MAM",
+    "CTC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "witchery:copper_witches_oven"
+  }
+}

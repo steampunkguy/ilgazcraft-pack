@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "justdirethings",
+  "key": {
+    "b": {
+      "item": "minecraft:sculk"
+    },
+    "X": {
+      "item": "deeperdarker:soul_crystal"
+    },
+    "w": {
+      "item": "minecraft:echo_shard"
+    },
+    "g": {
+      "item": "justdirethings:gooblock_tier3"
+    },
+    "K": {
+      "tag": "c:ingots/dark_steel"
+    }
+  },
+  "pattern": [
+    "bXb",
+    "wgw",
+    "bKb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:gooblock_tier4"
+  }
+}

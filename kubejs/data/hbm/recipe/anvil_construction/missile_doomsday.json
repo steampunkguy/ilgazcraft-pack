@@ -1,0 +1,36 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "hbm:missile_doomsday_rusted"
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 8
+    },
+    {
+      "material": "aluminium",
+      "shape": "weldedplate",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:billets/pu239",
+      "count": 3
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:missile_doomsday"
+    }
+  ],
+  "tier": 5,
+  "order": 114
+}

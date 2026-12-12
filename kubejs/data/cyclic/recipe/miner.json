@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rsr",
+    "MbM",
+    "oCo"
+  ],
+  "key": {
+    "r": {
+      "tag": "c:storage_blocks/lapis"
+    },
+    "s": {
+      "item": "minecraft:iron_pickaxe"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "b": {
+      "item": "minecraft:diamond"
+    },
+    "o": {
+      "tag": "c:storage_blocks/flint"
+    },
+    "C": {
+      "item": "modern_industrialization:electronic_circuit"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:miner"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "cyclic:solidifier",
+  "ingredients": [
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "tag": "c:ingots/aethersent"
+    },
+    {
+      "item": "eternal_starlight:tenacious_petal"
+    }
+  ],
+  "energy": {
+    "rfpertick": 200,
+    "ticks": 100
+  },
+  "mix": {
+    "tag": "c:sculk",
+    "amount": 2000
+  },
+  "result": {
+    "count": 4,
+    "id": "cyclic:chorus_flight"
+  }
+}

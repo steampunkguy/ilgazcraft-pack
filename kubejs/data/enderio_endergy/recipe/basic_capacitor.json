@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": [
+      {
+        "item": "tfmg:transistor"
+      },
+      {
+        "item": "tfmg:capacitor"
+      },
+      {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      {
+        "item": "modern_industrialization:electronic_circuit"
+      },
+      {
+        "item": "modern_industrialization:motor"
+      },
+      {
+        "item": "thaumaturge:mechanism_simple"
+      },
+      {
+        "tag": "c:ingots/manasteel"
+      },
+      {
+        "item": "botania:terrasteel_ingot"
+      },
+      {
+        "item": "botania:rune_mana"
+      },
+      {
+        "item": "occultism:afrit_essence"
+      },
+      {
+        "tag": "c:ingots/deorum"
+      },
+      {
+        "item": "twilightforest:naga_scale"
+      },
+      {
+        "item": "twilightforest:lich_trophy"
+      },
+      {
+        "item": "twilightforest:ironwood_ingot"
+      }
+    ],
+    "N": {
+      "tag": "c:nuggets/gold"
+    },
+    "G": {
+      "item": "enderio_endergy:grainy_capacitor"
+    }
+  },
+  "pattern": [
+    " N ",
+    "GMG",
+    " N "
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio:basic_capacitor"
+  }
+}

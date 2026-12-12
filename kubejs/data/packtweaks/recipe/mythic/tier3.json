@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gateways"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "lidgazcraft"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ATA",
+    "CEC",
+    "ATA"
+  ],
+  "key": {
+    "A": {
+      "item": "botania:terrasteel_ingot"
+    },
+    "C": {
+      "item": "modern_industrialization:electronic_circuit"
+    },
+    "E": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "T": {
+      "type": "neoforge:components",
+      "items": "lidgazcraft:boss_trophy",
+      "components": {
+        "lidgazcraft:boss": "mowziesmobs:ferrous_wroughtnaut"
+      },
+      "strict": false
+    }
+  },
+  "result": {
+    "id": "gateways:gate_pearl",
+    "count": 1,
+    "components": {
+      "gateways:gateway": "packtweaks:mythic/tier3"
+    }
+  }
+}

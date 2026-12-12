@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "count": 1,
+    "id": "create_enchantment_industry:blaze_enchanter"
+  },
+  "category": "misc",
+  "pattern": [
+    "HEH",
+    "FBF",
+    " C "
+  ],
+  "key": {
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "E": {
+      "item": "minecraft:enchanting_table"
+    },
+    "F": {
+      "item": "twilightforest:fiery_block"
+    },
+    "B": {
+      "item": "create:blaze_burner"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    }
+  }
+}

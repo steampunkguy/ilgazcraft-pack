@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "Mcd",
+    "eee"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:bent_component"
+    },
+    "b": {
+      "item": "wariumce:steel_spring"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "c": {
+      "item": "wariumce:cast_component"
+    },
+    "d": {
+      "item": "wariumce:steel_component"
+    },
+    "e": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "result": {
+    "id": "wariumce:mechanical_press",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "goety:henbane_seeds"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "goety:henbane"
+  },
+  "results": [
+    {
+      "id": "goety:henbane_flower"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 800
+}

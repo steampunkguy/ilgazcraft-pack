@@ -1,0 +1,14 @@
+name = "Oritech"
+filename = "oritech-neoforge-1.21.1-1.2.14.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "f597244b7bfe23820f4b2ed9efc50fe3c32921eb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9872030
+project-id = 1030830

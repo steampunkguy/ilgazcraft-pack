@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "G": {
+      "item": "apotheosis:godforged_pearl"
+    },
+    "E": {
+      "item": "minecraft:enchanting_table"
+    },
+    "D": {
+      "tag": "iceandfire:scales/dragon"
+    },
+    "L": {
+      "item": "botania:life_essence"
+    }
+  },
+  "pattern": [
+    " N ",
+    "GEG",
+    "DLD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apotheosis:augmenting_table"
+  }
+}

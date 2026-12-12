@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/quartz"
+  },
+  "outputs": [
+    "mekanism:dust_quartz",
+    "mekanism:dust_quartz",
+    "hbm:powder_lithium_tiny",
+    "minecraft:netherrack"
+  ],
+  "order": 15
+}

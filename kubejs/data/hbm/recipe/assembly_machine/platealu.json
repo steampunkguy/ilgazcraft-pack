@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.platealu",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/aluminium"
+    }
+  ],
+  "output_items": [
+    "immersiveengineering:plate_aluminum"
+  ],
+  "duration": 60,
+  "power": 100,
+  "blueprint_pools": [
+    "alt.plates"
+  ],
+  "auto_switch_group": "autoswitch.plates",
+  "order": 768
+}

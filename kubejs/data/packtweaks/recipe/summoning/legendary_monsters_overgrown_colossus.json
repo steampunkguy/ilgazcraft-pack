@@ -1,0 +1,51 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_moss"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:moss_block",
+   "count": 32
+  },
+  {
+   "item": "minecraft:mossy_cobblestone",
+   "count": 16
+  },
+  {
+   "item": "minecraft:bone_meal",
+   "count": 16
+  },
+  {
+   "item": "botania:terrasteel_ingot",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:overgrown_colossus",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    4,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:weather_check",
+   "raining": true
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "modern_industrialization:large_advanced_motor"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "C": {
+      "item": "modern_industrialization:solid_titanium_machine_casing"
+    },
+    "S": {
+      "item": "modern_industrialization:assembler"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "U": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "pattern": [
+    "AQA",
+    "CSC",
+    "UOU"
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialization_overdrive:multi_processing_array"
+  }
+}

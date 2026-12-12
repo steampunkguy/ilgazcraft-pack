@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ASA",
+    "MEM",
+    "ASA"
+  ],
+  "key": {
+    "A": {"item": "minecraft:amethyst_shard"},
+    "S": {"item": "minecraft:crying_obsidian"},
+    "M": {"tag": "packtweaks:veil_key_metals"},
+    "E": {"item": "minecraft:ender_eye"}
+  },
+  "result": {"id": "packtweaks:veil_key", "count": 1}
+}

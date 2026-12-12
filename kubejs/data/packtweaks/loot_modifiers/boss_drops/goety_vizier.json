@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_table",
+ "conditions": [
+  {
+   "condition": "neoforge:loot_table_id",
+   "loot_table_id": "goety:entities/vizier"
+  }
+ ],
+ "table": "packtweaks:boss_drops/goety_vizier"
+}

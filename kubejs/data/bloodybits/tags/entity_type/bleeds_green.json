@@ -1,0 +1,449 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "alexscaves:ferrouslime",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:centipede_body",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:centipede_head",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:centipede_tail",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:cockroach",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:cockroach_egg",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:crimson_mosquito",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:fly",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:leafcutter_ant",
+   "required": false
+  },
+  {
+   "id": "antarchy:alpha_mantis",
+   "required": false
+  },
+  {
+   "id": "antarchy:bed_bug",
+   "required": false
+  },
+  {
+   "id": "antarchy:brown_ant",
+   "required": false
+  },
+  {
+   "id": "antarchy:emperor_scorpion",
+   "required": false
+  },
+  {
+   "id": "antarchy:hercules_beetle",
+   "required": false
+  },
+  {
+   "id": "antarchy:mantis",
+   "required": false
+  },
+  {
+   "id": "antarchy:rainbow_ant",
+   "required": false
+  },
+  {
+   "id": "antarchy:red_ant",
+   "required": false
+  },
+  {
+   "id": "antarchy:scorpion",
+   "required": false
+  },
+  {
+   "id": "antarchy:springbug",
+   "required": false
+  },
+  {
+   "id": "antarchy:stink_bug",
+   "required": false
+  },
+  {
+   "id": "antarchy:termite",
+   "required": false
+  },
+  {
+   "id": "antarchy:wasp",
+   "required": false
+  },
+  {
+   "id": "aquamirae:golden_moth",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:summon_slime",
+   "required": false
+  },
+  {
+   "id": "betterend:silk_moth",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:baby_spider",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:baby_spider_controlled",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:corpse_fly",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:diamond_termite",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:mother_spider",
+   "required": false
+  },
+  {
+   "id": "botania:manaseal_creeper",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:fluid_blob_burst",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:badlands_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:bamboo_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:beach_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:birch_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:cave_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:dark_oak_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:desert_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:dripstone_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:hills_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:jungle_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:mushroom_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:ocean_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:savannah_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:snowy_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:spruce_creeper",
+   "required": false
+  },
+  {
+   "id": "creeperoverhaul:swamp_creeper",
+   "required": false
+  },
+  {
+   "id": "estrogen:moth",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:crystallized_moth",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:gleech",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:gleech_egg",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:nightfall_spider",
+   "required": false
+  },
+  {
+   "id": "goety:carrion_fly",
+   "required": false
+  },
+  {
+   "id": "goety:cave_spider_servant",
+   "required": false
+  },
+  {
+   "id": "goety:crypt_slime",
+   "required": false
+  },
+  {
+   "id": "goety:crypt_slime_servant",
+   "required": false
+  },
+  {
+   "id": "goety:icy_spider",
+   "required": false
+  },
+  {
+   "id": "goety:icy_spider_servant",
+   "required": false
+  },
+  {
+   "id": "goety:insect_swarm",
+   "required": false
+  },
+  {
+   "id": "goety:slime_servant",
+   "required": false
+  },
+  {
+   "id": "goety:spider_egg",
+   "required": false
+  },
+  {
+   "id": "goety:spider_servant",
+   "required": false
+  },
+  {
+   "id": "goety:tropical_slime_servant",
+   "required": false
+  },
+  {
+   "id": "goetyhostility:tropical_slime",
+   "required": false
+  },
+  {
+   "id": "goetyiron:frost_giant_spider_servant",
+   "required": false
+  },
+  {
+   "id": "goetyominus:crimson_spider_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:king_spider_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:maze_slime_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:mosquito_swarm_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:pinch_beetle_servant",
+   "required": false
+  },
+  {
+   "id": "goetytwilight:slime_beetle_servant",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_mob_gold_creeper",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_mob_nuclear_creeper",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_mob_phosgene_creeper",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_mob_tainted_creeper",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_mob_volatile_creeper",
+   "required": false
+  },
+  {
+   "id": "hbm:entity_taintcrawler",
+   "required": false
+  },
+  {
+   "id": "infinity:ant",
+   "required": false
+  },
+  {
+   "id": "infinity:chaos_creeper",
+   "required": false
+  },
+  {
+   "id": "infinity:chaos_slime",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:spiky_bug",
+   "required": false
+  },
+  {
+   "id": "macabre:fly",
+   "required": false
+  },
+  {
+   "id": "macabre:fly_night",
+   "required": false
+  },
+  {
+   "id": "macabre:mosquito",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:creeper_minion",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:creeper_minion_egg",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_creeper",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:spider_pig",
+   "required": false
+  },
+  {
+   "id": "neovitae:slime_vitae",
+   "required": false
+  },
+  {
+   "id": "ntmspace:entity_mob_flesh_creeper",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_cave_spider",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_horde_creeper",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_slime",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_spider",
+   "required": false
+  },
+  {
+   "id": "rftoolsdim:dimensional_blob_common",
+   "required": false
+  },
+  {
+   "id": "rftoolsdim:dimensional_blob_legendary",
+   "required": false
+  },
+  {
+   "id": "rftoolsdim:dimensional_blob_rare",
+   "required": false
+  },
+  {
+   "id": "tconstruct:earth_slime",
+   "required": false
+  },
+  {
+   "id": "tconstruct:sky_slime",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:mind_spider",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:taint_crawler",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:thaumic_slime",
+   "required": false
+  },
+  {
+   "id": "twilightforest:hedge_spider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:king_spider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:maze_slime",
+   "required": false
+  },
+  {
+   "id": "twilightforest:mosquito_swarm",
+   "required": false
+  },
+  {
+   "id": "twilightforest:pinch_beetle",
+   "required": false
+  },
+  {
+   "id": "twilightforest:slime_beetle",
+   "required": false
+  },
+  {
+   "id": "twilightforest:slime_blob",
+   "required": false
+  },
+  {
+   "id": "twilightforest:swarm_spider",
+   "required": false
+  }
+ ]
+}

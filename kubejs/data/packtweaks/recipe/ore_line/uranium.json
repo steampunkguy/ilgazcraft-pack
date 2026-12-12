@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "oritech:particle_collision",
+  "ingredients": [
+    {
+      "item": "mekanism:crystal_uranium"
+    },
+    {
+      "item": "mekanism:crystal_uranium"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "mekanism:dust_uranium"
+    }
+  ],
+  "time": 300
+}

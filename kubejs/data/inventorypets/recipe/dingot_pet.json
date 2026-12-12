@@ -1,0 +1,28 @@
+{
+  "result": {
+    "id": "inventorypets:pet_dingot"
+  },
+  "pattern": [
+    "OFO",
+    "YBY",
+    "ODO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "inventorypets:pet_biome"
+    },
+    "F": {
+      "tag": "c:ingots/manasteel"
+    },
+    "D": {
+      "item": "inventorypets:pet_pingot"
+    },
+    "O": {
+      "item": "minecraft:diamond"
+    },
+    "Y": {
+      "item": "modern_industrialization:analog_circuit"
+    }
+  }
+}

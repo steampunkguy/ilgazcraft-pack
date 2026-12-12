@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/neutronium"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/neutronium"
+  },
+  "material": "packtweaks:neutronium",
+  "needed": 1,
+  "value": 1
+}

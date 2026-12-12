@@ -1,0 +1,28 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "minecraft:gravel"
+  },
+  "fluid_produced": 1000,
+  "fluid_consumed": 250,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "minecraft:flint",
+      "weight": 80
+    },
+    {
+      "data": "nuclearcraft:boron_dust",
+      "weight": 5
+    },
+    {
+      "data": "hbm:powder_lithium",
+      "weight": 10
+    },
+    {
+      "data": "mekanism:dust_fluorite",
+      "weight": 5
+    }
+  ],
+  "order": 299
+}

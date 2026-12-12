@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aI ",
+    "bc ",
+    "Nde"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:mortar"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "b": {
+      "item": "wariumce:wood_component"
+    },
+    "c": {
+      "item": "wariumce:basic_receiver"
+    },
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "d": {
+      "item": "wariumce:cut_component"
+    },
+    "e": {
+      "item": "wariumce:rifle_stock"
+    }
+  },
+  "result": {
+    "id": "wariumce:grenade_launcher",
+    "count": 1
+  }
+}

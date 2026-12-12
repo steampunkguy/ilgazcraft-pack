@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_soul"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:wither_skeleton_skull",
+   "count": 3
+  },
+  {
+   "item": "minecraft:soul_soil",
+   "count": 16
+  },
+  {
+   "item": "minecraft:bone_block",
+   "count": 16
+  },
+  {
+   "tag": "packtweaks:pit_hearts",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:withered_abomination",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "minecraft:the_nether"
+   }
+  }
+ ]
+}

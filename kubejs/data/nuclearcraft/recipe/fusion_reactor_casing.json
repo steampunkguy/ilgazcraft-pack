@@ -1,0 +1,29 @@
+{
+  "type": "modern_industrialization:assembler",
+  "item_inputs": [
+    {
+      "amount": 4,
+      "item": "nuclearcraft:plate_advanced"
+    },
+    {
+      "amount": 1,
+      "item": "nuclearcraft:fission_reactor_casing"
+    },
+    {
+      "amount": 2,
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    {
+      "amount": 2,
+      "item": "nuclearcraft:extreme_ingot"
+    }
+  ],
+  "eu": 32,
+  "duration": 300,
+  "item_outputs": [
+    {
+      "item": "nuclearcraft:fusion_reactor_casing",
+      "amount": 4
+    }
+  ]
+}

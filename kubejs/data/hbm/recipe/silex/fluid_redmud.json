@@ -1,0 +1,46 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "fluid_icon": "hbm:redmud"
+  },
+  "fluid_produced": 300,
+  "fluid_consumed": 50,
+  "laser_strength": "visible",
+  "outputs": [
+    {
+      "data": "immersiveengineering:dust_aluminum",
+      "weight": 10
+    },
+    {
+      "data": {
+        "id": "hbm:powder_neodymium_tiny",
+        "count": 3
+      },
+      "weight": 5
+    },
+    {
+      "data": {
+        "id": "hbm:powder_boron_tiny",
+        "count": 3
+      },
+      "weight": 5
+    },
+    {
+      "data": "hbm:nugget_zirconium",
+      "weight": 5
+    },
+    {
+      "data": "immersiveengineering:dust_iron",
+      "weight": 20
+    },
+    {
+      "data": "hbm:powder_titanium",
+      "weight": 15
+    },
+    {
+      "data": "hbm:powder_sodium",
+      "weight": 10
+    }
+  ],
+  "order": 18
+}

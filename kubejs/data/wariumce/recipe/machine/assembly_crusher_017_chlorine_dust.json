@@ -1,0 +1,47 @@
+{
+  "type": "wariumce:machine",
+  "machine": "assembly_crusher",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "minecraft:red_sand"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "wariumce:chlorine_dust",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "minecraft:clay_ball",
+        "count": 1
+      },
+      "chance": 0.2
+    },
+    {
+      "stack": {
+        "id": "immersiveengineering:dust_iron",
+        "count": 1
+      },
+      "chance": 0.025
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 1,
+  "mode": "",
+  "tool": [
+    {
+      "item": "wariumce:irongear"
+    },
+    {
+      "item": "wariumce:steel_crushing_wheel"
+    }
+  ]
+}

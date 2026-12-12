@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "witchery:golden_thread"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ]
+  },
+  "pattern": [
+    " TW",
+    " S ",
+    "WK "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mob_grinding_utils:mob_swab"
+  }
+}

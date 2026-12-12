@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:obsidian"
+    },
+    "S": {
+      "item": "nameless_trinkets:ultimate_dust"
+    },
+    "W": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "Z": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "pattern": [
+    "#W#",
+    "#S#",
+    "#Z#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nameless_trinkets:sigil_of_baphomet"
+  }
+}

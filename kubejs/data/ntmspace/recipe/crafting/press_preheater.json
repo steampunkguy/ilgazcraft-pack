@@ -1,0 +1,33 @@
+{
+  "type": "hbm:component_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "items": [
+        "#c:plates/copper"
+      ]
+    },
+    "S": {
+      "items": [
+        "#c:stones"
+      ]
+    },
+    "L": {
+      "fluid": "LAVA",
+      "fluid_amount": 1000
+    },
+    "T": {
+      "items": [
+        "hbm:ingot_tungsten"
+      ]
+    }
+  },
+  "pattern": [
+    "CCC",
+    "SLS",
+    "TST"
+  ],
+  "result": {
+    "id": "hbm:press_preheater"
+  }
+}

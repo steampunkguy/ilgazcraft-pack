@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:circuits/advanced"
+    },
+    "S": {
+      "item": "mekanism:energized_smelter"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    },
+    "T": {
+      "item": "mekanism:combiner"
+    },
+    "P": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "D": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "pattern": [
+    "DCD",
+    "SXT",
+    "PCL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "evolvedmekanism:alloyer"
+  }
+}

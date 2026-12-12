@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ],
+  "type": "immersiveengineering:crusher",
+  "energy": 6000,
+  "input": {
+    "tag": "c:ores/arcane_crystal"
+  },
+  "result": {
+    "basePredicate": {
+      "item": "forbidden_arcanus:arcane_crystal"
+    },
+    "count": 1
+  },
+  "secondaries": [
+    {
+      "chance": 0.5,
+      "output": {
+        "item": "forbidden_arcanus:arcane_crystal"
+      }
+    }
+  ]
+}

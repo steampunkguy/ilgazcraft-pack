@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rTr",
+    "xax",
+    "oMo"
+  ],
+  "key": {
+    "r": {
+      "item": "minecraft:observer"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "x": {
+      "tag": "minecraft:logs"
+    },
+    "a": {
+      "item": "cyclic:gem_amber"
+    },
+    "o": {
+      "tag": "c:ingots/copper"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:forester"
+  }
+}

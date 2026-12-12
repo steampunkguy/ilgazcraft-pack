@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "reliquary:infernal_claws"
+    },
+    {
+      "tag": "c:rods/blaze"
+    },
+    {
+      "item": "reliquary:infernal_tear"
+    },
+    {
+      "item": "reliquary:salamander_eye"
+    },
+    {
+      "item": "twilightforest:fiery_block"
+    },
+    {
+      "item": "malum:hallowed_gold_ingot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:pyromancer_staff"
+  }
+}

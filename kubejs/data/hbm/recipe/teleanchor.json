@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "E": {
+      "item": "hbm:powder_magic"
+    },
+    "A": {
+      "item": "hbm:gem_alexandrite"
+    },
+    "Z": {
+      "item": "hbm:circuit_basic"
+    }
+  },
+  "pattern": [
+    "OZO",
+    "EAE",
+    "ODO"
+  ],
+  "result": {
+    "id": "hbm:teleanchor"
+  }
+}

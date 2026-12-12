@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "actuallyadditions"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersivepetroleum"
+    }
+  ],
+  "type": "actuallyadditions:liquid_fuel",
+  "burn_time": 168,
+  "fuel": {
+    "amount": 50,
+    "id": "immersivepetroleum:gasoline"
+  },
+  "total_energy": 16800
+}

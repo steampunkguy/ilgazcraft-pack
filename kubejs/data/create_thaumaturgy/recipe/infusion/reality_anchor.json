@@ -1,0 +1,64 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "reality_anchor"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 150,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:machina"
+    }
+  ],
+  "catalyst": {
+    "item": "create_thaumaturgy:void_gyroscopic_stabiliser"
+  },
+  "components": [
+    {
+      "type": "create_thaumaturgy:colossus_heart"
+    },
+    {
+      "item": "thaumaturge:causality_collapser"
+    },
+    {
+      "item": "create_thaumaturgy:stabilising_mechanism"
+    },
+    {
+      "item": "create_thaumaturgy:stabilising_mechanism"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "item": "thaumaturge:plate_thaumium"
+    },
+    {
+      "item": "thaumaturge:plate_thaumium"
+    }
+  ],
+  "instability": 8,
+  "research": {
+    "entry": "create_thaumaturgy:reality_anchor"
+  },
+  "result": {
+    "count": 1,
+    "id": "create_thaumaturgy:reality_anchor"
+  }
+}

@@ -1,0 +1,14 @@
+name = "AntOS Computer | Quests + Guidebook"
+filename = "antos-neoforge-1.21.1-1.7.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "aa6ed85f888d47bb61212af439ab707065a4e9ed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9802971
+project-id = 1700593

@@ -1,0 +1,41 @@
+{
+  "type": "modern_industrialization:assembler",
+  "item_inputs": [
+    {
+      "amount": 2,
+      "item": "oritech:duratium_ingot"
+    },
+    {
+      "amount": 2,
+      "item": "oritech:motor"
+    },
+    {
+      "amount": 2,
+      "item": "integrateddynamics:logic_director"
+    },
+    {
+      "amount": 1,
+      "item": "oritech:overcharged_crystal"
+    },
+    {
+      "amount": 1,
+      "item": "oritech:heisenberg_compensator"
+    },
+    {
+      "amount": 1,
+      "item": "ae2:singularity"
+    },
+    {
+      "amount": 1,
+      "tag": "packtweaks:pit_hearts"
+    }
+  ],
+  "eu": 32,
+  "duration": 600,
+  "item_outputs": [
+    {
+      "item": "oritech:deep_drill_block",
+      "amount": 1
+    }
+  ]
+}

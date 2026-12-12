@@ -1,0 +1,14 @@
+name = "Eidolon : Repraised"
+filename = "eidolon_repraised-1.21.1-0.5.0.9.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "4cfe4c52ab9dc0a279e46b3395ff0a455ca45734"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9825698
+project-id = 870250

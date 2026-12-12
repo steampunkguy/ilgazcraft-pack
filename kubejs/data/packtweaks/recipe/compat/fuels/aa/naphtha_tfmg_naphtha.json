@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "actuallyadditions"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfmg"
+    }
+  ],
+  "type": "actuallyadditions:liquid_fuel",
+  "burn_time": 96,
+  "fuel": {
+    "amount": 50,
+    "id": "tfmg:naphtha"
+  },
+  "total_energy": 9600
+}

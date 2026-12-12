@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_infusion",
+  "extraInputs": [
+    {
+      "count": 8,
+      "tag": "c:gems/quartz"
+    }
+  ],
+  "input": {
+    "count": 2,
+    "item": "minecraft:gold_ingot"
+  },
+  "result": {
+    "count": 1,
+    "id": "malum:hallowed_gold_ingot"
+  },
+  "spirits": [
+    {
+      "type": "malum:sacred",
+      "count": 4
+    },
+    {
+      "type": "malum:arcane",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "reagent": [
+    {
+      "item": "minecraft:book"
+    }
+  ],
+  "pedestalItems": [
+    {
+      "item": "botania:rune_mana"
+    },
+    {
+      "item": "occultism:afrit_essence"
+    },
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "tag": "minecraft:wooden_slabs"
+    },
+    {
+      "tag": "minecraft:wooden_fences"
+    },
+    {
+      "tag": "minecraft:wooden_fences"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "irons_spellbooks:inscription_table"
+  },
+  "sourceCost": 1000,
+  "keepNbtOfReagent": false
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "r": {
+      "item": "minecraft:redstone"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "T": {
+      "item": "minecraft:redstone_torch"
+    },
+    "F": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    }
+  },
+  "pattern": [
+    "rLr",
+    "TFT",
+    "rMr"
+  ],
+  "result": {
+    "count": 1,
+    "id": "rftoolsutility:dialing_device"
+  }
+}

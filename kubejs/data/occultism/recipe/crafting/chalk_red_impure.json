@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "occultism:chalk_white_impure"
+    },
+    {
+      "item": "occultism:afrit_essence"
+    },
+    {
+      "item": "minecraft:torchflower"
+    },
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "item": "mahoutsukai:powdered_ender"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "occultism:chalk_red_impure"
+  }
+}

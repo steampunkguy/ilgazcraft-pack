@@ -1,0 +1,14 @@
+name = "Cynosure"
+filename = "cynosure-1.0.7-neoforge-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "958028a17f6eec23e64aaa3c8b425ef53cd5affe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9452494
+project-id = 1259952

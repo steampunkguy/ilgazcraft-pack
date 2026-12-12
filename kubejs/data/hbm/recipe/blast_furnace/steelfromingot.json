@@ -1,0 +1,22 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.steelFromIngot",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 2
+    },
+    {
+      "ingredient": "#c:sands"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "immersiveengineering:ingot_steel",
+      "count": 2
+    },
+    "hbm:ingot_raw_slag"
+  ],
+  "duration": 800,
+  "order": 0
+}

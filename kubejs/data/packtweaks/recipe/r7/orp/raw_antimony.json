@@ -1,0 +1,25 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/antimony"
+    }
+  ],
+  "time": 100,
+  "results": [
+    {
+      "count": 1,
+      "id": "modern_industrialization:antimony_dust"
+    },
+    {
+      "count": 3,
+      "id": "modern_industrialization:antimony_nugget"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

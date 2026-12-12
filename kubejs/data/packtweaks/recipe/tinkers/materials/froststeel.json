@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/froststeel"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/froststeel"
+  },
+  "material": "packtweaks:froststeel",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "enigmaticlegacyplus:spellcore"
+    },
+    "L": {
+      "item": "botania:life_essence"
+    },
+    "I": {
+      "item": "enigmaticlegacyplus:ichor_droplet"
+    },
+    "T": {
+      "item": "evilcraft:corrupted_tear"
+    },
+    "S": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "D": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "pattern": [
+    "DXD",
+    "LIT",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enigmaticlegacyplus:spellstone_table"
+  }
+}

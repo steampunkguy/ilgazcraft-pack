@@ -1,0 +1,60 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "tfmg:industrial_blasting",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tfmg"
+      ]
+    },
+    {
+      "condition": "fabric:tags_populated",
+      "registry": "minecraft:item",
+      "values": [
+        "c:raw_materials/platinum"
+      ]
+    },
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "alltheores"
+        ]
+      }
+    },
+    {
+      "condition": "createmetalwork:enabled",
+      "id": "molten_platinum"
+    }
+  ],
+  "hot_air_usage": 40,
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/platinum"
+    },
+    {
+      "tag": "tfmg:flux"
+    }
+  ],
+  "processing_time": 40,
+  "results": [
+    {
+      "amount": 90,
+      "id": "createmetalwork:molten_platinum"
+    },
+    {
+      "amount": 45,
+      "id": "tfmg:molten_slag"
+    },
+    {
+      "amount": 200,
+      "id": "tfmg:furnace_gas"
+    }
+  ]
+}

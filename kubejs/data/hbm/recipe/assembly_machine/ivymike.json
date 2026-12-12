@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.ivymike",
+  "input_items": [
+    {
+      "ingredient": "hbm:sphere_steel"
+    },
+    {
+      "material": "aluminium",
+      "shape": "shell",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:dyes/light_gray",
+      "count": 16
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_mike"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 53504,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

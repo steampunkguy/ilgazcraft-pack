@@ -1,0 +1,80 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neovitae"
+    }
+  ],
+  "type": "astralsorcery:altar_crafting",
+  "base_focus_shatter_chance": 0.0,
+  "duration": 100,
+  "effects": [
+    "astralsorcery:default_central_beam",
+    "astralsorcery:default_lumen_input",
+    "astralsorcery:default_relay_input"
+  ],
+  "grid": {
+    "key": {
+      "P": {
+        "type": "item",
+        "ingredient": {
+          "item": "neovitae:spiritus_gem_petty"
+        }
+      },
+      "D": {
+        "type": "item",
+        "ingredient": {
+          "tag": "c:gems/diamond"
+        }
+      },
+      "R": {
+        "type": "item",
+        "ingredient": {
+          "tag": "c:storage_blocks/redstone"
+        }
+      },
+      "L": {
+        "type": "item",
+        "ingredient": {
+          "tag": "c:storage_blocks/lapis"
+        }
+      },
+      "S": {
+        "type": "item",
+        "ingredient": {
+          "item": "astralsorcery:stardust"
+        }
+      }
+    },
+    "pattern": [
+      "SDS",
+      "RPL",
+      "SDS"
+    ],
+    "relay_pattern": [
+      "     ",
+      "     ",
+      "     ",
+      "     ",
+      "     "
+    ]
+  },
+  "may_chain": false,
+  "only_night": false,
+  "output_modifiers": [],
+  "outputs": [
+    {
+      "count": 1,
+      "id": "neovitae:spiritus_gem_lesser"
+    }
+  ],
+  "required_additional_inputs": [],
+  "required_fluid": [],
+  "required_lumen": [],
+  "required_starlight": [],
+  "required_type": "illumination"
+}

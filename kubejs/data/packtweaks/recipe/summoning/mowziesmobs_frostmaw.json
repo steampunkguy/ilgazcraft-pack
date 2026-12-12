@@ -1,0 +1,62 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:goat_horn"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:packed_ice",
+   "count": 16
+  },
+  {
+   "item": "minecraft:snow_block",
+   "count": 8
+  },
+  {
+   "item": "minecraft:diamond",
+   "count": 4
+  },
+  {
+   "item": "undergarden:froststeel_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "mowziesmobs:frostmaw",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    4,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "entity_inputs": [
+  {
+   "entity": {
+    "id": "minecraft:goat",
+    "count": 2
+   }
+  }
+ ],
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "offsetY": 1,
+   "predicate": {
+    "can_see_sky": true
+   }
+  }
+ ]
+}

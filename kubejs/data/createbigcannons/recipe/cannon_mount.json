@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "G": {
+      "tag": "createbigcannons:gunpowder"
+    }
+  },
+  "pattern": [
+    "PMP",
+    "SCS",
+    "GSG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createbigcannons:cannon_mount"
+  }
+}

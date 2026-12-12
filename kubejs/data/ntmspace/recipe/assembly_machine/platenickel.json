@@ -1,0 +1,19 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.platenickel",
+  "input_items": [
+    {
+      "ingredient": "#c:ingots/nickel_pure"
+    }
+  ],
+  "output_items": [
+    "immersiveengineering:plate_nickel"
+  ],
+  "duration": 60,
+  "power": 100,
+  "blueprint_pools": [
+    "alt.plates"
+  ],
+  "auto_switch_group": "autoswitch.plates",
+  "order": 513
+}

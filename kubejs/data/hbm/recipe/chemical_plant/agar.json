@@ -1,0 +1,24 @@
+{
+  "type": "hbm:chemical_plant",
+  "name": "chem.agar",
+  "input_items": [
+    {
+      "ingredient": "minecraft:sugar"
+    },
+    {
+      "ingredient": "#c:dusts/wood"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "hbm:salient",
+      "amount": 1000
+    }
+  ],
+  "output_items": [
+    "hbm:bacteria_agar"
+  ],
+  "duration": 100,
+  "power": 250,
+  "order": 89
+}

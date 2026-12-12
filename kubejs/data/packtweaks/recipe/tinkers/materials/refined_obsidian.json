@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/refined_obsidian"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/refined_obsidian"
+  },
+  "material": "packtweaks:refined_obsidian",
+  "needed": 1,
+  "value": 1
+}

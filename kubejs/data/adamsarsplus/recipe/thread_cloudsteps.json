@@ -1,0 +1,32 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "pedestalItems": [
+    {
+      "item": "adamsarsplus:lightning_soul"
+    },
+    {
+      "tag": "c:ingots/aethersent"
+    },
+    {
+      "item": "minecraft:elytra"
+    },
+    {
+      "item": "ars_nouveau:air_essence"
+    },
+    {
+      "item": "ars_nouveau:air_essence"
+    },
+    {
+      "item": "eternal_starlight:tenacious_petal"
+    }
+  ],
+  "reagent": {
+    "item": "ars_nouveau:blank_thread"
+  },
+  "result": {
+    "count": 1,
+    "id": "adamsarsplus:thread_cloudsteps"
+  },
+  "sourceCost": 0
+}

@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apothic_spawners"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "S": {
+      "item": "apotheosis:spawner_rune"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "X": {
+      "item": "botania:manasteel_ingot"
+    }
+  },
+  "pattern": [
+    " X ",
+    "WSW",
+    " W "
+  ],
+  "result": {
+    "count": 1,
+    "id": "apotheosis:silent_spawner_rune"
+  }
+}

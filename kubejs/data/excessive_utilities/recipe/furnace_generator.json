@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "B": {
+      "tag": "c:ingots/brass"
+    },
+    "M": {
+      "item": "excessive_utilities:machine_block"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "pattern": [
+    "ISI",
+    "BMB",
+    "RFR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:furnace_generator"
+  }
+}

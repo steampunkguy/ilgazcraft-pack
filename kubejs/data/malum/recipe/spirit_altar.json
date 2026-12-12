@@ -1,0 +1,34 @@
+{
+  "type": "naturesaura:tree_ritual",
+  "ingredients": [
+    {
+      "item": "malum:refined_soulstone"
+    },
+    {
+      "tag": "c:ingots/deorum"
+    },
+    {
+      "tag": "c:ingots/deorum"
+    },
+    {
+      "item": "occultism:afrit_essence"
+    },
+    {
+      "tag": "malum:runewood_planks"
+    },
+    {
+      "tag": "malum:runewood_planks"
+    },
+    {
+      "tag": "malum:runewood_planks"
+    }
+  ],
+  "sapling": {
+    "item": "malum:runewood_sapling"
+  },
+  "output": {
+    "id": "malum:spirit_altar",
+    "count": 1
+  },
+  "time": 250
+}

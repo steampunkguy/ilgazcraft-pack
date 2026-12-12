@@ -1,0 +1,14 @@
+name = "BetterEnd: New Dawn"
+filename = "BetterEnd-21.0.41.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "7dc08b1abc0bce8c1e203d7b56baa02cb50e1346"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10051438
+project-id = 1422294

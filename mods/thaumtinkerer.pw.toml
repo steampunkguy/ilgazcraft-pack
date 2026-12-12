@@ -1,0 +1,14 @@
+name = "Thaumaturge Tinkerer (Thaumic Tinkerer)"
+filename = "thaumaturge_tinkerer-1.21.1-0.5.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "9d7058c4ef6d6974d8b6f5e677d451b1a25ff29c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9905587
+project-id = 1793843

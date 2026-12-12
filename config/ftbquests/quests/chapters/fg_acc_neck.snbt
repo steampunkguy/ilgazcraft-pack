@@ -1,0 +1,951 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fg_acc_neck"
+	group: "68396BDE04F8AA65"
+	icon: { count: 1, id: "minecraft:heart_of_the_sea" }
+	id: "43B282BD742180EF"
+	images: [
+		{ id: "77B85668196BD41B", x: 9.3d, y: 0d, width: 2.433d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3F6DF126795F569C", x: 13.1d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6125ACABF36EF59C", x: 16.9d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4545D10DD2CD85C5", x: 20.7d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "563550C2C70E5A41", x: 24.5d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "21CF803F0A5F355D", x: 27.433d, y: 0d, width: 1.767d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "10B2A827CFB298A1", x: 31.306d, y: 0d, width: 5.378d, height: 0.5d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2418DB3794B41370", x: 16.872d, y: 1.2d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "5B31923E1C635B3C", x: 1.717d, y: 1.2d, width: 3.433d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "200EC13292BBC692", x: 16.872d, y: 2.8d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "0ACEA7F59E7BB0E9", x: 2.472d, y: 2.8d, width: 4.944d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "16A8CAB03E86F119", x: 16.872d, y: 4.9d, width: 34.944d, height: 2.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "5BA5A9A43D5DA0EC", x: 0.761d, y: 4.4d, width: 1.522d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "41AA15C6B6DB7F2E", x: 16.872d, y: 7.5d, width: 34.944d, height: 2.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "08BC02100BF40E36", x: 3.65d, y: 7d, width: 7.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "184AED6FF7BAEE29", x: 16.872d, y: 9.6d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "0BFF7BA86FC942DD", x: 3.361d, y: 9.6d, width: 6.722d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "09A9CD6555A36742", x: 16.872d, y: 11.2d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "4112DC37399EF4CF", x: 1.694d, y: 11.2d, width: 3.389d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "445BBF797FB4366A", x: 16.872d, y: 15.3d, width: 34.944d, height: 6.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "51CCB4FEED27BED4", x: 2.117d, y: 12.8d, width: 4.233d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "78A7607F10EB0A83", x: 16.872d, y: 19.9d, width: 34.944d, height: 2.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "0FF2FB1F1A65A579", x: 2.339d, y: 19.4d, width: 4.678d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2F5B4760945DF9A3", x: 16.872d, y: 22d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "3D009D570915832B", x: 2.294d, y: 22d, width: 4.589d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "11270198D7166ED8", x: 16.872d, y: 23.6d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "7340A5833A97ECF1", x: 2.428d, y: 23.6d, width: 4.856d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6C7F44C05544073F", x: 16.872d, y: 25.2d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "38C04A5E7695FF8C", x: 1.694d, y: 25.2d, width: 3.389d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "07EA32A586ADCC7B", x: 16.872d, y: 26.8d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "1424464533D6B6C7", x: 2.517d, y: 26.8d, width: 5.033d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "571B1CCC71A3E452", x: 16.872d, y: 28.4d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "1913E8967D04A014", x: 1.272d, y: 28.4d, width: 2.544d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "07E6DD8B25C0114B", x: 16.872d, y: 30d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "0FA5FFAF2C2C01F6", x: 1.139d, y: 30d, width: 2.278d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "344DFA8A6CCE6DCF", x: 16.872d, y: 31.6d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "2027160CC901419D", x: 2.072d, y: 31.6d, width: 4.144d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "446587D53FD03B24", x: 16.872d, y: 33.2d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "3F22D22205810A43", x: 1.206d, y: 33.2d, width: 2.411d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0DA2785FE3239DEB", x: 16.872d, y: 34.8d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "63070FD30E512F59", x: 0.65d, y: 34.8d, width: 1.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "16508E780ECADDAE", x: 16.872d, y: 37.9d, width: 34.944d, height: 4.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "4EE1467FAB155A05", x: 0.739d, y: 36.4d, width: 1.478d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6D8AD9BC3F9CF47A", x: 16.872d, y: 41d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "159DAAB3C31D7B3B", x: 2.806d, y: 41d, width: 5.611d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "76D9185EE4A534B5", x: 16.872d, y: 42.6d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "7D28E4E806EEDBC9", x: 2.294d, y: 42.6d, width: 4.589d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4BB52A597A9D8ABD", x: 16.872d, y: 44.2d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "36DCAFC565B1BD40", x: 3.094d, y: 44.2d, width: 6.189d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "35814E4C93A71E6D", x: 16.872d, y: 45.8d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "3911B55FBEEE9083", x: 2.761d, y: 45.8d, width: 5.522d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7B6314F193748AC1", x: 16.872d, y: 47.9d, width: 34.944d, height: 2.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "1A801FAE1E4140A5", x: 1.561d, y: 47.4d, width: 3.122d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6EFEBF5A07F9EE13", x: 16.872d, y: 50d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "32BF3BAF32ED8951", x: 2.05d, y: 50d, width: 4.1d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "528F1B116C97E745", x: 16.872d, y: 51.6d, width: 34.944d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "17D2DAC43E40ED6E", x: 0.806d, y: 51.6d, width: 1.611d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "13729FEDC6551FF0"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "15EDF60EA179470D", type: "checkmark" }]
+			x: 3.5999999999999996d
+			y: -0.2d
+		}
+		{
+			id: "714A937AABC31E7A"
+			optional: true
+			rewards: [{ id: "4E598C60F44D3ABB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "363C2D714F40D640", item: { count: 1, id: "ars_nouveau:amulet_of_mana_boost" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 1.2d
+		}
+		{
+			id: "7105634D0DBCB0F2"
+			optional: true
+			rewards: [{ id: "72827D73D388912F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7C80CE8524ECA440", item: { count: 1, id: "ars_nouveau:amulet_of_mana_regen" }, type: "item" }]
+			x: 9.299999999999999d
+			y: 1.2d
+		}
+		{
+			id: "792551A5F6DF17DD"
+			optional: true
+			rewards: [{ id: "3FFE07D788214AEC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4334CCE3FB9630B2", item: { count: 1, id: "embers:ashen_amulet" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 2.8d
+		}
+		{
+			id: "64CF55E2A23BE4E2"
+			optional: true
+			rewards: [{ id: "2DC7A3143CCA58B9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3E5613FF33FC37DF", item: { count: 1, id: "embers:ember_amulet" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 2.8d
+		}
+		{
+			id: "59C762B5E29E4DAC"
+			optional: true
+			rewards: [{ id: "212BCC8B898D4CCF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4C3C3262BFD99F2F", item: { count: 1, id: "embers:nonbeliever_amulet" }, type: "item" }]
+			x: 19.7d
+			y: 2.8d
+		}
+		{
+			id: "44130D03545B6EA2"
+			optional: true
+			rewards: [{ id: "09CAB5BCF2A962FD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1A00D8BBE6FDEE0F", item: { count: 1, id: "goety:amethyst_necklace" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 4.4d
+		}
+		{
+			id: "7408642C7CC5B0C2"
+			optional: true
+			rewards: [{ id: "4334187B8EACDA88", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "413C9F4FBCAB93AF", item: { count: 1, id: "goety:feline_amulet" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 4.4d
+		}
+		{
+			id: "1A6BE30B7C7C44E2"
+			optional: true
+			rewards: [{ id: "07A346A707DA4EE6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "223F51EEB133A0D8", item: { count: 1, id: "goety:pendant_of_hunger" }, type: "item" }]
+			x: 16.9d
+			y: 4.4d
+		}
+		{
+			id: "5A7A9441E680E3D3"
+			optional: true
+			rewards: [{ id: "20414FE3A07AEF9E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "757FB26545F10E19", item: { count: 1, id: "goety:sea_amulet" }, type: "item" }]
+			x: 17.9d
+			y: 4.4d
+		}
+		{
+			id: "00C41B4D570350D3"
+			optional: true
+			rewards: [{ id: "0A9BE3C735701346", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2AB467460E41F0AF", item: { count: 1, id: "goety:star_amulet" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 5.4d
+		}
+		{
+			id: "5509E91D4578BB19"
+			optional: true
+			rewards: [{ id: "50717DC96143D751", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7CAC84CCE2E62059", item: { count: 1, id: "irons_spellbooks:amethyst_resonance_charm" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 7.0d
+		}
+		{
+			id: "29163D839C081B31"
+			optional: true
+			rewards: [{ id: "7C0C37F7D7C2AC8B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2C85B3A8449355F2", item: { count: 1, id: "irons_spellbooks:conjurers_talisman" }, type: "item" }]
+			x: 9.299999999999999d
+			y: 7.0d
+		}
+		{
+			id: "09AE9566F781BEA4"
+			optional: true
+			rewards: [{ id: "46C4FF4F9863EF77", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "17FED49E77E60B59", item: { count: 1, id: "irons_spellbooks:greater_conjurers_talisman" }, type: "item" }]
+			x: 10.299999999999999d
+			y: 7.0d
+		}
+		{
+			id: "54D2F86AD6B3408B"
+			optional: true
+			rewards: [{ id: "5C093C6FAA36C38A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "39045CFA595043B4", item: { count: 1, id: "irons_spellbooks:heavy_chain_necklace" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 8.0d
+		}
+		{
+			id: "63F146CDD0645E3D"
+			optional: true
+			rewards: [{ id: "08B41A1E006759B6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0DEFA5D949C98ECC", item: { count: 1, id: "irons_spellbooks:concentration_amulet" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 7.0d
+		}
+		{
+			id: "64A8497FF3E6FDBF"
+			optional: true
+			rewards: [{ id: "62E5D359528CFE5E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5C8C1BBE9C36AF65", item: { count: 1, id: "irons_spellbooks:teleportation_amulet" }, type: "item" }]
+			x: 16.9d
+			y: 7.0d
+		}
+		{
+			id: "3519DA091A2447F1"
+			optional: true
+			rewards: [{ id: "6994468151EEE881", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "000C273BBAEB9548", item: { count: 1, id: "reliquary:fortune_coin" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 9.6d
+		}
+		{
+			id: "0458044B62D1A912"
+			optional: true
+			rewards: [{ id: "182B3C6C0AFF9FDF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "6E013E4B5A00F8D8", item: { count: 1, id: "reliquary:hero_medallion" }, type: "item" }]
+			x: 19.7d
+			y: 9.6d
+		}
+		{
+			id: "2A80F04992CE5C77"
+			optional: true
+			rewards: [{ id: "40366800EE9F6383", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "53062567E17EC825", item: { count: 1, id: "thaumaturge:amulet_fancy" }, type: "item" }]
+			x: 8.299999999999999d
+			y: 11.2d
+		}
+		{
+			id: "0482879443E8DFDF"
+			optional: true
+			rewards: [{ id: "2BDF7EFB954EE6F1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1AF8B9418C613D36", item: { count: 1, id: "thaumaturge:amulet_mundane" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 11.2d
+		}
+		{
+			id: "681FB1147A33A6A7"
+			optional: true
+			rewards: [{ id: "55E7B184700C6902", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7F101FD5C3480DDB", item: { count: 1, id: "thaumaturge:amulet_vis_crafted" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 11.2d
+		}
+		{
+			id: "19B3E2EE4AA000C8"
+			optional: true
+			rewards: [{ id: "44460F5EE2BBF583", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2E7226CB3AA0F98F", item: { count: 1, id: "thaumaturge:amulet_vis" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 11.2d
+		}
+		{
+			id: "3D07C2044A7111C2"
+			optional: true
+			rewards: [{ id: "4F069B3D2BFF061B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "24A349C3A00ECC83", item: { count: 1, id: "botania:coat_of_arms_american" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 12.799999999999999d
+		}
+		{
+			id: "0DDC59DE270E0740"
+			optional: true
+			rewards: [{ id: "56049C58D0F74EE9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "28BF11F7C695E93E", item: { count: 1, id: "botania:coat_of_arms_chilean" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 12.799999999999999d
+		}
+		{
+			id: "0C83AC6F3FFBCB25"
+			optional: true
+			rewards: [{ id: "44F8A261E5313631", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "44C1A8A77A7E7593", item: { count: 1, id: "botania:coat_of_arms_fabulous" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 12.799999999999999d
+		}
+		{
+			id: "76DE33ECE7FFABEE"
+			optional: true
+			rewards: [{ id: "1E4FAF6722A46C03", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7737F32ACED0CE41", item: { count: 1, id: "botania:coat_of_arms_french" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 13.799999999999999d
+		}
+		{
+			id: "396C9F79D2241811"
+			optional: true
+			rewards: [{ id: "0243EDEF24D4210D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1738C377DFB4AB86", item: { count: 1, id: "botania:coat_of_arms_germanic" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 13.799999999999999d
+		}
+		{
+			id: "008F2EB3DDEC2618"
+			optional: true
+			rewards: [{ id: "19E3912852855C3B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "10540552110F6AB6", item: { count: 1, id: "botania:coat_of_arms_greek" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 13.799999999999999d
+		}
+		{
+			id: "68AF85A112662CBF"
+			optional: true
+			rewards: [{ id: "627500F6F29CDCB5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0588C30154E056A3", item: { count: 1, id: "botania:coat_of_arms_icelandic" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 14.799999999999999d
+		}
+		{
+			id: "1AB8534A7F399A4B"
+			optional: true
+			rewards: [{ id: "1FC43E2DE429F4FB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "54FD6E8D5AA8F31E", item: { count: 1, id: "botania:coat_of_arms_irish" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 14.799999999999999d
+		}
+		{
+			id: "06157D852F39C188"
+			optional: true
+			rewards: [{ id: "0DF812D5A50B1373", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "582977B97B7CB50C", item: { count: 1, id: "botania:coat_of_arms_israeli" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 14.799999999999999d
+		}
+		{
+			id: "5D8C7A98F3E2AC8E"
+			optional: true
+			rewards: [{ id: "60A2AFE90120FA47", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "464D3D1EDE7C8B38", item: { count: 1, id: "botania:coat_of_arms_jamaican" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 15.799999999999999d
+		}
+		{
+			id: "59EBC5057C4EDA5F"
+			optional: true
+			rewards: [{ id: "30317734F718F35E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "244D7A274E497B75", item: { count: 1, id: "botania:coat_of_arms_japanese" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 15.799999999999999d
+		}
+		{
+			id: "74C5110DA01E1276"
+			optional: true
+			rewards: [{ id: "48EE1FD5116D9591", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "776185789CF4FA80", item: { count: 1, id: "botania:coat_of_arms_singaporean" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 15.799999999999999d
+		}
+		{
+			id: "19D4C99EC7CFA4F4"
+			optional: true
+			rewards: [{ id: "4091B89163712E50", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "08F8440400328F63", item: { count: 1, id: "botania:coat_of_arms_south_african" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 16.799999999999997d
+		}
+		{
+			id: "77DF4955264D2845"
+			optional: true
+			rewards: [{ id: "33BD1DD09D0CCEA1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1DE643C579A0C6D5", item: { count: 1, id: "botania:coat_of_arms_spanish" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 16.799999999999997d
+		}
+		{
+			id: "4BD8E71910A93194"
+			optional: true
+			rewards: [{ id: "7C570235698BB504", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "327A9A3284CF4566", item: { count: 1, id: "botania:coat_of_arms_swiss" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 16.799999999999997d
+		}
+		{
+			id: "1DF1A82991543850"
+			optional: true
+			rewards: [{ id: "0F826B970C39DD0F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "28AC7C2D5D94CAA2", item: { count: 1, id: "botania:coat_of_arms_texan" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 17.799999999999997d
+		}
+		{
+			id: "7B04A053D61CA19E"
+			optional: true
+			rewards: [{ id: "2700FCCBDF6E55E3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4FD7C17F7A2995B1", item: { count: 1, id: "botania:coat_of_arms_ukrainian" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 17.799999999999997d
+		}
+		{
+			id: "295A11CCAEBBFD43"
+			optional: true
+			rewards: [{ id: "1E0AED7CF634EB96", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "62D51985A3E6246B", item: { count: 1, id: "botania:cloud_pendant" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 12.799999999999999d
+		}
+		{
+			id: "52557A4C69F7EC61"
+			optional: true
+			rewards: [{ id: "36655EFE81D3043F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "44E8E396CADB5C3D", item: { count: 1, id: "botania:lava_pendant" }, type: "item" }]
+			x: 16.9d
+			y: 12.799999999999999d
+		}
+		{
+			id: "3B41B3E34F553B92"
+			optional: true
+			rewards: [{ id: "7209138FE06A2B6D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4BFA0567AC4C3F8A", item: { count: 1, id: "botania:ice_pendant" }, type: "item" }]
+			x: 17.9d
+			y: 12.799999999999999d
+		}
+		{
+			id: "5B5ED0B326E70BF4"
+			optional: true
+			rewards: [{ id: "4A1117D684015F31", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4E04829305A4AE84", item: { count: 1, id: "botania:blood_pendant" }, type: "item" }]
+			x: 19.7d
+			y: 12.799999999999999d
+		}
+		{
+			id: "13D0A1987C147FBE"
+			optional: true
+			rewards: [{ id: "275A6626E7301645", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2E25597AF261EA4C", item: { count: 1, id: "botania:super_lava_pendant" }, type: "item" }]
+			x: 23.5d
+			y: 12.799999999999999d
+		}
+		{
+			id: "64E794E416571077"
+			optional: true
+			rewards: [{ id: "261AAF1BB2B3B762", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7AA21639A453F25C", item: { count: 1, id: "botania:super_cloud_pendant" }, type: "item" }]
+			x: 24.5d
+			y: 12.799999999999999d
+		}
+		{
+			id: "5113D9CEFAD6DA71"
+			optional: true
+			rewards: [{ id: "56D5ECDFBE24F026", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "58F24E88927C1CD0", item: { count: 1, id: "botania:priest_emblem_njord" }, type: "item" }]
+			x: 25.5d
+			y: 12.799999999999999d
+		}
+		{
+			id: "01B95BD28124180E"
+			optional: true
+			rewards: [{ id: "297476D2E50EEFC4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2986EF0526551B41", item: { count: 1, id: "botania:priest_emblem_sif" }, type: "item" }]
+			x: 23.5d
+			y: 13.799999999999999d
+		}
+		{
+			id: "7BBA0056EF50B080"
+			optional: true
+			rewards: [{ id: "50E226540CE5C97C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "69D7DF1B9669FC6D", item: { count: 1, id: "botania:priest_emblem_thor" }, type: "item" }]
+			x: 24.5d
+			y: 13.799999999999999d
+		}
+		{
+			id: "366FB4795D3F6389"
+			optional: true
+			rewards: [{ id: "4464B6AA03474F66", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7171DC1A59D17C73", item: { count: 1, id: "botania:coat_of_arms_parisian" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 12.799999999999999d
+		}
+		{
+			id: "4A1CD3C53C8331E3"
+			optional: true
+			rewards: [{ id: "1512148EC310D9DF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "28E3D1FDB2D458E2", item: { count: 1, id: "botania:aesir_emblem" }, type: "item" }]
+			x: 30.366666666666667d
+			y: 12.799999999999999d
+		}
+		{
+			id: "336427BD6BF3DAFB"
+			optional: true
+			rewards: [{ id: "50EF07EF6164FAD2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5EBAA78048D59F08", item: { count: 1, id: "eidolon_repraised:basic_amulet" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 19.4d
+		}
+		{
+			id: "531B320C122CBBE0"
+			optional: true
+			rewards: [{ id: "1E35C34D6ACDCA21", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4EC470F152FD7690", item: { count: 1, id: "eidolon_repraised:glass_hand" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 19.4d
+		}
+		{
+			id: "52BA3A91CB17BFAF"
+			optional: true
+			rewards: [{ id: "5C08449D0EBC81A4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "202F5A842D5EA091", item: { count: 1, id: "eidolon_repraised:sanguine_amulet" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 19.4d
+		}
+		{
+			id: "775E6FCF9F338217"
+			optional: true
+			rewards: [{ id: "1AD9FFEDFBE59791", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "284A6664A0E7C9CD", item: { count: 1, id: "eidolon_repraised:void_amulet" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 20.4d
+		}
+		{
+			id: "7DF56434D768C876"
+			optional: true
+			rewards: [{ id: "635F9DDB69A1AF1F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7113AE5E790CB4C0", item: { count: 1, id: "eidolon_repraised:soulbone_amulet" }, type: "item" }]
+			x: 19.7d
+			y: 19.4d
+		}
+		{
+			id: "5382CFAD97652F00"
+			optional: true
+			rewards: [{ id: "3789629B504DDF26", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3525E2DCCC6E7AF0", item: { count: 1, id: "eidolon_repraised:terminus_mirror" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 19.4d
+		}
+		{
+			id: "0E8C3D6921DC1711"
+			optional: true
+			rewards: [{ id: "69701106DA697949", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4E94A58113888082", item: { count: 1, id: "enigmaticlegacyplus:redemption_amulet" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 22.0d
+		}
+		{
+			id: "17B43EA848D97F65"
+			optional: true
+			rewards: [{ id: "192183F2F5E639B9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2726DAD16F8B5961", item: { count: 1, id: "enigmaticlegacyplus:unwitnessed_amulet" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 22.0d
+		}
+		{
+			id: "1F71D9690A1E9827"
+			optional: true
+			rewards: [{ id: "2035D73DA0A3CC90", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "43F4C504F26B7AA2", item: { count: 1, id: "enigmaticlegacyplus:ascension_amulet" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 22.0d
+		}
+		{
+			id: "1DD062ACA065C74F"
+			optional: true
+			rewards: [{ id: "69E64870A3DEF553", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "325C87AB8C7E009F", item: { count: 1, id: "enigmaticlegacyplus:eldritch_amulet" }, type: "item" }]
+			x: 16.9d
+			y: 22.0d
+		}
+		{
+			id: "3FD3E91D75ADD62D"
+			optional: true
+			rewards: [{ id: "6803D5541B29AC53", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5D7EA34E317CCE42", item: { count: 1, id: "nameless_trinkets:gills" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 23.6d
+		}
+		{
+			id: "107E9A8239C99A82"
+			optional: true
+			rewards: [{ id: "3DBEE4C627714797", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "393E6F6F3FC65533", item: { count: 1, id: "nameless_trinkets:resonant_heart" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 23.6d
+		}
+		{
+			id: "0DDB6F91F9F61C96"
+			optional: true
+			rewards: [{ id: "75552ED013051BE1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "27654773D6027594", item: { count: 1, id: "nameless_trinkets:scarab_amulet" }, type: "item" }]
+			x: 16.9d
+			y: 23.6d
+		}
+		{
+			id: "6B97CFEF4FEA044F"
+			optional: true
+			rewards: [{ id: "4ED0631FA5BD5BEB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2C1E16EBB5CF224A", item: { count: 1, id: "nameless_trinkets:broken_ankh" }, type: "item" }]
+			x: 19.7d
+			y: 23.6d
+		}
+		{
+			id: "5F8E397C0D1A50CF"
+			optional: true
+			rewards: [{ id: "334B5DEF41361131", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4D330F428EA33E5A", item: { count: 1, id: "nameless_trinkets:woundbearer" }, type: "item" }]
+			x: 20.7d
+			y: 23.6d
+		}
+		{
+			id: "4C356EF17E88A4B9"
+			optional: true
+			rewards: [{ id: "5F93EABF969B4655", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5BE0A4EE4CE348F5", item: { count: 1, id: "naturesaura:shockwave_creator" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 25.200000000000003d
+		}
+		{
+			id: "7B13542FEBD08A9E"
+			optional: true
+			rewards: [{ id: "5E6F62FE1D9ACC8A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "4A486A9109D410DB", item: { count: 1, id: "twilight_spellbooks:cursed_reliquary" }, type: "item" }]
+			x: 12.099999999999998d
+			y: 26.800000000000004d
+		}
+		{
+			id: "37E5F54B61E41C6B"
+			optional: true
+			rewards: [{ id: "48194162A5C5D973", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2B266D1CF928BA8B", item: { count: 1, id: "twilight_spellbooks:divine_reliquary" }, type: "item" }]
+			x: 13.099999999999998d
+			y: 26.800000000000004d
+		}
+		{
+			id: "563176C930EA38DB"
+			optional: true
+			rewards: [{ id: "2D01CA563CCB10AF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7EA45C09C30E87C9", item: { count: 1, id: "twilight_spellbooks:knights_talisman" }, type: "item" }]
+			x: 14.099999999999998d
+			y: 26.800000000000004d
+		}
+		{
+			id: "5EA96D7458B8DBB3"
+			optional: true
+			rewards: [{ id: "50653182B2CE5BFC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3E782A5B99E8316C", item: { count: 1, id: "twilight_spellbooks:naga_chain" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 26.800000000000004d
+		}
+		{
+			id: "099B1394AE8A20FC"
+			optional: true
+			rewards: [{ id: "1E1DD1B43DD7A058", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0433FDEF7B45F366", item: { count: 1, id: "twilight_spellbooks:carminite_resonance_charm" }, type: "item" }]
+			x: 19.7d
+			y: 26.800000000000004d
+		}
+		{
+			id: "06C66E225328F8BE"
+			optional: true
+			rewards: [{ id: "4CE665D98C4798E9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5883DD11669D0167", item: { count: 1, id: "neovitae:spiritus_gem_petty" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 28.400000000000006d
+		}
+		{
+			id: "45D2FA91203A122A"
+			optional: true
+			rewards: [{ id: "15951BD9F982553C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5CC35CB85FC9876B", item: { count: 1, id: "neovitae:spiritus_gem_common" }, type: "item" }]
+			x: 19.7d
+			y: 28.400000000000006d
+		}
+		{
+			id: "22DC1E3A50B42E9E"
+			optional: true
+			rewards: [{ id: "5147171216814913", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "372FB8C15D6C59A3", item: { count: 1, id: "neovitae:spiritus_gem_greater" }, type: "item" }]
+			x: 20.7d
+			y: 28.400000000000006d
+		}
+		{
+			id: "38FB32E6CB9919BE"
+			optional: true
+			rewards: [{ id: "2EB019964AE028F2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "362BDBDB418DBDA7", item: { count: 1, id: "neovitae:spiritus_gem_lesser" }, type: "item" }]
+			x: 21.7d
+			y: 28.400000000000006d
+		}
+		{
+			id: "76D8C63657CE392A"
+			optional: true
+			rewards: [{ id: "20823D33155B79F2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "6A78EA47BDBAB032", item: { count: 1, id: "neovitae:spiritus_gem_grand" }, type: "item" }]
+			x: 27.3d
+			y: 28.400000000000006d
+		}
+		{
+			id: "60143CB2027E2823"
+			optional: true
+			rewards: [{ id: "197285974F612CDE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "113D450F8BAD828E", item: { count: 1, id: "witchery:batwing_pendant" }, type: "item" }]
+			x: 15.899999999999999d
+			y: 30.000000000000007d
+		}
+		{
+			id: "336152CD032158E2"
+			optional: true
+			rewards: [{ id: "05011884BA3D2379", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3ED7B5D379C8809A", item: { count: 1, id: "witchery:bloodstone_pendant" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 30.000000000000007d
+		}
+		{
+			id: "5ED4E4489BAA1552"
+			optional: true
+			rewards: [{ id: "52FD7F5892344F1B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "214D2745ABB9EE25", item: { count: 1, id: "witchery:moon_charm" }, type: "item" }]
+			x: 30.366666666666667d
+			y: 30.000000000000007d
+		}
+		{
+			id: "657ADD5612EE7093"
+			optional: true
+			rewards: [{ id: "2119DCC6544F04EF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1B75134193E5FA0D", item: { count: 1, id: "witchery:sunstone_pendant" }, type: "item" }]
+			x: 31.366666666666667d
+			y: 30.000000000000007d
+		}
+		{
+			id: "465504EA7643F9D7"
+			optional: true
+			rewards: [{ id: "3D3E76E43E339DE2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "48A84CAA8A164F5E", item: { count: 1, id: "astralsorcery:enchantment_amulet" }, type: "item" }]
+			x: 19.7d
+			y: 31.60000000000001d
+		}
+		{
+			id: "4A5CA535834FA70A"
+			optional: true
+			rewards: [{ id: "422ED77F0C6523F5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "16446415EB9A1371", item: { count: 1, id: "evilcraft:invigorating_pendant" }, type: "item" }]
+			x: 19.7d
+			y: 33.20000000000001d
+		}
+		{
+			id: "656B761BB973D9ED"
+			optional: true
+			rewards: [{ id: "1E4BF612DF17C057", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5AC273B3AFCBA899", item: { count: 1, id: "evilcraft:primed_pendant" }, type: "item" }]
+			x: 20.7d
+			y: 33.20000000000001d
+		}
+		{
+			id: "4ECF8C73125CA42B"
+			optional: true
+			rewards: [{ id: "60D41E466B1CBB46", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0BAFDE434918A804", item: { count: 1, id: "gaze:charge_necklace" }, type: "item" }]
+			x: 19.7d
+			y: 34.80000000000001d
+		}
+		{
+			id: "53B433B7245DDCEE"
+			optional: true
+			rewards: [{ id: "479B81D4612A23D0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3E379ADDFAC1855D", item: { count: 1, id: "gaze:sluggish_brooch" }, type: "item" }]
+			x: 20.7d
+			y: 34.80000000000001d
+		}
+		{
+			id: "2AE5C12C37A8943A"
+			optional: true
+			rewards: [{ id: "72A40F3F2A9B8359", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0FDA5331889847EB", item: { count: 1, id: "malum:elaborate_brooch" }, type: "item" }]
+			x: 19.7d
+			y: 36.40000000000001d
+		}
+		{
+			id: "54F2C3389673D62A"
+			optional: true
+			rewards: [{ id: "1F4AE446206862DE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "663575D0E36F9CA1", item: { count: 1, id: "malum:glass_brooch" }, type: "item" }]
+			x: 20.7d
+			y: 36.40000000000001d
+		}
+		{
+			id: "049F51157692AD12"
+			optional: true
+			rewards: [{ id: "6528F22EF16E6817", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "58E062596FC432A7", item: { count: 1, id: "malum:gluttonous_brooch" }, type: "item" }]
+			x: 21.7d
+			y: 36.40000000000001d
+		}
+		{
+			id: "0675F7E66C9134A9"
+			optional: true
+			rewards: [{ id: "24FCBCA136516035", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "48FB2B8177CA7C8E", item: { count: 1, id: "malum:necklace_of_blissful_harmony" }, type: "item" }]
+			x: 19.7d
+			y: 37.40000000000001d
+		}
+		{
+			id: "3A52968C047E0F72"
+			optional: true
+			rewards: [{ id: "1C62E602CF2B6CD3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1FF9E1C0B7A6E928", item: { count: 1, id: "malum:necklace_of_the_hidden_blade" }, type: "item" }]
+			x: 20.7d
+			y: 37.40000000000001d
+		}
+		{
+			id: "49924CEB710E5501"
+			optional: true
+			rewards: [{ id: "568DD834D48D5562", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7882D25506BB52AA", item: { count: 1, id: "malum:necklace_of_the_mystic_mirror" }, type: "item" }]
+			x: 21.7d
+			y: 37.40000000000001d
+		}
+		{
+			id: "28C0743BD582EA64"
+			optional: true
+			rewards: [{ id: "4A1A9461FA7F8F7B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "6E649383AD944C3B", item: { count: 1, id: "malum:necklace_of_the_narrow_edge" }, type: "item" }]
+			x: 19.7d
+			y: 38.40000000000001d
+		}
+		{
+			id: "6D427DD09F9E95FA"
+			optional: true
+			rewards: [{ id: "008CE28A02F7383A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "1A2D2551A87C9DE7", item: { count: 1, id: "malum:necklace_of_the_watcher" }, type: "item" }]
+			x: 20.7d
+			y: 38.40000000000001d
+		}
+		{
+			id: "377D1883F5B13D4A"
+			optional: true
+			rewards: [{ id: "25771432AAF7545D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3FDEF5379B2B1521", item: { count: 1, id: "malum:ornate_necklace" }, type: "item" }]
+			x: 21.7d
+			y: 38.40000000000001d
+		}
+		{
+			id: "0E51DDF65AF50003"
+			optional: true
+			rewards: [{ id: "2F1A692D7446F515", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0E0A8D9340643C47", item: { count: 1, id: "malum:runic_brooch" }, type: "item" }]
+			x: 19.7d
+			y: 39.40000000000001d
+		}
+		{
+			id: "2F55A6D972C5E4A7"
+			optional: true
+			rewards: [{ id: "03709AF49762107E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2291517D4D7983B1", item: { count: 1, id: "caster_curios_bonus:mind_to_matter" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 41.000000000000014d
+		}
+		{
+			id: "6BC40EC33DAD0E6C"
+			optional: true
+			rewards: [{ id: "1AEE713A76B57725", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "25351A090656A34B", item: { count: 1, id: "caster_curios_bonus:voidsnare" }, type: "item" }]
+			x: 30.366666666666667d
+			y: 41.000000000000014d
+		}
+		{
+			id: "138B0E92EFD7AC98"
+			optional: true
+			rewards: [{ id: "126742EF562B737C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "5DE094EA3ECA0AFD", item: { count: 1, id: "enigmaticdelicacy:curse_crystal_pendant" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 42.600000000000016d
+		}
+		{
+			id: "5834DDDB87B1FBAB"
+			optional: true
+			rewards: [{ id: "15D034D61DB0CF3D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "72EF6852BF1065DA", item: { count: 1, id: "irons_jewelry:necklace" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 44.20000000000002d
+		}
+		{
+			id: "007A3A01E9632C9A"
+			optional: true
+			rewards: [{ id: "3E05EA2AD014E6B8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "721BBEF4286995DF", item: { count: 1, id: "cataclysm:berserker_soul_amulet" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 45.80000000000002d
+		}
+		{
+			id: "7D3A284C1E76D2EE"
+			optional: true
+			rewards: [{ id: "3348C59950D23FEF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7580839E11243B21", item: { count: 1, id: "cataclysm:vitality_ankh" }, type: "item" }]
+			x: 30.366666666666667d
+			y: 45.80000000000002d
+		}
+		{
+			id: "5345CD7C561D7171"
+			optional: true
+			rewards: [{ id: "1A531DF9D9EE532D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "14963E5EDA022911", item: { count: 1, id: "morerelics:made_in_heaven" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 47.40000000000002d
+		}
+		{
+			id: "59569499C188D7F5"
+			optional: true
+			rewards: [{ id: "526644A984D03EE7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "66E5AA2EC1EF7A2E", item: { count: 1, id: "morerelics:opal_necklace" }, type: "item" }]
+			x: 30.366666666666667d
+			y: 47.40000000000002d
+		}
+		{
+			id: "3D6F1407FFE1D358"
+			optional: true
+			rewards: [{ id: "03D276F5C1BF599C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "20AC289043C9A3CB", item: { count: 1, id: "morerelics:slumbering_amulet" }, type: "item" }]
+			x: 31.366666666666667d
+			y: 47.40000000000002d
+		}
+		{
+			id: "2B19957F5C7A506E"
+			optional: true
+			rewards: [{ id: "7EB19A2379EF1E3A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "648C5B7D059A33FC", item: { count: 1, id: "morerelics:whispering_amulet" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 48.40000000000002d
+		}
+		{
+			id: "35A5C7DE5ADA7265"
+			optional: true
+			rewards: [{ id: "2EE9B240B8A90E56", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "7E891387BD1A7F66", item: { count: 1, id: "peyroscythe:wintermoon_heart" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 50.00000000000002d
+		}
+		{
+			id: "37CAE6DA9C53048A"
+			optional: true
+			rewards: [{ id: "391C53CE0D8307C7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "566C392C4168092F", item: { count: 1, id: "relics:holy_locket" }, type: "item" }]
+			x: 29.366666666666667d
+			y: 51.60000000000002d
+		}
+		{
+			id: "6BD264481BCE6049"
+			optional: true
+			rewards: [{ id: "144BA8D71A538ED6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0BA1D7D47F7C396E", item: { count: 1, id: "relics:jellyfish_necklace" }, type: "item" }]
+			x: 30.366666666666667d
+			y: 51.60000000000002d
+		}
+		{
+			id: "41BD1033DE321A11"
+			optional: true
+			rewards: [{ id: "4D05FE0D6481C27D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "2D25580023E0DDDE", item: { count: 1, id: "relics:reflection_necklace" }, type: "item" }]
+			x: 31.366666666666667d
+			y: 51.60000000000002d
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:polished_blackstone_pressure_plate"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    }
+  },
+  "pattern": [
+    "###",
+    "PEP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:chargepad"
+  }
+}

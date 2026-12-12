@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "tAt",
+    "scs",
+    " D "
+  ],
+  "key": {
+    "t": {
+      "item": "goety:magic_emerald"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    },
+    "s": {
+      "item": "minecraft:end_stone_bricks"
+    },
+    "c": {
+      "tag": "goety:pedestals"
+    },
+    "D": {
+      "tag": "c:storage_blocks/deorum"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "goety:dark_altar_end_stone"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "hbm:plate_desh"
+    },
+    "H": {
+      "item": "cataclysm:monstrous_horn"
+    },
+    "T": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "S": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "P": {
+      "item": "mekanism:jetpack"
+    }
+  },
+  "pattern": [
+    "DHD",
+    "TST",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:jetpack_armored"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "S": {
+      "item": "reliquary:slime_pearl"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "M": {
+      "item": "reliquary:molten_core"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    }
+  },
+  "pattern": [
+    "HSH",
+    "GMG",
+    " R "
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:lantern_of_paranoia"
+  }
+}

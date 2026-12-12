@@ -1,0 +1,35 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "T": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "C": {
+      "tag": "c:circuits/ultimate"
+    },
+    "o": {
+      "item": "mekanism:configurator"
+    },
+    "A": {
+      "tag": "c:pellets/polonium"
+    },
+    "#": {
+      "item": "mekanism:atomic_disassembler"
+    },
+    "E": {
+      "item": "mekanism:basic_induction_cell"
+    },
+    "H": {
+      "item": "cataclysm:monstrous_horn"
+    }
+  },
+  "pattern": [
+    "TTCoCTT",
+    "ATH#HTA",
+    "TTAEATT"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:meka_tool"
+  }
+}

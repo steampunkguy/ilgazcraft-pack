@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apothic_enchanting",
+  "key": {
+    "P": {
+      "item": "minecraft:prismarine_bricks"
+    },
+    "I": {
+      "item": "naturesaura:infused_iron"
+    },
+    "B": {
+      "tag": "c:bookshelves"
+    },
+    "U": {
+      "item": "minecraft:pufferfish"
+    },
+    "W": {
+      "item": "eidolon_repraised:pewter_ingot"
+    },
+    "O": {
+      "type": "neoforge:components",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:water"
+        }
+      },
+      "items": "minecraft:potion"
+    }
+  },
+  "pattern": [
+    "PIP",
+    "OBU",
+    "PWP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apothic_enchanting:seashelf"
+  }
+}

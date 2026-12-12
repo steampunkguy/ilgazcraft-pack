@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_table",
+ "conditions": [
+  {
+   "condition": "neoforge:loot_table_id",
+   "loot_table_id": "thaumaturge:entities/eldritch_hierophant"
+  }
+ ],
+ "table": "packtweaks:boss_drops/thaumaturge_eldritch_hierophant"
+}

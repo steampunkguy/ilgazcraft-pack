@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "forbidden_arcanus:deepslate_arcane_crystal_ore"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "forbidden_arcanus:arcane_crystal"
+    },
+    {
+      "chance": 0.25,
+      "id": "forbidden_arcanus:arcane_crystal"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:cobbled_deepslate"
+    }
+  ]
+}

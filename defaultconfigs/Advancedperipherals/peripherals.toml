@@ -1,0 +1,12 @@
+#Peripherals config
+[Peripherals]
+
+	[Peripherals.Player_Detector]
+		#The max range of the player detector functions. If anyone use a higher range, the detector will use this max range. -1 for unlimited
+		#Pack (2026-12-06): 128 blocks. Unlimited range would let any computer track every player's base on a team server.
+		playerDetMaxRange = 128
+
+	[Peripherals.Chunky_Turtle]
+		#Enable the Chunky Turtle or not.
+		#Pack (2026-12-06): off. FTB Chunks does chunk loading per team, with limits; its recipe item (chunk controller) is also disabled.
+		enableChunkyTurtle = false

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "elementalcraft:springaline_shard"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    },
+    "X": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "pattern": [
+    "SM",
+    "WX",
+    "WW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "irons_jewelry:jewelcrafting_station"
+  }
+}

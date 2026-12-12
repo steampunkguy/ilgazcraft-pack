@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "theurgy"
+    }
+  ],
+  "type": "mekanism:enriching",
+  "input": {
+    "tag": "c:ores/sal_ammoniac",
+    "count": 1
+  },
+  "output": {
+    "count": 2,
+    "id": "theurgy:sal_ammoniac_crystal"
+  }
+}

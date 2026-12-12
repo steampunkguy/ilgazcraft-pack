@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apothic_enchanting",
+  "key": {
+    "N": {
+      "item": "minecraft:nether_bricks"
+    },
+    "D": {
+      "item": "embers:dawnstone_ingot"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "O": {
+      "tag": "c:bookshelves"
+    },
+    "S": {
+      "item": "eidolon_repraised:lesser_soul_gem"
+    },
+    "P": {
+      "type": "neoforge:components",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:regeneration"
+        }
+      },
+      "items": "minecraft:potion"
+    }
+  },
+  "pattern": [
+    "NDN",
+    "BOP",
+    "NSN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apothic_enchanting:hellshelf"
+  }
+}

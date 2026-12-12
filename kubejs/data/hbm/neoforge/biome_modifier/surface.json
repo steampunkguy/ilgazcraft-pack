@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "nuclearcraft:wasteland",
+  "features": [
+    "hbm:glyphid_hive",
+    "hbm:fallen_meteorite"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "sKs",
+    "s s",
+    "bEb"
+  ],
+  "key": {
+    "s": {
+      "tag": "c:glass/dark"
+    },
+    "K": {
+      "item": "twilightforest:carminite"
+    },
+    "b": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "E": {
+      "tag": "c:storage_blocks/energetic_alloy"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:beacon_redstone"
+  }
+}

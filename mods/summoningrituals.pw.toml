@@ -1,0 +1,14 @@
+name = "Summoning Rituals"
+filename = "summoningrituals-neoforge-1.21.1-3.14.3.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "7f1300547bae824167fd7a457e4fb52aef6c35a0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9648508
+project-id = 671040

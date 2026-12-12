@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gateways"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "S": {
+      "item": "minecraft:spider_eye"
+    },
+    "F": {
+      "item": "undergarden:forgotten_ingot"
+    },
+    "B": {
+      "tag": "c:bones"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "R": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ]
+  },
+  "pattern": [
+    "SFS",
+    "BEB",
+    "RKR"
+  ],
+  "result": {
+    "components": {
+      "gateways:gateway": "apotheosis:tiered/frontier"
+    },
+    "count": 1,
+    "id": "gateways:gate_pearl"
+  }
+}

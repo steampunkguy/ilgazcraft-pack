@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cyclic"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "cyclic:generator_fluid"
+    }
+  ],
+  "type": "cyclic:generator_fluid",
+  "fuel": {
+    "tag": "c:ethanol",
+    "amount": 1000
+  },
+  "energy": {
+    "ticks": 500,
+    "rfpertick": 100
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "l2complements:cubic_chunk_eater",
+      "required": false
+    },
+    {
+      "id": "l2complements:cubic_mining",
+      "required": false
+    },
+    {
+      "id": "l2complements:drilling",
+      "required": false
+    },
+    {
+      "id": "l2complements:planar_chunk_eater",
+      "required": false
+    },
+    {
+      "id": "l2complements:planar_mining",
+      "required": false
+    },
+    {
+      "id": "l2complements:smart_planar_mining",
+      "required": false
+    }
+  ]
+}

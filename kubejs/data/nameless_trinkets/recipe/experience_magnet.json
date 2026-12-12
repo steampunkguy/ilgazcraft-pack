@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:glass_bottle"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "nameless_trinkets:dubious_dust"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Z": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "pattern": [
+    "ZGZ",
+    "RSR",
+    "iRi"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nameless_trinkets:experience_magnet"
+  }
+}

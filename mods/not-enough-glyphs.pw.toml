@@ -1,0 +1,14 @@
+name = "Not Enough Glyphs"
+filename = "not_enough_glyphs-1.21.1-4.6.4.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "2f2daf0305317cd640015489c8762775b4d07307"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9812830
+project-id = 1023517

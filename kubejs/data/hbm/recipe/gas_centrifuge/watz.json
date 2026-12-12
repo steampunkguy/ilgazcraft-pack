@@ -1,0 +1,17 @@
+{
+  "type": "hbm:gas_centrifuge",
+  "input": {
+    "type": "hbm:watz",
+    "amount": 1000
+  },
+  "outputs": [
+    "immersiveengineering:dust_iron",
+    "mekanism:dust_lead",
+    "hbm:nuclear_waste_tiny",
+    {
+      "id": "hbm:dust",
+      "count": 2
+    }
+  ],
+  "centrifuges": 2
+}

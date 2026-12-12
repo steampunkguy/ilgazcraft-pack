@@ -1,0 +1,14 @@
+name = "Click Machine"
+filename = "ClickMachine-1.21.1-9.0.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "336cd6baaf1d9de113fc1b5780db790a549ac466"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6751569
+project-id = 298275

@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscaves:nuclear_furnace_component",
+      "required": false
+    },
+    {
+      "id": "hbm:block_schrabidate",
+      "required": false
+    },
+    {
+      "id": "hbm:block_schraranium",
+      "required": false
+    },
+    {
+      "id": "hbm:block_thorium_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_u235",
+      "required": false
+    },
+    {
+      "id": "hbm:block_uranium_fuel",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_1",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_2",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_3",
+      "required": false
+    },
+    {
+      "id": "wariumce:fuel_rods_4",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": {
+      "item": "create:precision_mechanism"
+    },
+    "A": {
+      "item": "create:gearbox"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "C": {
+      "item": "modern_industrialization:analog_circuit"
+    }
+  },
+  "pattern": [
+    "BA",
+    "TC"
+  ],
+  "result": {
+    "id": "create_radar:auto_pitch_controller"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,30 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "V": {
+      "tag": "c:storage_blocks/swift_alloy"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    },
+    "I": {
+      "tag": "c:ingots/tin"
+    },
+    "T": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    }
+  },
+  "pattern": [
+    "VCV",
+    "ITI",
+    "LIL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:jetpack"
+  }
+}

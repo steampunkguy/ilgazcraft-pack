@@ -1,0 +1,25 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "tag": "c:raw_materials/zinc"
+    }
+  ],
+  "time": 100,
+  "results": [
+    {
+      "count": 1,
+      "id": "createmetalwork:zinc_dust"
+    },
+    {
+      "count": 3,
+      "id": "create:zinc_nugget"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ]
+}

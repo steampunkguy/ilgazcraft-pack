@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " C ",
+  "ASA",
+  "LLL"
+ ],
+ "key": {
+  "C": {
+   "tag": "minecraft:candles"
+  },
+  "A": {
+   "tag": "c:ingots/arcane_gold"
+  },
+  "S": {
+   "item": "eidolon_repraised:lesser_soul_gem"
+  },
+  "L": {
+   "tag": "minecraft:logs"
+  }
+ },
+ "result": {
+  "id": "summoningrituals:altar",
+  "count": 1
+ }
+}

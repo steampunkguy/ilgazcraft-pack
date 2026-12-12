@@ -1,0 +1,14 @@
+name = "Goety Twilight"
+filename = "GoetyTwilight-1.21.1NeoForge-2.1.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "80b4ab90b7f474ce89058ca7b4e3e7986b83842e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8655762
+project-id = 1385800

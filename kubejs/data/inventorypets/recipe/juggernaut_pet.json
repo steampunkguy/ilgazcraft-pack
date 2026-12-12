@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_juggernaut"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    "F": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "G": {
+      "item": "minecraft:nether_star"
+    },
+    "O": {
+      "item": "minecraft:redstone"
+    }
+  }
+}

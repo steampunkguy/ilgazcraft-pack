@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/steel"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "A": {
+      "item": "modern_industrialization:analog_circuit"
+    }
+  },
+  "pattern": [
+    " I ",
+    "MIM",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createbigcannons:steel_sliding_breechblock"
+  }
+}

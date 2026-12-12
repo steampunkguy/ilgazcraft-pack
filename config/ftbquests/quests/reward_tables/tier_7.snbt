@@ -1,0 +1,38 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "500252613444424D"
+	loot_crate: {
+		color: 15246141
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: true
+		item_name: "Tier 7 Cache"
+		string_id: "tier_7"
+	}
+	loot_size: 4
+	order_index: 5
+	rewards: [
+		{ id: "73DC7462011251A0", item: { count: 8, id: "nuclearcraft:thermoconducting_ingot" }, type: "item", weight: 6.0f }
+		{ id: "0BAE23E1B4542DBA", item: { count: 8, id: "nuclearcraft:extreme_ingot" }, type: "item", weight: 6.0f }
+		{ id: "734985CA6E246DB3", item: { count: 4, id: "eternal_starlight:thermal_springstone_ingot" }, type: "item", weight: 5.0f }
+		{ id: "0A70D47B6CF4275F", item: { count: 4, id: "eternal_starlight:aethersent_ingot" }, type: "item", weight: 5.0f }
+		{ id: "543E7FA70947C7D1", item: { count: 2, id: "eternal_starlight:golem_steel_ingot" }, type: "item", weight: 4.0f }
+		{ id: "0012B55B1C8BBC11", item: { count: 16, id: "draconicevolution:draconium_ingot" }, type: "item", weight: 6.0f }
+		{ id: "71A29D098F16C428", item: { count: 4, id: "eternal_starlight:starcore" }, type: "item", weight: 5.0f }
+		{ id: "34C00BB9CB93A81C", item: { count: 2, id: "eternal_starlight:unrealium_ingot" }, type: "item", weight: 4.0f }
+		{ id: "236350773F53A23F", item: { count: 2, id: "mekanism:pellet_antimatter" }, type: "item", weight: 3.0f }
+		{ id: "40AA7C1108ADC23F", item: { count: 4, id: "ae2:singularity" }, type: "item", weight: 4.0f }
+		{ id: "547816596BE02EA8", item: { count: 4, id: "oritech:prometheum_ingot" }, type: "item", weight: 4.0f }
+		{ id: "2DCBC3978A253439", item: { count: 8, id: "oritech:duratium_ingot" }, type: "item", weight: 5.0f }
+		{ id: "7C6B0C94EAD3E8E8", item: { count: 8, id: "extendedcrafting:crystaltine_ingot" }, type: "item", weight: 5.0f }
+		{ id: "23AFA26096B21F14", item: { count: 2, id: "cataclysm:ignitium_ingot" }, type: "item", weight: 4.0f }
+		{ id: "2E0E39C37A3A7172", item: { count: 2, id: "cataclysm:witherite_ingot" }, type: "item", weight: 4.0f }
+		{ id: "60370C075B446DE9", item: { count: 2, id: "irons_spellbooks:legendary_ink" }, type: "item", weight: 4.0f }
+		{ id: "45E67FC5077F20BE", item: { count: 1, id: "minecraft:nether_star" }, type: "item", weight: 3.0f }
+		{ id: "628E17B814C0E88A", item: { count: 2, id: "minecraft:netherite_ingot" }, type: "item", weight: 4.0f }
+		{ id: "0C9858C9F2204F87", item: { count: 48, id: "minecraft:experience_bottle" }, type: "item", weight: 6.0f }
+		{ id: "614408153C716823", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item", weight: 4.0f }
+		{ id: "2D968B960A1AB21B", item: { count: 4, id: "chancecubes:chance_cube" }, type: "item", weight: 2.0f }
+	]
+	use_title: true
+}

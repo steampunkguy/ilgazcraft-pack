@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "Z": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "O": {
+      "tag": "c:ingots/osmium"
+    }
+  },
+  "pattern": [
+    "PZP",
+    "GOG",
+    "PGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:steel_casing"
+  }
+}

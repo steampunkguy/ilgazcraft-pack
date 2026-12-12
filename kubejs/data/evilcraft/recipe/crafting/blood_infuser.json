@@ -1,0 +1,39 @@
+{
+  "type": "malum:spirit_infusion",
+  "input": {
+    "count": 1,
+    "item": "evilcraft:blood_infusion_core"
+  },
+  "extraInputs": [
+    {
+      "count": 6,
+      "tag": "c:cobblestones"
+    },
+    {
+      "count": 1,
+      "item": "neovitae:tabula_animata"
+    },
+    {
+      "count": 1,
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    {
+      "count": 1,
+      "item": "deeperdarker:soul_crystal"
+    }
+  ],
+  "spirits": [
+    {
+      "type": "malum:wicked",
+      "count": 8
+    },
+    {
+      "type": "malum:aqueous",
+      "count": 8
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "evilcraft:blood_infuser"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "actuallyadditions"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfmg"
+    }
+  ],
+  "type": "actuallyadditions:liquid_fuel",
+  "burn_time": 120,
+  "fuel": {
+    "amount": 50,
+    "id": "tfmg:crude_oil"
+  },
+  "total_energy": 9600
+}

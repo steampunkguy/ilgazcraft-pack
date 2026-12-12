@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "eternal_starlight:raw_aethersent"
+  },
+  "result": {
+    "count": 1,
+    "id": "eternal_starlight:aethersent_ingot"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

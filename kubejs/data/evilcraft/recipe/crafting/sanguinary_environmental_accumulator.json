@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CEC",
+    "TGA",
+    "CBC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:cobblestones"
+    },
+    "E": {
+      "item": "evilcraft:environmental_accumulation_core"
+    },
+    "T": {
+      "item": "eternal_starlight:thermal_springstone"
+    },
+    "G": {
+      "item": "evilcraft:garmonbozia"
+    },
+    "A": {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    "B": {
+      "item": "evilcraft:blood_infusion_core"
+    }
+  },
+  "result": {
+    "id": "evilcraft:sanguinary_environmental_accumulator"
+  }
+}

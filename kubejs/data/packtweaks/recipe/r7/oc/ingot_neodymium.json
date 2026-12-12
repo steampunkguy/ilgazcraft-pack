@@ -1,0 +1,18 @@
+{
+  "type": "occultism:crushing",
+  "ingredient": {
+    "tag": "c:ingots/neodymium"
+  },
+  "ignore_crushing_multiplier": true,
+  "result": {
+    "type": "occultism:tag",
+    "count": 1,
+    "tag": "c:dusts/neodymium"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    }
+  ]
+}

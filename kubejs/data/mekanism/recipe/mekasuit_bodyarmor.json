@@ -1,0 +1,32 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "P": {
+      "item": "mekanism:hdpe_sheet"
+    },
+    "D": {
+      "item": "hbm:plate_desh"
+    },
+    "C": {
+      "tag": "c:circuits/ultimate"
+    },
+    "A": {
+      "tag": "c:pellets/polonium"
+    },
+    "#": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "E": {
+      "item": "mekanism:basic_induction_cell"
+    }
+  },
+  "pattern": [
+    "PPDCDPP",
+    "DA # AD",
+    "PPDEDPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:mekasuit_bodyarmor"
+  }
+}

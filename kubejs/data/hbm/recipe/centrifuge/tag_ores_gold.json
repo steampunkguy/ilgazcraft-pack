@@ -1,0 +1,16 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/gold"
+  },
+  "outputs": [
+    "immersiveengineering:dust_gold",
+    "immersiveengineering:dust_gold",
+    "immersiveengineering:dust_gold",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "!lbsm_simple_centrifuge"
+  ],
+  "order": 5
+}

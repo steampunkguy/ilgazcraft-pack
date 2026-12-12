@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CPC",
+    "MSA",
+    "CPC"
+  ],
+  "key": {
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "A": {
+      "item": "tfmg:capacitor"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "P": {
+      "item": "create:propeller"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_high_seas:seaglide",
+    "count": 1
+  }
+}

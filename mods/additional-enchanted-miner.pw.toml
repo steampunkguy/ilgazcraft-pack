@@ -1,0 +1,14 @@
+name = "Additional Enchanted Miner"
+filename = "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.171.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "955b07a01e76c7607687cb141e1d0c6449eda312"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9863029
+project-id = 282837

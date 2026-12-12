@@ -1,0 +1,14 @@
+name = "Industrialization Overdrive"
+filename = "industrialization_overdrive-1.15.2-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "6d4f6b6de335b6a9f4fae8905c50ee5b6118f115"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9874644
+project-id = 1089065

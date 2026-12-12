@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ],
+  "essences": {
+    "aureal": 300,
+    "blood": 1500,
+    "souls": 3
+  },
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "botania:mana_pearl"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "botania:mana_diamond"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "forbidden_arcanus:arcane_crystal_dust"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "botania:manasteel_ingot"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "botania:terrasteel_ingot"
+    }
+  },
+  "forge_tier": 2
+}

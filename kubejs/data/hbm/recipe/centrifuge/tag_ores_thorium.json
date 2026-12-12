@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/thorium"
+  },
+  "outputs": [
+    "hbm:powder_thorium",
+    "hbm:powder_thorium",
+    "mekanism:dust_uranium",
+    "minecraft:gravel"
+  ],
+  "order": 39
+}

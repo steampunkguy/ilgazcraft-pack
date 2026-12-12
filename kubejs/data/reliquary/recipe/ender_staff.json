@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "N": {
+      "item": "reliquary:nebulous_heart"
+    },
+    "B": {
+      "item": "reliquary:bat_wing"
+    },
+    "K": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "V": {
+      "type": "neoforge:components",
+      "components": {
+        "minecraft:attribute_modifiers": {
+          "modifiers": []
+        },
+        "minecraft:enchantments": {
+          "levels": {}
+        },
+        "minecraft:lore": [],
+        "minecraft:max_stack_size": 64,
+        "minecraft:rarity": "common",
+        "minecraft:repair_cost": 0
+      },
+      "items": "reliquary:void_tear",
+      "strict": true
+    }
+  },
+  "pattern": [
+    " RE",
+    "NVB",
+    "KN "
+  ],
+  "result": {
+    "count": 1,
+    "id": "reliquary:ender_staff"
+  }
+}

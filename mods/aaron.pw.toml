@@ -1,0 +1,14 @@
+name = "Aaron"
+filename = "aaron-1.21.1-1.24.1-build.54.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "f6b056e4b7063ed8e9b637668b79e98a63dc279d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9935070
+project-id = 1384284

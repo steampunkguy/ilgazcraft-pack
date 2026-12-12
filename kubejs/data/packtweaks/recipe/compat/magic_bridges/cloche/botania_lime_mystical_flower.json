@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": {
+    "item": "botania:lime_mystical_flower"
+  },
+  "render": {
+    "type": "immersiveengineering:generic",
+    "block": "botania:lime_mystical_flower"
+  },
+  "results": [
+    {
+      "id": "botania:lime_mystical_flower"
+    }
+  ],
+  "soil": {
+    "item": "minecraft:dirt"
+  },
+  "time": 480
+}

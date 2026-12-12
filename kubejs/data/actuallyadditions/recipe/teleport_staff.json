@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "actuallyadditions:empowered_diamatine_crystal"
+    },
+    "Q": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "S": {
+      "item": "actuallyadditions:ender_casing"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "B": {
+      "item": "actuallyadditions:single_battery"
+    }
+  },
+  "pattern": [
+    " FQ",
+    " S ",
+    "LB "
+  ],
+  "result": {
+    "count": 1,
+    "id": "actuallyadditions:teleport_staff"
+  }
+}

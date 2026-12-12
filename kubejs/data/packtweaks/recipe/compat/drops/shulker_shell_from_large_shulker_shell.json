@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "legendary_monsters"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "legendary_monsters:large_shulker_shell"
+    }
+  ],
+  "result": {
+    "id": "minecraft:shulker_shell",
+    "count": 2
+  }
+}

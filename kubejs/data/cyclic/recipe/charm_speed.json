@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "wwN",
+    "iew",
+    "iIw"
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "w": {
+      "item": "minecraft:sugar"
+    },
+    "i": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "e": {
+      "item": "cyclic:gem_amber"
+    }
+  },
+  "result": {
+    "id": "cyclic:charm_speed"
+  }
+}

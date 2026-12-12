@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "ae2:logic_processor"
+    },
+    "o": {
+      "item": "create:spout"
+    },
+    "E": {
+      "tag": "c:storage_blocks/energetic_alloy"
+    },
+    "=": {
+      "tag": "c:storage_blocks/iron"
+    },
+    "X": {
+      "item": "undergarden:forgotten_ingot"
+    }
+  },
+  "pattern": [
+    " X ",
+    "LoE",
+    " = "
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_enchantment_industry:printer"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "goety:ritual",
+  "ritual_type": "goety:craft",
+  "activation_item": {
+    "item": "goety_mastery_of_magic:golden_goblet"
+  },
+  "craftType": "magic",
+  "soulCost": 1000,
+  "duration": 10,
+  "ingredients": [
+    {
+      "item": "goety_mastery_of_magic:undead_blood_bucket"
+    },
+    {
+      "item": "goety_mastery_of_magic:undead_blood_bucket"
+    },
+    {
+      "item": "goety_mastery_of_magic:undead_blood_bucket"
+    },
+    {
+      "item": "goety_mastery_of_magic:undead_blood_bucket"
+    },
+    {
+      "tag": "c:ingots/aethersent"
+    },
+    {
+      "item": "eternal_starlight:tenacious_petal"
+    }
+  ],
+  "result": {
+    "id": "goety_mastery_of_magic:gobletof_flight"
+  }
+}

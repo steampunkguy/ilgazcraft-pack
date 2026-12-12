@@ -1,0 +1,26 @@
+{
+  "type": "hbm:blast_furnace",
+  "name": "blast.steelWithFlux_raw",
+  "input_items": [
+    {
+      "ingredient": "#c:raw_materials/iron"
+    },
+    {
+      "ingredient": "hbm:powder_flux"
+    }
+  ],
+  "output_items": [
+    {
+      "id": "immersiveengineering:ingot_steel",
+      "count": 3,
+      "chance": 0.6666667
+    },
+    {
+      "id": "hbm:ingot_raw_slag",
+      "count": 2,
+      "chance": 0.6666667
+    }
+  ],
+  "duration": 1200,
+  "order": 5
+}

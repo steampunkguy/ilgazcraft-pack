@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/swift_alloy"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/swift_alloy"
+  },
+  "material": "packtweaks:swift_alloy",
+  "needed": 1,
+  "value": 1
+}

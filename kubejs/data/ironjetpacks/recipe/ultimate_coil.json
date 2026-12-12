@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " DR",
+    "DXD",
+    "MD "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:gems/emerald"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "X": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "M": {
+      "item": "mahoutsukai:mana_circuit"
+    }
+  },
+  "result": {
+    "id": "ironjetpacks:ultimate_coil"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "immersiveengineering:hammer_crushing",
+  "input": {
+    "tag": "c:ores/tungsten"
+  },
+  "result": {
+    "tag": "c:dusts/tungsten"
+  }
+}

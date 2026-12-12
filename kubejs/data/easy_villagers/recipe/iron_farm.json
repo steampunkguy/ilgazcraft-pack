@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GLG",
+    "FSF"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:glass_panes/colorless"
+    },
+    "L": {
+      "item": "minecraft:lava_bucket"
+    },
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "F": [
+      {
+        "tag": "c:ingots/steel"
+      },
+      {
+        "item": "naturesaura:infused_iron"
+      }
+    ]
+  },
+  "result": {
+    "id": "easy_villagers:iron_farm"
+  }
+}

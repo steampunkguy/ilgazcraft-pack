@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersivepetroleum:crudeoil_bucket",
+      "required": false
+    },
+    {
+      "id": "tfmg:crude_oil_bucket",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:crude_oil_bucket",
+      "required": false
+    },
+    {
+      "id": "oritech:still_oil_bucket",
+      "required": false
+    },
+    {
+      "id": "wariumce:crude_oil_bucket",
+      "required": false
+    }
+  ]
+}

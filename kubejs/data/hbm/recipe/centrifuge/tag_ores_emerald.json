@@ -1,0 +1,13 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/emerald"
+  },
+  "outputs": [
+    "mekanism:dust_emerald",
+    "mekanism:dust_emerald",
+    "mekanism:dust_emerald",
+    "minecraft:gravel"
+  ],
+  "order": 10
+}

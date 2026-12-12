@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "modern_industrialization:motor"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "e": {
+      "item": "minecraft:potato"
+    },
+    "f": {
+      "item": "minecraft:sugar"
+    },
+    "b": {
+      "item": "justdirethings:upgrade_blank"
+    }
+  },
+  "pattern": [
+    "AeT",
+    "fbf",
+    " e "
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:upgrade_runspeed"
+  }
+}

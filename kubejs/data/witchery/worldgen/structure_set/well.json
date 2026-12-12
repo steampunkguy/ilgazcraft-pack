@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "witchery:well",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1694756141,
+    "separation": 6,
+    "spacing": 14
+  }
+}

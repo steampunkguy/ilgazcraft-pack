@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "e": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "a": {
+      "tag": "oritech:plating"
+    },
+    "c": {
+      "tag": "c:ingots/nickel"
+    }
+  },
+  "pattern": [
+    "eae",
+    "aca",
+    "eae"
+  ],
+  "result": {
+    "count": 8,
+    "id": "oritech:reactor_wall"
+  }
+}

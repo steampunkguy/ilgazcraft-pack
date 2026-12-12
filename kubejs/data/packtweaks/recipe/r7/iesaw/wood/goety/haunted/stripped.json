@@ -1,0 +1,32 @@
+{
+  "type": "immersiveengineering:sawmill",
+  "energy": 800,
+  "input": [
+    {
+      "item": "goety:stripped_haunted_log"
+    },
+    {
+      "item": "goety:stripped_haunted_wood"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "goety:haunted_planks"
+  },
+  "secondaryOutputs": [
+    {
+      "tag": "c:dusts/wood"
+    }
+  ],
+  "strippingSecondaries": [],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ]
+}

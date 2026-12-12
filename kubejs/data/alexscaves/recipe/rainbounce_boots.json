@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GNG",
+    "SIS"
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "G": {
+      "tag": "alexscaves:gelatins"
+    },
+    "S": {
+      "item": "alexscaves:sundrop"
+    }
+  },
+  "result": {
+    "id": "alexscaves:rainbounce_boots"
+  }
+}

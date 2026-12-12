@@ -1,0 +1,14 @@
+name = "Kerria"
+filename = "Kerria-1.4.0-1.21.1-neoforge.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "8ce409ce2f2ad5b4bfff4e3ed4e79d6f78495065"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9643134
+project-id = 1503432

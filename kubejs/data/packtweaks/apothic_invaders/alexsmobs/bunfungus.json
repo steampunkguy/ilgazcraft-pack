@@ -1,0 +1,225 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "apotheosis:invader",
+  "basic_data": {
+    "bonus_loot": [
+      "apotheosis:entity/boss_drops",
+      "apotheosis:entity/rare_boss_drops"
+    ],
+    "constraints": {
+      "biomes": "#c:is_mushroom"
+    },
+    "name": "use_name_generation",
+    "valid_gear_sets": {
+      "haven": [
+        "#haven_melee"
+      ],
+      "frontier": [
+        "#frontier_melee"
+      ],
+      "ascent": [
+        "#ascent_melee"
+      ],
+      "summit": [
+        "#summit_melee"
+      ],
+      "pinnacle": [
+        "#pinnacle_melee"
+      ]
+    },
+    "weights": {
+      "pinnacle": {
+        "quality": 0.1,
+        "weight": 100
+      }
+    }
+  },
+  "entity": "alexsmobs:bunfungus",
+  "size": {
+    "height": 1.0,
+    "width": 1.0
+  },
+  "stats": {
+    "apotheosis:uncommon": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 36.0,
+            "max": 108.0
+          }
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.15,
+            "max": 0.2
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.36,
+            "max": 0.72
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.3
+        }
+      ],
+      "effects": [],
+      "enchant_chance": 0.25,
+      "enchantment_levels": {
+        "primary": 20,
+        "secondary": 12
+      }
+    },
+    "apotheosis:rare": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 72.0,
+            "max": 162.0
+          }
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.15,
+            "max": 0.25
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.45,
+            "max": 0.9
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        }
+      ],
+      "effects": [],
+      "enchant_chance": 0.35,
+      "enchantment_levels": {
+        "primary": 23,
+        "secondary": 15
+      }
+    },
+    "apotheosis:epic": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 144.0,
+            "max": 270.0
+          }
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.25,
+            "max": 0.4
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.54,
+            "max": 1.17
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.5
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 7.2
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "add_value",
+          "value": 18.0
+        }
+      ],
+      "effects": [],
+      "enchant_chance": 0.6,
+      "enchantment_levels": {
+        "primary": 35,
+        "secondary": 25
+      }
+    },
+    "apotheosis:mythic": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 198.0,
+            "max": 324.0
+          }
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.3,
+            "max": 0.65
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 1.26,
+            "max": 1.89
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.8
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 18.0
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "add_value",
+          "value": 36.0
+        }
+      ],
+      "effects": [],
+      "enchant_chance": 0.75,
+      "enchantment_levels": {
+        "primary": 35,
+        "secondary": 25
+      }
+    }
+  }
+}

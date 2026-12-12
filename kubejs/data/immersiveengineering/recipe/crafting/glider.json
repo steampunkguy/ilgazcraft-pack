@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "f": {
+      "tag": "c:fabric_hemp"
+    },
+    "r": {
+      "tag": "c:rods/aluminum"
+    },
+    "c": {
+      "item": "minecraft:leather_chestplate"
+    }
+  },
+  "pattern": [
+    "NfI",
+    "rcr",
+    "frf"
+  ],
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:glider"
+  }
+}

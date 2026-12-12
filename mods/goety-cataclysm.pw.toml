@@ -1,0 +1,14 @@
+name = "Goety Cataclysm"
+filename = "goety_cataclysm-1.21.1-1.8.4.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "b8b066f0ee12099505306043455cdc879e2d3949"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9044817
+project-id = 1224214

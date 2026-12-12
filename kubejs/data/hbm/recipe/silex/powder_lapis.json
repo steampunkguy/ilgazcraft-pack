@@ -1,0 +1,24 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "#c:dusts/lapis"
+  },
+  "fluid_produced": 100,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "hbm:sulfur",
+      "weight": 4
+    },
+    {
+      "data": "immersiveengineering:dust_aluminum",
+      "weight": 3
+    },
+    {
+      "data": "hbm:powder_cobalt",
+      "weight": 3
+    }
+  ],
+  "order": 15
+}

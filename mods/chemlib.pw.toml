@@ -1,0 +1,14 @@
+name = "ChemLib"
+filename = "chemlib-1.21.1-2.1.5.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "ede62468b7f85795760dac7a6a506229d2a19ffb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8234603
+project-id = 340666

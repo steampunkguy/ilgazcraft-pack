@@ -1,0 +1,49 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "42B9DF9072211480"
+	loot_crate: {
+		color: 4172277
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "Tier 4 Cache"
+		string_id: "tier_4"
+	}
+	loot_size: 3
+	order_index: 2
+	rewards: [
+		{ id: "7FA532D257B92A68", item: { count: 32, id: "mekanism:ingot_osmium" }, type: "item", weight: 10.0f }
+		{ id: "44A4012C64DEF19F", item: { count: 16, id: "immersiveengineering:ingot_steel" }, type: "item", weight: 8.0f }
+		{ id: "5F8952497D25185D", item: { count: 4, id: "mekanism:ingot_refined_obsidian" }, type: "item", weight: 6.0f }
+		{ id: "5002A8E6B8F0F4ED", item: { count: 4, id: "mekanism:ingot_refined_glowstone" }, type: "item", weight: 6.0f }
+		{ id: "7098692C3F56ABEF", item: { count: 4, id: "mekanism:alloy_reinforced" }, type: "item", weight: 8.0f }
+		{ id: "20DBA845D51D07A1", item: { count: 4, id: "mekanism:basic_control_circuit" }, type: "item", weight: 6.0f }
+		{ id: "05C8C5BFF81CAA4C", item: { count: 16, id: "mekanism:enriched_carbon" }, type: "item", weight: 6.0f }
+		{ id: "4CB4841321A34677", item: { count: 16, id: "ae2:fluix_crystal" }, type: "item", weight: 8.0f }
+		{ id: "5D9DD8A596B12E45", item: { count: 4, id: "ae2:printed_logic_processor" }, type: "item", weight: 6.0f }
+		{ id: "04F410E6397EB3A8", item: { count: 8, id: "ae2:printed_silicon" }, type: "item", weight: 6.0f }
+		{ id: "385998B006D27726", item: { count: 8, id: "ae2:sky_dust" }, type: "item", weight: 5.0f }
+		{ id: "291869349187F645", item: { count: 16, id: "astralsorcery:aquamarine" }, type: "item", weight: 5.0f }
+		{ id: "785EB8FB4F6F63AC", item: { count: 8, id: "oritech:plastic_sheet" }, type: "item", weight: 6.0f }
+		{ id: "525034E3684ED27C", item: { count: 4, id: "modern_industrialization:stainless_steel_ingot" }, type: "item", weight: 6.0f }
+		{ id: "06CEB8C66926BA55", item: { count: 2, id: "ae2:printed_engineering_processor" }, type: "item", weight: 5.0f }
+		{ id: "57020A6C4251DE25", item: { count: 8, id: "extendedcrafting:redstone_ingot" }, type: "item", weight: 6.0f }
+		{ id: "4332F13DC307BE61", item: { count: 4, id: "extendedcrafting:ender_ingot" }, type: "item", weight: 5.0f }
+		{ id: "61E2EC28FAC4425A", item: { count: 16, id: "tfmg:plastic_sheet" }, type: "item", weight: 6.0f }
+		{ id: "6D48A84DDAAB5DDC", item: { count: 2, id: "tfmg:circuit_board" }, type: "item", weight: 5.0f }
+		{ id: "359BCA52A911487C", item: { count: 2, id: "justdirethings:celestigem" }, type: "item", weight: 5.0f }
+		{ id: "5C08EB5BC40E5F00", item: { count: 2, id: "irons_spellbooks:rare_ink" }, type: "item", weight: 5.0f }
+		{ id: "0FFFB4426E6AB1E9", item: { count: 2, id: "irons_spellbooks:mithril_ingot" }, type: "item", weight: 4.0f }
+		{ id: "7841F2BDDD95CF56", item: { count: 2, id: "irons_spellbooks:arcane_ingot" }, type: "item", weight: 5.0f }
+		{ id: "08DE4C4E6FC6F862", item: { count: 2, id: "malum:malignant_pewter_ingot" }, type: "item", weight: 4.0f }
+		{ id: "645EAC549AFEB77D", item: { count: 4, id: "forbidden_arcanus:arcane_crystal" }, type: "item", weight: 5.0f }
+		{ id: "5179C2FDBF1EF607", item: { count: 8, id: "forbidden_arcanus:arcane_crystal_dust" }, type: "item", weight: 5.0f }
+		{ id: "5A1B3A4F112F0678", item: { count: 4, id: "ars_nouveau:abjuration_essence" }, type: "item", weight: 4.0f }
+		{ id: "133818844EC4B6F8", item: { count: 4, id: "ars_nouveau:conjuration_essence" }, type: "item", weight: 4.0f }
+		{ id: "2BCD6450C53D0ECD", item: { count: 4, id: "ars_nouveau:manipulation_essence" }, type: "item", weight: 4.0f }
+		{ id: "0088355CBA446A67", item: { count: 16, id: "minecraft:experience_bottle" }, type: "item", weight: 6.0f }
+		{ id: "78433DEBDF98A053", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item", weight: 4.0f }
+		{ id: "0A59857B1778A0D7", item: { count: 2, id: "chancecubes:chance_cube" }, type: "item", weight: 2.0f }
+	]
+	use_title: true
+}

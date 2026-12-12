@@ -1,0 +1,41 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_frost"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:packed_ice",
+   "count": 16
+  },
+  {
+   "item": "minecraft:iron_ingot",
+   "count": 8
+  },
+  {
+   "item": "create:sturdy_sheet",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:frostbitten_golem",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100
+}

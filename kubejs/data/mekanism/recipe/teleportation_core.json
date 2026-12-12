@@ -1,0 +1,40 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "reagent": [
+    {
+      "item": "ae2:singularity"
+    }
+  ],
+  "pedestalItems": [
+    {
+      "tag": "c:ender_pearls"
+    },
+    {
+      "tag": "c:ender_pearls"
+    },
+    {
+      "tag": "c:ender_pearls"
+    },
+    {
+      "tag": "c:ender_pearls"
+    },
+    {
+      "tag": "mekanism:alloys/atomic"
+    },
+    {
+      "tag": "mekanism:alloys/atomic"
+    },
+    {
+      "item": "integrateddynamics:logic_director"
+    },
+    {
+      "item": "integrateddynamics:logic_director"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:teleportation_core"
+  },
+  "sourceCost": 5000,
+  "keepNbtOfReagent": false
+}

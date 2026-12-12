@@ -1,0 +1,26 @@
+{
+  "type": "cyclic:solidifier",
+  "ingredients": [
+    {
+      "item": "twilightforest:naga_scale"
+    },
+    {
+      "item": "minecraft:turtle_scute"
+    },
+    {
+      "item": "twilightforest:ironwood_ingot"
+    }
+  ],
+  "energy": {
+    "rfpertick": 200,
+    "ticks": 1000
+  },
+  "mix": {
+    "tag": "c:slime",
+    "amount": 2000
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:glove_climb"
+  }
+}

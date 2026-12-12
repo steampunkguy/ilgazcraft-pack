@@ -1,0 +1,38 @@
+{
+  "type": "gateways:gate_recipe",
+  "group": "gateways",
+  "pattern": [
+    "DED",
+    "KAK",
+    "BOB"
+  ],
+  "key": {
+    "D": {
+      "tag": "c:dusts/glowstone"
+    },
+    "E": {
+      "item": "minecraft:spider_eye"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ],
+    "A": {
+      "item": "minecraft:ender_eye"
+    },
+    "B": {
+      "tag": "c:bones"
+    },
+    "O": {
+      "item": "undergarden:forgotten_ingot"
+    }
+  },
+  "result": {
+    "id": "gateways:gate_pearl"
+  },
+  "gateway": "gateways:overworldian_nights"
+}

@@ -1,0 +1,37 @@
+{
+  "type": "botania:terra_plate",
+  "ingredients": [
+    {
+      "item": "elementalcraft:infuser"
+    },
+    {
+      "item": "elementalcraft:strongly_contained_crystal"
+    },
+    {
+      "tag": "c:ingots/swift_alloy"
+    },
+    {
+      "tag": "c:ingots/swift_alloy"
+    },
+    {
+      "tag": "c:gems/starcore"
+    },
+    {
+      "item": "eternal_starlight:thermal_springstone"
+    },
+    {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    {
+      "item": "elementalcraft:whiterock"
+    },
+    {
+      "item": "elementalcraft:whiterock"
+    }
+  ],
+  "mana": 300000,
+  "result": {
+    "count": 1,
+    "id": "elementalcraft:pure_infuser"
+  }
+}

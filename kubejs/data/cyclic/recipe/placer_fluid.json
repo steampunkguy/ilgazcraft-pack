@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rKr",
+    "gbg",
+    "ooo"
+  ],
+  "key": {
+    "r": {
+      "tag": "c:nuggets/copper"
+    },
+    "K": {
+      "item": "tfmg:capacitor"
+    },
+    "g": {
+      "item": "minecraft:bucket"
+    },
+    "b": {
+      "item": "cyclic:placer"
+    },
+    "o": {
+      "tag": "c:storage_blocks/cobblestone"
+    }
+  },
+  "result": {
+    "id": "cyclic:placer_fluid"
+  }
+}

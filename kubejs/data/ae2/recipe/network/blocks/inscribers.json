@@ -1,0 +1,31 @@
+{
+  "type": "create:mechanical_crafting",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:ingots/iron"
+    },
+    "b": {
+      "item": "minecraft:piston"
+    },
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    }
+  },
+  "pattern": [
+    "aba",
+    "cTM",
+    "aba"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:inscriber"
+  },
+  "accept_mirrored": false
+}

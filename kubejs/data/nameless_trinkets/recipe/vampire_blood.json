@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:redstone_block"
+    },
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "C": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "S": {
+      "item": "nameless_trinkets:glowing_dust"
+    },
+    "Z": {
+      "item": "twilightforest:fiery_ingot"
+    }
+  },
+  "pattern": [
+    "#C#",
+    "BSB",
+    "#Z#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nameless_trinkets:vampire_blood"
+  }
+}

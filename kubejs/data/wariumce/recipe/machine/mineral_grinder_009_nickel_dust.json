@@ -1,0 +1,40 @@
+{
+  "type": "wariumce:machine",
+  "machine": "mineral_grinder",
+  "inputs": [
+    {
+      "ingredient": {
+        "tag": "forge:raw_materials/nickel"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "immersiveengineering:dust_nickel",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "immersiveengineering:dust_nickel",
+        "count": 1
+      },
+      "chance": 0.25
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 1,
+  "mode": "",
+  "tool": [
+    {
+      "item": "wariumce:irongear"
+    },
+    {
+      "item": "wariumce:steel_crushing_wheel"
+    }
+  ]
+}

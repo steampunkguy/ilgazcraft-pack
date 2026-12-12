@@ -1,0 +1,69 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.fusioncore",
+  "input_items": [
+    {
+      "ingredient": "#c:plates_welded/any_resistant_alloy",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:ingots/any_hardplastic",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:drive_flash_particlesim",
+      "count": 4
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:struct_torus_core"
+  ],
+  "duration": 600,
+  "power": 100,
+  "order": 47104,
+  "input_items_expensive": [
+    {
+      "ingredient": "hbm:item_expensive_bronze_tubes",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:item_expensive_plastic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:item_expensive_computer",
+      "count": 1
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:drive_flash_particlesim",
+      "count": 16
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "blueprint_pools_528": [
+    "528.tcalloy"
+  ]
+}

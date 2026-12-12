@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:ink_sac"
+    },
+    "A": {
+      "tag": "c:storage_blocks/aethersent"
+    },
+    "C": {
+      "item": "excessive_utilities:chicken_wing_ring"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "L": {
+      "type": "neoforge:components",
+      "components": {
+        "excessive_utilities:entity_type": "minecraft:squid"
+      },
+      "items": "excessive_utilities:golden_lasso"
+    }
+  },
+  "pattern": [
+    "IAI",
+    "LCE",
+    "IKI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:ring_of_the_flying_squid"
+  }
+}

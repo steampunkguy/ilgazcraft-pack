@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/eclipsealloy"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/eclipsealloy"
+  },
+  "material": "packtweaks:eclipsealloy",
+  "needed": 1,
+  "value": 1
+}

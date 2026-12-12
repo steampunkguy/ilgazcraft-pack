@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " V ",
+    "LDL",
+    " V "
+  ],
+  "key": {
+    "V": {
+      "tag": "c:storage_blocks/swift_alloy"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "D": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "result": {
+    "id": "ironjetpacks:strap"
+  }
+}

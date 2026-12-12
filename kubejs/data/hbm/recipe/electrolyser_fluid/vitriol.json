@@ -1,0 +1,17 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "hbm:vitriol",
+  "amount": 1000,
+  "output1": {
+    "type": "hbm:sulfuric_acid",
+    "amount": 500
+  },
+  "output2": {
+    "type": "hbm:chlorine",
+    "amount": 500
+  },
+  "byproducts": [
+    "immersiveengineering:dust_iron",
+    "hbm:nugget_mercury"
+  ]
+}

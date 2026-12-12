@@ -1,0 +1,59 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:skeleton_skull"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:bone",
+   "count": 16
+  },
+  {
+   "item": "minecraft:soul_sand",
+   "count": 8
+  },
+  {
+   "tag": "c:ingots/steel",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "born_in_chaos_v1:lord_the_headless",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "entity_inputs": [
+  {
+   "entity": {
+    "id": "minecraft:horse",
+    "count": 1
+   }
+  }
+ ],
+ "conditions": [
+  {
+   "condition": "minecraft:time_check",
+   "period": 24000,
+   "value": {
+    "min": 12000,
+    "max": 24000
+   }
+  }
+ ]
+}

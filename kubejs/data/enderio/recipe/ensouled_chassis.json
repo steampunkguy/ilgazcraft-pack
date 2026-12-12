@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "enderio:soul_chain"
+    },
+    "S": {
+      "item": "deeperdarker:soul_crystal"
+    },
+    "D": {
+      "tag": "c:ingots/dark_steel"
+    },
+    "V": {
+      "item": "enderio:void_chassis"
+    },
+    "I": {
+      "tag": "c:ingots/soularium"
+    }
+  },
+  "pattern": [
+    "CSC",
+    "DVD",
+    "CIC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enderio:ensouled_chassis"
+  }
+}

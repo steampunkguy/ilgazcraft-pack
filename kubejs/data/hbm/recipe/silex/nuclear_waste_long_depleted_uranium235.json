@@ -1,0 +1,24 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:nuclear_waste_long_depleted_uranium235"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "mekanism:nugget_lead",
+      "weight": 65
+    },
+    {
+      "data": "hbm:nugget_bismuth",
+      "weight": 20
+    },
+    {
+      "data": "hbm:dust_tiny",
+      "weight": 15
+    }
+  ],
+  "order": 275
+}

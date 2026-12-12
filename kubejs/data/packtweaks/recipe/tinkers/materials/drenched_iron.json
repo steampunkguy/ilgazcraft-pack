@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/drenched_iron"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/drenched_iron"
+  },
+  "material": "packtweaks:drenched_iron",
+  "needed": 1,
+  "value": 1
+}

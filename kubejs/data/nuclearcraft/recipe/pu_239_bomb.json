@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "nuclearcraft:compression_charge"
+    },
+    "N": {
+      "item": "nuclearcraft:pu_239_core"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    }
+  },
+  "pattern": [
+    "CQC",
+    "CNC",
+    "COC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nuclearcraft:pu_239_bomb"
+  }
+}

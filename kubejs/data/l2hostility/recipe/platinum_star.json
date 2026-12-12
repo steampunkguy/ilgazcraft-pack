@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "l2hostility:killer_aura"
+    },
+    "I": {
+      "item": "minecraft:nether_star"
+    },
+    "S": {
+      "item": "l2hostility:miracle_ingot"
+    },
+    "Z": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "pattern": [
+    "BZB",
+    "ISI",
+    "BZB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "l2hostility:platinum_star"
+  }
+}

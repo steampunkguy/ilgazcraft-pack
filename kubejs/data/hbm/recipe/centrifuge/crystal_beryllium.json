@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "hbm:crystal_beryllium"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_beryllium",
+      "count": 2
+    },
+    {
+      "id": "hbm:powder_beryllium",
+      "count": 2
+    },
+    "mekanism:dust_quartz",
+    "hbm:powder_lithium_tiny"
+  ],
+  "order": 170
+}

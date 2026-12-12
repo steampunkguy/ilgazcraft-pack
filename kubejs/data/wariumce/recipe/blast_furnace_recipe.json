@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aSa",
+    "bcb",
+    "aMa"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:blast_furnace_bricks"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    },
+    "b": {
+      "item": "wariumce:blast_furnace_brick"
+    },
+    "c": {
+      "item": "minecraft:furnace"
+    },
+    "M": {
+      "item": "tfmg:steel_mechanism"
+    }
+  },
+  "result": {
+    "id": "wariumce:blast_furnace",
+    "count": 1
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "eternal_starlight:starlight_flower"
+ },
+ "item_inputs": [
+  {
+   "item": "eternal_starlight:blue_starlight_crystal_shard",
+   "count": 16
+  },
+  {
+   "item": "minecraft:bone_meal",
+   "count": 16
+  },
+  {
+   "item": "cataclysm:ignitium_ingot",
+   "count": 2
+  },
+  {
+   "item": "irons_spellbooks:nature_upgrade_orb",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "eternal_starlight:lunar_monstrosity",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "eternal_starlight:starlight"
+   }
+  }
+ ]
+}

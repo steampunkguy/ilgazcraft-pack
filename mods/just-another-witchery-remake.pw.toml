@@ -1,0 +1,14 @@
+name = "Just Another Witchery Remake"
+filename = "witchery-0.5.42-mc1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "bf83c2dc02b0f8e3ff404e36a8a84a45fb247e32"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9946107
+project-id = 1125946

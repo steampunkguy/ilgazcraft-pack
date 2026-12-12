@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "l2core:bool_config",
+      "expected": true,
+      "line": [
+        "recipe",
+        "enableVanillaItemRecipe"
+      ],
+      "path": "l2configs/l2complements-common.toml"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "undergarden:froststeel_ingot"
+    },
+    "B": {
+      "item": "l2complements:captured_wind"
+    },
+    "C": {
+      "item": "l2complements:sun_membrane"
+    },
+    "E": {
+      "item": "l2complements:storm_core"
+    },
+    "D": {
+      "item": "l2complements:resonant_feather"
+    },
+    "G": {
+      "item": "twilightforest:fiery_ingot"
+    }
+  },
+  "pattern": [
+    "FBF",
+    "CEC",
+    "DGD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:elytra"
+  }
+}

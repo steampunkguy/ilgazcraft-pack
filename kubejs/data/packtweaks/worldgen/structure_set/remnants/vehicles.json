@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "packtweaks:remnants/roadside/car_red",
+      "weight": 4
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/car_blue",
+      "weight": 3
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/car_white",
+      "weight": 3
+    },
+    {
+      "structure": "packtweaks:remnants/roadside/truck",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 18,
+    "salt": 1945081201
+  }
+}

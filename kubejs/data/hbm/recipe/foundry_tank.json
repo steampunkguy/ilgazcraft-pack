@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "hbm:ingot_firebrick"
+    },
+    "I": {
+      "tag": "c:plates/steel"
+    },
+    "S": {
+      "tag": "hbm:stone_slabs"
+    }
+  },
+  "pattern": [
+    "B B",
+    "I I",
+    "BSB"
+  ],
+  "result": {
+    "id": "hbm:foundry_tank"
+  }
+}

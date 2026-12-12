@@ -1,0 +1,14 @@
+name = "Misanthropy's World Corruption Fixer"
+filename = "worldfixer-neoforge-1.1.0-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "7fc6b173b6c14dbf750289d753c16ec3f680725d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9699329
+project-id = 1470993

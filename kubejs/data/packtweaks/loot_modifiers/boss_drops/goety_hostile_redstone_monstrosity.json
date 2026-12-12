@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_table",
+ "conditions": [
+  {
+   "condition": "neoforge:loot_table_id",
+   "loot_table_id": "goety:entities/hostile_redstone_monstrosity"
+  }
+ ],
+ "table": "packtweaks:boss_drops/goety_hostile_redstone_monstrosity"
+}

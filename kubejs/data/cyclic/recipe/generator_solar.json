@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cbc",
+    "EeE",
+    "cZc"
+  ],
+  "key": {
+    "c": {
+      "tag": "c:nuggets/copper"
+    },
+    "b": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "e": {
+      "item": "cyclic:gem_amber"
+    },
+    "Z": {
+      "item": "aether:zanite_gemstone"
+    }
+  },
+  "result": {
+    "id": "cyclic:generator_solar"
+  }
+}

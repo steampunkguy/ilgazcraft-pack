@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.packtweaks_atomic_forge",
+  "input_items": [
+    {
+      "ingredient": "#oritech:plating",
+      "count": 3
+    },
+    {
+      "ingredient": "oritech:flux_gate",
+      "count": 2
+    },
+    {
+      "ingredient": "oritech:duratium_ingot",
+      "count": 1
+    },
+    {
+      "ingredient": "oritech:enderic_compound",
+      "count": 1
+    },
+    {
+      "ingredient": "advanced_ae:quantum_alloy",
+      "count": 1
+    },
+    {
+      "ingredient": "integrateddynamics:logic_director",
+      "count": 1
+    }
+  ],
+  "output_items": [
+    {
+      "count": 1,
+      "id": "oritech:atomic_forge_block"
+    }
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 95005
+}

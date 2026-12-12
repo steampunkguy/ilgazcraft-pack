@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": {
+      "item": "nuclearcraft:thermoconducting_ingot"
+    },
+    "A": {
+      "tag": "evolvedmekanism:alloys/singular"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "C": {
+      "tag": "c:circuits/quantum"
+    }
+  },
+  "pattern": [
+    "KAO",
+    "ACA",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "evolvedmekanism:dense_control_circuit"
+  }
+}

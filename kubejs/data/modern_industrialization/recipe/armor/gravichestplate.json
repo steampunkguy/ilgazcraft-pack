@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PUP",
+    "QCQ",
+    "XcX"
+  ],
+  "key": {
+    "P": {
+      "item": "modern_industrialization:superconductor_plate"
+    },
+    "U": {
+      "item": "modern_industrialization:highly_advanced_upgrade"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "C": {
+      "item": "modern_industrialization:superconductor_coil"
+    },
+    "X": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "c": {
+      "item": "modern_industrialization:cooling_cell"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:gravichestplate"
+  }
+}

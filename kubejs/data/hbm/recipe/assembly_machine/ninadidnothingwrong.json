@@ -1,0 +1,39 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.ninadidnothingwrong",
+  "input_items": [
+    {
+      "ingredient": "hbm:dysfunctional_reactor"
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:ingot_euphemium",
+      "count": 3
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 8
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_prototype"
+  ],
+  "duration": 300,
+  "power": 100,
+  "order": 54016,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

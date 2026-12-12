@@ -1,0 +1,26 @@
+{
+  "type": "excessive_utilities:shaped_unstable",
+  "pattern": {
+    "key": {
+      "I": {
+        "item": "excessive_utilities:unstable_ingot"
+      },
+      "W": {
+        "item": "excessive_utilities:magical_wood"
+      },
+      "Z": {
+        "tag": "c:ingots/steel"
+      }
+    },
+    "pattern": [
+      "I",
+      "Z",
+      "W"
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:creative_builders_wand"
+  },
+  "stability": "stable"
+}

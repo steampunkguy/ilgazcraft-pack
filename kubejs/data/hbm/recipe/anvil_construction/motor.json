@@ -1,0 +1,26 @@
+{
+  "type": "hbm:anvil_construction",
+  "inputs": [
+    {
+      "ingredient": "#c:plates/iron",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:coil_copper"
+    },
+    {
+      "ingredient": "hbm:coil_copper_torus"
+    },
+    {
+      "ingredient": "oritech:motor"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "hbm:motor",
+      "count": 2
+    }
+  ],
+  "tier": 1,
+  "order": 67
+}

@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "immersivepetroleum:crudeoil",
+      "required": false
+    },
+    {
+      "id": "immersivepetroleum:crudeoil_flowing",
+      "required": false
+    },
+    {
+      "id": "tfmg:crude_oil",
+      "required": false
+    },
+    {
+      "id": "tfmg:flowing_crude_oil",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:crude_oil",
+      "required": false
+    },
+    {
+      "id": "hbm:oil",
+      "required": false
+    },
+    {
+      "id": "oritech:still_oil",
+      "required": false
+    },
+    {
+      "id": "oritech:flowing_oil",
+      "required": false
+    },
+    {
+      "id": "wariumce:crude_oil",
+      "required": false
+    },
+    {
+      "id": "wariumce:flowing_crude_oil",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:crude_oil",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:flowing_crude_oil",
+      "required": false
+    }
+  ]
+}

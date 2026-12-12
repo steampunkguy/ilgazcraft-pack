@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pwp",
+    "MAM",
+    "pwp"
+  ],
+  "key": {
+    "p": {
+      "tag": "c:chests/trapped"
+    },
+    "w": {
+      "item": "minecraft:cobweb"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "A": {
+      "item": "modern_industrialization:analog_circuit"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:fisher"
+  }
+}

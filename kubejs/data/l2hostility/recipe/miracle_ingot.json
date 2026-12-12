@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "l2hostility:miracle_powder"
+    },
+    "C": {
+      "item": "l2hostility:chaos_ingot"
+    },
+    "Z": {
+      "tag": "iceandfire:scales/dragon"
+    }
+  },
+  "pattern": [
+    "AZA",
+    "ACA",
+    "AZA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "l2hostility:miracle_ingot"
+  }
+}

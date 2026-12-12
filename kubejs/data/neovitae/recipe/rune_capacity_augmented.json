@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": {
+      "item": "evilcraft:corrupted_tear"
+    },
+    "b": {
+      "item": "neovitae:tabula_spiritus"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "c": {
+      "item": "minecraft:bucket"
+    },
+    "d": {
+      "item": "neovitae:rune_capacity"
+    },
+    "a": {
+      "tag": "c:obsidians"
+    },
+    "e": {
+      "type": "neovitae:orb_tier",
+      "tier": 3
+    }
+  },
+  "pattern": [
+    "TbM",
+    "cdc",
+    "aea"
+  ],
+  "result": {
+    "count": 1,
+    "id": "neovitae:rune_capacity_augmented"
+  }
+}

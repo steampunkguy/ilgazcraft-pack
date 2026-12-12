@@ -1,0 +1,199 @@
+	[Spells.Murmur]
+		#Soul cost of Murmur Servant spell (Default: 16)
+		# Default: 16
+		# Range: 1 ~ 100
+		murmurSoulCost = 16
+		#Cast duration of Murmur Servant spell in ticks (Default: 120)
+		# Default: 120
+		# Range: 0 ~ 500
+		murmurCastDuration = 120
+		#Summon down duration of Murmur Servant spell in ticks (Default: 160)
+		# Default: 160
+		# Range: 0 ~ 5000
+		murmurSummonDown = 160
+		#Cooldown of Murmur Servant spell in ticks (Default: 100)
+		# Default: 100
+		# Range: 0 ~ 5000
+		murmurCoolDown = 100
+
+	[Spells.Urbhadhach]
+		#Soul cost of Urbhadhach Servant spell (Default: 48)
+		# Default: 48
+		# Range: 1 ~ 100
+		urbhadhachSoulCost = 48
+		#Cast duration of Urbhadhach Servant spell in ticks (Default: 60)
+		# Default: 60
+		# Range: 0 ~ 500
+		urbhadhachCastDuration = 60
+		#Summon down duration of Urbhadhach Servant spell in ticks (Default: 200)
+		# Default: 200
+		# Range: 0 ~ 5000
+		urbhadhachSummonDown = 200
+		#Cooldown of Urbhadhach Servant spell in ticks (Default: 300)
+		# Default: 300
+		# Range: 0 ~ 5000
+		urbhadhachCoolDown = 300
+
+	[Spells.Scorch]
+		#Soul cost of Scorch spell (Default: 18)
+		# Default: 18
+		# Range: 1 ~ 100
+		scorchSoulCost = 18
+		#Cast duration of Scorch spell in ticks (Default: 100)
+		# Default: 100
+		# Range: 0 ~ 500
+		scorchCastDuration = 100
+		#Summon down duration of Scorch spell in ticks (Default: 340)
+		# Default: 340
+		# Range: 0 ~ 5000
+		scorchSummonDown = 340
+		#Cooldown of Scorch spell in ticks (Default: 340)
+		# Default: 340
+		# Range: 0 ~ 5000
+		scorchCoolDown = 340
+
+	[Spells.Brood]
+		#Soul cost of Brood spell (Default: 48)
+		# Default: 48
+		# Range: 1 ~ 100
+		broodSoulCost = 48
+		#Summon down duration of Brood spell in ticks (Default: 300)
+		# Default: 300
+		# Range: 0 ~ 5000
+		broodSummonDown = 300
+		#Cooldown of Brood spell in ticks (Default: 1000)
+		# Default: 1000
+		# Range: 0 ~ 5000
+		broodCoolDown = 1000
+
+	[Spells.Spider]
+		#Soul cost of Spider spell (Default: 8)
+		# Default: 8
+		# Range: 1 ~ 100
+		spiderCost = 8
+		#Cast duration of Spider spell in ticks (Default: 20)
+		# Default: 20
+		# Range: 0 ~ 500
+		spiderDuration = 20
+		#Cooldown of Spider spell in ticks (Default: 100)
+		# Default: 100
+		# Range: 0 ~ 5000
+		spiderCoolDown = 100
+		#Summon down duration of Spider spell in ticks (Default: 120)
+		# Default: 120
+		# Range: 0 ~ 5000
+		spiderSummonDown = 120
+
+	[Spells."Redstone Cube"]
+		#Soul cost of Redstone Cube spell (Default: 10)
+		# Default: 10
+		# Range: 1 ~ 100
+		redstoneCost = 10
+		#Cast duration of Redstone Cube spell in ticks (Default: 20)
+		# Default: 20
+		# Range: 0 ~ 500
+		redstoneDuration = 20
+		#Cooldown of Redstone Cube spell in ticks (Default: 200)
+		# Default: 200
+		# Range: 0 ~ 5000
+		redstoneCoolDown = 200
+		#Summon down duration of Redstone Cube spell in ticks (Default: 100)
+		# Default: 100
+		# Range: 0 ~ 5000
+		redstoneSummonDown = 100
+		#Max number of Redstone Cubes summoned (Default: 16)
+		# Default: 16
+		# Range: 1 ~ 100
+		redstoneCubeLimit = 16
+
+	[Spells."Hog Charge"]
+		#Soul cost of Hog Charge spell (Default: 4)
+		# Default: 4
+		# Range: 1 ~ 100
+		hogChargeSoulCost = 4
+		#Cooldown of Hog Charge spell in ticks (Default: 60)
+		# Default: 60
+		# Range: 0 ~ 2000
+		hogChargeCooldown = 60
+		#Base damage of Hog Charge (Default: 4.0)
+		# Default: 4.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		hogChargeDamage = 4.0
+
+	[Spells."Wither Breath"]
+		#Soul cost of Wither Breath spell (Default: 24)
+		# Default: 24
+		# Range: 1 ~ 100
+		witherBreathSoulCost = 24
+		#Cooldown of Wither Breath spell in ticks (Default: 400)
+		# Default: 400
+		# Range: 0 ~ 2000
+		witherBreathCooldown = 400
+
+	[Spells."Wither Slash"]
+		#Soul cost of Wither Slash spell (Default: 24)
+		# Default: 24
+		# Range: 1 ~ 100
+		witherSlashSoulCost = 24
+		#Cooldown of Wither Slash spell in ticks (Default: 60)
+		# Default: 60
+		# Range: 0 ~ 2000
+		witherSlashCooldown = 60
+		#Base damage of Wither Slash (Default: 6.0)
+		# Default: 6.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		witherSlashDamage = 6.0
+
+	[Spells."Spore Cloud"]
+		#Soul cost of Spore Cloud spell (Default: 16)
+		# Default: 16
+		# Range: 1 ~ 100
+		sporeCloudSoulCost = 16
+		#Cooldown of Spore Cloud spell in ticks (Default: 200)
+		# Default: 200
+		# Range: 0 ~ 2000
+		sporeCloudCooldown = 200
+
+	[Spells."Confusion Bolt"]
+		#Soul cost of Confusion Bolt spell (Default: 8)
+		# Default: 8
+		# Range: 1 ~ 100
+		confusionBoltSoulCost = 8
+		#Cooldown of Confusion Bolt spell in ticks (Default: 80)
+		# Default: 80
+		# Range: 0 ~ 2000
+		confusionBoltCooldown = 80
+
+	[Spells."Rune Prison"]
+		#Soul cost of Rune Prison spell (Default: 2)
+		# Default: 2
+		# Range: 1 ~ 100
+		runePrisonSoulCost = 2
+		#Cooldown of Rune Prison spell in ticks (Default: 80)
+		# Default: 80
+		# Range: 0 ~ 2000
+		runePrisonCooldown = 80
+		#Base damage of Rune Prison with Ominous Staff (Default: 5.0)
+		# Default: 5.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		runePrisonDamage = 5.0
+
+	[Spells.Thrasher]
+		#Soul cost of Thrasher summon spell (Default: 64)
+		# Default: 64
+		# Range: 1 ~ 100
+		thrasherSoulCost = 64
+		#Cooldown of Thrasher summon spell in ticks (Default: 200)
+		# Default: 200
+		# Range: 0 ~ 2000
+		thrasherCooldown = 200
+
+	[Spells.Flare]
+		#Soul cost of Flare summon spell (Default: 64)
+		# Default: 64
+		# Range: 1 ~ 100
+		flareSoulCost = 64
+		#Cooldown of Flare summon spell in ticks (Default: 200)
+		# Default: 200
+		# Range: 0 ~ 2000
+		flareCooldown = 200

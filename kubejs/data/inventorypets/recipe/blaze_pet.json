@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_blaze"
+  },
+  "pattern": [
+    "OFO",
+    "ONO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "N": {
+      "tag": "c:ingots/manasteel"
+    },
+    "O": {
+      "item": "minecraft:gold_nugget"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+name = "Goety Hostility"
+filename = "goetyhostility-1.21.1-1.4.4.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "098930ca92f86bccadc52e268d3b95ef6ce273f8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8439206
+project-id = 1458529

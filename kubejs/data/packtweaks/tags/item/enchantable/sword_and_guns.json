@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:enchantable/sword",
+    {
+      "id": "#packtweaks:enchantable/gun_kill_credit",
+      "required": false
+    }
+  ]
+}

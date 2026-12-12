@@ -1,0 +1,28 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "ingredient": "hbm:nuclear_waste_long_depleted_neptunium"
+  },
+  "fluid_produced": 900,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "hbm:nugget_u238",
+      "weight": 16
+    },
+    {
+      "data": "mekanism:nugget_lead",
+      "weight": 55
+    },
+    {
+      "data": "hbm:dust_tiny",
+      "weight": 20
+    },
+    {
+      "data": "hbm:nuclear_waste_tiny",
+      "weight": 9
+    }
+  ],
+  "order": 291
+}

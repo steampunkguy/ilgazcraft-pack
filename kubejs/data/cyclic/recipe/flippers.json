@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "bNb",
+    "blb",
+    "dId"
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "b": {
+      "item": "minecraft:leather"
+    },
+    "l": {
+      "item": "minecraft:clay_ball"
+    },
+    "d": {
+      "tag": "c:dyes/cyan"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:flippers"
+  }
+}

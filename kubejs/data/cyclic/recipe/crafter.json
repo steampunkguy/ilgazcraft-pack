@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pcp",
+    "MEM",
+    "pdp"
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:amethyst_block"
+    },
+    "c": {
+      "item": "minecraft:crafting_table"
+    },
+    "M": {
+      "item": "modern_industrialization:motor"
+    },
+    "E": {
+      "item": "modern_industrialization:electronic_circuit"
+    },
+    "d": {
+      "item": "cyclic:gem_amber"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "cyclic:crafter"
+  }
+}

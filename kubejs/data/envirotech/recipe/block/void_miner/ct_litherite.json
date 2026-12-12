@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UQU",
+    "CMC",
+    "OLO"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:gems/litherite"
+    },
+    "Q": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "M": {
+      "item": "envirocore:laser_diode"
+    },
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "L": {
+      "item": "envirocore:laser_core"
+    },
+    "U": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "result": {
+    "id": "envirotech:litherite_void_miner_ccu",
+    "count": 1
+  }
+}

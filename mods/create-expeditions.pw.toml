@@ -1,0 +1,14 @@
+name = "Create Expeditions"
+filename = "create_expeditions-0.9.2.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "bdf56d09ef663be27d5ca2bc5ced2eeccd06ebb1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9980244
+project-id = 1838367

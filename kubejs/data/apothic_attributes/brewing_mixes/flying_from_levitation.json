@@ -1,0 +1,8 @@
+{
+  "mix_type": "potion",
+  "from": "apothic_attributes:levitation",
+  "ingredient": {
+    "tag": "c:ingots/aethersent"
+  },
+  "to": "apothic_attributes:flying"
+}

@@ -1,0 +1,14 @@
+name = "Frieren Spells: Zoltraak & Singularity - Iron's Spells Addon"
+filename = "frierenvoid-1.21.1-neoforge-1.11.7.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "b1507240ae8ea396a0136d1cea8ad5eb39a9ca5d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8883370
+project-id = 1691887

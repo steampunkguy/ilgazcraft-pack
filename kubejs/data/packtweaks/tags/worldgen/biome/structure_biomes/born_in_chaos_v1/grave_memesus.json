@@ -1,0 +1,15 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:snowy_plains",
+                   "minecraft:snowy_slopes",
+                   {
+                       "id":  "#c:is_snowy",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#c:is_snowy_plains",
+                       "required":  false
+                   }
+               ]
+}

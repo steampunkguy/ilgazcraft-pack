@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aDa",
+    "ccc",
+    "aMa"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:beryllium_ingot"
+    },
+    "D": {
+      "tag": "c:storage_blocks/drenched_iron"
+    },
+    "c": {
+      "item": "wariumce:reenforced_concrete"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    }
+  },
+  "result": {
+    "id": "wariumce:reactor_casing",
+    "count": 1
+  }
+}

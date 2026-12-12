@@ -1,0 +1,10 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:flower_forest",
+                   {
+                       "id":  "#c:is_flower_forest",
+                       "required":  false
+                   }
+               ]
+}

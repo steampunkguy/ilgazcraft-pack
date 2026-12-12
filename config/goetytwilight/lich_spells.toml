@@ -1,0 +1,50 @@
+# Lich Servant Innate Spell Configuration
+# focus: Focus item registry name (innate spell always available)
+# staff: Wand registry name used as virtual wand base, or "none"
+# weight: Random selection weight (1-100, default 10)
+# potency/duration/range/radius/burning/velocity: Spell stat bonuses added to defaults (default 0)
+
+[[spells]]
+focus = "goety:osseous_focus"
+staff = "goety:necro_staff"
+weight = 10
+potency = 3
+duration = 0
+range = 0
+radius = 0.0
+burning = 0
+velocity = 0.0
+
+[[spells]]
+focus = "goety:rotting_focus"
+staff = "goety:necro_staff"
+weight = 10
+potency = 3
+duration = 0
+range = 0
+radius = 0.0
+burning = 0
+velocity = 0.0
+
+[[spells]]
+focus = "goetytwilight:twilight_focus"
+staff = "goety:necro_staff"
+weight = 10
+potency = 3
+duration = 0
+range = 0
+radius = 0.0
+burning = 0
+velocity = 0.0
+
+[[spells]]
+focus = "goetytwilight:tome_focus"
+staff = "goety:necro_staff"
+weight = 10
+potency = 3
+duration = 0
+range = 0
+radius = 0.0
+burning = 0
+velocity = 0.0
+

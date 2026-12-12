@@ -1,0 +1,25 @@
+{
+  "type": "ars_nouveau:armor_upgrade",
+  "pedestalItems": [
+    {
+      "tag": "c:ender_pearls"
+    },
+    {
+      "tag": "c:ender_pearls"
+    },
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "item": "witchery:golden_thread"
+    },
+    {
+      "item": "astralsorcery:resonating_gem"
+    },
+    {
+      "item": "malum:hallowed_gold_ingot"
+    }
+  ],
+  "sourceCost": 5000,
+  "tier": 2
+}

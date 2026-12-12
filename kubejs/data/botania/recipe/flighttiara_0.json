@@ -1,0 +1,88 @@
+{
+  "type": "astralsorcery:altar_crafting",
+  "base_focus_shatter_chance": 0.0,
+  "duration": 300,
+  "effects": [
+    "astralsorcery:default_altar_sparkle",
+    "astralsorcery:default_central_beam",
+    "astralsorcery:default_lumen_input",
+    "astralsorcery:default_relay_input"
+  ],
+  "grid": {
+    "key": {
+      "H": {
+        "type": "item",
+        "ingredient": {
+          "item": "irons_spellbooks:holy_upgrade_orb"
+        }
+      },
+      "L": {
+        "type": "item",
+        "ingredient": {
+          "item": "botania:life_essence"
+        }
+      },
+      "T": {
+        "type": "item",
+        "ingredient": {
+          "item": "neovitae:tabula_aetherea"
+        }
+      },
+      "I": {
+        "type": "item",
+        "ingredient": {
+          "tag": "botania:elementium_ingots"
+        }
+      },
+      "F": {
+        "type": "item",
+        "ingredient": {
+          "item": "minecraft:feather"
+        }
+      },
+      "E": {
+        "type": "item",
+        "ingredient": {
+          "tag": "botania:ender_essence_or_air"
+        }
+      },
+      "S": {
+        "type": "item",
+        "ingredient": {
+          "item": "astralsorcery:stardust"
+        }
+      }
+    },
+    "pattern": [
+      "HLT",
+      "ILI",
+      "FEF"
+    ],
+    "relay_pattern": [
+      "S   S",
+      "     ",
+      "     ",
+      "     ",
+      "S   S"
+    ]
+  },
+  "may_chain": false,
+  "only_night": true,
+  "output_modifiers": [],
+  "outputs": [
+    {
+      "count": 1,
+      "id": "botania:flight_tiara"
+    }
+  ],
+  "required_additional_inputs": [],
+  "required_fluid": [
+    {
+      "amount": 1000,
+      "id": "astralsorcery:liquid_starlight"
+    }
+  ],
+  "required_lumen": [],
+  "required_starlight": [],
+  "required_type": "radiance"
+}

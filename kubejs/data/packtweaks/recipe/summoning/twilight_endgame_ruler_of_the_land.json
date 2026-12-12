@@ -1,0 +1,57 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:golden_helmet"
+ },
+ "item_inputs": [
+  {
+   "item": "twilightforest:knightmetal_ingot",
+   "count": 8
+  },
+  {
+   "item": "twilightforest:armor_shard_cluster",
+   "count": 4
+  },
+  {
+   "item": "minecraft:gold_block",
+   "count": 8
+  },
+  {
+   "item": "twilightforest:fiery_ingot",
+   "count": 4
+  },
+  {
+   "item": "twilightforest:carminite",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilight_endgame:ruler_of_the_land",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

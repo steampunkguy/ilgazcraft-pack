@@ -1,0 +1,27 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "G": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "W": {
+      "tag": "c:planks/silverwood"
+    }
+  },
+  "pattern": [
+    "GWG"
+  ],
+  "research": {
+    "entry": "thaumaturge:base_alchemy"
+  },
+  "result": {
+    "count": 2,
+    "id": "thaumaturge:filter"
+  },
+  "vis": 15
+}

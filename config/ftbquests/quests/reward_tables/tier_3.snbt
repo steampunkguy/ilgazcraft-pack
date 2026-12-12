@@ -1,0 +1,46 @@
+{
+	empty_weight: 0.0f
+	hide_tooltip: false
+	id: "3B21CA02E649D7D3"
+	loot_crate: {
+		color: 6270815
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "Tier 3 Cache"
+		string_id: "tier_3"
+	}
+	loot_size: 3
+	order_index: 1
+	rewards: [
+		{ id: "03AAE2C3F7E02117", item: { count: 1, id: "botania:terrasteel_ingot" }, type: "item", weight: 4.0f }
+		{ id: "482E8D94F5F51353", item: { count: 12, id: "botania:manasteel_ingot" }, type: "item", weight: 8.0f }
+		{ id: "4B0363CFCBCBD042", item: { count: 2, id: "botania:mana_pearl" }, type: "item", weight: 5.0f }
+		{ id: "10ABB678696F31A8", item: { count: 2, id: "botania:mana_diamond" }, type: "item", weight: 5.0f }
+		{ id: "70A31ADEFB23F7F3", item: { count: 16, id: "mekanism:ingot_tin" }, type: "item", weight: 8.0f }
+		{ id: "57AA58A498C3908A", item: { count: 8, id: "mekanism:ingot_bronze" }, type: "item", weight: 8.0f }
+		{ id: "1BB75EE34170C21F", item: { count: 4, id: "mekanism:basic_control_circuit" }, type: "item", weight: 8.0f }
+		{ id: "7FECBC9172EBD66F", item: { count: 16, id: "mekanism:ingot_osmium" }, type: "item", weight: 8.0f }
+		{ id: "1354D2ECCCD162EE", item: { count: 8, id: "mekanism:enriched_redstone" }, type: "item", weight: 6.0f }
+		{ id: "102B38FD368A6B1F", item: { count: 16, id: "ae2:certus_quartz_crystal" }, type: "item", weight: 8.0f }
+		{ id: "5E0567669628CAC0", item: { count: 4, id: "ae2:charged_certus_quartz_crystal" }, type: "item", weight: 6.0f }
+		{ id: "38A46CEAB9E1CA36", item: { count: 8, id: "ae2:silicon" }, type: "item", weight: 8.0f }
+		{ id: "599477E1CECD6CE1", item: { count: 8, id: "ae2:fluix_crystal" }, type: "item", weight: 6.0f }
+		{ id: "2D40037DFF735186", item: { count: 8, id: "astralsorcery:aquamarine" }, type: "item", weight: 6.0f }
+		{ id: "3C3E336C1EF1B0D6", item: { count: 4, id: "astralsorcery:stardust" }, type: "item", weight: 5.0f }
+		{ id: "34993027749734DB", item: { count: 2, id: "astralsorcery:starmetal_ingot" }, type: "item", weight: 5.0f }
+		{ id: "64598BB49F0F4110", item: { count: 8, id: "malum:sacred_spirit" }, type: "item", weight: 6.0f }
+		{ id: "399AABA7808F07A7", item: { count: 8, id: "malum:arcane_spirit" }, type: "item", weight: 6.0f }
+		{ id: "701A14B5DC01314E", item: { count: 8, id: "malum:hex_ash" }, type: "item", weight: 5.0f }
+		{ id: "63F4FF44D5E87ED2", item: { count: 2, id: "irons_spellbooks:mithril_scrap" }, type: "item", weight: 4.0f }
+		{ id: "257AE6122E22C97E", item: { count: 3, id: "irons_spellbooks:uncommon_ink" }, type: "item", weight: 5.0f }
+		{ id: "5C77DD97813CBE9A", item: { count: 8, id: "modern_industrialization:invar_ingot" }, type: "item", weight: 6.0f }
+		{ id: "3B6384E4C35FA701", item: { count: 2, id: "modern_industrialization:analog_circuit" }, type: "item", weight: 5.0f }
+		{ id: "1531F4BBA664C4B0", item: { count: 8, id: "extendedcrafting:black_iron_ingot" }, type: "item", weight: 6.0f }
+		{ id: "6D3DAA7F7C96EE7D", item: { count: 8, id: "justdirethings:ferricore_ingot" }, type: "item", weight: 6.0f }
+		{ id: "0FC209F38C68896E", item: { count: 4, id: "justdirethings:blazegold_ingot" }, type: "item", weight: 5.0f }
+		{ id: "28D9A484BD53ECB3", item: { count: 12, id: "minecraft:experience_bottle" }, type: "item", weight: 6.0f }
+		{ id: "323783E65A85F1AC", item: { count: 2, id: "lightmanscurrency:coin_gold" }, type: "item", weight: 4.0f }
+		{ id: "24A801C69B6114F3", item: { count: 1, id: "chancecubes:chance_cube" }, type: "item", weight: 2.0f }
+	]
+	use_title: true
+}

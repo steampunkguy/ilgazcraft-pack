@@ -1,0 +1,427 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1796672400000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  custom_menu_title = Ilgazcraft: Aftermath
+}
+
+menu_background {
+  background_type = slideshow
+  slideshow_name = lidgazcraft
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = lidgazcraft_logo
+  fade_in = every_time
+  fade_in_speed = 1.0
+  enable_parallax = true
+  parallax_intensity_x = 0.12
+  parallax_intensity_y = 0.12
+  source = [source:local]/config/fancymenu/assets/lidgazcraft/logo.png
+  anchor_point = top-centered
+  x = -95
+  y = 8
+  width = 191
+  height = 44
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = image
+  instance_identifier = lidgazcraft_aftermath
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.15
+  enable_parallax = true
+  parallax_intensity_x = 0.13
+  parallax_intensity_y = 0.13
+  source = [source:local]/config/fancymenu/assets/lidgazcraft/aftermath.png
+  anchor_point = top-centered
+  x = -101
+  y = 54
+  width = 202
+  height = 26
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = image
+  instance_identifier = lidgazcraft_subtitle
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.25
+  enable_parallax = true
+  parallax_intensity_x = 0.15
+  parallax_intensity_y = 0.15
+  source = [source:local]/config/fancymenu/assets/lidgazcraft/subtitle.png
+  anchor_point = top-centered
+  x = -60
+  y = 83
+  width = 121
+  height = 11
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = splash_text
+  instance_identifier = lidgazcraft_splash
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.5
+  enable_parallax = true
+  parallax_intensity_x = 0.2
+  parallax_intensity_y = 0.2
+  source_mode = vanilla
+  source = 
+  scale = 1.3
+  rotation = -6.0
+  base_color = #ffff00
+  shadow = true
+  bouncing = true
+  refresh = false
+  anchor_point = top-centered
+  x = -100
+  y = 96
+  width = 200
+  height = 20
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = lidgazcraft_magnus_king
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 1.0
+  button_element_executable_block_identifier = lidgazcraft_magnus_king_block
+  [executable_block:lidgazcraft_magnus_king_block][type:generic] = [executables:lidgazcraft_magnus_king_a0;]
+  [executable_action_instance:lidgazcraft_magnus_king_a0][action_type:show_toast] = {"title": "Magnus Karson", "message": "The king is in the corner. Look closer next time.", "durationMs": 6000, "width": 200}
+  label = 
+  anchor_point = bottom-left
+  x = 10
+  y = -86
+  width = 26
+  height = 40
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/king.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/king.png
+  hoverlabel = 
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = lgz_play
+  button_element_executable_block_identifier = lgz_play_block
+  [executable_block:lgz_play_block][type:generic] = [executables:lgz_play_a0;]
+  [executable_action_instance:lgz_play_a0][action_type:join_last_world] = 
+  label = §lPlay Ilgazcraft
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = 0
+  width = 200
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+  hoverlabel = §e§lContinue where you left off
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = lgz_tesco
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.6
+  button_element_executable_block_identifier = lgz_tesco_block
+  [executable_block:lgz_tesco_block][type:generic] = [executables:lgz_tesco_a0;]
+  [executable_action_instance:lgz_tesco_a0][action_type:show_toast] = {"title": "Tesco", "message": "Nobody used it, so we launched it. Every little helps lift!", "durationMs": 6000, "width": 200}
+  label = §9Tesco
+  anchor_point = top-left
+  x = 10
+  y = 10
+  width = 110
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+  hoverlabel = §9Tesco §7(200 blocks up)
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = lgz_nuke
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.6
+  button_element_executable_block_identifier = lgz_nuke_block
+  [executable_block:lgz_nuke_block][type:generic] = [executables:lgz_nuke_a0;]
+  [executable_action_instance:lgz_nuke_a0][action_type:show_toast] = {"title": "Nuke launched", "message": "It missed. The Tesco was going too fast.", "durationMs": 6000, "width": 200}
+  label = §cLaunch nuke
+  anchor_point = top-left
+  x = 10
+  y = 34
+  width = 110
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+  hoverlabel = §4§lLaunch nuke
+  clicksound = [source:location]minecraft:sounds/random/explode1.ogg
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = lgz_github
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.7
+  button_element_executable_block_identifier = lgz_github_block
+  [executable_block:lgz_github_block][type:generic] = [executables:lgz_github_a0;]
+  [executable_action_instance:lgz_github_a0][action_type:openlink] = https://github.com/steampunkguy/test-modpack
+  label = GitHub
+  anchor_point = top-left
+  x = 10
+  y = 58
+  width = 110
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+  hoverlabel = §bsteampunkguy/test-modpack
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = animation_controller
+  instance_identifier = lgz_anim_float
+  keyframes = [{"timestamp":0,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k0"},{"timestamp":40,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k1"},{"timestamp":80,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k2"},{"timestamp":120,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k3"},{"timestamp":160,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k4"},{"timestamp":200,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k5"},{"timestamp":240,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k6"},{"timestamp":280,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k7"},{"timestamp":320,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k8"},{"timestamp":360,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k9"},{"timestamp":400,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k10"},{"timestamp":440,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k11"},{"timestamp":480,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k12"},{"timestamp":520,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k13"},{"timestamp":560,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k14"},{"timestamp":600,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k15"},{"timestamp":640,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k16"},{"timestamp":680,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k17"},{"timestamp":720,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k18"},{"timestamp":760,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k19"},{"timestamp":800,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k20"},{"timestamp":840,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k21"},{"timestamp":880,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k22"},{"timestamp":920,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k23"},{"timestamp":960,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k24"},{"timestamp":1000,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k25"},{"timestamp":1040,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k26"},{"timestamp":1080,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k27"},{"timestamp":1120,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k28"},{"timestamp":1160,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k29"},{"timestamp":1200,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k30"},{"timestamp":1240,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k31"},{"timestamp":1280,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k32"},{"timestamp":1320,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k33"},{"timestamp":1360,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k34"},{"timestamp":1400,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k35"},{"timestamp":1440,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k36"},{"timestamp":1480,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k37"},{"timestamp":1520,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k38"},{"timestamp":1560,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k39"},{"timestamp":1600,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k40"},{"timestamp":1640,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k41"},{"timestamp":1680,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k42"},{"timestamp":1720,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k43"},{"timestamp":1760,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k44"},{"timestamp":1800,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k45"},{"timestamp":1840,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k46"},{"timestamp":1880,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k47"},{"timestamp":1920,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k48"},{"timestamp":1960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k49"},{"timestamp":2000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k50"},{"timestamp":2040,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k51"},{"timestamp":2080,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k52"},{"timestamp":2120,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k53"},{"timestamp":2160,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k54"},{"timestamp":2200,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k55"},{"timestamp":2240,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k56"},{"timestamp":2280,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k57"},{"timestamp":2320,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k58"},{"timestamp":2360,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k59"},{"timestamp":2400,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k60"},{"timestamp":2440,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k61"},{"timestamp":2480,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k62"},{"timestamp":2520,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k63"},{"timestamp":2560,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k64"},{"timestamp":2600,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k65"},{"timestamp":2640,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k66"},{"timestamp":2680,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k67"},{"timestamp":2720,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k68"},{"timestamp":2760,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k69"},{"timestamp":2800,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k70"},{"timestamp":2840,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k71"},{"timestamp":2880,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k72"},{"timestamp":2920,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k73"},{"timestamp":2960,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k74"},{"timestamp":3000,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k75"},{"timestamp":3040,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k76"},{"timestamp":3080,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k77"},{"timestamp":3120,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k78"},{"timestamp":3160,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k79"},{"timestamp":3200,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k80"},{"timestamp":3240,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k81"},{"timestamp":3280,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k82"},{"timestamp":3320,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k83"},{"timestamp":3360,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k84"},{"timestamp":3400,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k85"},{"timestamp":3440,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k86"},{"timestamp":3480,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k87"},{"timestamp":3520,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k88"},{"timestamp":3560,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k89"},{"timestamp":3600,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k90"},{"timestamp":3640,"posOffsetX":0,"posOffsetY":2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k91"},{"timestamp":3680,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k92"},{"timestamp":3720,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k93"},{"timestamp":3760,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k94"},{"timestamp":3800,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k95"},{"timestamp":3840,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k96"},{"timestamp":3880,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k97"},{"timestamp":3920,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k98"},{"timestamp":3960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k99"},{"timestamp":4000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"float_k100"}]
+  target_elements = [{"targetElementId":"lidgazcraft_logo","timingOffsetMs":0},{"targetElementId":"lidgazcraft_subtitle","timingOffsetMs":350}]
+  loop = true
+  offset_mode = true
+  ignore_size = true
+  ignore_position = false
+  random_timing_offset_mode = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = animation_controller
+  instance_identifier = lgz_anim_tesco
+  keyframes = [{"timestamp":0,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k0"},{"timestamp":40,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k1"},{"timestamp":80,"posOffsetX":1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k2"},{"timestamp":120,"posOffsetX":1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k3"},{"timestamp":160,"posOffsetX":1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k4"},{"timestamp":200,"posOffsetX":1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k5"},{"timestamp":240,"posOffsetX":1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k6"},{"timestamp":280,"posOffsetX":2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k7"},{"timestamp":320,"posOffsetX":2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k8"},{"timestamp":360,"posOffsetX":2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k9"},{"timestamp":400,"posOffsetX":2,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k10"},{"timestamp":440,"posOffsetX":2,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k11"},{"timestamp":480,"posOffsetX":3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k12"},{"timestamp":520,"posOffsetX":3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k13"},{"timestamp":560,"posOffsetX":3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k14"},{"timestamp":600,"posOffsetX":3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k15"},{"timestamp":640,"posOffsetX":3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k16"},{"timestamp":680,"posOffsetX":3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k17"},{"timestamp":720,"posOffsetX":3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k18"},{"timestamp":760,"posOffsetX":3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k19"},{"timestamp":800,"posOffsetX":3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k20"},{"timestamp":840,"posOffsetX":3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k21"},{"timestamp":880,"posOffsetX":3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k22"},{"timestamp":920,"posOffsetX":3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k23"},{"timestamp":960,"posOffsetX":3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k24"},{"timestamp":1000,"posOffsetX":3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k25"},{"timestamp":1040,"posOffsetX":2,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k26"},{"timestamp":1080,"posOffsetX":2,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k27"},{"timestamp":1120,"posOffsetX":2,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k28"},{"timestamp":1160,"posOffsetX":2,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k29"},{"timestamp":1200,"posOffsetX":2,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k30"},{"timestamp":1240,"posOffsetX":2,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k31"},{"timestamp":1280,"posOffsetX":1,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k32"},{"timestamp":1320,"posOffsetX":1,"posOffsetY":-6,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k33"},{"timestamp":1360,"posOffsetX":1,"posOffsetY":-6,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k34"},{"timestamp":1400,"posOffsetX":1,"posOffsetY":-6,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k35"},{"timestamp":1440,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k36"},{"timestamp":1480,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k37"},{"timestamp":1520,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k38"},{"timestamp":1560,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k39"},{"timestamp":1600,"posOffsetX":-1,"posOffsetY":-8,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k40"},{"timestamp":1640,"posOffsetX":-1,"posOffsetY":-8,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k41"},{"timestamp":1680,"posOffsetX":-1,"posOffsetY":-8,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k42"},{"timestamp":1720,"posOffsetX":-1,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k43"},{"timestamp":1760,"posOffsetX":-2,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k44"},{"timestamp":1800,"posOffsetX":-2,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k45"},{"timestamp":1840,"posOffsetX":-2,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k46"},{"timestamp":1880,"posOffsetX":-2,"posOffsetY":-10,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k47"},{"timestamp":1920,"posOffsetX":-2,"posOffsetY":-10,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k48"},{"timestamp":1960,"posOffsetX":-2,"posOffsetY":-10,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k49"},{"timestamp":2000,"posOffsetX":-3,"posOffsetY":-10,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k50"},{"timestamp":2040,"posOffsetX":-3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k51"},{"timestamp":2080,"posOffsetX":-3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k52"},{"timestamp":2120,"posOffsetX":-3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k53"},{"timestamp":2160,"posOffsetX":-3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k54"},{"timestamp":2200,"posOffsetX":-3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k55"},{"timestamp":2240,"posOffsetX":-3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k56"},{"timestamp":2280,"posOffsetX":-3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k57"},{"timestamp":2320,"posOffsetX":-3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k58"},{"timestamp":2360,"posOffsetX":-3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k59"},{"timestamp":2400,"posOffsetX":-3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k60"},{"timestamp":2440,"posOffsetX":-3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k61"},{"timestamp":2480,"posOffsetX":-3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k62"},{"timestamp":2520,"posOffsetX":-3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k63"},{"timestamp":2560,"posOffsetX":-2,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k64"},{"timestamp":2600,"posOffsetX":-2,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k65"},{"timestamp":2640,"posOffsetX":-2,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k66"},{"timestamp":2680,"posOffsetX":-2,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k67"},{"timestamp":2720,"posOffsetX":-2,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k68"},{"timestamp":2760,"posOffsetX":-1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k69"},{"timestamp":2800,"posOffsetX":-1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k70"},{"timestamp":2840,"posOffsetX":-1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k71"},{"timestamp":2880,"posOffsetX":-1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k72"},{"timestamp":2920,"posOffsetX":-1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k73"},{"timestamp":2960,"posOffsetX":0,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k74"},{"timestamp":3000,"posOffsetX":0,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k75"},{"timestamp":3040,"posOffsetX":0,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k76"},{"timestamp":3080,"posOffsetX":1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k77"},{"timestamp":3120,"posOffsetX":1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k78"},{"timestamp":3160,"posOffsetX":1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k79"},{"timestamp":3200,"posOffsetX":1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k80"},{"timestamp":3240,"posOffsetX":1,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k81"},{"timestamp":3280,"posOffsetX":2,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k82"},{"timestamp":3320,"posOffsetX":2,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k83"},{"timestamp":3360,"posOffsetX":2,"posOffsetY":-14,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k84"},{"timestamp":3400,"posOffsetX":2,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k85"},{"timestamp":3440,"posOffsetX":2,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k86"},{"timestamp":3480,"posOffsetX":3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k87"},{"timestamp":3520,"posOffsetX":3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k88"},{"timestamp":3560,"posOffsetX":3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k89"},{"timestamp":3600,"posOffsetX":3,"posOffsetY":-13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k90"},{"timestamp":3640,"posOffsetX":3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k91"},{"timestamp":3680,"posOffsetX":3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k92"},{"timestamp":3720,"posOffsetX":3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k93"},{"timestamp":3760,"posOffsetX":3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k94"},{"timestamp":3800,"posOffsetX":3,"posOffsetY":-12,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k95"},{"timestamp":3840,"posOffsetX":3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k96"},{"timestamp":3880,"posOffsetX":3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k97"},{"timestamp":3920,"posOffsetX":3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k98"},{"timestamp":3960,"posOffsetX":3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k99"},{"timestamp":4000,"posOffsetX":3,"posOffsetY":-11,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k100"},{"timestamp":4040,"posOffsetX":2,"posOffsetY":-10,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k101"},{"timestamp":4080,"posOffsetX":2,"posOffsetY":-10,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k102"},{"timestamp":4120,"posOffsetX":2,"posOffsetY":-10,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k103"},{"timestamp":4160,"posOffsetX":2,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k104"},{"timestamp":4200,"posOffsetX":2,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k105"},{"timestamp":4240,"posOffsetX":2,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k106"},{"timestamp":4280,"posOffsetX":1,"posOffsetY":-9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k107"},{"timestamp":4320,"posOffsetX":1,"posOffsetY":-8,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k108"},{"timestamp":4360,"posOffsetX":1,"posOffsetY":-8,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k109"},{"timestamp":4400,"posOffsetX":1,"posOffsetY":-8,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k110"},{"timestamp":4440,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k111"},{"timestamp":4480,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k112"},{"timestamp":4520,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k113"},{"timestamp":4560,"posOffsetX":0,"posOffsetY":-7,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k114"},{"timestamp":4600,"posOffsetX":-1,"posOffsetY":-6,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k115"},{"timestamp":4640,"posOffsetX":-1,"posOffsetY":-6,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k116"},{"timestamp":4680,"posOffsetX":-1,"posOffsetY":-6,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k117"},{"timestamp":4720,"posOffsetX":-1,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k118"},{"timestamp":4760,"posOffsetX":-2,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k119"},{"timestamp":4800,"posOffsetX":-2,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k120"},{"timestamp":4840,"posOffsetX":-2,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k121"},{"timestamp":4880,"posOffsetX":-2,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k122"},{"timestamp":4920,"posOffsetX":-2,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k123"},{"timestamp":4960,"posOffsetX":-2,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k124"},{"timestamp":5000,"posOffsetX":-3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k125"},{"timestamp":5040,"posOffsetX":-3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k126"},{"timestamp":5080,"posOffsetX":-3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k127"},{"timestamp":5120,"posOffsetX":-3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k128"},{"timestamp":5160,"posOffsetX":-3,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k129"},{"timestamp":5200,"posOffsetX":-3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k130"},{"timestamp":5240,"posOffsetX":-3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k131"},{"timestamp":5280,"posOffsetX":-3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k132"},{"timestamp":5320,"posOffsetX":-3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k133"},{"timestamp":5360,"posOffsetX":-3,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k134"},{"timestamp":5400,"posOffsetX":-3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k135"},{"timestamp":5440,"posOffsetX":-3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k136"},{"timestamp":5480,"posOffsetX":-3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k137"},{"timestamp":5520,"posOffsetX":-3,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k138"},{"timestamp":5560,"posOffsetX":-2,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k139"},{"timestamp":5600,"posOffsetX":-2,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k140"},{"timestamp":5640,"posOffsetX":-2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k141"},{"timestamp":5680,"posOffsetX":-2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k142"},{"timestamp":5720,"posOffsetX":-2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k143"},{"timestamp":5760,"posOffsetX":-1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k144"},{"timestamp":5800,"posOffsetX":-1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k145"},{"timestamp":5840,"posOffsetX":-1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k146"},{"timestamp":5880,"posOffsetX":-1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k147"},{"timestamp":5920,"posOffsetX":-1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k148"},{"timestamp":5960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k149"},{"timestamp":6000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"tesco_k150"}]
+  target_elements = [{"targetElementId":"lgz_tesco","timingOffsetMs":0}]
+  loop = true
+  offset_mode = true
+  ignore_size = true
+  ignore_position = false
+  random_timing_offset_mode = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = animation_controller
+  instance_identifier = lgz_anim_king
+  keyframes = [{"timestamp":0,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k0"},{"timestamp":40,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k1"},{"timestamp":80,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k2"},{"timestamp":120,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k3"},{"timestamp":160,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k4"},{"timestamp":200,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k5"},{"timestamp":240,"posOffsetX":0,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k6"},{"timestamp":280,"posOffsetX":0,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k7"},{"timestamp":320,"posOffsetX":0,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k8"},{"timestamp":360,"posOffsetX":0,"posOffsetY":-5,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k9"},{"timestamp":400,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k10"},{"timestamp":440,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k11"},{"timestamp":480,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k12"},{"timestamp":520,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k13"},{"timestamp":560,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k14"},{"timestamp":600,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k15"},{"timestamp":640,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k16"},{"timestamp":680,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k17"},{"timestamp":720,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k18"},{"timestamp":760,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k19"},{"timestamp":800,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k20"},{"timestamp":840,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k21"},{"timestamp":880,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k22"},{"timestamp":920,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k23"},{"timestamp":960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k24"},{"timestamp":1000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k25"},{"timestamp":1040,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k26"},{"timestamp":1080,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k27"},{"timestamp":1120,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k28"},{"timestamp":1160,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k29"},{"timestamp":1200,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k30"},{"timestamp":1240,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k31"},{"timestamp":1280,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k32"},{"timestamp":1320,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k33"},{"timestamp":1360,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k34"},{"timestamp":1400,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k35"},{"timestamp":1440,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k36"},{"timestamp":1480,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k37"},{"timestamp":1520,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k38"},{"timestamp":1560,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k39"},{"timestamp":1600,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k40"},{"timestamp":1640,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k41"},{"timestamp":1680,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k42"},{"timestamp":1720,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k43"},{"timestamp":1760,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k44"},{"timestamp":1800,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k45"},{"timestamp":1840,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k46"},{"timestamp":1880,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k47"},{"timestamp":1920,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k48"},{"timestamp":1960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k49"},{"timestamp":2000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k50"},{"timestamp":2040,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k51"},{"timestamp":2080,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k52"},{"timestamp":2120,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k53"},{"timestamp":2160,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k54"},{"timestamp":2200,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k55"},{"timestamp":2240,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k56"},{"timestamp":2280,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k57"},{"timestamp":2320,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k58"},{"timestamp":2360,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k59"},{"timestamp":2400,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k60"},{"timestamp":2440,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k61"},{"timestamp":2480,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k62"},{"timestamp":2520,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k63"},{"timestamp":2560,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k64"},{"timestamp":2600,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k65"},{"timestamp":2640,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k66"},{"timestamp":2680,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k67"},{"timestamp":2720,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k68"},{"timestamp":2760,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k69"},{"timestamp":2800,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k70"},{"timestamp":2840,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k71"},{"timestamp":2880,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k72"},{"timestamp":2920,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k73"},{"timestamp":2960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k74"},{"timestamp":3000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k75"},{"timestamp":3040,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k76"},{"timestamp":3080,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k77"},{"timestamp":3120,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k78"},{"timestamp":3160,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k79"},{"timestamp":3200,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k80"},{"timestamp":3240,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k81"},{"timestamp":3280,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k82"},{"timestamp":3320,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k83"},{"timestamp":3360,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k84"},{"timestamp":3400,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k85"},{"timestamp":3440,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k86"},{"timestamp":3480,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k87"},{"timestamp":3520,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k88"},{"timestamp":3560,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k89"},{"timestamp":3600,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k90"},{"timestamp":3640,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k91"},{"timestamp":3680,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k92"},{"timestamp":3720,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k93"},{"timestamp":3760,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k94"},{"timestamp":3800,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k95"},{"timestamp":3840,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k96"},{"timestamp":3880,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k97"},{"timestamp":3920,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k98"},{"timestamp":3960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k99"},{"timestamp":4000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k100"},{"timestamp":4040,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k101"},{"timestamp":4080,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k102"},{"timestamp":4120,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k103"},{"timestamp":4160,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k104"},{"timestamp":4200,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k105"},{"timestamp":4240,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k106"},{"timestamp":4280,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k107"},{"timestamp":4320,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k108"},{"timestamp":4360,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k109"},{"timestamp":4400,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k110"},{"timestamp":4440,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k111"},{"timestamp":4480,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k112"},{"timestamp":4520,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k113"},{"timestamp":4560,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k114"},{"timestamp":4600,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k115"},{"timestamp":4640,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k116"},{"timestamp":4680,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k117"},{"timestamp":4720,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k118"},{"timestamp":4760,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k119"},{"timestamp":4800,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k120"},{"timestamp":4840,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k121"},{"timestamp":4880,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k122"},{"timestamp":4920,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k123"},{"timestamp":4960,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k124"},{"timestamp":5000,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"king_k125"}]
+  target_elements = [{"targetElementId":"lidgazcraft_magnus_king","timingOffsetMs":1500}]
+  loop = true
+  offset_mode = true
+  ignore_size = true
+  ignore_position = false
+  random_timing_offset_mode = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = animation_controller
+  instance_identifier = lgz_anim_slide
+  keyframes = [{"timestamp":0,"posOffsetX":-150,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k0"},{"timestamp":25,"posOffsetX":-126,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k1"},{"timestamp":50,"posOffsetX":-104,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k2"},{"timestamp":75,"posOffsetX":-85,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k3"},{"timestamp":100,"posOffsetX":-68,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k4"},{"timestamp":125,"posOffsetX":-52,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k5"},{"timestamp":150,"posOffsetX":-39,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k6"},{"timestamp":175,"posOffsetX":-27,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k7"},{"timestamp":200,"posOffsetX":-17,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k8"},{"timestamp":225,"posOffsetX":-9,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k9"},{"timestamp":250,"posOffsetX":-2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k10"},{"timestamp":275,"posOffsetX":3,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k11"},{"timestamp":300,"posOffsetX":8,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k12"},{"timestamp":325,"posOffsetX":11,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k13"},{"timestamp":350,"posOffsetX":13,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k14"},{"timestamp":375,"posOffsetX":14,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k15"},{"timestamp":400,"posOffsetX":15,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k16"},{"timestamp":425,"posOffsetX":15,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k17"},{"timestamp":450,"posOffsetX":14,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k18"},{"timestamp":475,"posOffsetX":13,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k19"},{"timestamp":500,"posOffsetX":11,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k20"},{"timestamp":525,"posOffsetX":10,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k21"},{"timestamp":550,"posOffsetX":8,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k22"},{"timestamp":575,"posOffsetX":6,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k23"},{"timestamp":600,"posOffsetX":4,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k24"},{"timestamp":625,"posOffsetX":2,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k25"},{"timestamp":650,"posOffsetX":1,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k26"},{"timestamp":675,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k27"},{"timestamp":700,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"slide_k28"}]
+  target_elements = [{"targetElementId":"lgz_nuke","timingOffsetMs":600},{"targetElementId":"lgz_github","timingOffsetMs":700}]
+  loop = false
+  offset_mode = true
+  ignore_size = true
+  ignore_position = false
+  random_timing_offset_mode = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = animation_controller
+  instance_identifier = lgz_anim_rise
+  keyframes = [{"timestamp":0,"posOffsetX":0,"posOffsetY":40,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k0"},{"timestamp":25,"posOffsetX":0,"posOffsetY":33,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k1"},{"timestamp":50,"posOffsetX":0,"posOffsetY":27,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k2"},{"timestamp":75,"posOffsetX":0,"posOffsetY":22,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k3"},{"timestamp":100,"posOffsetX":0,"posOffsetY":17,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k4"},{"timestamp":125,"posOffsetX":0,"posOffsetY":13,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k5"},{"timestamp":150,"posOffsetX":0,"posOffsetY":9,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k6"},{"timestamp":175,"posOffsetX":0,"posOffsetY":6,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k7"},{"timestamp":200,"posOffsetX":0,"posOffsetY":3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k8"},{"timestamp":225,"posOffsetX":0,"posOffsetY":1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k9"},{"timestamp":250,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k10"},{"timestamp":275,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k11"},{"timestamp":300,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k12"},{"timestamp":325,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k13"},{"timestamp":350,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k14"},{"timestamp":375,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k15"},{"timestamp":400,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k16"},{"timestamp":425,"posOffsetX":0,"posOffsetY":-4,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k17"},{"timestamp":450,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k18"},{"timestamp":475,"posOffsetX":0,"posOffsetY":-3,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k19"},{"timestamp":500,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k20"},{"timestamp":525,"posOffsetX":0,"posOffsetY":-2,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k21"},{"timestamp":550,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k22"},{"timestamp":575,"posOffsetX":0,"posOffsetY":-1,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k23"},{"timestamp":600,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k24"},{"timestamp":625,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k25"},{"timestamp":650,"posOffsetX":0,"posOffsetY":0,"baseWidth":0,"baseHeight":0,"anchorPoint":{"name":"top-left"},"stickyAnchor":false,"uniqueIdentifier":"rise_k26"}]
+  target_elements = [{"targetElementId":"mc_titlescreen_singleplayer_button","timingOffsetMs":300},{"targetElementId":"mc_titlescreen_multiplayer_button","timingOffsetMs":380},{"targetElementId":"lgz_play","timingOffsetMs":460},{"targetElementId":"titlescreen_mods_button","timingOffsetMs":540},{"targetElementId":"mc_titlescreen_options_button","timingOffsetMs":620},{"targetElementId":"mc_titlescreen_quit_button","timingOffsetMs":700}]
+  loop = false
+  offset_mode = true
+  ignore_size = true
+  ignore_position = false
+  random_timing_offset_mode = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  stay_on_screen = true
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = -48
+  width = 200
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = -24
+  width = 200
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = 24
+  width = 200
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 0
+  y = 60
+  width = 98
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_realms_button
+  x = 102
+  y = 60
+  width = 98
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/lidgazcraft/button.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/lidgazcraft/button_hover.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 3
+  nine_slice_border_y = 3
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}

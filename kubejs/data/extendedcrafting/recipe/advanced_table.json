@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "extendedcrafting:tables"
+    },
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "extendedcrafting:auto_tables"
+    }
+  ],
+  "pattern": [
+    "BAB",
+    "CIC",
+    "BMB"
+  ],
+  "key": {
+    "M": [
+      {
+        "item": "tfmg:transistor"
+      },
+      {
+        "item": "tfmg:capacitor"
+      },
+      {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      {
+        "item": "modern_industrialization:electronic_circuit"
+      },
+      {
+        "item": "modern_industrialization:motor"
+      },
+      {
+        "item": "thaumaturge:mechanism_simple"
+      },
+      {
+        "tag": "c:ingots/manasteel"
+      },
+      {
+        "item": "botania:terrasteel_ingot"
+      },
+      {
+        "item": "botania:rune_mana"
+      },
+      {
+        "item": "occultism:afrit_essence"
+      },
+      {
+        "tag": "c:ingots/deorum"
+      },
+      {
+        "item": "twilightforest:naga_scale"
+      },
+      {
+        "item": "twilightforest:lich_trophy"
+      },
+      {
+        "item": "twilightforest:ironwood_ingot"
+      }
+    ],
+    "B": {
+      "item": "extendedcrafting:advanced_component"
+    },
+    "A": {
+      "item": "extendedcrafting:advanced_catalyst"
+    },
+    "C": [
+      {
+        "item": "extendedcrafting:basic_table"
+      },
+      {
+        "item": "extendedcrafting:basic_auto_table"
+      }
+    ],
+    "I": {
+      "tag": "c:storage_blocks/gold"
+    }
+  },
+  "result": {
+    "id": "extendedcrafting:advanced_table"
+  }
+}

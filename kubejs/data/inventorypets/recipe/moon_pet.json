@@ -1,0 +1,25 @@
+{
+  "result": {
+    "id": "inventorypets:pet_moon"
+  },
+  "pattern": [
+    "OFO",
+    "ODO",
+    "OGO"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "F": {
+      "item": "inventorypets:nugget_diamond"
+    },
+    "G": {
+      "tag": "c:ingots/manasteel"
+    },
+    "O": {
+      "item": "minecraft:quartz"
+    }
+  }
+}

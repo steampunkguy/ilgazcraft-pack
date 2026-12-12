@@ -1,0 +1,540 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_ex_twilight"
+	group: "4184148C32F69677"
+	icon: { count: 1, id: "twilightforest:naga_trophy" }
+	id: "78FA7A4E01897772"
+	images: [
+		{ id: "3EEF40476F325029", x: 2.375d, y: -0.4d, width: 6.65d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "0F5D7C0451E82FBD", x: 2.05d, y: -2.8d, width: 4.1d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "160451BC0600707A", x: 4.85d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1C0774FFEA81D7BB", x: 10.792d, y: -0.4d, width: 8.183d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "70BECC6EEDBE0DBC", x: 8.675d, y: -2.8d, width: 3.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "49FD8072278CC675", x: 12.617d, y: -2.75d, width: 3.933d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "57415DB130C01175", x: 18.816d, y: -0.4d, width: 5.867d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "0A2F186BAB7FD026", x: 17.283d, y: -2.8d, width: 2.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1F29913497A9F1E3", x: 20.066d, y: -2.75d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4D49A997394C7B21", x: 25.525d, y: -0.4d, width: 5.55d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "265E3572CC0A5D5C", x: 24.8d, y: -2.8d, width: 2.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2658163ECE73A0A9", x: 27.05d, y: -2.75d, width: 1.9d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5F2346ACA35D2275", x: 31.983d, y: -0.4d, width: 5.367d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "3C7A0E4291D888E0", x: 31.3d, y: -2.8d, width: 3.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6974856AB79AC109", x: 33.833d, y: -2.75d, width: 1.067d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "62FA904D710194BD", x: 39.017d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "3326D1844196567F", x: 37.967d, y: -2.8d, width: 2.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0A4A56DD470184DA", x: 40.467d, y: -2.75d, width: 1.9d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "30E902B0AB98B8E5", x: 47.609d, y: -0.4d, width: 8.483d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "68770D58DF0CA903", x: 46.392d, y: -2.8d, width: 5.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6B7A734BEE8C8E61", x: 50.484d, y: -2.75d, width: 2.133d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4E8172C7AF4D11FB", x: 56.967d, y: -0.4d, width: 8.233d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "7AD7E0B530410C41", x: 55.1d, y: -2.8d, width: 4.1d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "78F88EE28B6910D9", x: 59.067d, y: -2.75d, width: 3.433d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "29833397690B2FE4", x: 65.391d, y: -0.4d, width: 6.617d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "1AA21E2337D9E773", x: 64.058d, y: -2.8d, width: 3.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "747CE5F857DE58B3", x: 67.216d, y: -2.75d, width: 2.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7FABA35EA6E9986E", x: 73.117d, y: -1.15d, width: 6.833d, height: 4.2d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "7E0473118E00B1DE", x: 72.35d, y: -2.8d, width: 4.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "70099F17CB86E158", x: 75.617d, y: -2.75d, width: 1.233d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "50556ABB47EA434C", x: 83.283d, y: -1.15d, width: 11.5d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "264DAACFD086E3D9", x: 79.508d, y: -2.8d, width: 3.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "550E46D53E266328", x: 83.516d, y: -2.75d, width: 4.067d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "03064039021822EF", x: 94.133d, y: 0.35d, width: 8.2d, height: 4.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "14E5FF27EDDEA01B", x: 92.583d, y: -1.3d, width: 4.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "77B2C106AD3CA52D", x: 96.533d, y: -1.25d, width: 2.8d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0C62C43A1EE5CE27", x: 2.508d, y: 5.1d, width: 6.917d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "57B847024FD71AD7", x: 1.675d, y: 4.2d, width: 4.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "37871A448F731E7F", x: 4.983d, y: 4.25d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "59E75CE4E0483382", x: 1.961d, y: -4.7d, width: 10.322d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 4
+	quest_links: [
+		{ id: "12768C645C32F01D", linked_quest: "7C255D1904D02873", x: -0.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "7B7D49566E9F7917", linked_quest: "1E87624A1242B58D", x: 23.25d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "5875F8D8E531F679", linked_quest: "7CA9D2CF72D74CB4", x: 36.167d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "5615F89BD825A392", linked_quest: "19023E92F7D9CA81", x: 10.85d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "71010F8C68FF8C36", linked_quest: "7F7FB7A69EDA84C6", x: 18.433d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "1F437DC2D208FEF3", linked_quest: "462C3DA3DC274DB0", x: 18.433d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "3AD484F7D3021C0E", linked_quest: "1107F53819425278", x: 18.433d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "1F6340755E1E9AFB", linked_quest: "7E45391567C60740", x: 25.3d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "1D6EE72E11584697", linked_quest: "3C3123FE267766DF", x: 31.85d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "4E8AABE5D35AD6C6", linked_quest: "23BB41CBF72E16A6", x: 31.85d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "7CB188FF09C98990", linked_quest: "6EAB9BCE333255AC", x: 31.85d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "43A1B7A3E78FE36F", linked_quest: "4FD899EA87DB5296", x: 38.217d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "76E5448D4821573B", linked_quest: "17F4228FB3BE2D9D", x: 38.217d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "5220EC064FA14425", linked_quest: "00376FC8BD78FD16", x: 41.417d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "70FCF665F2CF0225", linked_quest: "05F422BFE28B1B3E", x: 45.917d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "4B0C9E9670412912", linked_quest: "0DB5EED0D8BC0C2D", x: 45.917d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "5D646E5140DEBE72", linked_quest: "0E7743388902DAC3", x: 47.517d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "5E07F960D9563137", linked_quest: "696193FBBBEC9E37", x: 57d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "20DF3569AEF99DB8", linked_quest: "2768D8A379514070", x: 57d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "3FC56E54E50F1D1B", linked_quest: "1F7AD08F3494D534", x: 64.633d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "6B7479D05F920DC2", linked_quest: "039AB29006ADAA23", x: 64.633d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "0D98865F6CA32561", linked_quest: "3A0EE5FC85B6BE6C", x: 72.25d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "59C2309690D386B0", linked_quest: "2B7E1378133C3098", x: 72.25d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "409A06A0184D1FE3", linked_quest: "59C5B8843B46D0B4", x: 83.283d, y: -1.5d, shape: "rsquare", size: 1.35d }
+	]
+	quests: [
+		{
+			id: "1A5DB71EAA6CFA01"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "3CDD0DBF1B029692", type: "checkmark" }]
+			x: -2.6d
+			y: 0d
+		}
+		{
+			icon: { count: 1, id: "twilightforest:twilight_oak_sapling" }
+			id: "79D3380E960C04C8"
+			rewards: [{ count: 32, id: "798E1812F0AE6883", item: { count: 1, id: "minecraft:torch" }, type: "item" }, { count: 16, id: "664CFCD335EAD409", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "0A3D7DA24469EBF5", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ dimension: "twilightforest:twilight_forest", id: "74438F75C8116C84", type: "dimension" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			icon: { count: 1, id: "minecraft:barrier" }
+			id: "74EDDCA190BCF16A"
+			rewards: [{ id: "58B02CF9BD150F08", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "074667A6A7BD0C6D", type: "checkmark" }]
+			x: 1.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			icon: { count: 1, id: "twilightforest:magic_map_focus" }
+			id: "4EB1B01191AAA8A1"
+			optional: true
+			rewards: [{ count: 8, id: "2A4D9D8FC13627E5", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { id: "1F97EBE2B6F07281", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:magic_map_focus", criterion: "", id: "6436FF80288D3BAB", type: "advancement" }]
+			x: 1.6d
+			y: 1.5d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			id: "68A26BBE9EF65307"
+			rewards: [{ count: 8, id: "39FF5162F3C35FD2", item: { count: 1, id: "minecraft:raw_iron" }, type: "item" }, { count: 8, id: "534AA48147EFF2DF", item: { count: 1, id: "minecraft:gold_nugget" }, type: "item" }, { id: "1275032084552CAC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "3FB9F066FCC24DF4", item: { count: 1, id: "twilightforest:liveroot" }, type: "item" }]
+			x: 7.65d
+			y: -1.5d
+		}
+		{
+			dependencies: ["68A26BBE9EF65307"]
+			id: "5D8C725EC50D00C8"
+			rewards: [{ id: "070A0D31648CBB2B", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "1A26FF6E98A55493", item: { count: 1, id: "twilightforest:ironwood_ingot" }, type: "item" }]
+			x: 9.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D8C725EC50D00C8"]
+			id: "043C8FD7E2397D59"
+			rewards: [{ id: "405828BEFBC8553B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "5058D4713ACFB52C", item: { count: 1, id: "twilightforest:ironwood_chestplate" }, type: "item" }]
+			x: 10.85d
+			y: -1.5d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			id: "0BAA476262ECC7A6"
+			rewards: [{ id: "374EBF6788DBC0B1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6EAC7A1E28AEA720", item: { count: 1, id: "twilightforest:steeleaf_ingot" }, type: "item" }]
+			x: 7.65d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0BAA476262ECC7A6"]
+			id: "570A8AE6BC6690C8"
+			rewards: [{ id: "6793393246449A15", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "6D1F96CB0325C1FE", item: { count: 1, id: "twilightforest:steeleaf_chestplate" }, type: "item" }]
+			x: 9.25d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: { "79D3380E960C04C8": false }
+			dependencies: ["79D3380E960C04C8"]
+			icon: { count: 1, id: "twilightforest:naga_courtyard_miniature_structure" }
+			id: "3F5250515924631F"
+			rewards: [{ count: 2, id: "2FD73B31A383C4E7", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "1982A1F89AB8F6DD", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "40D52980F84FEEFA", structure: "twilightforest:naga_courtyard", type: "structure" }]
+			x: 16.833d
+			y: 0d
+		}
+		{
+			dependencies: ["462C3DA3DC274DB0"]
+			icon: { count: 1, id: "twilightforest:naga_chestplate" }
+			id: "6DE397630C298877"
+			rewards: [{ id: "7B9ECC4D96188816", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:naga_armors", criterion: "", id: "75E83A9CA9270EA9", type: "advancement" }]
+			x: 20.033d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7F7FB7A69EDA84C6"]
+			icon: { count: 1, id: "twilightforest:lich_tower_miniature_structure" }
+			id: "574C4F7E36B111AA"
+			rewards: [{ count: 2, id: "46924C8FC1A60A7D", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "057500FDF4E8BB64", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "765854952B29F79C", structure: "twilightforest:lich_tower", type: "structure" }]
+			x: 23.7d
+			y: 0d
+		}
+		{
+			dependencies: ["7E45391567C60740"]
+			id: "5FFA815F8D6D489D"
+			rewards: [{ id: "309B9B917EF8D95D", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "58072625640DB1FD", item: { count: 1, id: "twilightforest:lich_trophy" }, type: "item" }]
+			x: 25.3d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7E45391567C60740"]
+			icon: { count: 1, id: "twilightforest:twilight_scepter" }
+			id: "30F4C3533C718244"
+			optional: true
+			rewards: [{ id: "3290189FDA0E56C6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:lich_scepters", criterion: "", id: "6688C56615894800", type: "advancement" }]
+			x: 25.3d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E45391567C60740"]
+			icon: { count: 1, id: "twilightforest:mazestone" }
+			id: "0BCB6AE24136A1AF"
+			rewards: [{ count: 2, id: "2BE7E0E634D5049D", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "5A960EFB79A795C1", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "3B7559478E54996A", structure: "twilightforest:labyrinth", type: "structure" }]
+			x: 30.25d
+			y: 0d
+		}
+		{
+			dependencies: ["0BCB6AE24136A1AF"]
+			icon: { count: 1, id: "twilightforest:maze_map_focus" }
+			id: "7411B4C4122B282E"
+			optional: true
+			rewards: [{ id: "6324F7B05EEDCCA9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:maze_map", criterion: "", id: "69D4CF96FFA77A9B", type: "advancement" }]
+			x: 30.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3C3123FE267766DF"]
+			icon: { count: 1, id: "twilightforest:meef_stroganoff" }
+			id: "4830EB3F34BA567A"
+			rewards: [{ id: "67FDC87B44D0D92E", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:progress_labyrinth", criterion: "", id: "3A1686D0CED5E06F", type: "advancement" }]
+			x: 33.45d
+			y: 0d
+		}
+		{
+			dependencies: ["4830EB3F34BA567A"]
+			icon: { count: 1, id: "minecraft:magma_block" }
+			id: "43E4B97A41FA5500"
+			rewards: [{ count: 2, id: "052B1BAE8A36A686", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "3130B86F4503168A", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "0296639FDF5FF95D", structure: "twilightforest:hydra_lair", type: "structure" }]
+			x: 36.617d
+			y: 0d
+		}
+		{
+			dependencies: ["4FD899EA87DB5296"]
+			id: "204B6DDD710896B9"
+			rewards: [{ id: "7B0A511DB2EF98AF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "08A3238045668677", item: { count: 1, id: "twilightforest:fiery_blood" }, type: "item" }]
+			x: 38.217d
+			y: -1.5d
+		}
+		{
+			dependencies: ["204B6DDD710896B9"]
+			id: "127E6C00706B9B1C"
+			rewards: [{ count: 8, id: "2B9E185E829D8B20", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "6F9E904F88A897E5", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "3EF7E2443C7FD403", item: { count: 1, id: "twilightforest:fiery_ingot" }, type: "item" }]
+			x: 39.817d
+			y: -1.5d
+		}
+		{
+			dependencies: ["127E6C00706B9B1C"]
+			icon: { count: 1, id: "twilightforest:fiery_chestplate" }
+			id: "694792EFF5FF0525"
+			rewards: [{ id: "0FC670705DA7E7BB", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:fiery_set", criterion: "", id: "3A0DB1B10254001E", type: "advancement" }]
+			x: 41.417d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4FD899EA87DB5296"]
+			icon: { count: 1, id: "twilightforest:hydra_chop" }
+			id: "409EC34CE5CD67B7"
+			optional: true
+			rewards: [{ id: "22E0DEF440E576E7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:hydra_chop", criterion: "", id: "1E084CB899914E74", type: "advancement" }]
+			x: 39.817d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: { "7E45391567C60740": false }
+			dependencies: ["7E45391567C60740"]
+			icon: { count: 1, id: "twilightforest:trophy_pedestal" }
+			id: "3DC6134909B7B0CD"
+			rewards: [{ count: 2, id: "69BE9AF87E10F8C1", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "4FEA3FDD02BE5197", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:progress_trophy_pedestal", criterion: "", id: "3A07D3CF88E5BDD1", type: "advancement" }]
+			x: 44.317d
+			y: 0d
+		}
+		{
+			dependencies: ["3DC6134909B7B0CD"]
+			id: "2C0C3F7FC252EC63"
+			rewards: [{ id: "771FE4EC0EC8B2FC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 9L, id: "4EF4D6BCFB472D25", item: { count: 1, id: "twilightforest:armor_shard" }, type: "item" }]
+			x: 45.917d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2C0C3F7FC252EC63"]
+			id: "3F61F76B5E9A3358"
+			rewards: [{ id: "2D25C0E7A35B582B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "046C7C8894B0940B", item: { count: 1, id: "twilightforest:knightmetal_ingot" }, type: "item" }]
+			x: 47.517d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F61F76B5E9A3358"]
+			id: "1B684EF6870005B6"
+			rewards: [{ id: "1014D9592B546178", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "3779A006C487FCF2", item: { count: 1, id: "twilightforest:knightmetal_chestplate" }, type: "item" }]
+			x: 49.117d
+			y: -1.5d
+		}
+		{
+			dependencies: ["05F422BFE28B1B3E"]
+			icon: { count: 1, id: "twilightforest:towerwood" }
+			id: "4CB93D26F4BF2ED7"
+			rewards: [{ count: 2, id: "03BB8DC19122BEAD", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "21EA641E66022D01", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "076E13F75B5690B4", structure: "twilightforest:dark_tower", type: "structure" }]
+			x: 53.8d
+			y: 0d
+		}
+		{
+			dependencies: ["4CB93D26F4BF2ED7"]
+			id: "7A3C8394A129E700"
+			rewards: [{ count: 16, id: "7CCDC514822C478C", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "1D7171E660289D20", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "29FC06EC4BA73A10", item: { count: 1, id: "twilightforest:borer_essence" }, type: "item" }]
+			x: 53.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7A3C8394A129E700"]
+			id: "02D99C2A91A14D3B"
+			rewards: [{ count: 1, id: "790F02F8917C003D", item: { count: 1, id: "minecraft:ghast_tear" }, type: "item" }, { id: "0F7A105FEFBA92F1", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "336A400BFA51B0F3", item: { count: 1, id: "twilightforest:carminite" }, type: "item" }]
+			x: 55.4d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4CB93D26F4BF2ED7"]
+			icon: { count: 1, id: "twilightforest:ghast_trap" }
+			id: "7A63E99C45E4F765"
+			rewards: [{ id: "7D34D1CDEF35730A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:ghast_trap", criterion: "", id: "2B13358017B211BC", type: "advancement" }]
+			x: 55.4d
+			y: 0d
+		}
+		{
+			dependencies: ["696193FBBBEC9E37"]
+			icon: { count: 1, id: "twilightforest:fiery_tears" }
+			id: "534A58948E749A47"
+			rewards: [{ id: "0EBF98668972E4B6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:progress_ur_ghast", criterion: "", id: "0E769360688617AC", type: "advancement" }]
+			x: 57d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: { "7E45391567C60740": false }
+			dependencies: ["7E45391567C60740"]
+			icon: { count: 1, id: "minecraft:packed_ice" }
+			id: "13BF9BC572BD2BD4"
+			rewards: [{ count: 2, id: "537FAF780A46DDE0", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "3839EC02514ABB3A", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "13D6213818ECA950", structure: "twilightforest:yeti_cave", type: "structure" }]
+			x: 63.033d
+			y: 0d
+		}
+		{
+			dependencies: ["13BF9BC572BD2BD4"]
+			id: "223BDA3FF9E81095"
+			rewards: [{ id: "61EF37C31ECE31CD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 4L, id: "6DA1B1B8C67F38CE", item: { count: 1, id: "twilightforest:arctic_fur" }, type: "item" }]
+			x: 63.033d
+			y: 1.5d
+		}
+		{
+			dependencies: ["223BDA3FF9E81095"]
+			id: "3F81847C2765E6E9"
+			optional: true
+			rewards: [{ id: "5B65FC428778B943", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "13A900568637AAED", item: { count: 1, id: "twilightforest:arctic_chestplate" }, type: "item" }]
+			x: 64.633d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F7AD08F3494D534"]
+			icon: { count: 1, id: "twilightforest:alpha_yeti_fur" }
+			id: "48BACC1F5324A602"
+			rewards: [{ id: "2E02FACE72CCD550", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:progress_yeti", criterion: "", id: "0AA3DAF7A13BE4B7", type: "advancement" }]
+			x: 66.233d
+			y: 0d
+		}
+		{
+			dependencies: ["48BACC1F5324A602"]
+			id: "7B546D579C9F4F29"
+			rewards: [{ id: "2F695AC873FBB728", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "55CE1C600990C970", item: { count: 1, id: "twilightforest:yeti_chestplate" }, type: "item" }]
+			x: 66.233d
+			y: 1.5d
+		}
+		{
+			dependencies: ["48BACC1F5324A602"]
+			icon: { count: 1, id: "twilightforest:aurora_block" }
+			id: "57A3BE60E6AE918D"
+			rewards: [{ count: 2, id: "1D8B88D6B4D39E80", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "000481BBE691762E", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "501DAAD525639B63", structure: "twilightforest:aurora_palace", type: "structure" }]
+			x: 70.65d
+			y: 0d
+		}
+		{
+			dep_line_visibility: { "4FD899EA87DB5296": false, "696193FBBBEC9E37": false }
+			dependencies: ["4FD899EA87DB5296", "696193FBBBEC9E37", "3A0EE5FC85B6BE6C"]
+			icon: { count: 1, id: "twilightforest:hydra_trophy" }
+			id: "150B6A4EEFEDEB6C"
+			rewards: [{ id: "786EE24EBFC0F589", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:progress_merge", criterion: "", id: "268D5A0BB44E86A5", type: "advancement" }]
+			x: 78.483d
+			y: 0d
+		}
+		{
+			dependencies: ["150B6A4EEFEDEB6C"]
+			icon: { count: 1, id: "twilightforest:magic_beans" }
+			id: "10CB06A6F60666BB"
+			rewards: [{ id: "4D7549944A938036", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:troll", criterion: "", id: "0EF25DDFEF8E1A12", type: "advancement" }]
+			x: 80.083d
+			y: 0d
+		}
+		{
+			dependencies: ["10CB06A6F60666BB"]
+			icon: { count: 1, id: "twilightforest:huge_stalk" }
+			id: "024C5F571733AD73"
+			rewards: [{ id: "68CCBBFA1B275B90", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:beanstalk", criterion: "", id: "4BDE4B499A33F3A8", type: "advancement" }]
+			x: 81.683d
+			y: 0d
+		}
+		{
+			dependencies: ["024C5F571733AD73"]
+			icon: { count: 1, id: "twilightforest:giant_cobblestone" }
+			id: "702BDD60DC337AAD"
+			rewards: [{ id: "41F4DFD17CB26E7D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:giants", criterion: "", id: "61CC8BD33C51F33C", type: "advancement" }]
+			x: 83.283d
+			y: 0d
+		}
+		{
+			dependencies: ["702BDD60DC337AAD"]
+			icon: { count: 1, id: "twilightforest:lamp_of_cinders" }
+			id: "05FBA173C25C2947"
+			rewards: [{ id: "3A5D04CDA0DEA12D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:progress_troll", criterion: "", id: "23A898CCE74E2846", type: "advancement" }]
+			x: 84.883d
+			y: 0d
+		}
+		{
+			dependencies: ["05FBA173C25C2947"]
+			icon: { count: 1, id: "twilightforest:castle_brick" }
+			id: "6903510778C2ABFA"
+			rewards: [{ id: "0F521A11B8F09145", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:progression_end", criterion: "", id: "111D343F897A4E95", type: "advancement" }]
+			x: 86.483d
+			y: 0d
+		}
+		{
+			dependencies: ["6903510778C2ABFA"]
+			icon: { count: 1, id: "twilightforest:castle_brick" }
+			id: "6714857B8C32F302"
+			rewards: [{ id: "533380B36DC25E2A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ id: "055E5E5D2A9A5E34", structure: "twilightforest:final_castle", type: "structure" }]
+			x: 88.083d
+			y: 0d
+		}
+		{
+			dependencies: ["6714857B8C32F302"]
+			icon: { count: 1, id: "twilight_endgame:ruler_trophy" }
+			id: "54B17B3E2DD1FCC7"
+			rewards: [{ count: 4, id: "117648F7E5093F29", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "26284A6FD2095ECE", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{ entity: "twilight_endgame:ruler_of_the_land", id: "3E833909157D4542", type: "kill", value: 1L }]
+			x: 90.983d
+			y: 0d
+		}
+		{
+			dependencies: ["54B17B3E2DD1FCC7"]
+			id: "342C33CF805704F9"
+			rewards: [{ id: "32B129499394A3EB", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "1425AC7D4ECC8100", item: { count: 1, id: "twilight_endgame:ruler_of_the_land_sword" }, type: "item" }]
+			x: 92.583d
+			y: 0d
+		}
+		{
+			dependencies: ["54B17B3E2DD1FCC7"]
+			id: "6B95C2EC4F67CE55"
+			optional: true
+			rewards: [{ id: "15D573D98E513746", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ count: 1L, id: "63AB06F0E573CE0B", item: { count: 1, id: "twilight_endgame:ruler_trophy" }, type: "item" }]
+			x: 92.583d
+			y: 1.5d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "minecraft:mossy_cobblestone" }
+			id: "5AA704EC31BD05CD"
+			optional: true
+			rewards: [{ id: "646E07F9A388EE1C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:hill1", criterion: "", id: "1BC06CA23A769DC0", type: "advancement" }]
+			x: 0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "twilightforest:quest_ram_trophy" }
+			id: "626758CCBB86E01F"
+			optional: true
+			rewards: [{ count: 16, id: "47865DFFBFFBF4BC", item: { count: 1, id: "minecraft:white_wool" }, type: "item" }, { id: "040D2BB33CAC740C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:quest_ram", criterion: "", id: "2466A271B5949F09", type: "advancement" }]
+			x: 1.6d
+			y: 5.5d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "twilightforest:travellers_belt" }
+			id: "6D4FE69734D88822"
+			optional: true
+			rewards: [{ id: "1A7D585075F7E94D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:craft_travellers_gear", criterion: "", id: "0ED307F4653D1F6E", type: "advancement" }]
+			x: 3.2d
+			y: 5.5d
+		}
+		{
+			dependencies: ["79D3380E960C04C8"]
+			hide_dependency_lines: true
+			icon: { count: 1, id: "twilightforest:hedge" }
+			id: "5764A24D1582020B"
+			optional: true
+			rewards: [{ id: "190DAD74FDECC93B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			tasks: [{ advancement: "twilightforest:hedge", criterion: "", id: "5DA3EA8898D61A58", type: "advancement" }]
+			x: 4.8d
+			y: 5.5d
+		}
+	]
+}

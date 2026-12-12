@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": {
+      "tag": "c:ingots/iron"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    },
+    "Q": {
+      "item": "actuallyadditions:black_quartz"
+    },
+    "C": {
+      "item": "actuallyadditions:wood_casing"
+    }
+  },
+  "pattern": [
+    "WSW",
+    "QCQ",
+    "WSW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "actuallyadditions:iron_casing"
+  }
+}

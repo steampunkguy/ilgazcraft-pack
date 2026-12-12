@@ -1,0 +1,14 @@
+name = "Caster Curios Bonus"
+filename = "CasterCuriosBonus-1.21.1-1.1.5.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "fed115cf020cecd06c1e34689370f37a43b6219e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9826996
+project-id = 1384597

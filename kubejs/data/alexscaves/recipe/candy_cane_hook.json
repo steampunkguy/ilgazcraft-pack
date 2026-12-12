@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LNS",
+    " L ",
+    "PIL"
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "L": {
+      "item": "alexscaves:licoroot_vine"
+    },
+    "S": {
+      "item": "alexscaves:sharpened_candy_cane"
+    },
+    "P": {
+      "item": "alexscaves:candy_cane_pole"
+    }
+  },
+  "result": {
+    "id": "alexscaves:candy_cane_hook"
+  }
+}

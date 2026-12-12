@@ -1,0 +1,29 @@
+{
+  "type": "modern_industrialization:assembler",
+  "item_inputs": [
+    {
+      "amount": 4,
+      "tag": "c:ingots/steel"
+    },
+    {
+      "amount": 1,
+      "item": "mekanism:steel_casing"
+    },
+    {
+      "amount": 1,
+      "item": "theurgy:mercury_shard"
+    },
+    {
+      "amount": 1,
+      "item": "integrateddynamics:logic_director"
+    }
+  ],
+  "eu": 16,
+  "duration": 300,
+  "item_outputs": [
+    {
+      "item": "mekanismgenerators:turbine_casing",
+      "amount": 4
+    }
+  ]
+}

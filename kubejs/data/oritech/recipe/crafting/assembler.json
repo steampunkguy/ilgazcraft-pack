@@ -1,0 +1,34 @@
+{
+  "type": "create:mechanical_crafting",
+  "category": "misc",
+  "key": {
+    "K": {
+      "item": "tfmg:capacitor"
+    },
+    "E": {
+      "item": "modern_industrialization:electronic_circuit"
+    },
+    "m": {
+      "item": "minecraft:crafter"
+    },
+    "c": {
+      "item": "oritech:adamant_ingot"
+    },
+    "s": {
+      "item": "oritech:motor"
+    },
+    "b": {
+      "item": "minecraft:blast_furnace"
+    }
+  },
+  "pattern": [
+    "KEK",
+    "mcm",
+    "sbs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oritech:assembler_block"
+  },
+  "accept_mirrored": false
+}

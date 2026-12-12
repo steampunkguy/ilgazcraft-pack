@@ -1,0 +1,14 @@
+name = "Warium CE"
+filename = "wariumce-1.0.4.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "9495c9ef4c6998b0ed514e20b93bfc52b50aed9e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9125356
+project-id = 1708102

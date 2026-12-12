@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "A": {
+      "item": "advancedperipherals:peripheral_casing"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "L": {
+      "type": "neoforge:components",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_regeneration"
+        }
+      },
+      "items": "minecraft:potion"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "S": {
+      "tag": "c:ingots/soularium"
+    }
+  },
+  "pattern": [
+    "RAR",
+    "DSD",
+    "RLR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedperipherals:weak_automata_core"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "type": "extendedcrafting:combination",
+  "result": {
+    "count": 1,
+    "id": "elementalcraft:advanced_shrine_upgrade_core"
+  },
+  "ingredients": [
+    {
+      "item": "elementalcraft:purecrystal"
+    },
+    {
+      "item": "elementalcraft:solar_prism"
+    },
+    {
+      "item": "cataclysm:essence_of_the_storm"
+    },
+    {
+      "item": "cataclysm:essence_of_the_storm"
+    },
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "tag": "c:nuggets/fireite"
+    },
+    {
+      "item": "botania:life_essence"
+    },
+    {
+      "item": "botania:life_essence"
+    }
+  ],
+  "input": {
+    "item": "elementalcraft:shrine_upgrade_core"
+  },
+  "power_cost": 5000000
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/forgotten_metal"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/forgotten_metal"
+  },
+  "material": "packtweaks:forgotten_metal",
+  "needed": 1,
+  "value": 1
+}

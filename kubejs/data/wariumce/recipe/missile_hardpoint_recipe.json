@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aHa",
+    "DdD"
+  ],
+  "key": {
+    "a": {
+      "item": "wariumce:steel_component"
+    },
+    "H": {
+      "item": "hbm:circuit_advanced"
+    },
+    "D": {
+      "item": "hbm:plate_desh"
+    },
+    "d": {
+      "item": "wariumce:firing_pin"
+    }
+  },
+  "result": {
+    "id": "wariumce:empty_missile_hardpoint",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "packtweaks:remnants/roadside/cellar_bunker",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 64,
+    "separation": 26,
+    "salt": 1945081203
+  }
+}

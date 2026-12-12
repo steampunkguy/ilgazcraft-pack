@@ -1,0 +1,14 @@
+name = "Goety's Delight"
+filename = "goetydelight-1.4.7-1.21.1-20260807_alpha-4.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "b68749d65793f211b2984fd7549a3f617bf3e177"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8712116
+project-id = 1363736

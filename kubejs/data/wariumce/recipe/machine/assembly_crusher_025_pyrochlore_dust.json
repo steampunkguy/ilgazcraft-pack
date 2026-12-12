@@ -1,0 +1,54 @@
+{
+  "type": "wariumce:machine",
+  "machine": "assembly_crusher",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "wariumce:pyrochlore"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "wariumce:pyrochlore_dust",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "wariumce:pyrochlore_dust",
+        "count": 1
+      },
+      "chance": 0.5
+    },
+    {
+      "stack": {
+        "id": "hbm:sulfur",
+        "count": 1
+      },
+      "chance": 0.25
+    },
+    {
+      "stack": {
+        "id": "immersiveengineering:dust_nickel",
+        "count": 1
+      },
+      "chance": 0.25
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 1,
+  "mode": "",
+  "tool": [
+    {
+      "item": "wariumce:irongear"
+    },
+    {
+      "item": "wariumce:steel_crushing_wheel"
+    }
+  ]
+}

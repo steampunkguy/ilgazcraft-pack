@@ -1,0 +1,45 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:ominous_bottle"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:emerald",
+   "count": 16
+  },
+  {
+   "item": "illagerinvasion:illusionary_dust",
+   "count": 4
+  },
+  {
+   "item": "minecraft:amethyst_shard",
+   "count": 8
+  },
+  {
+   "tag": "c:ingots/arcane_gold",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "illagerinvasion:invoker",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100
+}

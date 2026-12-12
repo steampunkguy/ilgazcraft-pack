@@ -1,0 +1,19 @@
+{
+  "type": "hbm:centrifuge",
+  "input": {
+    "ingredient": "#c:ores/tungsten"
+  },
+  "outputs": [
+    {
+      "id": "hbm:powder_tungsten",
+      "count": 2
+    },
+    "hbm:powder_tungsten",
+    "immersiveengineering:dust_iron",
+    "minecraft:gravel"
+  ],
+  "requires": [
+    "lbsm_simple_centrifuge"
+  ],
+  "order": 18
+}

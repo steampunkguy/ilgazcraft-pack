@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "witchery:breath_of_the_goddess"
+    },
+    "E": {
+      "item": "witchery:exhale_of_the_horned_one"
+    },
+    "D": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "R": {
+      "tag": "witchery:rowan_logs"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    },
+    "M": {
+      "tag": "c:ingots/deorum"
+    },
+    "W": {
+      "item": "minecraft:potion"
+    }
+  },
+  "pattern": [
+    "BWE",
+    "DRD",
+    "ARM"
+  ],
+  "result": {
+    "count": 3,
+    "id": "witchery:deepslate_altar_block"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "gateways:gate_recipe",
+  "group": "gateways",
+  "pattern": [
+    "FHF",
+    "FAF",
+    "FKF"
+  ],
+  "key": {
+    "F": {
+      "tag": "minecraft:flowers"
+    },
+    "H": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "A": {
+      "item": "minecraft:ender_eye"
+    },
+    "K": [
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      }
+    ]
+  },
+  "result": {
+    "id": "gateways:gate_pearl"
+  },
+  "gateway": "gateways:emerald_grove"
+}

@@ -1,0 +1,14 @@
+name = "Ender IO Endergy"
+filename = "enderio_endergy-8.0.1-alpha.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "0e11c90126ced29d47b529aac3a29a95c258d9bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8017169
+project-id = 304346

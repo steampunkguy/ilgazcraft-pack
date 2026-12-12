@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "pip",
+    "cbc",
+    "pip"
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:lava_bucket"
+    },
+    "i": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "b": {
+      "item": "minecraft:magma_block"
+    },
+    "c": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "id": "cyclic:generator_fluid"
+  }
+}

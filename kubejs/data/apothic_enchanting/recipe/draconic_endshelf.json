@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apothic_enchanting",
+  "key": {
+    "D": {
+      "item": "minecraft:dragon_head"
+    },
+    "I": {
+      "item": "cataclysm:ignitium_ingot"
+    },
+    "N": {
+      "item": "apothic_enchanting:endshelf"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "O": {
+      "item": "irons_spellbooks:ender_upgrade_orb"
+    }
+  },
+  "pattern": [
+    " D ",
+    "INI",
+    "EOE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apothic_enchanting:draconic_endshelf"
+  }
+}

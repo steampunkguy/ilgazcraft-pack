@@ -1,0 +1,14 @@
+name = "Environmental Lunar Tech"
+filename = "etlunar-neoforge-1.21.1-2.2.0.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "ad87d12015bc2d001bfa0eef9114513d84f71e38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9638811
+project-id = 253565

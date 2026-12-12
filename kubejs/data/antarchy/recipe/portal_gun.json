@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "Q N",
+    "TSN",
+    "TBX"
+  ],
+  "key": {
+    "Q": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "N": {
+      "item": "antarchy:nightmare_scale"
+    },
+    "T": {
+      "tag": "c:ingots/titanium"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "B": {
+      "item": "antarchy:bluestone_comparator"
+    },
+    "X": {
+      "item": "ae2:singularity"
+    }
+  },
+  "result": {
+    "id": "antarchy:portal_gun",
+    "count": 1
+  }
+}

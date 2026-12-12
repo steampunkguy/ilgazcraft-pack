@@ -1,0 +1,47 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.tsarbomba",
+  "input_items": [
+    {
+      "ingredient": "hbm:sphere_steel"
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 6
+    },
+    {
+      "material": "steel",
+      "shape": "shell",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:fins_tri_steel"
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:dyes/black",
+      "count": 8
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_tsar"
+  ],
+  "duration": 1200,
+  "power": 100,
+  "order": 53760,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

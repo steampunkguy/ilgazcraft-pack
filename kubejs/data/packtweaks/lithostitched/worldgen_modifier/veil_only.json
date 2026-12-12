@@ -1,0 +1,10 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": "#packtweaks:veil_only",
+  "spawn_condition": {
+    "type": "lithostitched:sample_noise_router",
+    "target": "vein_toggle",
+    "min_inclusive": 500.0
+  },
+  "append": true
+}

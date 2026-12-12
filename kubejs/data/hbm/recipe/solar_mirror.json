@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:plates/aluminium"
+    },
+    "B": {
+      "item": "hbm:steel_beam"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "AAA",
+    " B ",
+    "SSS"
+  ],
+  "result": {
+    "id": "hbm:solar_mirror",
+    "count": 3
+  }
+}

@@ -1,0 +1,66 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "mowziesmobs:umvuthana_mask_faith"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:feather",
+   "count": 16
+  },
+  {
+   "item": "minecraft:gold_ingot",
+   "count": 8
+  },
+  {
+   "item": "minecraft:blaze_powder",
+   "count": 8
+  },
+  {
+   "item": "malum:hallowed_gold_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "mowziesmobs:umvuthi",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:time_check",
+   "period": 24000,
+   "value": {
+    "min": 0,
+    "max": 12000
+   }
+  },
+  {
+   "condition": "minecraft:weather_check",
+   "raining": false
+  },
+  {
+   "condition": "minecraft:location_check",
+   "offsetY": 1,
+   "predicate": {
+    "can_see_sky": true
+   }
+  }
+ ]
+}

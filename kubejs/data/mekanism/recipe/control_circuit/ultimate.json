@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "A": {
+      "tag": "mekanism:alloys/atomic"
+    },
+    "C": {
+      "tag": "c:circuits/elite"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    }
+  },
+  "pattern": [
+    " L ",
+    "ACA",
+    " M "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:ultimate_control_circuit"
+  }
+}

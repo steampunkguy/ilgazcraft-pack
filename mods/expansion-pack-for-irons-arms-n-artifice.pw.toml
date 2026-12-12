@@ -1,0 +1,14 @@
+name = "Expansion Pack for Iron's Arms 'n Artifice"
+filename = "epiaa-1.21.1-1.1.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "aac0ec924d9bd839adb202033833640db8c8c492"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9239326
+project-id = 1684245

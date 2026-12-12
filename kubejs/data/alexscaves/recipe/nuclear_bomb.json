@@ -1,0 +1,33 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "O     O",
+    " U   U ",
+    "  FBF  ",
+    "   X   ",
+    "  FBF  ",
+    " U   U ",
+    "O     O"
+  ],
+  "key": {
+    "O": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "U": {
+      "item": "alexscaves:uranium_rod"
+    },
+    "F": {
+      "item": "alexscaves:fissile_core"
+    },
+    "B": {
+      "tag": "c:storage_blocks/uranium"
+    },
+    "X": {
+      "tag": "c:gems/starcore"
+    }
+  },
+  "result": {
+    "id": "alexscaves:nuclear_bomb",
+    "count": 1
+  }
+}

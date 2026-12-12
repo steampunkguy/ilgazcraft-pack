@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "minecraft:soul_sand_valley",
+  "spawners": {
+    "type": "forbidden_arcanus:lost_soul",
+    "maxCount": 2,
+    "minCount": 1,
+    "weight": 20
+  }
+}

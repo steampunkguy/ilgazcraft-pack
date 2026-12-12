@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [
+    {
+      "type": "cucumber:feature_flag",
+      "flag": "extendedcrafting:tables"
+    }
+  ],
+  "pattern": [
+    "WAF",
+    "CIC",
+    "USE"
+  ],
+  "key": {
+    "W": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "F": {
+      "tag": "c:storage_blocks/fireite"
+    },
+    "U": {
+      "item": "cataclysm:cursium_ingot"
+    },
+    "E": {
+      "item": "cataclysm:essence_of_the_storm"
+    },
+    "A": {
+      "item": "extendedcrafting:ultimate_catalyst"
+    },
+    "C": [
+      {
+        "item": "extendedcrafting:elite_table"
+      },
+      {
+        "item": "extendedcrafting:elite_auto_table"
+      }
+    ],
+    "I": {
+      "tag": "c:storage_blocks/emerald"
+    },
+    "S": {
+      "item": "extendedcrafting:black_iron_slate"
+    }
+  },
+  "result": {
+    "id": "extendedcrafting:ultimate_table"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "t": {
+      "tag": "c:leathers"
+    },
+    "V": {
+      "tag": "c:storage_blocks/swift_alloy"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "o": {
+      "item": "minecraft:gunpowder"
+    },
+    "i": {
+      "item": "oritech:advanced_battery"
+    }
+  },
+  "pattern": [
+    " t ",
+    "VLV",
+    "oio"
+  ],
+  "result": {
+    "count": 1,
+    "id": "oritech:jetpack"
+  }
+}

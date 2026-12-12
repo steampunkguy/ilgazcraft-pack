@@ -1,0 +1,20 @@
+{
+  "type": "hbm:electrolyser_fluid",
+  "input": "hbm:alumina",
+  "amount": 200,
+  "output1": {
+    "type": "hbm:carbondioxide",
+    "amount": 100
+  },
+  "duration": 40,
+  "byproducts": [
+    {
+      "id": "immersiveengineering:dust_aluminum",
+      "count": 7
+    },
+    {
+      "id": "mekanism:dust_fluorite",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IMI",
+    "CSC",
+    "IGI"
+  ],
+  "key": {
+    "I": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "C": {
+      "item": "irons_spellbooks:cinder_essence"
+    },
+    "S": {
+      "tag": "irons_spellbooks:mithril_material"
+    },
+    "G": {
+      "item": "elementalcraft:springaline_shard"
+    }
+  },
+  "result": {
+    "id": "irons_spellbooks:upgrade_orb",
+    "count": 1
+  }
+}

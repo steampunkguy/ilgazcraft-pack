@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "NBN",
+    " I "
+  ],
+  "key": {
+    "N": {
+      "item": "twilightforest:naga_scale"
+    },
+    "I": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "T": {
+      "item": "alexsmobs:lost_tentacle"
+    },
+    "B": {
+      "item": "minecraft:crossbow"
+    }
+  },
+  "result": {
+    "id": "alexsmobs:squid_grapple",
+    "count": 1
+  }
+}

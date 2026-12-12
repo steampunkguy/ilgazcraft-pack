@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "macabre"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#macabre:pit_biomes",
+  "features": "macabre:gore_quicksand",
+  "step": "underground_ores"
+}

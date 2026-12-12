@@ -1,0 +1,45 @@
+{
+  "type": "hbm:rock_mill",
+  "name": "rock.sculkgrass",
+  "input_items": [
+    {
+      "ingredient": "minecraft:sculk"
+    }
+  ],
+  "input_fluids": [
+    {
+      "type": "minecraft:water",
+      "amount": 250
+    }
+  ],
+  "output_items": [
+    [
+      {
+        "data": "minecraft:dirt",
+        "weight": 50
+      },
+      {
+        "data": "mekanism:dust_lead",
+        "weight": 25
+      },
+      {
+        "data": "hbm:powder_asbestos",
+        "weight": 25
+      }
+    ]
+  ],
+  "output_fluids": [
+    {
+      "type": "hbm:slop",
+      "amount": 250
+    }
+  ],
+  "duration": 200,
+  "power": 25,
+  "icon": {
+    "id": "minecraft:sculk"
+  },
+  "name_wrapper": "rock.crushing",
+  "auto_switch_group": "autoswitch.crushing",
+  "order": 10
+}

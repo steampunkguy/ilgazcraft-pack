@@ -1,0 +1,55 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_ghost"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:soul_sand",
+   "count": 16
+  },
+  {
+   "item": "minecraft:soul_lantern",
+   "count": 8
+  },
+  {
+   "item": "minecraft:gold_block",
+   "count": 4
+  },
+  {
+   "item": "evilcraft:corrupted_tear",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:posessed_paladin",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:time_check",
+   "period": 24000,
+   "value": {
+    "min": 12000,
+    "max": 24000
+   }
+  }
+ ]
+}

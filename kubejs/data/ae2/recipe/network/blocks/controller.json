@@ -1,0 +1,33 @@
+{
+  "type": "modern_industrialization:assembler",
+  "item_inputs": [
+    {
+      "amount": 4,
+      "item": "ae2:smooth_sky_stone_block"
+    },
+    {
+      "amount": 2,
+      "item": "ae2:fluix_crystal"
+    },
+    {
+      "amount": 2,
+      "tag": "c:ingots/energetic_alloy"
+    },
+    {
+      "amount": 1,
+      "item": "ae2:engineering_processor"
+    },
+    {
+      "amount": 2,
+      "item": "twilightforest:carminite"
+    }
+  ],
+  "eu": 16,
+  "duration": 400,
+  "item_outputs": [
+    {
+      "item": "ae2:controller",
+      "amount": 1
+    }
+  ]
+}

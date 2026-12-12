@@ -1,0 +1,35 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "K": {
+      "tag": "c:storage_blocks/dark_steel"
+    },
+    "L": {
+      "item": "ae2:engineering_processor"
+    },
+    "D": {
+      "item": "excessive_utilities:diamond_etched_computational_matrix"
+    },
+    "E": {
+      "tag": "c:ingots/energetic_alloy"
+    },
+    "P": {
+      "item": "excessive_utilities:ender_thermic_pump"
+    },
+    "X": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "C": {
+      "item": "excessive_utilities:ender_core"
+    }
+  },
+  "pattern": [
+    "KLDLK",
+    "EPXPE",
+    "KC CK"
+  ],
+  "result": {
+    "count": 1,
+    "id": "excessive_utilities:ender_quarry"
+  }
+}

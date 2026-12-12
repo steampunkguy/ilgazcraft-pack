@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "mirror_gate"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:motus"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:permutatio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:alienis"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:mirror"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:plate_void"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "item": "create:railway_casing"
+    },
+    {
+      "item": "thaumaturge:plate_void"
+    },
+    {
+      "tag": "c:plates/brass"
+    },
+    {
+      "tag": "c:ender_pearls"
+    }
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "create_thaumaturgy:mirror_gate"
+  },
+  "result": {
+    "count": 1,
+    "id": "create_thaumaturgy:mirror_gate"
+  }
+}

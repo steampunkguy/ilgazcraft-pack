@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/draconium_awakened"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/draconium_awakened"
+  },
+  "material": "packtweaks:awakened_draconium",
+  "needed": 1,
+  "value": 1
+}

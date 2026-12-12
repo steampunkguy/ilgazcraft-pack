@@ -1,0 +1,28 @@
+{
+  "type": "embers:melting",
+  "bonus": {
+    "amount": 90,
+    "tag": "c:molten_lead"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:not",
+          "value": {
+            "type": "neoforge:tag_empty",
+            "tag": "c:storage_blocks/raw_silver"
+          }
+        }
+      ]
+    }
+  ],
+  "input": {
+    "tag": "c:storage_blocks/raw_silver"
+  },
+  "output": {
+    "amount": 810,
+    "tag": "c:molten_silver"
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "legendary_monsters:eye_of_air"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:feather",
+   "count": 16
+  },
+  {
+   "item": "minecraft:copper_ingot",
+   "count": 8
+  },
+  {
+   "item": "minecraft:lightning_rod",
+   "count": 4
+  },
+  {
+   "item": "tfmg:capacitor",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "legendary_monsters:cloud_golem",
+    "data": {
+     "PersistenceRequired": true
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:weather_check",
+   "raining": true,
+   "thundering": true
+  },
+  {
+   "condition": "minecraft:location_check",
+   "offsetY": 1,
+   "predicate": {
+    "can_see_sky": true
+   }
+  }
+ ]
+}

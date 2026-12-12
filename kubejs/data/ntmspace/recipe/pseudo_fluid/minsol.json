@@ -1,0 +1,11 @@
+{
+  "type": "hbm:pseudo_fluid",
+  "name": "MINSOL",
+  "from": "ntmspace:minsol",
+  "consumed": 500,
+  "produced": 500,
+  "next": "MINSOLSEP",
+  "outputs": [
+    "immersiveengineering:dust_iron"
+  ]
+}

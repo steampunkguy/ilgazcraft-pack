@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UDU",
+    "CFC",
+    "UVU"
+  ],
+  "key": {
+    "U": {
+      "tag": "c:raw_materials/uranium"
+    },
+    "D": {
+      "tag": "iceandfire:scales/dragon"
+    },
+    "C": {
+      "item": "alexscaves:charred_remnant"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    },
+    "V": {
+      "tag": "c:ingots/drenched_iron"
+    }
+  },
+  "result": {
+    "id": "alexscaves:nuclear_furnace_component",
+    "count": 2
+  }
+}

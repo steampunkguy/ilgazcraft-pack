@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PBP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/stainless_steel"
+    },
+    "B": {
+      "tag": "c:storage_blocks/stainless_steel"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:clean_stainless_steel_machine_casing"
+  }
+}

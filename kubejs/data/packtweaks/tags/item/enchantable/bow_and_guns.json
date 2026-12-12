@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:enchantable/bow",
+    {
+      "id": "#packtweaks:apotheosis_guns",
+      "required": false
+    }
+  ]
+}

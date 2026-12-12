@@ -1,0 +1,21 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "N": {
+      "tag": "c:nuggets/arcane_gold"
+    }
+  },
+  "pattern": [
+    "NNN",
+    "N N"
+  ],
+  "research": {
+    "entry": "thaumaturge:cap_gold"
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:wand_cap_gold"
+  },
+  "vis": 9
+}

@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "oritech:particle_collision",
+  "ingredients": [
+    {
+      "item": "mekanism:crystal_iron"
+    },
+    {
+      "item": "mekanism:crystal_iron"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "oritech:iron_gem"
+    }
+  ],
+  "time": 300
+}

@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "immersiveconvergence:ie_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "tag": "c:sheetmetals/copper"
+    },
+    "E": {
+      "item": "immersiveengineering:heavy_engineering"
+    },
+    "S": {
+      "tag": "immersivetechnology:component_steel"
+    }
+  },
+  "pattern": [
+    "CSC",
+    "SES",
+    "CSC"
+  ],
+  "result": {
+    "count": 4,
+    "id": "immersivetechnology:technology_engineering"
+  }
+}

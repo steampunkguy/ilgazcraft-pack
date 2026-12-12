@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "a": {
+      "item": "minecraft:bucket"
+    },
+    "b": {
+      "item": "neovitae:tabula_spiritus"
+    },
+    "T": {
+      "item": "evilcraft:corrupted_tear"
+    },
+    "d": {
+      "item": "neovitae:rune_speed"
+    },
+    "M": {
+      "item": "theurgy:mercury_shard"
+    },
+    "e": {
+      "type": "neovitae:orb_tier",
+      "tier": 3
+    }
+  },
+  "pattern": [
+    "aba",
+    "TdM",
+    "aea"
+  ],
+  "result": {
+    "count": 1,
+    "id": "neovitae:rune_acceleration"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IbI",
+    "AcT",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "b": {
+      "item": "minecraft:iron_bars"
+    },
+    "A": {
+      "item": "modern_industrialization:analog_circuit"
+    },
+    "c": {
+      "item": "toms_peripherals:gpu_chip"
+    },
+    "T": {
+      "item": "tfmg:transistor"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "result": {
+    "id": "toms_peripherals:gpu"
+  }
+}

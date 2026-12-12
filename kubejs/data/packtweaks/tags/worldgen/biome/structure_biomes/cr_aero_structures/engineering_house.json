@@ -1,0 +1,25 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:plains",
+                   "minecraft:desert",
+                   "minecraft:badlands",
+                   "minecraft:snowy_plains",
+                   {
+                       "id":  "#c:is_desert",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#c:is_plains",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#c:is_snowy_plains",
+                       "required":  false
+                   },
+                   {
+                       "id":  "#minecraft:is_badlands",
+                       "required":  false
+                   }
+               ]
+}

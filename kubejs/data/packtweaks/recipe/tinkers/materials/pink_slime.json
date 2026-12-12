@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/pink_slime"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/pink_slime"
+  },
+  "material": "packtweaks:pink_slime",
+  "needed": 1,
+  "value": 1
+}

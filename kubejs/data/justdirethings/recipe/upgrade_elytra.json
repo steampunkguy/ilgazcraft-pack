@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "justdirethings",
+  "ingredients": [
+    {
+      "item": "justdirethings:upgrade_blank"
+    },
+    {
+      "item": "minecraft:elytra"
+    },
+    {
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "tag": "c:storage_blocks/energetic_alloy"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:upgrade_elytra"
+  }
+}

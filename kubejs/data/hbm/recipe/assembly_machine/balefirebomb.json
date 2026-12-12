@@ -1,0 +1,46 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.balefirebomb",
+  "input_items": [
+    {
+      "ingredient": "hbm:sphere_steel"
+    },
+    {
+      "material": "titanium",
+      "shape": "shell",
+      "count": 6
+    },
+    {
+      "ingredient": "hbm:fins_big_steel"
+    },
+    {
+      "ingredient": "hbm:powder_magic",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:circuit_controller_advanced",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:dyes/gray",
+      "count": 8
+    },
+    {
+      "ingredient": "nuclearcraft:extreme_ingot",
+      "count": 8
+    },
+    {
+      "ingredient": "evolvedmekanism:quantum_control_circuit",
+      "count": 2
+    }
+  ],
+  "output_items": [
+    "hbm:nuke_fstbmb"
+  ],
+  "duration": 400,
+  "power": 100,
+  "order": 55040,
+  "blueprint_pools_528": [
+    "528.controller"
+  ]
+}

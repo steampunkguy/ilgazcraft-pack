@@ -1,0 +1,23 @@
+{
+  "type": "immersivepetroleum:hydrotreater",
+  "energy": 8000,
+  "input": {
+    "amount": 1000,
+    "tag": "c:diesel_sulfur"
+  },
+  "result": {
+    "amount": 1000,
+    "id": "immersivepetroleum:diesel"
+  },
+  "secondary_input": {
+    "amount": 500,
+    "tag": "minecraft:water"
+  },
+  "secondary_result": {
+    "output": {
+      "count": 5,
+      "id": "hbm:sulfur"
+    }
+  },
+  "time": 100
+}

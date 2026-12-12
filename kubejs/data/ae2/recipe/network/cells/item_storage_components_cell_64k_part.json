@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:dusts/glowstone"
+    },
+    "b": {
+      "item": "ae2:calculation_processor"
+    },
+    "c": {
+      "item": "ae2:cell_component_16k"
+    },
+    "d": {
+      "item": "ae2:quartz_glass"
+    },
+    "L": {
+      "item": "integrateddynamics:logic_director"
+    },
+    "S": {
+      "item": "ae2:singularity"
+    }
+  },
+  "pattern": [
+    "aba",
+    "cdc",
+    "LcS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:cell_component_64k"
+  }
+}

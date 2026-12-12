@@ -1,0 +1,10 @@
+{
+    "replace":  false,
+    "values":  [
+                   "minecraft:deep_lukewarm_ocean",
+                   {
+                       "id":  "#minecraft:is_deep_ocean",
+                       "required":  false
+                   }
+               ]
+}

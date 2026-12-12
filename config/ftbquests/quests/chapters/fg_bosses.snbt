@@ -1,0 +1,761 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fg_bosses"
+	group: "17CDE9681F393226"
+	icon: { count: 1, id: "minecraft:wither_skeleton_skull" }
+	id: "21F54AF9B4F2378C"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "28D2A357D42AD032"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{ id: "5D9DCD4B1B45AE5D", type: "checkmark" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "4848B2378E482620"
+			shape: "rsquare"
+			tasks: [{ id: "262AAA6036D5E728", type: "checkmark" }]
+			x: -13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "2D12257C4C22270D"
+			optional: true
+			rewards: [{ id: "7E72C0C87DB30A23", type: "xp", xp: 100 }, { id: "74D1A9FF7BAA6FB3", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "517D772D153C5C24", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "born_in_chaos_v1:lord_pumpkinhead", id: "5D4B437C8D8E308D", type: "kill", value: 1L }]
+			x: -14.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "5BD3FB5704A17898"
+			optional: true
+			rewards: [{ id: "21363C6DD9C20512", type: "xp", xp: 100 }, { id: "036A9F1A2A43C4ED", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "5421844114E2524D", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "born_in_chaos_v1:lord_the_headless", id: "71819C6820FC5F75", type: "kill", value: 1L }]
+			x: -12.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "2098D56075DF5B61"
+			optional: true
+			rewards: [{ id: "29EE6B18EFF26939", type: "xp", xp: 300 }, { id: "7A4D863F201F1846", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "1BCD60C4084B1D18", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "block_factorys_bosses:kraken", id: "0657922B3BBC1C52", type: "kill", value: 1L }]
+			x: -14.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "0930F062B389300C"
+			optional: true
+			rewards: [{ id: "0DD79E9D20B97ED8", type: "xp", xp: 300 }, { id: "7C4D9B6F88B55CE4", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "115957D73750A430", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "minecraft:warden", id: "0ECF2CE27B2DDC20", type: "kill", value: 1L }]
+			x: -12.9d
+			y: 5.2d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "558E0BEB4F8B6FFF"
+			optional: true
+			rewards: [{ id: "4B86ADAE705D59FC", type: "xp", xp: 800 }, { id: "553A0120ABE34782", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "6D9BBC4277D5CBC4", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "cataclysm:ancient_remnant", id: "62CE56346E247B1F", type: "kill", value: 1L }]
+			x: -14.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "6BE8DD451D7BE077"
+			optional: true
+			rewards: [{ id: "19D01DA26D129472", type: "xp", xp: 800 }, { id: "04518A8490561625", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "0D349B6724472D0D", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "cataclysm:the_leviathan", id: "5FB75E7A53B490B7", type: "kill", value: 1L }]
+			x: -12.9d
+			y: 6.4d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "11DDBA4C5151C19D"
+			optional: true
+			rewards: [{ id: "1AB0FA2D35C542EE", type: "xp", xp: 800 }, { id: "633BF4CC24BC6FC0", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "1A810A1C212B1752", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "cataclysm:the_harbinger", id: "733037526DA12526", type: "kill", value: 1L }]
+			x: -14.1d
+			y: 7.6d
+		}
+		{
+			dependencies: ["4848B2378E482620"]
+			id: "0B8E3CBB36B4031B"
+			optional: true
+			rewards: [{ id: "225B346663B57D29", type: "xp", xp: 800 }, { id: "630BE332DF743C77", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "3C1B40625A10CD36", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "cataclysm:maledictus", id: "64C1BF7F7B5DC388", type: "kill", value: 1L }]
+			x: -12.9d
+			y: 7.6d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "7B60E1D476B76C92"
+			shape: "rsquare"
+			tasks: [{ id: "1FB7FD9012CE0665", type: "checkmark" }]
+			x: -10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "7F8A0C375AEC8928"
+			optional: true
+			rewards: [{ id: "24ABEFF7EA54F415", type: "xp", xp: 100 }, { id: "060DF72A261F0664", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "2B4BA889CB86444B", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "mowziesmobs:ferrous_wroughtnaut", id: "4A915A878F439FAF", type: "kill", value: 1L }]
+			x: -11.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "011F00732F8C8D57"
+			optional: true
+			rewards: [{ id: "0F97DACBC32FA289", type: "xp", xp: 300 }, { id: "0FFD51EE8011C8DF", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "36B63B11AC8C7504", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "mowziesmobs:umvuthi", id: "4C0960994093E813", type: "kill", value: 1L }]
+			x: -9.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "56E339AC5319DBF9"
+			optional: true
+			rewards: [{ id: "5CD70981A33138C0", type: "xp", xp: 300 }, { id: "7FA4D47C59EB9347", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "0B135256CA11E7D2", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "mowziesmobs:frostmaw", id: "0BEF3F1C0AA67A0A", type: "kill", value: 1L }]
+			x: -11.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "6D1FDDD560C7226E"
+			optional: true
+			rewards: [{ id: "62BF9F4D60B53FD4", type: "xp", xp: 300 }, { id: "1B6316CE48CEB998", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "1552D4E34C758054", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "mowziesmobs:sculptor", id: "12FAA7F742FF60E2", type: "kill", value: 1L }]
+			x: -9.9d
+			y: 5.2d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "53701EF4DE62227E"
+			optional: true
+			rewards: [{ id: "20C2EF59B89E6982", type: "xp", xp: 300 }, { id: "0CDA1C8DE5B8AD0E", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "5FDBBD623248E39F", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "block_factorys_bosses:yeti", id: "190D2B25AC12AD42", type: "kill", value: 1L }]
+			x: -11.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "7AD07C793634E3EB"
+			optional: true
+			rewards: [{ id: "116CF739D97A9197", type: "xp", xp: 300 }, { id: "60079DBD24D47C28", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "7D284CF99E08817D", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "block_factorys_bosses:sandworm", id: "20ECA2C92059EAF3", type: "kill", value: 1L }]
+			x: -9.9d
+			y: 6.4d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "337359F18B674116"
+			optional: true
+			rewards: [{ id: "6E34795B957D6D52", type: "xp", xp: 800 }, { id: "0799AE938D352091", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "6934E9AAF9351DAC", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "block_factorys_bosses:infernal_dragon", id: "3D98AC97943C6A9C", type: "kill", value: 1L }]
+			x: -11.1d
+			y: 7.6d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "7BCB2B7B38CCF3A6"
+			optional: true
+			rewards: [{ id: "110E1A1F05E43895", type: "xp", xp: 300 }, { id: "3D57B7FD88E24677", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "4A78A4577E2CE4E0", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "bosses_of_mass_destruction:lich", id: "3154A09551295EF8", type: "kill", value: 1L }]
+			x: -9.9d
+			y: 7.6d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "6204F106D3900F50"
+			optional: true
+			rewards: [{ id: "00AD2A60FB4294F8", type: "xp", xp: 300 }, { id: "5B8D673565D453D8", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "68A6681CFB2EC8AA", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "bosses_of_mass_destruction:void_blossom", id: "597925356A6F9C1A", type: "kill", value: 1L }]
+			x: -11.1d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "673E47A0E4749AB8"
+			optional: true
+			rewards: [{ id: "2F8FDB2940DDD16F", type: "xp", xp: 100 }, { id: "3DD51391D0F40B4C", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "22C36A0C02CDDAF8", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "legendary_monsters:frostbitten_golem", id: "1B0951CA4601A5B8", type: "kill", value: 1L }]
+			x: -9.9d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "3CAA7E0A043C4CC2"
+			optional: true
+			rewards: [{ id: "37B246EB4494A2F8", type: "xp", xp: 300 }, { id: "246C6B621939A28B", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "53115B595B17DA93", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "legendary_monsters:overgrown_colossus", id: "68CE0452B33736E8", type: "kill", value: 1L }]
+			x: -11.1d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "4AC0061FF6A279BE"
+			optional: true
+			rewards: [{ id: "5856DBD112EEF308", type: "xp", xp: 300 }, { id: "4E81D044078E0FC1", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "66CDD4A340663F03", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "legendary_monsters:cloud_golem", id: "0BD0FE14EB315D84", type: "kill", value: 1L }]
+			x: -9.9d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "64336D866C68DB78"
+			optional: true
+			rewards: [{ id: "1DDE69BEF44B5B7D", type: "xp", xp: 300 }, { id: "0DAEB7B1C3D7F516", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "2247340B79274C9C", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "legendary_monsters:ancient_guardian", id: "3277D321867D0375", type: "kill", value: 1L }]
+			x: -11.1d
+			y: 11.2d
+		}
+		{
+			dependencies: ["7B60E1D476B76C92"]
+			id: "76904E7D54E7917E"
+			optional: true
+			rewards: [{ id: "3E0B3DB056117085", type: "xp", xp: 800 }, { id: "081EB1ED9B31D88A", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "250543889072CF18", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "legendary_monsters:posessed_paladin", id: "0EEB9136889426AD", type: "kill", value: 1L }]
+			x: -9.9d
+			y: 11.2d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "31EC786DE3DD9F88"
+			shape: "rsquare"
+			tasks: [{ id: "4C0CCA828A0E42C3", type: "checkmark" }]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31EC786DE3DD9F88"]
+			id: "5BBB13F5B24B7425"
+			optional: true
+			rewards: [{ id: "42CAABC19869D891", type: "xp", xp: 300 }, { id: "4C25AA0E2A6BA6AF", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "51F7B60E3D927038", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "minecraft:wither", id: "1F36CBA5F4C208D8", type: "kill", value: 1L }]
+			x: -8.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31EC786DE3DD9F88"]
+			id: "60F139FB2779628E"
+			optional: true
+			rewards: [{ id: "519AFAC35D50FC71", type: "xp", xp: 300 }, { id: "0C917108C390EC10", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "4C3AEC47C24963F2", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "goety:vizier", id: "51D7CE11F1B4258D", type: "kill", value: 1L }]
+			x: -6.8999999999999995d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31EC786DE3DD9F88"]
+			id: "24F233B537B538B5"
+			optional: true
+			rewards: [{ id: "1770AC84A35C3EA1", type: "xp", xp: 800 }, { id: "32A334438C601F0F", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "2436E0FF6178DE0B", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "goety:apostle", id: "6806A48B37948B6C", type: "kill", value: 1L }]
+			x: -8.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["31EC786DE3DD9F88"]
+			id: "69032B476CD8B621"
+			optional: true
+			rewards: [{ id: "226352B7BAEA90FD", type: "xp", xp: 800 }, { id: "3031DEC9C1601747", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "261265CF60EA886D", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "botania:doppleganger", id: "1CF4B147EB906956", type: "kill", value: 1L }]
+			x: -6.8999999999999995d
+			y: 5.2d
+		}
+		{
+			dependencies: ["31EC786DE3DD9F88"]
+			id: "0B69A2D3D1B8F56F"
+			optional: true
+			rewards: [{ id: "0CFB4DD9B7879916", type: "xp", xp: 800 }, { id: "436A6B1668260438", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "174163855B37C33B", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "legendary_monsters:the_obliterator", id: "1615A193F5C1897D", type: "kill", value: 1L }]
+			x: -8.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "77F484FA98BD923B"
+			shape: "rsquare"
+			tasks: [{ id: "05AABE47E6C77A5B", type: "checkmark" }]
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["77F484FA98BD923B"]
+			id: "0B2D98C9CE004D9D"
+			optional: true
+			rewards: [{ id: "15ED142018810626", type: "xp", xp: 100 }, { id: "045002FF7E8CA7DC", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "5D5366A758025F9A", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "aether:slider", id: "512EEA62D3103D61", type: "kill", value: 1L }]
+			x: -5.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["77F484FA98BD923B"]
+			id: "6595BE06E9B39836"
+			optional: true
+			rewards: [{ id: "5051EA5324014461", type: "xp", xp: 100 }, { id: "63304F8754F7EF00", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "4F159E80658FBDB2", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "aether:valkyrie_queen", id: "656441D1F171FCC2", type: "kill", value: 1L }]
+			x: -3.8999999999999995d
+			y: 4.0d
+		}
+		{
+			dependencies: ["77F484FA98BD923B"]
+			id: "78EB0BD18512AC5B"
+			optional: true
+			rewards: [{ id: "5DBAEC5A7360F766", type: "xp", xp: 300 }, { id: "311E04EAD16A7246", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "20420B1792429DCA", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "aether:sun_spirit", id: "4F8D74C060F25C18", type: "kill", value: 1L }]
+			x: -5.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "5923B4773EB1DE83"
+			shape: "rsquare"
+			tasks: [{ id: "2CEB0800DD8EBBD3", type: "checkmark" }]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "7F7FB7A69EDA84C6"
+			optional: true
+			rewards: [{ id: "2BC11987BDB55457", type: "xp", xp: 100 }, { id: "4D6EDBD5DAFFACAE", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "107CF13329073FE4", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:naga", id: "577B0F20871B9BC1", type: "kill", value: 1L }]
+			x: -2.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "7E45391567C60740"
+			optional: true
+			rewards: [{ id: "57893AB0283053DE", type: "xp", xp: 100 }, { id: "3930E9CA9BFB0B30", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "1FB7FFE372D8C17D", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:lich", id: "41E0868604064A85", type: "kill", value: 1L }]
+			x: -0.9000000000000001d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "3C3123FE267766DF"
+			optional: true
+			rewards: [{ id: "4B754A83DC98DDE8", type: "xp", xp: 100 }, { id: "75DBF0250571EDC5", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "4AAA57D6B3EE9AB6", table_id: 701778095825584719L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:minoshroom", id: "4F19E91F7EAF1512", type: "kill", value: 1L }]
+			x: -2.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "4FD899EA87DB5296"
+			optional: true
+			rewards: [{ id: "44AA91BC975B682E", type: "xp", xp: 300 }, { id: "1D52AB04C0C21C8D", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "185D428BC5184F69", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:hydra", id: "45BE0E575A20DF7C", type: "kill", value: 1L }]
+			x: -0.9000000000000001d
+			y: 5.2d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "05F422BFE28B1B3E"
+			optional: true
+			rewards: [{ id: "0C3C13F0ABFBB127", type: "xp", xp: 300 }, { id: "14771AA742800C3C", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "3A7E726A20F6EB6E", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:knight_phantom", id: "1FA7ABB7A5330287", type: "kill", value: 1L }]
+			x: -2.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "696193FBBBEC9E37"
+			optional: true
+			rewards: [{ id: "40D6F2703308688C", type: "xp", xp: 300 }, { id: "6B1D2E73EAAD3EC6", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "5075463B8D8A2D3F", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:ur_ghast", id: "624A4BF466D0FD10", type: "kill", value: 1L }]
+			x: -0.9000000000000001d
+			y: 6.4d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "1F7AD08F3494D534"
+			optional: true
+			rewards: [{ id: "516364F936452E73", type: "xp", xp: 300 }, { id: "5399133FCFE27C09", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "1095CCDED2D23960", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:alpha_yeti", id: "3C700B2DDBBFB628", type: "kill", value: 1L }]
+			x: -2.1d
+			y: 7.6d
+		}
+		{
+			dependencies: ["5923B4773EB1DE83"]
+			id: "3A0EE5FC85B6BE6C"
+			optional: true
+			rewards: [{ id: "43CA973F1E665AB1", type: "xp", xp: 300 }, { id: "4EA27B01C017AF0A", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "0B1F54479545322A", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "twilightforest:snow_queen", id: "3F35F3429CB2DE31", type: "kill", value: 1L }]
+			x: -0.9000000000000001d
+			y: 7.6d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "63F70D121AECEA33"
+			shape: "rsquare"
+			tasks: [{ id: "2106F4BDD042AAE7", type: "checkmark" }]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["63F70D121AECEA33"]
+			id: "3EB5CE5F68E08630"
+			optional: true
+			rewards: [{ id: "05296360E4F0C370", type: "xp", xp: 800 }, { id: "167982F8A2135B2B", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "41B4985D3DB4A143", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "cataclysm:ignis", id: "50C3E208F29F967F", type: "kill", value: 1L }]
+			x: 0.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["63F70D121AECEA33"]
+			id: "6136EBAF16DD3949"
+			optional: true
+			rewards: [{ id: "2DBC4D0753BF4156", type: "xp", xp: 800 }, { id: "0817BA2DB44799FD", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "5D1FDC30BA738D4A", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "cataclysm:netherite_monstrosity", id: "48DCF34A67119C23", type: "kill", value: 1L }]
+			x: 2.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["63F70D121AECEA33"]
+			id: "1688A80A63C6C865"
+			optional: true
+			rewards: [{ id: "68E1DB4FF0FAE03E", type: "xp", xp: 800 }, { id: "7E436FCD4AB1D979", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "25EC957D7B53F492", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "block_factorys_bosses:underworld_knight", id: "796E86FF932974A5", type: "kill", value: 1L }]
+			x: 0.9d
+			y: 5.2d
+		}
+		{
+			dependencies: ["63F70D121AECEA33"]
+			id: "43A86F64C611D936"
+			optional: true
+			rewards: [{ id: "6EA3A2DE6C0892F9", type: "xp", xp: 300 }, { id: "0D475BAC2969F03D", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "19C47F05F2F3A17D", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "bosses_of_mass_destruction:gauntlet", id: "624740C4EA9A638A", type: "kill", value: 1L }]
+			x: 2.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["63F70D121AECEA33"]
+			id: "63DC9F22A35F0C5E"
+			optional: true
+			rewards: [{ id: "4671B76037429FE5", type: "xp", xp: 300 }, { id: "3606ACCA908943FD", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "7771D177232DAD40", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "legendary_monsters:lava_eater", id: "6ED393B64E70D81B", type: "kill", value: 1L }]
+			x: 0.9d
+			y: 6.4d
+		}
+		{
+			dependencies: ["63F70D121AECEA33"]
+			id: "4AC5CF22297CC850"
+			optional: true
+			rewards: [{ id: "6225E8DC2422F8F3", type: "xp", xp: 800 }, { id: "0ECED5DE165910D8", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "211B536F55CC3218", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "legendary_monsters:withered_abomination", id: "77EAEBB6A58B76F8", type: "kill", value: 1L }]
+			x: 2.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "5B13F2EF271DC4F9"
+			shape: "rsquare"
+			tasks: [{ id: "3BFB84EB6A0B51DA", type: "checkmark" }]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5B13F2EF271DC4F9"]
+			id: "0EEF3DBFE5E4CEE2"
+			optional: true
+			rewards: [{ id: "4DA8D6F20D14A4FF", type: "xp", xp: 300 }, { id: "79855A8543282EE8", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "663A3A43C1E28FC4", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "minecraft:ender_dragon", id: "5F78F0F19010ABCD", type: "kill", value: 1L }]
+			x: 3.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5B13F2EF271DC4F9"]
+			id: "1C234C46C0C94C45"
+			optional: true
+			rewards: [{ id: "281DDD147B4F0687", type: "xp", xp: 800 }, { id: "11AD96C644DFEA81", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "215036ED20B8E9F5", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "cataclysm:ender_guardian", id: "117410533899D34F", type: "kill", value: 1L }]
+			x: 5.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5B13F2EF271DC4F9"]
+			id: "2B3C35249EAE8AF5"
+			optional: true
+			rewards: [{ id: "203617FC47E1BB92", type: "xp", xp: 800 }, { id: "7F5C30BFD0F318CA", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "1713B1C12E19D374", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "bosses_of_mass_destruction:obsidilith", id: "0C45DA006ED1DFA6", type: "kill", value: 1L }]
+			x: 3.9d
+			y: 5.2d
+		}
+		{
+			dependencies: ["5B13F2EF271DC4F9"]
+			id: "3470A685ACCDCF74"
+			optional: true
+			rewards: [{ id: "1F3974A4B72BFF07", type: "xp", xp: 800 }, { id: "3526736A441FC609", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "4F960CCDDD106D82", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "draconicevolution:draconic_guardian", id: "6C4738DA79E117CE", type: "kill", value: 1L }]
+			x: 5.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["5B13F2EF271DC4F9"]
+			id: "6932D7218C50A64D"
+			optional: true
+			rewards: [{ id: "4DF378C3308AA363", type: "xp", xp: 800 }, { id: "4B3920631E5BD3B1", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "3B59691B597AA434", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "legendary_monsters:endersent", id: "59D5D8AAF4C82A2F", type: "kill", value: 1L }]
+			x: 3.9d
+			y: 6.4d
+		}
+		{
+			dependencies: ["5B13F2EF271DC4F9"]
+			id: "57CE74DAF763E8CC"
+			optional: true
+			rewards: [{ id: "28FEA1DEC3CF60B2", type: "xp", xp: 800 }, { id: "05AB3225F31E2810", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "4FD24A239EDEFAE3", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "legendary_monsters:annihilation_pursuer", id: "29464E9CD2E20D90", type: "kill", value: 1L }]
+			x: 5.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "0D6E8C0E2F3024F3"
+			shape: "rsquare"
+			tasks: [{ id: "7A1E2E06FA5415BE", type: "checkmark" }]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0D6E8C0E2F3024F3"]
+			id: "46A6F50CC0DC3CE8"
+			optional: true
+			rewards: [{ id: "22612604656EAC85", type: "xp", xp: 300 }, { id: "4CA16E0B4AB8A46F", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "5F39B97290F2B155", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "macabre:the_hollow_man", id: "55BA935B2EA31CD1", type: "kill", value: 1L }]
+			x: 6.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0D6E8C0E2F3024F3"]
+			id: "212585DAE6BB2C06"
+			optional: true
+			rewards: [{ id: "5BAB6A5960730AED", type: "xp", xp: 800 }, { id: "7A3BAA823D7D8093", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "72957D3A2C9086CE", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "macabre:morphegor", id: "269496227D99949B", type: "kill", value: 1L }]
+			x: 8.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0D6E8C0E2F3024F3"]
+			id: "2A21714A875082EB"
+			optional: true
+			rewards: [{ id: "3E95452ADFCF0FCB", type: "xp", xp: 800 }, { id: "3DA448DCC9DD9033", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "64C447A06F4B62F6", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "macabre:baal", id: "1F7D95A124745253", type: "kill", value: 1L }]
+			x: 6.9d
+			y: 5.2d
+		}
+		{
+			dependencies: ["0D6E8C0E2F3024F3"]
+			id: "5E356ED8B859F1E2"
+			optional: true
+			rewards: [{ id: "270467F928C1F5F3", type: "xp", xp: 800 }, { id: "44146D8CA7CE7D9A", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "1A92F6D162689458", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "macabre:gargamaw", id: "450A02E7F5F9A0F4", type: "kill", value: 1L }]
+			x: 8.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["0D6E8C0E2F3024F3"]
+			id: "5DAE5B92651FA756"
+			optional: true
+			rewards: [{ id: "6C1A998926D1F390", type: "xp", xp: 800 }, { id: "003F7DA7ED23FBED", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "3CD12BB8BD984A91", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "macabre:gomoria", id: "27FFE3CA5C8DEC99", type: "kill", value: 1L }]
+			x: 6.9d
+			y: 6.4d
+		}
+		{
+			dependencies: ["0D6E8C0E2F3024F3"]
+			id: "689709ABAFC8C1A5"
+			optional: true
+			rewards: [{ id: "67F4B3CA0F8CFDA8", type: "xp", xp: 800 }, { id: "467F9D1EB187840F", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "00E48C02384F5230", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "macabre:valamon", id: "787D259AF005B4CB", type: "kill", value: 1L }]
+			x: 8.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "20A713E06AA56BE5"
+			shape: "rsquare"
+			tasks: [{ id: "451AEFBF852C92C9", type: "checkmark" }]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["20A713E06AA56BE5"]
+			id: "44BCDC815469AA5B"
+			optional: true
+			rewards: [{ id: "157163C9F3E50949", type: "xp", xp: 300 }, { id: "101820B85564A3CE", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "4108AED8B8607D1A", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "iceandfire:fire_dragon", id: "2EEDB5366AFD3033", type: "kill", value: 1L }]
+			x: 9.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["20A713E06AA56BE5"]
+			id: "501A4C1FDAD5B38D"
+			optional: true
+			rewards: [{ id: "6936B3C9ECC0D149", type: "xp", xp: 300 }, { id: "32A7238BC725E113", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "29BEA467780EBCC0", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "iceandfire:ice_dragon", id: "20E9D20C55F19922", type: "kill", value: 1L }]
+			x: 11.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["20A713E06AA56BE5"]
+			id: "7C544DDA21677C2F"
+			optional: true
+			rewards: [{ id: "58607BF7E017B00D", type: "xp", xp: 300 }, { id: "0F86852E04FF68DD", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "32B6256A77F6AE31", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "iceandfire:lightning_dragon", id: "230C3FD4306FC568", type: "kill", value: 1L }]
+			x: 9.9d
+			y: 5.2d
+		}
+		{
+			dependencies: ["28D2A357D42AD032"]
+			id: "3E01CF5277CB7364"
+			shape: "rsquare"
+			tasks: [{ id: "197FBA68D93C1362", type: "checkmark" }]
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3E01CF5277CB7364"]
+			id: "6151C6F026CC1E49"
+			optional: true
+			rewards: [{ id: "1291F5B5960C21B6", type: "xp", xp: 800 }, { id: "7013B6F75EDA9935", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "29367259D1D5FBFE", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "nuclearcraft:feral_ghoul_boss", id: "65E6C4E8F0453324", type: "kill", value: 1L }]
+			x: 12.9d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3E01CF5277CB7364"]
+			id: "172C4A108E5827E0"
+			optional: true
+			rewards: [{ id: "64F39EC29DA3208D", type: "xp", xp: 300 }, { id: "7EBF190A7FF31705", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "72399EA057264CDF", table_id: 4808119888677770368L, type: "loot" }]
+			shape: "circle"
+			tasks: [{ entity: "eternal_starlight:the_gatekeeper", id: "4B2C308B90D0E47B", type: "kill", value: 1L }]
+			x: 14.1d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3E01CF5277CB7364"]
+			id: "699CC5F3C821D7CC"
+			optional: true
+			rewards: [{ id: "0037A206D8363670", type: "xp", xp: 800 }, { id: "2E354718B091E0FB", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "5BD3672503172CEA", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "eternal_starlight:starlight_golem", id: "0FC5B17EAADE4959", type: "kill", value: 1L }]
+			x: 12.9d
+			y: 5.2d
+		}
+		{
+			dependencies: ["3E01CF5277CB7364"]
+			id: "2C40D45E4D1C816B"
+			optional: true
+			rewards: [{ id: "70B88639B8D360A6", type: "xp", xp: 800 }, { id: "6DB5351B053E8665", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "22CE899C07F86C8F", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "eternal_starlight:lunar_monstrosity", id: "017FDEEC511F6928", type: "kill", value: 1L }]
+			x: 14.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["3E01CF5277CB7364"]
+			id: "28D8E982230EBDFB"
+			optional: true
+			rewards: [{ id: "15A92EF9D36ED90D", type: "xp", xp: 800 }, { id: "6A6D5467EC32FB86", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "4303D626E981DB71", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "thaumaturge:eldritch_golem", id: "6EBEC87A5E4CABE0", type: "kill", value: 1L }]
+			x: 12.9d
+			y: 6.4d
+		}
+		{
+			dependencies: ["3E01CF5277CB7364"]
+			id: "6B9E6A21FD912EA0"
+			optional: true
+			rewards: [{ id: "5EC9D3DA9AAE2F02", type: "xp", xp: 800 }, { id: "29D9DF1CA47789A7", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "53954820EBFC2899", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "thaumaturge:eldritch_warden", id: "12CED8B9BB9908D4", type: "kill", value: 1L }]
+			x: 14.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["3E01CF5277CB7364"]
+			id: "45E7C2CBE0E04807"
+			optional: true
+			rewards: [{ id: "166FD372D0B1CD2E", type: "xp", xp: 800 }, { id: "37D96136D6B1B0AB", item: { count: 1, id: "lightmanscurrency:coin_emerald" }, type: "item" }, { id: "302E1A5456EDCE2B", table_id: 7456563634835263663L, type: "loot" }]
+			shape: "diamond"
+			tasks: [{ entity: "thaumaturge:eldritch_hierophant", id: "6C9180C58261E633", type: "kill", value: 1L }]
+			x: 12.9d
+			y: 7.6d
+		}
+	]
+}

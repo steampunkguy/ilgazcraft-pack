@@ -1,0 +1,39 @@
+{
+  "type": "wariumce:machine",
+  "machine": "assembly_centrifuge",
+  "inputs": [
+    {
+      "ingredient": {
+        "item": "wariumce:uranium_neutral_dust"
+      },
+      "count": 1
+    }
+  ],
+  "outputs": [
+    {
+      "stack": {
+        "id": "wariumce:uranium_enriched_tiny_dust",
+        "count": 1
+      },
+      "chance": 1
+    },
+    {
+      "stack": {
+        "id": "wariumce:uranium_depleted_dust",
+        "count": 1
+      },
+      "chance": 0.8
+    },
+    {
+      "stack": {
+        "id": "mekanism:dust_lead",
+        "count": 1
+      },
+      "chance": 0.05
+    }
+  ],
+  "heat": 0,
+  "heat_cost": 0,
+  "runs": 1,
+  "mode": "enrichment"
+}

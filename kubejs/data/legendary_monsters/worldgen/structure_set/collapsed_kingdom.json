@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 542863,
+    "separation": 8,
+    "spacing": 20
+  },
+  "structures": [
+    {
+      "structure": "legendary_monsters:collapsed_kingdom",
+      "weight": 1
+    }
+  ]
+}

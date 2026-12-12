@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "tag": "c:storage_blocks/nickel"
+    },
+    "s": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "pattern": [
+    " s ",
+    "scs",
+    " s "
+  ],
+  "result": {
+    "count": 36,
+    "id": "oritech:machine_frame_block"
+  }
+}

@@ -1,0 +1,14 @@
+name = "CravenCraft's Bloody Bits"
+filename = "bloodybits-2.1.0-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/4xxMfxFO/versions/XIrV9X7Q/bloodybits-2.1.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "1f49fc7bb0445b5b8c67ee3101c7ff6139db63f5971fa3cb257b3922aa8277b9d6298772ed70e4976cc057275ceb0b4dc407b45ec6f8b889513872321a006447"
+
+[update]
+[update.modrinth]
+mod-id = "4xxMfxFO"
+version = "XIrV9X7Q"

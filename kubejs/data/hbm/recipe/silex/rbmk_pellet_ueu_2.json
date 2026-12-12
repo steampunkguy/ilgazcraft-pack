@@ -1,0 +1,29 @@
+{
+  "type": "hbm:silex",
+  "input": {
+    "rbmk_pellet": "hbm:rbmk_pellet_ueu",
+    "stage": 2
+  },
+  "fluid_produced": 600,
+  "fluid_consumed": 100,
+  "laser_strength": "ir",
+  "outputs": [
+    {
+      "data": "mekanism:nugget_uranium",
+      "weight": 64
+    },
+    {
+      "data": "hbm:nugget_pu_mix",
+      "weight": 16
+    },
+    {
+      "data": "hbm:nuclear_waste_long_tiny_uranium235",
+      "weight": 8
+    },
+    {
+      "data": "hbm:nuclear_waste_short_tiny_uranium235",
+      "weight": 12
+    }
+  ],
+  "order": 121
+}

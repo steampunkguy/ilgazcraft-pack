@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "F": {
+      "item": "ae2:fluix_block"
+    },
+    "I": {
+      "item": "ae2:interface"
+    },
+    "A": {
+      "item": "advancedperipherals:peripheral_casing"
+    },
+    "L": {
+      "item": "ae2:logic_processor"
+    },
+    "C": {
+      "tag": "c:circuits/advanced"
+    }
+  },
+  "pattern": [
+    "FIF",
+    "IAI",
+    "LIC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedperipherals:me_bridge"
+  }
+}

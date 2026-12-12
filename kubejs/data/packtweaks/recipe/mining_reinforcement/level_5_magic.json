@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SRS",
+    "GNG",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "item": "malum:soul_stained_steel_ingot"
+    },
+    "R": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "G": {
+      "item": "malum:hallowed_gold_ingot"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "packtweaks:mining_reinforcement_5",
+    "count": 1
+  }
+}

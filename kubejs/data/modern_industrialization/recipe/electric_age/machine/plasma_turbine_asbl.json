@@ -1,0 +1,35 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "  tpt  ",
+    " R   R ",
+    "t  H  t",
+    "p  X  p",
+    "t  U  t",
+    " R   R ",
+    "  tpt  "
+  ],
+  "key": {
+    "t": {
+      "item": "modern_industrialization:superconductor_coil"
+    },
+    "p": {
+      "item": "modern_industrialization:quantum_circuit"
+    },
+    "R": {
+      "item": "modern_industrialization:titanium_rotor"
+    },
+    "H": {
+      "item": "modern_industrialization:quantum_machine_hull"
+    },
+    "X": {
+      "item": "nuclearcraft:extreme_ingot"
+    },
+    "U": {
+      "item": "ntmspace:raw_australium"
+    }
+  },
+  "result": {
+    "id": "modern_industrialization:plasma_turbine"
+  }
+}

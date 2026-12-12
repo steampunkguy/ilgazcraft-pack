@@ -1,0 +1,14 @@
+name = "Cultural Delights"
+filename = "culturaldelights-1.21.1-0.19.8.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "e4f9fbd0476c41999a41b7defd5c4d648bd4b4df"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9451798
+project-id = 574622

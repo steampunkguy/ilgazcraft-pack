@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "t": {
+      "tag": "c:ingots/tough_alloy"
+    },
+    "b": {
+      "item": "ae2:logic_processor"
+    },
+    "c": {
+      "item": "ae2:engineering_processor"
+    },
+    "d": {
+      "item": "ae2:energy_cell"
+    },
+    "e": {
+      "tag": "ae2:smart_dense_cable"
+    },
+    "a": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "item": "nuclearcraft:plate_advanced"
+    }
+  },
+  "pattern": [
+    "tbt",
+    "cde",
+    "aPa"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ae2:quantum_ring"
+  }
+}

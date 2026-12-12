@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "nameless_trinkets:dubious_dust"
+    },
+    "/": {
+      "item": "minecraft:blaze_rod"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "Q": {
+      "item": "twilightforest:naga_scale"
+    }
+  },
+  "pattern": [
+    "#G#",
+    "/Q/",
+    "#G#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "nameless_trinkets:glowing_dust"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "B": {
+      "item": "thaumaturge:stone_arcane"
+    },
+    "G": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "R": {
+      "item": "thaumaturge:vis_resonator"
+    },
+    "S": {
+      "item": "thaumaturge:slab_arcane_stone"
+    },
+    "T": {
+      "item": "thaumaturge:table_stone"
+    }
+  },
+  "pattern": [
+    "ISI",
+    "BRB",
+    "GTG"
+  ],
+  "research": {
+    "entry": "thaumaturge:base_auromancy",
+    "stage": 1
+  },
+  "result": {
+    "count": 1,
+    "id": "thaumaturge:focal_manipulator"
+  },
+  "vis": 100
+}

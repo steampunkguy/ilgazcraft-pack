@@ -1,0 +1,32 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "key": {
+    "O": {
+      "tag": "c:obsidians"
+    },
+    "I": {
+      "tag": "c:ingots/netherite"
+    },
+    "G": {
+      "item": "twilightforest:fiery_blood"
+    },
+    "P": {
+      "item": "oritech:processing_unit"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "E": {
+      "item": "ae2:engineering_processor"
+    }
+  },
+  "pattern": [
+    "OOIOO",
+    "GPCPG",
+    "OEOEO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "hostilenetworks:loot_fabricator"
+  }
+}

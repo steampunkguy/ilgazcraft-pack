@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "apothic_spawners"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apotheosis",
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "I": {
+      "item": "apotheosis:infused_spawner_rune"
+    },
+    "X": {
+      "item": "astralsorcery:resonating_gem"
+    }
+  },
+  "pattern": [
+    "EXE",
+    "EIE",
+    "EEE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apotheosis:echoing_spawner_rune"
+  }
+}
