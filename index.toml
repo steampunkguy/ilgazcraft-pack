@@ -16633,6 +16633,14 @@ file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/taiga_shop.
 hash = "c78ce739bd6c34e18ee678b7e42161b1b84c82e64b60753cda24fab428e095e3"
 
 [[files]]
+file = "kubejs/data/lightmanscurrency/structure/village/houses/idas_plains_gundam.nbt"
+hash = "9fffa73a3d2da3d78728ed858dc16bf149d0a2954037d32ca6734b1011b82036"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/structure/village/houses/idas_taiga_large_bank.nbt"
+hash = "ba4a6151b94f0005ffee381d86a2e38dd004d25fb17701b7e847b9e114da7982"
+
+[[files]]
 file = "kubejs/data/macabre/neoforge/biome_modifier/abhorrent_turret_biome_modifier.json"
 hash = "1ab114bc3a77d78154b53220e63ef40506854f94499e066d0f173f9fd1c517f9"
 
@@ -36297,7 +36305,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "180ae8b5c86b991c55f65bc564229f0c8b08e78f6a9e6246180b4adb411fdf6d"
+hash = "46e33d3c4bb99afd510957bbfa4c6935a34112cf4e4d26d51a473d1f99262a9b"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
