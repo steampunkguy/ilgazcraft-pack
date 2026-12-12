@@ -4,8 +4,7 @@
 // kubejs/data/packtweaks/recipe/veil_key.json (any Tier 2 magic metal, #packtweaks:veil_key_metals).
 StartupEvents.registry('item', function (event) {
   event.create('packtweaks:veil_key')
-    .texture('minecraft:item/echo_shard')
-    .color(0, 0xB48CFF)
+    .texture('packtweaks:item/veil_key')   // kubejs/assets/packtweaks/textures/item/veil_key.png (2026-12-12)
     .glow(true)
     .maxStackSize(1)
     .rarity('rare')

@@ -1,14 +1,10 @@
 # Written by pack_tools/keybinds/keymap.py: edit that, not this. packfixes applies each line once.
 key_gui.xaero_open_map:key.keyboard.m
 key_key.ftbchunks.map:key.keyboard.unknown
-key_key.genesis.world_map:key.keyboard.unknown
-key_key.recruits.map_screen_key:key.keyboard.m:ALT
 key_gui.xaero_waypoints_key:key.keyboard.u
 key_gui.xaero_new_waypoint:key.keyboard.u:ALT
 key_gui.xaero_enlarge_map:key.keyboard.z
 key_gui.xaero_minimap_settings:key.keyboard.apostrophe
-key_key.recruits.command_screen_key:key.keyboard.r:ALT
-key_key.recruits.team_screen_key:key.keyboard.f:ALT
 key_key.ad_astra.toggle_suit_flight:key.keyboard.v
 key_keybind.ironjetpacks.engine:key.keyboard.v
 key_key.modern_industrialization.toggle_flight:key.keyboard.v
@@ -190,7 +186,7 @@ key_key.antarchy.royal_inversion_toggle:key.keyboard.semicolon:ALT
 key_key.antarchy.royal_boundary:key.keyboard.slash:ALT
 key_key.create_thaumaturgy.aura_view_mode:key.keyboard.apostrophe:ALT
 key_key.create_thaumaturgy.aura_view_mark:key.keyboard.n:ALT
-key_key.draconicevolution.place_item:key.keyboard.c
+key_key.draconicevolution.place_item:key.keyboard.unknown
 key_key.jade.toggle_liquid:key.keyboard.unknown
 key_key.jade.narrate:key.keyboard.unknown
 key_placebo.toggleWings:key.keyboard.unknown

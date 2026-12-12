@@ -50,7 +50,7 @@
 	#Allow more grieflike April Fools pranks (default:false)
 	enableAprilFoolGriefPranks = false
 	#Display holiday messages during startup (default:true)
-	showHolidayMessages = true
+	showHolidayMessages = false
 	#Holiday Pet active month (default: 12)
 	# Default: 12
 	# Range: 1 ~ 12

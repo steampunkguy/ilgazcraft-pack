@@ -114,6 +114,14 @@ function vlArrival(server, level) {
   return [x, y, z]
 }
 
+// Cross-dimension teleport through the vanilla command: KubeJS hides getYRot/getXRot (playtest 2026-12-12, the key
+// failed with "Cannot find function getYRot"), and /tp keeps the player's facing anyway.
+function vlTeleport(server, player, dim, x, y, z) {
+  var id
+  try { id = String(player.getStringUuid()) } catch (e) { id = String(player.getStringUUID()) }
+  server.runCommandSilent('execute in ' + dim + ' run tp ' + id + ' ' + x + ' ' + y + ' ' + z)
+}
+
 ItemEvents.rightClicked('packtweaks:veil_key', function (event) {
   var player = event.player
   var server = event.server
@@ -125,13 +133,13 @@ ItemEvents.rightClicked('packtweaks:veil_key', function (event) {
       // back to where the player came from (or the Overworld spawn)
       var target = pd.contains('veil_ret_dim') ? server.getLevel(String(pd.getString('veil_ret_dim'))) : null
       if (target && pd.contains('veil_ret_y')) {
-        player.teleportToLevel(target, pd.getDouble('veil_ret_x'), pd.getDouble('veil_ret_y'), pd.getDouble('veil_ret_z'),
-          player.getYRot(), player.getXRot())
+        vlTeleport(server, player, String(pd.getString('veil_ret_dim')), pd.getDouble('veil_ret_x'), pd.getDouble('veil_ret_y'),
+          pd.getDouble('veil_ret_z'))
       } else {
         var ow = server.getOverworld()
         var sp = ow.getSharedSpawnPos()
         var sy = ow.getHeight(VL_Heightmap.MOTION_BLOCKING_NO_LEAVES, sp.getX(), sp.getZ())
-        player.teleportToLevel(ow, sp.getX() + 0.5, sy, sp.getZ() + 0.5, player.getYRot(), player.getXRot())
+        vlTeleport(server, player, 'minecraft:overworld', sp.getX() + 0.5, sy, sp.getZ() + 0.5)
       }
     } else {
       var veil = server.getLevel(VEIL_DIM)
@@ -141,13 +149,13 @@ ItemEvents.rightClicked('packtweaks:veil_key', function (event) {
       pd.putDouble('veil_ret_x', player.x)
       pd.putDouble('veil_ret_y', player.y)
       pd.putDouble('veil_ret_z', player.z)
-      player.teleportToLevel(veil, at[0] + 0.5, at[1], at[2] + 0.5, player.getYRot(), player.getXRot())
+      vlTeleport(server, player, VEIL_DIM, at[0] + 0.5, at[1], at[2] + 0.5)
       // the Tier 2 dimension lock (tier_locks_native.js) can cancel the trip: only greet players who arrived
       if (vlDimId(player.getLevel()) === VEIL_DIM) player.tell(Text.translate('message.packtweaks.veil_arrived'))
     }
     player.addItemCooldown(event.item.getItem(), 100)
-    event.cancel()
   } catch (e) {
     console.error('[packtweaks] Veil key failed: ' + e)
   }
+  event.cancel()   // outside the try: cancel() exits by throwing, which the catch would log as a failure
 })
