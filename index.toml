@@ -6330,7 +6330,7 @@ hash = "15e67a9c31409e748e88d276f530cad08c93f32b01e95f969dea610fd8cc7761"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "ee95c10bdce71c968355be3569d46f6ac5cdb705adfad141f46e2e64aa8c0edf"
+hash = "5ebeedc6ef6f4b0df2c665dc7e94925ad59ef7d44bdcb01d8b7f7a6c79162624"
 
 [[files]]
 file = "config/lithium.properties"
@@ -7678,7 +7678,7 @@ hash = "ce60ba4ebdbb1ba959f3ee6be206f84f2221b8dc436140c92cda412ef33f10e6"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
-hash = "91694a79fd7d4bc5833746cacd5c998f83373f9b00da7efd5dbde86478e1fc41"
+hash = "b96bb54657fdbddd286b024f93736fd4b2a1c38d6e4d6d0c12a260e40e49ebc6"
 
 [[files]]
 file = "config/sophisticatedcore-client.toml"
@@ -8499,6 +8499,10 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 [[files]]
 file = "kubejs/client_scripts/mining_level_tooltips.js"
 hash = "feb2e8f877b1ece995680f1d9d848c174a5cc21ad9eb939802a197b12d2ebd82"
+
+[[files]]
+file = "kubejs/client_scripts/perf_log.js"
+hash = "483c64bd9320463b4da761bfd90237670b2c1499622047335ccd1cbccfa21145"
 
 [[files]]
 file = "kubejs/client_scripts/quest_frames.js"
@@ -16631,6 +16635,78 @@ hash = "0fcb0d7abb562fe569e4b4f5d6100710a3483ea15cf295ce1adb9dfe18486e93"
 [[files]]
 file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/taiga_shop.json"
 hash = "c78ce739bd6c34e18ee678b7e42161b1b84c82e64b60753cda24fab428e095e3"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/boss/tier1.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/boss/tier2.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/boss/tier3.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/boss/tier4.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/boss/tier5.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/boss/tier6.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/chest/tier1.json"
+hash = "db833023a15f60c3dd0ad898fdd61472d2eb1f145cfce00e5c69bbfac88ed733"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/chest/tier2.json"
+hash = "db833023a15f60c3dd0ad898fdd61472d2eb1f145cfce00e5c69bbfac88ed733"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/chest/tier3.json"
+hash = "db833023a15f60c3dd0ad898fdd61472d2eb1f145cfce00e5c69bbfac88ed733"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/chest/tier4.json"
+hash = "db833023a15f60c3dd0ad898fdd61472d2eb1f145cfce00e5c69bbfac88ed733"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/chest/tier5.json"
+hash = "db833023a15f60c3dd0ad898fdd61472d2eb1f145cfce00e5c69bbfac88ed733"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/chest/tier6.json"
+hash = "db833023a15f60c3dd0ad898fdd61472d2eb1f145cfce00e5c69bbfac88ed733"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/entity/tier1.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/entity/tier2.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/entity/tier3.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/entity/tier4.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/entity/tier5.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
+
+[[files]]
+file = "kubejs/data/lightmanscurrency/loot_table/loot_addons/entity/tier6.json"
+hash = "12e052f39e0708cf546676ab1ec00499972c6402c722ecaa1d0d145ea9aafe54"
 
 [[files]]
 file = "kubejs/data/lightmanscurrency/structure/village/houses/idas_plains_gundam.nbt"
@@ -34825,8 +34901,16 @@ file = "kubejs/server_scripts/mob_scaling.js"
 hash = "d27ef55d3f5820b26c90f7b9faf2fe52397dfeefdbda7dcc2db8ccc9552d92aa"
 
 [[files]]
+file = "kubejs/server_scripts/perf_log.js"
+hash = "f84a135929291d3f3d05671c8ccdfd75749698f41be32be3f829f61f518a277d"
+
+[[files]]
 file = "kubejs/server_scripts/planet_hazards.js"
 hash = "9a829f8871faddcb49548dc43ae1d6f08ded2303cf26e9a860c2f1a6072ab4a5"
+
+[[files]]
+file = "kubejs/server_scripts/starting_backpack.js"
+hash = "c99ab54f4fd7cb8dc3d3eefba012ac7a74c886caac07d2548dac85ffb2df4ca4"
 
 [[files]]
 file = "kubejs/server_scripts/tier_locks.js"
@@ -34858,7 +34942,7 @@ hash = "b4443f88583644f38e8377d56ee9f8b49ce7d1613b0a16390d3a627184502134"
 
 [[files]]
 file = "kubejs/startup_scripts/combat_rules.js"
-hash = "f9eed6b013e9f24dd4e25168b42b3554f8cb1d9cb464c97d664da391a3b50b85"
+hash = "24fb1e7e6658f796394630aa6b5cd860913ad9beca090513615c70658ef043cd"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -34871,6 +34955,10 @@ hash = "00af8157eccbf55f57efcc03576f37bea90f6290347ed062ad768be33553095d"
 [[files]]
 file = "kubejs/startup_scripts/no_death_depletion.js"
 hash = "f9d82dddb8add98bedf85e0a118e7294643705c73557781cf498e0f02713170b"
+
+[[files]]
+file = "kubejs/startup_scripts/spawn_protection.js"
+hash = "fe10c500b8eeaec3a8fc193925fe74e698bf0a35c137c6fa6e43d65b75733faf"
 
 [[files]]
 file = "kubejs/startup_scripts/tier_locks_native.js"
@@ -35190,6 +35278,11 @@ hash = "fe90139fae3632cddec6f7f6b4e38ee0f204b47968cdfd5e65a3bae23b5dbed9"
 metafile = true
 
 [[files]]
+file = "mods/baguettelib.pw.toml"
+hash = "823961e97eff1f14b44459f752a3b01571703854246e0fb71475c2b72869ce06"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "76c138f0f000db07e9740cc57165597be4b7d8efcc2c7e2b4363281513bd7fe1"
 metafile = true
@@ -35422,6 +35515,11 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "e7cdcf71b0f6d41c53f1b5f0e24bd9ab850723fdb2263bca31bd13a1fd9e99ad"
+metafile = true
+
+[[files]]
+file = "mods/corpse-x-curios-api-compat.pw.toml"
+hash = "64feba24af7b4a1da4c8b53d1c171bf92a84f9498ba624e0492167de6e6fb2f9"
 metafile = true
 
 [[files]]
@@ -36494,7 +36592,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-chat-restrictions.pw.toml"
-hash = "2aab68d002ee4da1f5e7bbaf8953cb28ebc62eb205ace2244291af4f927649f6"
+hash = "d2b1d4b8ea6e58d0c2d4b91b65044eaecde2f753b0d4ff48353cc6217004112e"
 metafile = true
 
 [[files]]

@@ -104,9 +104,10 @@ try {
       var target = event.getEntity()
       if (!target || !target.isPlayer()) return
       var src = event.getSource()
-      var mob = src.getEntity()
+      var mob = crSourceEntity(src) // KubeJS renames getEntity to getActual
       if (!mob || !mob.isLiving || !mob.isLiving() || mob.isPlayer()) return
-      var direct = src.getDirectEntity()
+      var direct = null
+      try { direct = typeof src.getImmediate === 'function' ? src.getImmediate() : src.getDirectEntity() } catch (x) {}
       if (direct != null && direct.getId() == mob.getId()) { // Rhino wrappers: compare ids, not objects
         var ad = mob.getAttribute(CR_Attributes.ATTACK_DAMAGE)
         if (ad != null && ad.getModifier(CR_TIER_DMG) != null) return // melee: the attribute already did it

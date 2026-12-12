@@ -166,32 +166,32 @@ debugLevel=0
 	#Leave blank ("") to not spawn T1 loot.
 	#Applies to loot table loot type "lightmanscurrency:configured_item" with "tier":1, which is used in all "lightmanscurrency:loot_addons" loot tables configured below.
 	#Default: "lightmanscurrency:coin_copper"
-	lootItemT1=""
+	lootItemT1="lightmanscurrency:coin_copper"
 	#T2 loot item.
 	#Leave blank ("") to not spawn T2 loot.
 	#Applies to loot table loot type "lightmanscurrency:configured_item" with "tier":2, which is used in all "lightmanscurrency:loot_addons" loot tables configured below.
 	#Default: "lightmanscurrency:coin_iron"
-	lootItemT2=""
+	lootItemT2="lightmanscurrency:coin_iron"
 	#T3 loot item.
 	#Leave blank ("") to not spawn T3 loot.
 	#Applies to loot table loot type "lightmanscurrency:configured_item" with "tier":3, which is used in all "lightmanscurrency:loot_addons" loot tables configured below.
 	#Default: "lightmanscurrency:coin_gold"
-	lootItemT3=""
+	lootItemT3="lightmanscurrency:coin_gold"
 	#T4 loot item.
 	#Leave blank ("") to not spawn T4 loot.
 	#Applies to loot table loot type "lightmanscurrency:configured_item" with "tier":4, which is used in all "lightmanscurrency:loot_addons" loot tables configured below.
 	#Default: "lightmanscurrency:coin_emerald"
-	lootItemT4=""
+	lootItemT4="lightmanscurrency:coin_emerald"
 	#T5 loot item.
 	#Leave blank ("") to not spawn T5 loot.
 	#Applies to loot table loot type "lightmanscurrency:configured_item" with "tier":5, which is used in all "lightmanscurrency:loot_addons" loot tables configured below.
 	#Default: "lightmanscurrency:coin_diamond"
-	lootItemT5=""
+	lootItemT5="lightmanscurrency:coin_diamond"
 	#T6 loot item.
 	#Leave blank ("") to not spawn T6 loot.
 	#Applies to loot table loot type "lightmanscurrency:configured_item" with "tier":6, which is used in all "lightmanscurrency:loot_addons" loot tables configured below.
 	#Default: "lightmanscurrency:coin_netherite"
-	lootItemT6=""
+	lootItemT6="lightmanscurrency:coin_netherite"
 	#Entity Loot Settings.
 	[loot.entities]
 		#Whether coins can be dropped by entities.
