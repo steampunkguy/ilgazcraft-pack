@@ -21,7 +21,7 @@
 	#- Default: When certain mods are installed, Space Shard will be banned
 	#- Deny: Space Shard is banned
 	#Allowed Values: ALLOW, DEFAULT, DENY
-	spaceShardDrop = "DEFAULT"
+	spaceShardDrop = "DENY"
 
 [fire_charge]
 	# Default: 60

@@ -1,0 +1,92 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "type": "l2core:enchantment",
+      "enchantment": "minecraft:efficiency",
+      "minLevel": 1
+    },
+    "B": {
+      "item": "minecraft:stone_hoe"
+    },
+    "D": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "E": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Z": [
+      {
+        "tag": "c:ingots/steel"
+      },
+      {
+        "tag": "c:plates/steel"
+      },
+      {
+        "tag": "c:ingots/brass"
+      },
+      {
+        "item": "create:brass_casing"
+      },
+      {
+        "item": "create:precision_mechanism"
+      },
+      {
+        "item": "create:electron_tube"
+      },
+      {
+        "item": "create:sturdy_sheet"
+      },
+      {
+        "item": "immersiveengineering:component_steel"
+      },
+      {
+        "item": "tfmg:steel_mechanism"
+      },
+      {
+        "item": "actuallyadditions:empowered_restonia_crystal"
+      },
+      {
+        "item": "embers:dawnstone_ingot"
+      },
+      {
+        "item": "naturesaura:infused_iron"
+      },
+      {
+        "item": "naturesaura:sky_ingot"
+      },
+      {
+        "item": "eidolon_repraised:pewter_ingot"
+      },
+      {
+        "tag": "c:ingots/arcane_gold"
+      },
+      {
+        "item": "eidolon_repraised:lesser_soul_gem"
+      },
+      {
+        "item": "aether:zanite_gemstone"
+      },
+      {
+        "item": "aether:enchanted_gravitite"
+      }
+    ]
+  },
+  "pattern": [
+    "EZE",
+    "DAD",
+    "BBB"
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "l2complements:planar_mining": 1
+        }
+      }
+    },
+    "count": 1,
+    "id": "minecraft:enchanted_book"
+  }
+}

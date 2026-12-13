@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "type": "l2core:enchantment",
+      "enchantment": "minecraft:efficiency",
+      "minLevel": 2
+    },
+    "B": {
+      "item": "minecraft:iron_shovel"
+    },
+    "D": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "E": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Z": [
+      {
+        "item": "botania:manasteel_ingot"
+      },
+      {
+        "item": "botania:rune_mana"
+      },
+      {
+        "item": "botania:terrasteel_ingot"
+      },
+      {
+        "item": "forbidden_arcanus:deorum_ingot"
+      },
+      {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      {
+        "item": "modern_industrialization:electronic_circuit"
+      },
+      {
+        "item": "modern_industrialization:motor"
+      },
+      {
+        "item": "occultism:afrit_essence"
+      },
+      {
+        "item": "tfmg:capacitor"
+      },
+      {
+        "item": "tfmg:transistor"
+      },
+      {
+        "item": "thaumaturge:mechanism_simple"
+      },
+      {
+        "item": "twilightforest:ironwood_ingot"
+      },
+      {
+        "item": "twilightforest:naga_scale"
+      }
+    ]
+  },
+  "pattern": [
+    " ZE",
+    "DAB",
+    " DE"
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "l2complements:drilling": 2
+        }
+      }
+    },
+    "count": 1,
+    "id": "minecraft:enchanted_book"
+  }
+}

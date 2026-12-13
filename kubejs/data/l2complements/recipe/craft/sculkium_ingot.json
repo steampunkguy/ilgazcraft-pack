@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "l2complements:warden_bone_shard"
+    },
+    {
+      "item": "l2complements:warden_bone_shard"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    [
+      {
+        "item": "mekanism:alloy_infused"
+      },
+      {
+        "tag": "c:circuits/advanced"
+      },
+      {
+        "item": "mekanism:hdpe_sheet"
+      },
+      {
+        "tag": "c:ingots/energetic_alloy"
+      },
+      {
+        "tag": "c:ingots/dark_steel"
+      },
+      {
+        "item": "oritech:processing_unit"
+      },
+      {
+        "item": "ae2:logic_processor"
+      },
+      {
+        "item": "ae2:engineering_processor"
+      },
+      {
+        "item": "astralsorcery:resonating_gem"
+      },
+      {
+        "item": "neovitae:tabula_animata"
+      },
+      {
+        "item": "neovitae:spiritus_gem_lesser"
+      },
+      {
+        "item": "malum:soul_stained_steel_ingot"
+      },
+      {
+        "item": "malum:hallowed_gold_ingot"
+      },
+      {
+        "item": "witchery:golden_thread"
+      },
+      {
+        "item": "undergarden:forgotten_ingot"
+      },
+      {
+        "item": "undergarden:froststeel_ingot"
+      },
+      {
+        "item": "deeperdarker:soul_crystal"
+      },
+      {
+        "item": "twilightforest:fiery_ingot"
+      },
+      {
+        "item": "twilightforest:carminite"
+      }
+    ]
+  ],
+  "result": {
+    "count": 2,
+    "id": "l2complements:sculkium_ingot"
+  }
+}

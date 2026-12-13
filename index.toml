@@ -10866,7 +10866,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "8a470a00aaa53cd60263fdc1843478202bbf06bd63c17948c979d976adcebf24"
+hash = "096dd33fbd4f1bfc928d26af5cf7242c2de66b0afb07165d1fc706b7de2ea8fa"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -10878,7 +10878,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "941c390930be1df161343e9b01beba6c935fbf437aab21a52253cf387747a467"
+hash = "753fe14a4b8d218df7910d24cad29423b57e1d0178741a8d0e34dddbb1211900"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -12834,11 +12834,11 @@ hash = "258eac38562c7d5ed21c6cdf1241d9dc729c4e12003d95c5e6ff9bb660166238"
 
 [[files]]
 file = "config/l2configs/l2complements-common.toml"
-hash = "dc145c2c0939b4e3bfad9dc983ca805b64b55046446d30495e15c5e3cb9e6635"
+hash = "5da4cecd4a3eee3562e04792cb396187548d373c39f549912104fc95d00f592c"
 
 [[files]]
 file = "config/l2configs/l2complements-server.toml"
-hash = "b0d66f7e974f4a1aa9441647cd54a1c0f02b9cac575de0d9a51cedd9e746b87a"
+hash = "610434e4c895f67dc034fe490d84f002419d9f853e0c1d99495d98c61561aae3"
 
 [[files]]
 file = "config/l2configs/l2core-client.toml"
@@ -12854,7 +12854,7 @@ hash = "fddc597deb641b98e13121577b197851d0451caa46b3f94f0cffa5ce07d31ed7"
 
 [[files]]
 file = "config/l2configs/l2hostility-server.toml"
-hash = "b3863d499e4fb9d0ee6e9d4f20f83f1a756c273b93f04ae5dbd49397caf9a8d6"
+hash = "622988cadd812c5b0ab8ed68782101c1298de7eecedf6bf5591d5dbd71cd11d0"
 
 [[files]]
 file = "config/l2configs/l2itemselector-client.toml"
@@ -19893,6 +19893,10 @@ file = "kubejs/data/goetydelight/worldgen/structure_set/ectoplasmic_melon_fields
 hash = "275fe42d2c0aad8b5e864d16565934f23118ce313bd1983c92ede1b14bda5a4c"
 
 [[files]]
+file = "kubejs/data/goetyhostility/loot_table/entities/wildfire.json"
+hash = "3bed3d99e697618f42411ae8aa1db2edf0429f2e913c8cf122aa1dd5b5778814"
+
+[[files]]
 file = "kubejs/data/goetyhostility/worldgen/structure/raging_inferno.json"
 hash = "c8a7caca00f02554fbbb95a3890343f6894b4fd321404e34d2bb0a35767366a8"
 
@@ -23377,8 +23381,24 @@ file = "kubejs/data/l2complements/recipe/craft/eternal_totem_of_dream.json"
 hash = "2ab0d8e24554ba03dc2b986a5184b8c4da6aa673b6faf47b3ea762316deb0b82"
 
 [[files]]
+file = "kubejs/data/l2complements/recipe/craft/eternal_upgrade_smithing_template.json"
+hash = "9efd83c94bb0249089ed66e9b2d6920a3ef1bb2a6d1aa6e96566d000310eb5de"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/craft/eternium_ingot.json"
+hash = "2d190398cac6385c64d4a55da681310f14a92cd118f3cb0217134bbd5f06fe00"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/craft/hellfire_wand.json"
+hash = "05476011b7e03c051243c00de22072e298ca1b7d1b71a2aeedab19b4283d7266"
+
+[[files]]
 file = "kubejs/data/l2complements/recipe/craft/reinforced_warp_stone.json"
 hash = "c6b7fecd0d11062ab96b48484a65a96437519bbb3bcee3edfca4b47936555aa5"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/craft/sculkium_ingot.json"
+hash = "b237456faeeddf13cd7bee8307498b1f6a3bdd3e7b1db00e37198269c8b8c7bd"
 
 [[files]]
 file = "kubejs/data/l2complements/recipe/diffusion/diffusion/deepslate_diamond_ore.json"
@@ -23417,20 +23437,156 @@ file = "kubejs/data/l2complements/recipe/diffusion/diffusion/redstone_ore.json"
 hash = "a99f9452665ca41b961b7fa6db652fb2c59169ec1fcc91c776e49d5ef957796f"
 
 [[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/cubic_mining.json"
+hash = "29e897fcc5711fb7f3c82ae3f5d9f6c6e666753fa77820d25b1c591d343d1ed8"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/cubic_mining_2.json"
+hash = "ab7bbb4ae541a3a1d45db8fe9586cac35a82b5f9f754fcb2cae31f979032067e"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/cubic_mining_3.json"
+hash = "a36e74d58cdbe65c2bff6bdc33f5c3ce8f7721ffdd5b0868d45222bb36729d65"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/drilling.json"
+hash = "f6326a334e36810da9fa53c30f192256b4782a73c08fbd4631ba58742fafde77"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/drilling_2.json"
+hash = "4da4fc0ce040983cafa757419783042b9cd650850a013ea0577230766e515db9"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/drilling_3.json"
+hash = "142b901850914b089ba6dd0bb46ba51b033ca181c301c695ccedfd7faee0ebf1"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/ender_transport.json"
+hash = "4ec3c2c9a69f4392d5e033a95de745ebc624d1794ecff4f9f3e6c51bd0f37d24"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/environment_immunity.json"
+hash = "ffb3cdd6fe0c5aba3a612b46c388f0d3205754cbe5a58f298a1089b1555a43b0"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/explosion_immunity.json"
+hash = "34c00f45f4e51c02d9e0b9e185e8d584db9857fd1ae6956fc8ffcf5d9d979303"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/fire_immunity.json"
+hash = "ec4efcee12f0991849be0d8b17e5036d5a8e50effc759de41188e013094c31c9"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/magic_immunity.json"
+hash = "16a9085c3e00007a9c8b1d54d99f6f029e03a8ca314d2deda8a40e0b098a9441"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/planar_mining.json"
+hash = "367e48a3f2741f20d4d7c9280de4c9b384cd54df2dbe4df9820194d6816ac428"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/planar_mining_2.json"
+hash = "e0f7d03ce74354d36d9d64acee0664be38182b2b1338c8f55acbf2d8975924a8"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/planar_mining_3.json"
+hash = "8543e0174b929808cf37d66ea3497ed316acd7d2f155f965e343b16a587d7ae9"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/projectile_immunity.json"
+hash = "dfe22903d6d3270b8829888666587c08e15fede1444ade24dc554d2fc421b28c"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/smart_planar_mining.json"
+hash = "75dcef83b314c30f70199c855a7d7d90e9dfd3ac4f1109850179cb2cba7a9ddc"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/tree_chopper.json"
+hash = "6d4d026e9c3d2ee84c1a6a4a717602db641777277460675c47aad795d40db83a"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/vien_mining.json"
+hash = "3bf5a6316e556175a27308509041be07cba1a407385db4d34057127c8c75d731"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/vien_mining_2.json"
+hash = "4e32ebbdde91cfd065e1c02e544da57eafa8181a3441ea12a8c13608a25fa274"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/enchantments/vien_mining_3.json"
+hash = "79531c05a84bdfb9f7ad6d61ea5e1ebd7a38b2fea1a17a86ef4e814af5a085e4"
+
+[[files]]
 file = "kubejs/data/l2complements/recipe/vanilla/renew/elytra.json"
 hash = "ba833b96bb9e73ccee6aed9b88248cee2ca7f995c75ebe8b5b54f2a44116ac18"
+
+[[files]]
+file = "kubejs/data/l2hostility/loot_modifiers/tank_drop_diamond.json"
+hash = "0a1d1c2dabb4f8e4018eb637c6f71b893da439313178f8a7d62ad9da8b98d054"
+
+[[files]]
+file = "kubejs/data/l2hostility/loot_modifiers/tank_drop_netherite_scrap.json"
+hash = "5786172f971d1bb88bb9a05fc4154db7fd331a703322d97449f71ac3b0777a83"
+
+[[files]]
+file = "kubejs/data/l2hostility/loot_modifiers/undying_drop_totem_of_undying.json"
+hash = "f04b65c926294d2203ce138f6ce61b3971cf3b6ccf973e578649c176cbefef39"
+
+[[files]]
+file = "kubejs/data/l2hostility/loot_modifiers/wither_drop_wither_skeleton_skull.json"
+hash = "7d4c421bca016e66960ac4ced7c3ba74078160e594044d9a7d7b3ba124412af9"
 
 [[files]]
 file = "kubejs/data/l2hostility/recipe/abrahadabra.json"
 hash = "de9cf885a1d13921199203b859dca09e0d12566ab4bc42a3d4c98e54e5fbfdc1"
 
 [[files]]
+file = "kubejs/data/l2hostility/recipe/alpha_yeti_boss_spawner.json"
+hash = "64f647538b76c4a1633d84f74dcc913eb2b23a133c11fa846a40df71c29d4668"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/book_of_omniscience.json"
+hash = "648b610a351cd0ee40f35da4c189d26b2b116544b4121690d6c390f1c4159057"
+
+[[files]]
 file = "kubejs/data/l2hostility/recipe/chaos_ingot.json"
 hash = "00b8b5cacdf09ac258f13a7dff52a9adeef49957c6b5f86739fa19decf110a4a"
 
 [[files]]
+file = "kubejs/data/l2hostility/recipe/curse_of_lust.json"
+hash = "2a453efe8fdf875412ea7424ec1e2bd929595e224d25c49eaf75f52cb2c5dc2c"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/eternal_witch_charge.json"
+hash = "ef290526c93602b4ca6047da11672f96af76f9648ada0d990ba6035bedd38989"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/hydra_boss_spawner.json"
+hash = "ecc9a0ea6bc394fa5e9ddd0d60b5dd4d410be65f16b854e069a34d6af43df997"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/infinity_glove.json"
+hash = "2fed093fd7041582ef7472efd7fe223df28bf1e4845b01dc4a1b8ca0505dcf44"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/knight_phantom_boss_spawner.json"
+hash = "6d9f25a97a6042c57d9e9e7826bdf8878abcd25df4874c5064a85994b432a4b9"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/lich_boss_spawner.json"
+hash = "b87b9da3433da86ef44886df4622e09900fe9193d85dda2ff7ff390f421f61a8"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/minoshroom_boss_spawner.json"
+hash = "ead3400797a41362cf0090b85167b251fcc5be7c5bad65c7858ced5b8866a5f2"
+
+[[files]]
 file = "kubejs/data/l2hostility/recipe/miracle_ingot.json"
 hash = "6bf98378bd300c68866dd01aa5eef9da07ea2cb9202075bdf4f60f4d8b2f0575"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/naga_boss_spawner.json"
+hash = "df8b4ff69fde95df173f086f7113ea09905a820e71d7c5baa90e96acc470cc96"
 
 [[files]]
 file = "kubejs/data/l2hostility/recipe/platinum_star.json"
@@ -23445,8 +23601,24 @@ file = "kubejs/data/l2hostility/recipe/ring_of_healing.json"
 hash = "6e2feba37863a41aea6135a558f30b94f6436ee176e1d324c1310e802ef9254d"
 
 [[files]]
+file = "kubejs/data/l2hostility/recipe/ring_of_incarceration.json"
+hash = "572513a5fbf2afef63c8d05ff390acedfba411da7840458739eadd703ed4bcb6"
+
+[[files]]
 file = "kubejs/data/l2hostility/recipe/ring_of_life.json"
 hash = "7f5a98db9ca85a198fe3686328ee149687e4096d6d54129c737ab70d65145a75"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/snow_queen_boss_spawner.json"
+hash = "3c7b544b0c7b523faab00b40700cbf346f31892f08d0d71cd1aded68d6f89b38"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/triple_strip_cape.json"
+hash = "1f7aa13f16cfb0756aecd11c1ec7fb9744a7e8e8d46318a5d1e2cd50ba428b79"
+
+[[files]]
+file = "kubejs/data/l2hostility/recipe/ur_ghast_boss_spawner.json"
+hash = "f2e53a63f6691cef10a1b545bfe631aa56a66bf82800044f09a84d07c4ac74ff"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/ancient_stronghold_biomes.json"
@@ -23495,6 +23667,10 @@ hash = "79d3072db312c0148d888cb9dbe2e9bff6bcdf13d05e49c4d63c5dc727f2fa0a"
 [[files]]
 file = "kubejs/data/legendary_monsters/worldgen/structure_set/ruined_pyramid.json"
 hash = "4cbede661c6a95b3b3ea31903ee5a82ab068928c5347c6430a2b6a66fa0b0147"
+
+[[files]]
+file = "kubejs/data/let_it_walk/recipe/crafting/jet_foot.json"
+hash = "7d1fe7939b0b60011a06bb036a4d9de249a8400f0e39f800d59f72abe0373727"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_2.json"
@@ -39425,6 +39601,18 @@ file = "kubejs/data/thaumaturge/data_maps/item/base_aspects.json"
 hash = "14ab1dcfa908ba5b6f49ba2b9f042c2980aa22bb1bb37ff634e893fe608ddd1b"
 
 [[files]]
+file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_common.json"
+hash = "8c03e69a89a73f2362095e2359d1420b65fbdfd607b38cca699be15a5ff47dd3"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_rare.json"
+hash = "def334798385ea74a5ec96976d15e47ae230667aeb01b1cba426326783b8eb83"
+
+[[files]]
+file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_uncommon.json"
+hash = "8dc4f205d5e64a865f1bef908f4f732fca10f2a7c1a8e9b26e7ad286da0f1d73"
+
+[[files]]
 file = "kubejs/data/thaumaturge/recipe/arcane_workbench/arcane_key_gold.json"
 hash = "391812d4966780d29d9cfc2f65506df091934135be0aff2cce785f3b7872aa16"
 
@@ -40781,6 +40969,11 @@ hash = "b68dbc0eddef7d31e3df7abd377b39ceff37cf58cc5d8a3ab93e1b7eee4d1f28"
 metafile = true
 
 [[files]]
+file = "mods/dashpanels.pw.toml"
+hash = "48b53daeab2b81c8dd4c7b6b8b34dad3c9c65e167c745727555a0f500d43321a"
+metafile = true
+
+[[files]]
 file = "mods/datapack-anvil.pw.toml"
 hash = "ec519f6de27bb7cdc17d70cb8460c52812be63c9457f6d2935ea490816356d5a"
 metafile = true
@@ -41451,8 +41644,18 @@ hash = "78f7200d38796dc345be4eea08fe245a8cbcd67c09f1d6d0143e38a209b711ea"
 metafile = true
 
 [[files]]
+file = "mods/let-it-walk-propulsion-fix.pw.toml"
+hash = "e7931f3e1b431719f3058474e0cd1a70fdd36dcbe7995934cd349ad81e1b8ec1"
+metafile = true
+
+[[files]]
+file = "mods/let-it-walk.pw.toml"
+hash = "d8d9934dea3bd3c11da85875e6416990ce81c5aef90057cfe5debf613a4b42d5"
+metafile = true
+
+[[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "a9554351a92ba131257cbbfadb6e04aba1e52dc2bbe2eb7cf754e3278d49f83f"
+hash = "dc09e2647a01753587a8320687af3634ef939dc06a99eac67d3eea3c0ab679ce"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

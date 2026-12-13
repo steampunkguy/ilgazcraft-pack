@@ -19,7 +19,7 @@ enableEquipmentDatapack = true
 	drownedTridentChancePerLevel = 0.005
 	# Default: 10
 	# Range: 0 ~ 1000
-	dimensionFactor = 10
+	dimensionFactor = 1
 	# Default: 0.003
 	# Range: 0.0 ~ 1000.0
 	distanceFactor = 0.0
@@ -64,7 +64,7 @@ enableEquipmentDatapack = true
 	dropRateFromSpawner = 0.5
 	# Default: 0.085
 	# Range: 0.0 ~ 1.0
-	equipmentDropRate = 0.085
+	equipmentDropRate = 0.0
 	# Default: 9
 	# Range: 1 ~ 100
 	maxTraitCount = 9
@@ -176,7 +176,7 @@ enableEquipmentDatapack = true
 	nidhoggurExtraLevel = 100
 	# Default: 0.005
 	# Range: 0.0 ~ 10.0
-	nidhoggurDropFactor = 0.005
+	nidhoggurDropFactor = 0.0
 	nidhoggurCapAtItemMaxStack = true
 	bookOfReprintSpread = false
 	# Default: 0.8
@@ -390,7 +390,7 @@ enableEquipmentDatapack = true
 	allow_teleport = true
 	allow_repelling = true
 	allow_pulling = true
-	allow_reprint = true
+	allow_reprint = false
 	allow_killer_aura = true
 	allow_ragnarok = true
 	allow_master = true

@@ -6,4 +6,4 @@
 	#Allow tools to be upgraded from tools with same type but different materials
 	enableToolRecraftRecipe = true
 	#Allow spawn eggs to be crafted with L2Complements materials
-	enableSpawnEggRecipe = true
+	enableSpawnEggRecipe = false

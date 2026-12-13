@@ -1,0 +1,95 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "l2complements:void_eye"
+    },
+    "2": {
+      "type": "l2core:enchantment",
+      "enchantment": "minecraft:protection",
+      "minLevel": 4
+    },
+    "B": {
+      "item": "l2complements:resonant_feather"
+    },
+    "C": {
+      "item": "l2complements:force_field"
+    },
+    "Z": [
+      {
+        "item": "hbm:rocket_fuel"
+      },
+      {
+        "item": "hbm:circuit_advanced"
+      },
+      {
+        "item": "hbm:plate_desh"
+      },
+      {
+        "item": "nuclearcraft:plate_advanced"
+      },
+      {
+        "item": "nuclearcraft:tough_alloy_ingot"
+      },
+      {
+        "item": "mekanism:pellet_polonium"
+      },
+      {
+        "item": "irons_spellbooks:fire_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:ice_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:lightning_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:holy_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:ender_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:blood_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:evocation_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:nature_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:mana_upgrade_orb"
+      },
+      {
+        "item": "mahoutsukai:mana_circuit"
+      },
+      {
+        "item": "neovitae:tabula_aetherea"
+      },
+      {
+        "item": "cataclysm:ignitium_ingot"
+      },
+      {
+        "item": "cataclysm:monstrous_horn"
+      }
+    ]
+  },
+  "pattern": [
+    "1B1",
+    "BCB",
+    "2Z2"
+  ],
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "l2complements:magic_immunity": 1
+        }
+      }
+    },
+    "count": 1,
+    "id": "minecraft:enchanted_book"
+  }
+}

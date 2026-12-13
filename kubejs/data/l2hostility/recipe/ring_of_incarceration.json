@@ -1,0 +1,89 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "l2hostility:slowness"
+    },
+    "2": {
+      "item": "l2hostility:freezing"
+    },
+    "A": {
+      "item": "l2hostility:killer_aura"
+    },
+    "B": {
+      "item": "l2complements:blackstone_core"
+    },
+    "I": {
+      "item": "l2hostility:chaos_ingot"
+    },
+    "Z": [
+      {
+        "item": "hbm:rocket_fuel"
+      },
+      {
+        "item": "hbm:circuit_advanced"
+      },
+      {
+        "item": "hbm:plate_desh"
+      },
+      {
+        "item": "nuclearcraft:plate_advanced"
+      },
+      {
+        "item": "nuclearcraft:tough_alloy_ingot"
+      },
+      {
+        "item": "mekanism:pellet_polonium"
+      },
+      {
+        "item": "irons_spellbooks:fire_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:ice_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:lightning_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:holy_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:ender_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:blood_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:evocation_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:nature_upgrade_orb"
+      },
+      {
+        "item": "irons_spellbooks:mana_upgrade_orb"
+      },
+      {
+        "item": "mahoutsukai:mana_circuit"
+      },
+      {
+        "item": "neovitae:tabula_aetherea"
+      },
+      {
+        "item": "cataclysm:ignitium_ingot"
+      },
+      {
+        "item": "cataclysm:monstrous_horn"
+      }
+    ]
+  },
+  "pattern": [
+    "BAB",
+    "1I2",
+    "BZB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "l2hostility:ring_of_incarceration"
+  }
+}
