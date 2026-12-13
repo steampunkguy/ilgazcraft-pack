@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "cd51057cdd2dfd6fdb9db34c4300594c36194ea04066a5cabaa67fce24d93302"
+hash = "141fb812783371c876b5df1490fbcc22c709a6c7a69cc6010f0efe316333af0a"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "f92a22db9236062681b98d08b778a6bcd394e6ea8ea2f9cb0634b9cf7fe44b1f"
+hash = "bc2c2bd8431d27a4889767af0c1dd4c6dbf8eabfc3770010376672382a80d77f"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -9065,6 +9065,14 @@ file = "kubejs/data/ae2/tags/worldgen/biome/has_meteorites.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
+file = "kubejs/data/aether/weapon_attributes/hammer_of_kingbdogz.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/aether/weapon_attributes/pig_slayer.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
 file = "kubejs/data/alchemistry/recipe/combiner.json"
 hash = "702b16289643aad23869c95f078d882b18b7a905bc966ff0463ca01be1aebfbe"
 
@@ -9101,6 +9109,22 @@ file = "kubejs/data/alexscaves/recipe/rainbounce_boots.json"
 hash = "7bdd65e08f17b69f84a96bf6d6667e2af90164fdd6cbe0f2efe39e051f5220e1"
 
 [[files]]
+file = "kubejs/data/alexscaves/weapon_attributes/extinction_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/alexscaves/weapon_attributes/galena_gauntlet.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
+
+[[files]]
+file = "kubejs/data/alexscaves/weapon_attributes/ortholance.json"
+hash = "69fc57cd5ba21e6a471af953dda526dd1f6e5c93fc14e15ff4de5844f9724edd"
+
+[[files]]
+file = "kubejs/data/alexscaves/weapon_attributes/primitive_club.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
 file = "kubejs/data/alexsmobs/recipe/flying_fish_boots.json"
 hash = "5ea4514b5099546b6449c9afb307ad6e5542cd5758bc553e2c347a6496ee0a61"
 
@@ -9119,6 +9143,10 @@ hash = "42d27226e7f02a30fbf96c1f5e9ba02b5ceb21ecb41262b4a94fd0e4d78187e7"
 [[files]]
 file = "kubejs/data/alexsmobs/recipe/tarantula_hawk_elytra.json"
 hash = "dd6aa1d7f698047bb2bef1ec0cda80cfd3db796e38c919e4ab935843edba0e56"
+
+[[files]]
+file = "kubejs/data/alexsmobs/weapon_attributes/tendon_whip.json"
+hash = "85b903eb799b6e1708874c83389229ad2c7bdff05ef9af767657aeb6e2746594"
 
 [[files]]
 file = "kubejs/data/antarchy/loot_table/chests/fallen_kingdom_castle/treasure.json"
@@ -9485,6 +9513,10 @@ file = "kubejs/data/aquaculture/recipe/neptunium_sword.json"
 hash = "9408bf746947a251113b0bad589cd2a2f86b6b70a8115b6770b2859f9a61e69c"
 
 [[files]]
+file = "kubejs/data/aquamirae/weapon_attributes/dreadwake.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
 file = "kubejs/data/aquamirae/worldgen/structure/pirate_ship.json"
 hash = "3c8296b3709871f7e88a710ebeb725edac2e07ccd8797cd37e915a5ca235ec18"
 
@@ -9625,6 +9657,10 @@ file = "kubejs/data/ars_zero/worldgen/structure_set/necropolis.json"
 hash = "52941730d9e571a95aab0b54ae786b81c97a7ca0c9dcf93849e257a591d1261b"
 
 [[files]]
+file = "kubejs/data/arsdelight/weapon_attributes/enchanters_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
 file = "kubejs/data/artifacts/loot_table/items/aqua_dashers.json"
 hash = "090e1d47693d08c9c71bb65bd643df056b4f9348d31c3348a4649181673ec453"
 
@@ -9747,6 +9783,10 @@ hash = "820b1fedc6e7e3062f0276d67cae0dc62b9e48b29d360e4e56a483bc656fcd01"
 [[files]]
 file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/yeti_hideout.json"
 hash = "c872f11f5a8370f1d86c86842e87deffd60124e568f4d24123d8389b1b3bf697"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/weapon_attributes/sandworm_gauntlet.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
 
 [[files]]
 file = "kubejs/data/block_factorys_bosses/worldgen/structure_set/dragon_tower.json"
@@ -9923,6 +9963,10 @@ hash = "9bd7e7e9a68abb30da5f1ba47acdcea2c48b5ef80bb5e1fc122a551fe1f4fdc9"
 [[files]]
 file = "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_lumberjack_biome_modifier.json"
 hash = "ee93d12182bd7c201d6c659b9e3b3fc653c2286ca59c12586c252713ae794142"
+
+[[files]]
+file = "kubejs/data/born_in_chaos_v1/weapon_attributes/supreme_measure.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
 
 [[files]]
 file = "kubejs/data/born_in_chaos_v1/worldgen/structure/clown_caravan_plains.json"
@@ -10203,6 +10247,10 @@ hash = "c872f11f5a8370f1d86c86842e87deffd60124e568f4d24123d8389b1b3bf697"
 [[files]]
 file = "kubejs/data/bosses_of_mass_destruction/tags/worldgen/biome/has_structure/void_blossom.json"
 hash = "99e4e73411fdb99e6f8ab63bd4cd3ff0f89ec5366834c5d16278c2c03b9f28a3"
+
+[[files]]
+file = "kubejs/data/bosses_of_mass_destruction/weapon_attributes/earthdive_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
 
 [[files]]
 file = "kubejs/data/bosses_of_mass_destruction/worldgen/structure_set/lich_tower.json"
@@ -10579,6 +10627,38 @@ hash = "aba339a7f1e008a489a5d7a5a791bf3c5e7c713eb34b25d213675e9ec298d954"
 [[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/sunken_city_biomes.json"
 hash = "c87526e5eca744fa38492e4d389fab70f93fce03cb300c4b76551cde0da47154"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/ancient_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/coral_bardiche.json"
+hash = "0a6023bdd97fd82ae544a44d27e93c0139b8fea542e6debef764e0acce1a9c1b"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/coral_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/gauntlet_of_bulwark.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/gauntlet_of_guard.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/gauntlet_of_maelstrom.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/khopesh.json"
+hash = "2a7a6dd310b94f5cd90fe0d0b4d7f2a93b197f97ebd5e7999e77bfed0ac08328"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/tidal_claws.json"
+hash = "0f66d18f01883e0fc74782acaf1051257de62f2ce7a58035c219f961e6620a80"
 
 [[files]]
 file = "kubejs/data/cbc_at/recipe/cutting/rocket_pod_breech_cast_mould.json"
@@ -11865,6 +11945,10 @@ file = "kubejs/data/dndesires/recipe/seething/mekanism/crushed_raw_uranium.json"
 hash = "6b32729e16e85c03a0befd33c803e3b52126bc32ce609cef58cf21adf39f31b7"
 
 [[files]]
+file = "kubejs/data/dndesires/weapon_attributes/handheld_saw.json"
+hash = "6afd588ce1795babe36c4521d27e260cefbeacbca97d33500204df1654aa130a"
+
+[[files]]
 file = "kubejs/data/draconicevolution/recipe/celestial_manipulator.json"
 hash = "b83c5753ebb5cfc287736a967673c0940c6b32a779db5bf9e608f736fbc72372"
 
@@ -11979,6 +12063,10 @@ hash = "99e4e73411fdb99e6f8ab63bd4cd3ff0f89ec5366834c5d16278c2c03b9f28a3"
 [[files]]
 file = "kubejs/data/eidolon_repraised/tags/worldgen/biome/has_structure/stray_tower_biomes.json"
 hash = "c872f11f5a8370f1d86c86842e87deffd60124e568f4d24123d8389b1b3bf697"
+
+[[files]]
+file = "kubejs/data/eidolon_repraised/weapon_attributes/athame.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
 
 [[files]]
 file = "kubejs/data/eidolon_repraised/worldgen/structure/catacomb.json"
@@ -12289,6 +12377,18 @@ file = "kubejs/data/embers/recipe/melting/storage_blocks/raw_uranium_lead.json"
 hash = "ffb48bfa2ae080021f6b3bd7fc9ab695016c0b982cf1d370544f5097533ac86e"
 
 [[files]]
+file = "kubejs/data/embers/weapon_attributes/clockwork_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/embers/weapon_attributes/dawnstone_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/embers/weapon_attributes/tyrfing.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
 file = "kubejs/data/embers/worldgen/structure_set/small_ruin.json"
 hash = "986b067140e5e298d0580053d2b46e9b3585e250967a0d81ed1e24dc17e6e2d3"
 
@@ -12377,6 +12477,22 @@ file = "kubejs/data/enigmaticdelicacy/loot_table/gameplay/infernal_fishing/treas
 hash = "c7d9dc7ec38115fb1ee2df0df4f4ee822616bf6a997de007e7cf9170a3e7f4c8"
 
 [[files]]
+file = "kubejs/data/enigmaticdelicacy/weapon_attributes/curse_blade.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/enigmaticdelicacy/weapon_attributes/curse_crystal_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/enigmaticdelicacy/weapon_attributes/etherium_machete.json"
+hash = "2a7a6dd310b94f5cd90fe0d0b4d7f2a93b197f97ebd5e7999e77bfed0ac08328"
+
+[[files]]
+file = "kubejs/data/enigmaticdelicacy/weapon_attributes/forbidden_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
 file = "kubejs/data/enigmaticdelicacy/weapon_attributes/voracious_pan.json"
 hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
@@ -12451,6 +12567,30 @@ hash = "59dc7b25b28aace8818de2aa4d2f00e3a97eea9c6aa645f12f91456639bf2259"
 [[files]]
 file = "kubejs/data/enigmaticlegacyplus/tags/worldgen/biome/has_structure/spellstone_hut.json"
 hash = "16dd1ec48b1d62d7cdd3bceeac885283e7004a7cf87dc5f622e6d3089727f1d3"
+
+[[files]]
+file = "kubejs/data/enigmaticlegacyplus/weapon_attributes/astral_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/enigmaticlegacyplus/weapon_attributes/evil_dagger.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/enigmaticlegacyplus/weapon_attributes/execution_axe.json"
+hash = "21da7f10e30e20de0b9a727cad10b43e5be55c0aeb39c06573a382e65dc2d7f5"
+
+[[files]]
+file = "kubejs/data/enigmaticlegacyplus/weapon_attributes/ichor_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/enigmaticlegacyplus/weapon_attributes/infernal_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/enigmaticlegacyplus/weapon_attributes/spellstone_sword.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
 
 [[files]]
 file = "kubejs/data/enigmaticlegacyplus/worldgen/structure_set/spellstone_hut.json"
@@ -12625,6 +12765,74 @@ file = "kubejs/data/eternal_starlight/recipe/starlit_diamond_smelting_from_voids
 hash = "b064a28d12e3aa5f14b3e6752eb79fb7f9662d42d927153b20433e7cadda89d8"
 
 [[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/amaramber_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/bonemore.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/crescent_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/deepsilver_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/flesh_grinder.json"
+hash = "21da7f10e30e20de0b9a727cad10b43e5be55c0aeb39c06573a382e65dc2d7f5"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/flowglaze_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/glacite_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/glistering_morning_star.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/malarite_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/malarite_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/petal_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/pungency_fruit_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/starfire_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/starfire_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/thermal_springstone_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/thermal_springstone_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/eternal_starlight/weapon_attributes/unrealium_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
 file = "kubejs/data/etlunar/recipe/m_multiblocks/m_lunar_array/lunar_cont_1.json"
 hash = "7032a8cd08f8d465cfe8ab53afa4efdab940afc40522a5cc0e790c51257bcdfd"
 
@@ -12651,6 +12859,14 @@ hash = "8f902b69adb0f22bc0584d1483161ecabb26344472b5726b1a7dd2331d2234e7"
 [[files]]
 file = "kubejs/data/evilcraft/tags/worldgen/biome/has_structure/dark_temple.json"
 hash = "1f8001e90cee78ccca98ee58521d776e4cbba280654d223db7e120fc211166e5"
+
+[[files]]
+file = "kubejs/data/evilcraft/weapon_attributes/mace_of_destruction.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/evilcraft/weapon_attributes/mace_of_distortion.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
 file = "kubejs/data/evilcraft/worldgen/structure_set/dark_temples.json"
@@ -12789,6 +13005,38 @@ file = "kubejs/data/excessive_utilities/recipe/wireless_fe_transmitter.json"
 hash = "995a792ad797348b5edd6ab11bc5fa424f30e4bc6a5dcfe96507bb84e435f028"
 
 [[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/diamond_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/golden_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/iron_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/kikoku.json"
+hash = "1a8925e152bf5423e2e1cb84bc495680e2e700fb7f3080682f395404457855ed"
+
+[[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/lux_saber.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/netherite_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/stone_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
+file = "kubejs/data/excessive_utilities/weapon_attributes/wooden_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
 file = "kubejs/data/expandeddelight/loot_modifiers/add_loot_village_desert_house.json"
 hash = "4f985272587a876a292d491f19ad677e719821faf08f04da263807b6134d2702"
 
@@ -12807,6 +13055,14 @@ hash = "230ae61728e7157eeff9060805b0e570ee6412ffe7a4fe155164bd3dd1534366"
 [[files]]
 file = "kubejs/data/expandeddelight/loot_modifiers/add_loot_village_taiga_house.json"
 hash = "f6ca4ddb1784b0da969ef710bb86731ce57ad6928d7d50b275009ad9db765648"
+
+[[files]]
+file = "kubejs/data/extended_industrialization/weapon_attributes/nano_quantum_saber.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/extended_industrialization/weapon_attributes/nano_saber.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
 
 [[files]]
 file = "kubejs/data/extendedae/recipe/assembler/calculation_processor.json"
@@ -12839,6 +13095,30 @@ hash = "ab8c592fb06ab5e65b3f804d756ceb2fc8ca7cabfed176739e38ab84ecb9f4fa"
 [[files]]
 file = "kubejs/data/extendedcrafting/recipe/ultimate_table.json"
 hash = "0ab750d79e9b5af3e3732ea461deef35f726d062676caefa66cd15750e4fa846"
+
+[[files]]
+file = "kubejs/data/farmersdelight/weapon_attributes/diamond_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/farmersdelight/weapon_attributes/flint_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/farmersdelight/weapon_attributes/golden_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/farmersdelight/weapon_attributes/iron_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/farmersdelight/weapon_attributes/netherite_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/farmersdelight/weapon_attributes/skillet.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
 file = "kubejs/data/forbidden_arcanus/neoforge/biome_modifier/add_lost_soul_overworld.json"
@@ -13137,6 +13417,26 @@ file = "kubejs/data/gateways/recipe/overworldian_nights.json"
 hash = "9b682cdd581c2dba254c5fdbe3facb6cd5e671e1f781e0b0f85f823a322a7f42"
 
 [[files]]
+file = "kubejs/data/gaze/weapon_attributes/seidhr.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/gaze/weapon_attributes/spirit_saber.json"
+hash = "2a7a6dd310b94f5cd90fe0d0b4d7f2a93b197f97ebd5e7999e77bfed0ac08328"
+
+[[files]]
+file = "kubejs/data/gaze/weapon_attributes/splintered_world.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/gaze/weapon_attributes/swift_spiral.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/gaze/weapon_attributes/veil_dagger.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
 file = "kubejs/data/goety/recipe/animation_core.json"
 hash = "4e069ff5cfc9436771774d381c732907089b4e29aa5f04e948946a096c4a4535"
 
@@ -13259,6 +13559,54 @@ hash = "56c492203b56b56de1752961fd5a6ac38535b0164e8416c0ab799b86b52b9da5"
 [[files]]
 file = "kubejs/data/goety/tags/worldgen/biome/has_structure/wind_shrine.json"
 hash = "6cabd3fa66e5a706ac8392d748757608ae339c73db6bf251be18ea8e8dc908de"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/bonehead_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/dark_metal_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/dark_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/death_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/diamond_ice_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/fanged_dagger.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/great_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/hungry_dagger.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/iron_ice_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/philosophers_mace.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/reinforced_ice_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/goety/weapon_attributes/stormlander.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
 
 [[files]]
 file = "kubejs/data/goety/worldgen/structure/crypt.json"
@@ -13463,6 +13811,26 @@ hash = "deffadfb8b10cb99f6e79f367cb1e3ae84e619d3bb31a960a39b57e90226db04"
 [[files]]
 file = "kubejs/data/goetydelight/tags/worldgen/biome/has_structure/ectoplasmic_melon_field.json"
 hash = "ccaff7d7fbeb1d141396d84bb3f5f65b2d2e6a2ae89dbe0e19f0e7e81cbec4f6"
+
+[[files]]
+file = "kubejs/data/goetydelight/weapon_attributes/apocalyptium_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/goetydelight/weapon_attributes/cursed_ingot_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/goetydelight/weapon_attributes/dark_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/goetydelight/weapon_attributes/spectre_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/goetydelight/weapon_attributes/venomous_spider_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
 
 [[files]]
 file = "kubejs/data/goetydelight/worldgen/structure_set/ectoplasmic_melon_fields.json"
@@ -15817,6 +16185,142 @@ file = "kubejs/data/hbm/tags/worldgen/biome/has_structure/water_pump.json"
 hash = "fe269458d1edab67939811c9599dd6887e0d0789488c79b943a7990bd274aa42"
 
 [[files]]
+file = "kubejs/data/hbm/weapon_attributes/alloy_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/big_sword.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/bismuth_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/bottle_opener.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/chainsaw.json"
+hash = "6afd588ce1795babe36c4521d27e260cefbeacbca97d33500204df1654aa130a"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/chernobylsign.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/chlorophyte_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/cmb_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/cobalt_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/cobalt_decorated_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/crowbar.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/crucible.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/desh_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/diamond_gavel.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/elec_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/lead_gavel.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/memespoon.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/mese_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/mese_gavel.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/reer_graar.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/schrabidium_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/schrabidium_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/shimmer_sledge.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/sopsign.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/starmetal_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/steel_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/stopsign.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/titanium_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/ullapool_caber.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/volcanic_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/weapon_pipe_lead.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/wood_gavel.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/wrench.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/hbm/weapon_attributes/wrench_flipped.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
 file = "kubejs/data/hostilenetworks/recipe/loot_fabricator.json"
 hash = "0794dd1724e62c65a42e046f69966f13dd861dc436d0d9bbab2ceb2e2c131c81"
 
@@ -15879,6 +16383,58 @@ hash = "7f5424a87bbc0eeab5419fc14d13d38d43e4845e537a79db401ddd1a85ae64a6"
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/mausoleum.json"
 hash = "1e6b288e75f4f50434551fd7925bfeab0f44679422c47bd34f5d670a9377b7ee"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/amphithere_macuahuitl.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/deathworm_gauntlet_red.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/deathworm_gauntlet_white.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/deathworm_gauntlet_yellow.json"
+hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/fishing_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/hippocampus_slapper.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/troll_weapon_axe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/troll_weapon_column.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/troll_weapon_column_forest.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/troll_weapon_column_frost.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/troll_weapon_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/troll_weapon_trunk.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
+
+[[files]]
+file = "kubejs/data/iceandfire/weapon_attributes/troll_weapon_trunk_frost.json"
+hash = "dd7833b4afc3c5da0276f3cd8bcd79790228bee9a762ec4e269e55c295d563b6"
 
 [[files]]
 file = "kubejs/data/iceandfire/worldgen/structure_set/cyclops_cave.json"
@@ -16307,6 +16863,14 @@ hash = "950903027353ff8841f3508a1dd5d28c680c38815fa4d334d6fff12575f2a813"
 [[files]]
 file = "kubejs/data/industrialforegoing/recipe/ore_laser_base.json"
 hash = "977b5c6664818a666dd9dd29d2c485398b7dea2810f4c0b2f567c9cd0b3949df"
+
+[[files]]
+file = "kubejs/data/industrialforegoing/weapon_attributes/infinity_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/industrialforegoing/weapon_attributes/infinity_trident.json"
+hash = "aa1608d8e4c0c51d314590e4c20afac32ccece3102cef484e30dd2c75dd2fe50"
 
 [[files]]
 file = "kubejs/data/industrialization_overdrive/recipe/machines/multi_processing_array/assembler.json"
@@ -17229,6 +17793,34 @@ file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/ruined_
 hash = "820b1fedc6e7e3062f0276d67cae0dc62b9e48b29d360e4e56a483bc656fcd01"
 
 [[files]]
+file = "kubejs/data/legendary_monsters/weapon_attributes/dinosaur_bone_club.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/weapon_attributes/mossy_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/weapon_attributes/resurrected_javelin.json"
+hash = "aa1608d8e4c0c51d314590e4c20afac32ccece3102cef484e30dd2c75dd2fe50"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/weapon_attributes/sharp_battle_axe.json"
+hash = "21da7f10e30e20de0b9a727cad10b43e5be55c0aeb39c06573a382e65dc2d7f5"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/weapon_attributes/somber_key.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/weapon_attributes/wand_of_clouds.json"
+hash = "8bedb439982e37bfb3ee02b9e1005382274176506462bd86e906e2b31415bd23"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/weapon_attributes/withered_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
 file = "kubejs/data/legendary_monsters/worldgen/structure_set/ancient_stronghold.json"
 hash = "88df7a8af078334d24c05f3741af56d4dda9d3b0c476ff4eab166c7010d780d3"
 
@@ -17275,6 +17867,18 @@ hash = "f3c3c0391de0020c0d332d3eb55a120d8bae02be572c4c4f85a2ebc1bd3a2832"
 [[files]]
 file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_6.json"
 hash = "0756f282c0f88c7bbb97e70d7134dec3e61fe61aeebd36b1b17f8b50e017257b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/chainsaw.json"
+hash = "584242e3ce6d21341aa20e8847e4774701db2a15be14b02901ed2104055f164f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/great_club.json"
+hash = "c2d7823dabfa3ab9331912451eb00cfe6f8e3882ba81836db8e984019bf9cce8"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/whip.json"
+hash = "7e6850f8258f5289867cbf948afeeef0c0ac128b8763ae146ac3d85503c64c4b"
 
 [[files]]
 file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/desert_banker.json"
@@ -17393,6 +17997,74 @@ file = "kubejs/data/macabre/neoforge/biome_modifier/small_horn_biome_modifier.js
 hash = "4ca8a51c38e2c8ca03cfe4ed77762b91904ae328c40b52861d8a56ca1afb0544"
 
 [[files]]
+file = "kubejs/data/macabre/weapon_attributes/blaster.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/bonecrusher.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/carver.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/chanisword.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/crippler.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/doubleslit.json"
+hash = "bde58dec691c51fc7e077dfff42d5bb926a4af87eb1add9c2b9ee8de26dfa3dd"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/fearmonger.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/gauge.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/moistdrinker.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/needle.json"
+hash = "9336d9c0b7fd69d271f3031eb645aaaf812648621acc5314f15bb53dae720d99"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/sideye.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/spearplunder.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/the_cleave.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/true_gorescythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/valamon_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/valamon_gut_whip.json"
+hash = "85b903eb799b6e1708874c83389229ad2c7bdff05ef9af767657aeb6e2746594"
+
+[[files]]
+file = "kubejs/data/macabre/weapon_attributes/valamon_sickle.json"
+hash = "48260f3b36462949a20ebef0f6c2c2a8fa5228418b94e91da9f07bdef45d56aa"
+
+[[files]]
 file = "kubejs/data/mahoutsukai/recipe/hammer.json"
 hash = "ebba5f3cb34a8adf4c3821c4d4211d379c5495cb9665dc38e74c374c2602ac0c"
 
@@ -17403,6 +18075,26 @@ hash = "5308cb5e1ac685da1e68201024aa6435399a0e896c8f3fd8fd18e9bb603afb4e"
 [[files]]
 file = "kubejs/data/mahoutsukai/recipe/mortar_and_pestle.json"
 hash = "fce865102b530d14099b0351cb7169090269a036e855cdf09d7700a35dfadda2"
+
+[[files]]
+file = "kubejs/data/mahoutsukai/weapon_attributes/caliburn.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/mahoutsukai/weapon_attributes/clarent.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/mahoutsukai/weapon_attributes/dagger.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/mahoutsukai/weapon_attributes/morgan.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/mahoutsukai/weapon_attributes/rule_breaker.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
 
 [[files]]
 file = "kubejs/data/malum/recipe/aluminum_from_node_blasting.json"
@@ -17459,6 +18151,34 @@ hash = "da8951e0f17f1e448b79ca9cc292c27478f9bdaa151daa3a3393e861213eadf8"
 [[files]]
 file = "kubejs/data/malum/tags/worldgen/biome/has_weeping_well.json"
 hash = "bb088c726bf59455a4245de7bf9fb41afaa06abc3cf014c52c30a7f204d51bcf"
+
+[[files]]
+file = "kubejs/data/malum/weapon_attributes/crude_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/malum/weapon_attributes/edge_of_deliverance.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/malum/weapon_attributes/erosion_scepter.json"
+hash = "8bedb439982e37bfb3ee02b9e1005382274176506462bd86e906e2b31415bd23"
+
+[[files]]
+file = "kubejs/data/malum/weapon_attributes/soul_stained_steel_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/malum/weapon_attributes/soul_stained_steel_scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/malum/weapon_attributes/sundering_anchor.json"
+hash = "318fdee1a763ccbbd7161eb2deb18ab3e58d34402f0782c1f2f1575c3781e727"
+
+[[files]]
+file = "kubejs/data/malum/weapon_attributes/unwinding_chaos.json"
+hash = "8bedb439982e37bfb3ee02b9e1005382274176506462bd86e906e2b31415bd23"
 
 [[files]]
 file = "kubejs/data/malum/worldgen/structure_set/weeping_well.json"
@@ -17675,6 +18395,10 @@ hash = "0003940830ab52607c2d8fd7821d33f1ed197fced672cc140210bca009968556"
 [[files]]
 file = "kubejs/data/mekaweapons/recipe/bow_limb.json"
 hash = "0817ed1e7db8d79b78c983e1d914c6e7fc3664b18317e309d57203948bce5cfb"
+
+[[files]]
+file = "kubejs/data/mekaweapons/weapon_attributes/meka_tana.json"
+hash = "1a8925e152bf5423e2e1cb84bc495680e2e700fb7f3080682f395404457855ed"
 
 [[files]]
 file = "kubejs/data/mffs/recipe/focus_matrix.json"
@@ -18113,8 +18837,20 @@ file = "kubejs/data/modern_industrialization/recipe/steam_age/steel/machine_casi
 hash = "ff4c28f428c5b52303bbfe2246ff69fb326cffb0fc71f8ad5c338be7a9c21140"
 
 [[files]]
+file = "kubejs/data/modern_industrialization/weapon_attributes/quantum_sword.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
 file = "kubejs/data/mowziesmobs/tags/worldgen/biome/has_structure/has_mowzie_structure.json"
 hash = "0fa53c360dda20981d79d0e6843b9eeae48f779fb8f9fc28a6e30b5751a56e9d"
+
+[[files]]
+file = "kubejs/data/mowziesmobs/weapon_attributes/naga_fang_dagger.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/mowziesmobs/weapon_attributes/spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
 
 [[files]]
 file = "kubejs/data/mowziesmobs/worldgen/structure_set/frostmaw_spawns.json"
@@ -18131,6 +18867,10 @@ hash = "9fa91fd57b3c0bf4c68e603b095ac50af4c4d53d48d98efebb76d284db02ac7d"
 [[files]]
 file = "kubejs/data/mowziesmobs/worldgen/structure_set/wrought_chambers.json"
 hash = "855bcf93681edca3652f2bc73b62395e2e30bb9fc99ce6b99dfaea2139af9d21"
+
+[[files]]
+file = "kubejs/data/mutantmonsters/weapon_attributes/hulk_hammer.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
 
 [[files]]
 file = "kubejs/data/mynethersdelight/loot_modifiers/add_loot_bastion_hoglin_stable.json"
@@ -18291,6 +19031,10 @@ hash = "26c69b86403de65bf0071b18d7a30d70dffec9afb5b5342e9dac414bcc7cb763"
 [[files]]
 file = "kubejs/data/neovitae/recipe/sanguine_casing.json"
 hash = "4f5029299c8e2f085fcfc267fae2f5e0698c0ab083321adbc377d27e373065c5"
+
+[[files]]
+file = "kubejs/data/neovitae/weapon_attributes/lex_vitae.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
 
 [[files]]
 file = "kubejs/data/ntmspace/neoforge/biome_modifier/ore_zinc.json"
@@ -19567,6 +20311,14 @@ hash = "07634aa143b3e0661c7de4aec3555ba1845690fc32e3f94e5004b13b728297ae"
 [[files]]
 file = "kubejs/data/oritech/recipe/splashing/compat/create/uraniumclump.json"
 hash = "a3cc1a7fe1f022b7f4c5fcc303800c179b63fb660138dde88f9a134b44320f50"
+
+[[files]]
+file = "kubejs/data/oritech/weapon_attributes/chainsaw.json"
+hash = "6afd588ce1795babe36c4521d27e260cefbeacbca97d33500204df1654aa130a"
+
+[[files]]
+file = "kubejs/data/oritech/weapon_attributes/electric_mace.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
 file = "kubejs/data/packtweaks/apothic_invaders/aether/cockatrice.json"
@@ -32509,6 +33261,14 @@ file = "kubejs/data/powergrid/recipe/item_application/conductive_casing.json"
 hash = "d33d7b29bcb78d7a46574e2770921ed9ff4659b4ae803c2070ecafc7abcd31f8"
 
 [[files]]
+file = "kubejs/data/powergrid/weapon_attributes/electrobaton.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/powergrid/weapon_attributes/portable_saw.json"
+hash = "6afd588ce1795babe36c4521d27e260cefbeacbca97d33500204df1654aa130a"
+
+[[files]]
 file = "kubejs/data/quarryplus/recipe/quarry.json"
 hash = "c199e943ecc30a5753d801e09a70047d8cfc77cdc2e97a91d1ea30b3e1a5b463"
 
@@ -32523,6 +33283,10 @@ hash = "d61d798d9bc4fe44e7d7071e1a47a8d56a4edf1457f4f221f861227fedb130f6"
 [[files]]
 file = "kubejs/data/quarryplus/recipe/solid_fuel_quarry.json"
 hash = "86b0ce52ab365f76108220c8de555ab7f0b9c798d9b3d0395edc2174b5c07269"
+
+[[files]]
+file = "kubejs/data/refurbished_furniture/weapon_attributes/spatula.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
 file = "kubejs/data/reliquary/loot_table/inject/chests/end_city_treasure.json"
@@ -32597,6 +33361,14 @@ file = "kubejs/data/reliquary/recipe/twilight_cloak.json"
 hash = "c53c9fbf8d6a5826fb606273fc37fca5e65557fb358d5b07efdba50a04fb5590"
 
 [[files]]
+file = "kubejs/data/reliquary/weapon_attributes/magicbane.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
+file = "kubejs/data/reliquary/weapon_attributes/mercy_cross.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
+
+[[files]]
 file = "kubejs/data/rftoolsbase/recipe/machine_base.json"
 hash = "37d70a780b8a22a43f5dbbd867801719f8f45efc0390b6700fcf9e0daf64eae2"
 
@@ -32633,6 +33405,10 @@ file = "kubejs/data/rftoolsutility/recipe/speed_module.json"
 hash = "61f097642b0294da0ffe8d881425b7ea5db3370b563fef79ea5478fe03577d9a"
 
 [[files]]
+file = "kubejs/data/rootsclassic/weapon_attributes/bark_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
 file = "kubejs/data/sable/tags/block/heavy.json"
 hash = "39aa7c3ee2df62c1395fb05af6a7284ac0dec0a5db573d66894ed4ce42e5789a"
 
@@ -32655,6 +33431,18 @@ hash = "638af9ec90e2d3afdeca35ec1da9e601deee2b08b5d30af9aa9f84c86778064b"
 [[files]]
 file = "kubejs/data/selling_bin/data_maps/item/selling_bin_value.json"
 hash = "5e4632adc5a997aa5a44f14fb25e52eaebeef6713cc348895b21b23cacbcdf8f"
+
+[[files]]
+file = "kubejs/data/skarrier_mobs/weapon_attributes/behemoth_blade.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/skarrier_mobs/weapon_attributes/morgenstern.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/skarrier_mobs/weapon_attributes/wretched_claymore.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
 
 [[files]]
 file = "kubejs/data/skarrier_mobs/worldgen/structure/stone_golem_circle.json"
@@ -33045,8 +33833,24 @@ file = "kubejs/data/tconstruct/weapon_attributes/battlesign.json"
 hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/broad_axe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/cleaver.json"
 hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/dagger.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/hand_axe.json"
+hash = "8e6a603562bb5fef30edaba6031f3e1ea6523b939bbc64fbaf6cdc1e436cfa8b"
+
+[[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/javelin.json"
+hash = "aa1608d8e4c0c51d314590e4c20afac32ccece3102cef484e30dd2c75dd2fe50"
 
 [[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/kama.json"
@@ -33061,12 +33865,24 @@ file = "kubejs/data/tconstruct/weapon_attributes/melting_pan.json"
 hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/minotaur_axe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/scythe.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/sledge_hammer.json"
 hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
 
 [[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/swasher.json"
 hash = "2a7a6dd310b94f5cd90fe0d0b4d7f2a93b197f97ebd5e7999e77bfed0ac08328"
+
+[[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/sword.json"
+hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
 
 [[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/vein_hammer.json"
@@ -33329,12 +34145,72 @@ file = "kubejs/data/toms_storage/recipe/wireless_terminal.json"
 hash = "d3706c163b3663e8d4be84bf67bd1f41f1a532c33cf1ffbe3a6bd2da80dae4b6"
 
 [[files]]
+file = "kubejs/data/totemic/weapon_attributes/totem_whittling_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/twilight_spellbooks/weapon_attributes/headcutter.json"
+hash = "21da7f10e30e20de0b9a727cad10b43e5be55c0aeb39c06573a382e65dc2d7f5"
+
+[[files]]
+file = "kubejs/data/twilight_spellbooks/weapon_attributes/netherite_minotaur_axe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
+file = "kubejs/data/twilightdelight/weapon_attributes/fiery_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/twilightdelight/weapon_attributes/ice_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/twilightdelight/weapon_attributes/ironwood_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/twilightdelight/weapon_attributes/knightmetal_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
+file = "kubejs/data/twilightdelight/weapon_attributes/steeleaf_knife.json"
+hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
+
+[[files]]
 file = "kubejs/data/twilightforest/recipe/equipment/travellers_wings.json"
 hash = "07c42e173b062b1934b7cb41df7eceb7de95a70496dd343cb1406bf85b49e302"
 
 [[files]]
 file = "kubejs/data/twilightforest/tags/item/portal/activator.json"
 hash = "e36b21b300302461213a62a7717b18ca5f85bf817daca3a6d5e4e9183fdf447c"
+
+[[files]]
+file = "kubejs/data/twilightforest/weapon_attributes/diamond_minotaur_axe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
+file = "kubejs/data/twilightforest/weapon_attributes/giant_sword.json"
+hash = "558d68a1a44bf40288f844195bd8cc261f1d50abeabe92a52e55698981520aea"
+
+[[files]]
+file = "kubejs/data/twilightforest/weapon_attributes/gold_minotaur_axe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
+file = "kubejs/data/twilightforest/weapon_attributes/stale_bread.json"
+hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
+
+[[files]]
+file = "kubejs/data/undergarden/weapon_attributes/cloggrum_battleaxe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
+file = "kubejs/data/undergarden/weapon_attributes/forgotten_battleaxe.json"
+hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+
+[[files]]
+file = "kubejs/data/undergarden/weapon_attributes/spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
 
 [[files]]
 file = "kubejs/data/wariumce/neoforge/biome_modifier/bauxite_biome_modifier.json"
@@ -33679,6 +34555,18 @@ hash = "99e4e73411fdb99e6f8ab63bd4cd3ff0f89ec5366834c5d16278c2c03b9f28a3"
 [[files]]
 file = "kubejs/data/witchery/tags/worldgen/biome/has_structure/well_biomes.json"
 hash = "99e4e73411fdb99e6f8ab63bd4cd3ff0f89ec5366834c5d16278c2c03b9f28a3"
+
+[[files]]
+file = "kubejs/data/witchery/weapon_attributes/cane_sword.json"
+hash = "9336d9c0b7fd69d271f3031eb645aaaf812648621acc5314f15bb53dae720d99"
+
+[[files]]
+file = "kubejs/data/witchery/weapon_attributes/death_sickle.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/witchery/weapon_attributes/huntsman_spear.json"
+hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
 
 [[files]]
 file = "kubejs/data/witchery/worldgen/structure_set/hobgoblin_hut.json"
@@ -35071,8 +35959,8 @@ hash = "ae856b299fcf5b6ea2a03682d55a63e443646d01c6ca55162d7d083068912747"
 metafile = true
 
 [[files]]
-file = "mods/iris.pw.toml"
-hash = "b11b108db94486152457fef8ae05699963324e3132e03211f160928857c8a338"
+file = "mods/irisshaders.pw.toml"
+hash = "25c1b1c3ab00ed1a3b00ccc24c88421aca29f7fdbbc53cefc3589a8553688923"
 metafile = true
 
 [[files]]
