@@ -1,0 +1,20 @@
+{
+  "name": "How Hard Mobs Are",
+  "category": "lidgazcraft:progression",
+  "icon": "minecraft:zombie_head",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Difficulty follows you, not distance. A hostile mob gets the highest of: its dimension's tier, the nearest player's tier, and in the Veil its biome's tier.$(br2)Health: x1.3 at Tier 2 up to x3.1 at Tier 8. Damage: x1.2 up to x2.4. Bosses too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Your tier$() here is the highest of: your unlocked tier, your gear (armor, toughness, attack damage, extra max health) and playtime (Tier 2 at 10 hours, +1 per 60 hours).$(br2)Tiers 0-1 stay vanilla. Apotheosis world tiers (Haven to Pinnacle) stack on top."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The nastiest mob mods (Mutant Monsters and a few others) don't spawn naturally within 3000 blocks of world spawn near a player still in the Haven world tier."
+    }
+  ]
+}

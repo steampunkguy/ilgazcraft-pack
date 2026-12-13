@@ -1,0 +1,16 @@
+{
+  "name": "Dimensions & Planets",
+  "category": "lidgazcraft:progression",
+  "icon": "minecraft:ender_eye",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Locked until your tier is high enough:$(li)the Veil 2 (with a Veil Key)$(li)Twilight Forest 2$(li)Undergarden, Otherside 3$(li)the Pit, Limbo 4$(li)the Wasteland 5$(li)Eternal Starlight 6$(li)the Outer Lands 6$(br)The Aether, Nether and End are open."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Planets (NTM Space):$(li)orbit, Mun, Minmus: 5$(li)Duna, Ike, Moho: 6$(li)Eve, Dres, Laythe, Tekto, Thatmo: 7$(br2)Some ores exist on one planet only: $(l)australium$() on Moho, $(l)lanthanium$() on Dres, $(l)iodine$() and $(l)schrabidium$() on Eve. Late machines need them."
+    }
+  ]
+}

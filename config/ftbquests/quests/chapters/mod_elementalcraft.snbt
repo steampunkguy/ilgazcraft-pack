@@ -15,39 +15,39 @@
 		{ id: "0676368655C119B3", x: 25.683d, y: -0.4d, width: 12.067d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
 		{ id: "2CCA7B0F32748927", x: 24.525d, y: -2.8d, width: 7.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "31BBDBD559E22061", x: 30.033d, y: -2.75d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "476996BF51C3F85B", x: 35.267d, y: -0.4d, width: 5.1d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
-		{ id: "00AFF76D05BB899B", x: 34.442d, y: -2.8d, width: 3.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "702731181294F098", x: 36.717d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4FA657C82EA65FBF", x: 42.167d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
-		{ id: "3ABD08DDDFE57AAE", x: 41.467d, y: -2.8d, width: 4.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7E168C41BE7681D0", x: 44.667d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "27612052654427BB", x: 48.392d, y: -0.4d, width: 3.75d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "2DEE44C5BD50EEAC", x: 47.692d, y: -2.8d, width: 1.95d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2031A40A0FC75310", x: 49.417d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "23785EF09A31C005", x: 57.017d, y: -0.4d, width: 11.5d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
-		{ id: "0208D1BA663D0599", x: 54.517d, y: -2.8d, width: 4.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "00842B069AD4E37E", x: 57.567d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3858D17FDA4CE0A5", x: 65.867d, y: -0.4d, width: 4.2d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "1DD59705CA53E69E", x: 65.542d, y: -2.8d, width: 1.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2970582C90286DE4", x: 67.117d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "43BD30B24FE06E81", x: 3.242d, y: 5.1d, width: 8.383d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
-		{ id: "0BD096923529C253", x: 0.925d, y: 4.2d, width: 3.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "437FA20C723C163C", x: 4.967d, y: 4.25d, width: 4.333d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7BC4C436A4B9643E", x: 11.783d, y: 5.1d, width: 6.7d, height: 2.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
-		{ id: "7D4DB3855A3D5999", x: 10.633d, y: 4.2d, width: 4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4883B7333497C722", x: 13.516d, y: 4.25d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "476996BF51C3F85B", x: 1.6d, y: 6.3d, width: 5.1d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "00AFF76D05BB899B", x: 0.775d, y: 3.9d, width: 3.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "702731181294F098", x: 3.05d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4FA657C82EA65FBF", x: 8.5d, y: 6.3d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "3ABD08DDDFE57AAE", x: 7.8d, y: 3.9d, width: 4.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7E168C41BE7681D0", x: 11d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "27612052654427BB", x: 14.725d, y: 6.3d, width: 3.75d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "2DEE44C5BD50EEAC", x: 14.025d, y: 3.9d, width: 1.95d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2031A40A0FC75310", x: 15.75d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "23785EF09A31C005", x: 23.35d, y: 6.3d, width: 11.5d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "0208D1BA663D0599", x: 20.85d, y: 3.9d, width: 4.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "00842B069AD4E37E", x: 23.9d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3858D17FDA4CE0A5", x: 32.2d, y: 6.3d, width: 4.2d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "1DD59705CA53E69E", x: 31.875d, y: 3.9d, width: 1.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2970582C90286DE4", x: 33.45d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "43BD30B24FE06E81", x: 3.242d, y: 11.5d, width: 8.383d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "0BD096923529C253", x: 0.925d, y: 10.6d, width: 3.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "437FA20C723C163C", x: 4.967d, y: 10.65d, width: 4.333d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7BC4C436A4B9643E", x: 11.783d, y: 11.5d, width: 6.7d, height: 2.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "7D4DB3855A3D5999", x: 10.633d, y: 10.6d, width: 4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4883B7333497C722", x: 13.516d, y: 10.65d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "273606E6230A75C7", x: 0.672d, y: -4.7d, width: 7.744d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 1
 	quest_links: [
 		{ id: "0E8A50F7232463EE", linked_quest: "7CA9D2CF72D74CB4", x: 10.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
 		{ id: "2E06ABE441C04D29", linked_quest: "71F00B0E1D9AA8CE", x: 20.15d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "248EAF0E42D1C0D6", linked_quest: "6F0530C76D61AAF0", x: 51.767d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "4D95605923253931", linked_quest: "79D0EB4051C87262", x: 64.267d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "2A13A96C972911E8", linked_quest: "68E1EC5FD4A4F6C6", x: 12.5d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "010A18E15D4BA8BA", linked_quest: "7DC2A9209AADC1E3", x: 53.817d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "1CAAE778785FAACF", linked_quest: "0786574E6DB9AC69", x: 58.617d, y: 1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "781B215040867243", linked_quest: "467E7D2DC6683F1D", x: 64.717d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "248EAF0E42D1C0D6", linked_quest: "6F0530C76D61AAF0", x: 18.1d, y: 3.9d, shape: "hexagon", size: 0.75d }
+		{ id: "4D95605923253931", linked_quest: "79D0EB4051C87262", x: 30.6d, y: 3.9d, shape: "hexagon", size: 0.75d }
+		{ id: "2A13A96C972911E8", linked_quest: "68E1EC5FD4A4F6C6", x: 14.3d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "010A18E15D4BA8BA", linked_quest: "7DC2A9209AADC1E3", x: 20.15d, y: 6.7d, shape: "rsquare", size: 1.35d }
+		{ id: "1CAAE778785FAACF", linked_quest: "0786574E6DB9AC69", x: 24.95d, y: 8.2d, shape: "rsquare", size: 1.35d }
+		{ id: "781B215040867243", linked_quest: "467E7D2DC6683F1D", x: 31.4d, y: 6.7d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -139,7 +139,7 @@
 			id: "0E8248C012CED795"
 			rewards: [{ count: 1, id: "3C96353451FFF007", item: { count: 1, id: "minecraft:compass" }, type: "item" }, { id: "3ABAAB975BF9B209", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/sources", criterion: "", id: "43FE7679EB31E2AF", type: "advancement" }]
-			x: 10.9d
+			x: 12.7d
 			y: 0d
 		}
 		{
@@ -148,7 +148,7 @@
 			id: "14B7E337B7A3E769"
 			rewards: [{ count: 8, id: "2D73961E4D93B7AC", item: { count: 1, id: "elementalcraft:inert_crystal" }, type: "item" }, { id: "4545D7895B23235F", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/crystals", criterion: "", id: "3A1D3B6A1AB2037E", type: "advancement" }]
-			x: 14.1d
+			x: 15.9d
 			y: 0d
 		}
 		{
@@ -157,7 +157,7 @@
 			id: "0916F44ADE20C10B"
 			rewards: [{ count: 2, id: "2C79739E5EE6270A", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "739ACE34E12EBB67", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/crude_gems", criterion: "", id: "31EBE3F06839F3EA", type: "advancement" }]
-			x: 14.1d
+			x: 15.9d
 			y: -1.5d
 		}
 		{
@@ -166,7 +166,7 @@
 			optional: true
 			rewards: [{ id: "003F70D859EB95CD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "492818850EACDF52", item: { count: 1, id: "elementalcraft:firefurnace" }, type: "item" }]
-			x: 14.1d
+			x: 15.9d
 			y: 1.5d
 		}
 		{
@@ -175,7 +175,7 @@
 			id: "4CE5DA9E4C3E0E0B"
 			rewards: [{ count: 16, id: "66316B708D5D7769", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "3858BB1A47758F81", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5B80A56C2BE550C6", item: { count: 1, id: "elementalcraft:drenched_iron_ingot" }, type: "item" }]
-			x: 20.6d
+			x: 22.483d
 			y: 0d
 		}
 		{
@@ -184,7 +184,7 @@
 			id: "0EB2119F5E6CB28D"
 			rewards: [{ count: 2, id: "620DCF3DEB929040", item: { count: 1, id: "elementalcraft:contained_crystal" }, type: "item" }, { id: "2339B004D8274135", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/pipe", criterion: "", id: "725CBB3CBA5AC9BA", type: "advancement" }]
-			x: 22.2d
+			x: 24.083d
 			y: 0d
 		}
 		{
@@ -193,7 +193,7 @@
 			id: "317F1B93741AAB1B"
 			rewards: [{ count: 8, id: "7F289F26956048B8", item: { count: 1, id: "minecraft:glass" }, type: "item" }, { id: "2C5ACE1BED30679F", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/container", criterion: "", id: "6C2AB6178F126908", type: "advancement" }]
-			x: 23.8d
+			x: 25.683d
 			y: 0d
 		}
 		{
@@ -204,7 +204,7 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ advancement: "elementalcraft:main/binder", criterion: "", id: "2A14C85621A8967C", type: "advancement" }]
-			x: 25.4d
+			x: 27.283d
 			y: 0d
 		}
 		{
@@ -213,7 +213,7 @@
 			id: "6CFFC47F9F009733"
 			rewards: [{ count: 8, id: "173FFA59AC9A5ADF", item: { count: 1, id: "minecraft:string" }, type: "item" }, { id: "13EB9733B5EE3A50", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "57EDF457CC280976", item: { count: 1, id: "elementalcraft:air_silk" }, type: "item" }, { count: 1L, id: "2C52AAC14ED9712C", item: { count: 1, id: "elementalcraft:hardened_handle" }, type: "item" }]
-			x: 27d
+			x: 28.883d
 			y: -1.5d
 		}
 		{
@@ -222,7 +222,7 @@
 			id: "56C8B2DA59F33BBB"
 			rewards: [{ count: 4, id: "0BFE7EF8A83627A5", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { count: 8, id: "103C23E59E2DC75D", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }, { id: "635957494CB74F04", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "47FEAD9F26393823", item: { count: 1, id: "elementalcraft:swift_alloy_ingot" }, type: "item" }]
-			x: 27d
+			x: 28.883d
 			y: 0d
 		}
 		{
@@ -231,17 +231,18 @@
 			id: "178969BCE898D200"
 			rewards: [{ count: 8, id: "1AA4CB053422870A", item: { count: 1, id: "minecraft:amethyst_shard" }, type: "item" }, { count: 8, id: "5E3C3A712C7DBBE1", item: { count: 1, id: "minecraft:quartz" }, type: "item" }, { id: "61AD831549235FA4", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4A49B3714BA02016", item: { count: 1, id: "elementalcraft:springaline_shard" }, type: "item" }]
-			x: 27d
+			x: 28.883d
 			y: 1.5d
 		}
 		{
+			dep_line_visibility: { "56C8B2DA59F33BBB": false, "178969BCE898D200": false }
 			dependencies: ["56C8B2DA59F33BBB", "178969BCE898D200"]
 			icon: { count: 1, id: "elementalcraft:strongly_contained_crystal" }
 			id: "361A4E2231E9CF26"
 			rewards: [{ count: 2, id: "5595653391F3456A", item: { count: 1, id: "elementalcraft:springaline_shard" }, type: "item" }, { id: "7857D13C4AFBF191", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/strongly_contained_crystal", criterion: "", id: "7CC0F9FD9AFDD5DC", type: "advancement" }]
-			x: 33.667d
-			y: 0d
+			x: 0d
+			y: 6.7d
 		}
 		{
 			dependencies: ["361A4E2231E9CF26"]
@@ -249,8 +250,8 @@
 			id: "4F60D94AED695E5C"
 			rewards: [{ count: 8, id: "21CF50556B63E28E", item: { count: 1, id: "elementalcraft:whiterock" }, type: "item" }, { id: "1C4D4A14A866BD02", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/crystallizer", criterion: "", id: "69FA24D1E3FD5D2B", type: "advancement" }]
-			x: 35.267d
-			y: 0d
+			x: 1.6d
+			y: 6.7d
 		}
 		{
 			dep_line_visibility: { "0916F44ADE20C10B": false }
@@ -259,8 +260,8 @@
 			id: "34E6B59C90960C7E"
 			rewards: [{ count: 2, id: "711B14AC7CAA6096", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "2247C6772458299C", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/fine_gems", criterion: "", id: "098CBD2CD27C599D", type: "advancement" }]
-			x: 36.867d
-			y: 0d
+			x: 3.2d
+			y: 6.7d
 		}
 		{
 			dependencies: ["56C8B2DA59F33BBB"]
@@ -269,8 +270,8 @@
 			id: "30C6DDD1209D439D"
 			rewards: [{ count: 2, id: "2CB997B0DE3E6F6C", item: { count: 1, id: "elementalcraft:contained_crystal" }, type: "item" }, { id: "496C0433836F92B7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/extractor", criterion: "", id: "3A4896F288A05E87", type: "advancement" }]
-			x: 33.667d
-			y: -1.5d
+			x: 0d
+			y: 5.2d
 		}
 		{
 			dependencies: ["4CE5DA9E4C3E0E0B"]
@@ -280,8 +281,8 @@
 			optional: true
 			rewards: [{ id: "03E9F744CE0614D6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/water_mill_grindstone", criterion: "", id: "247CA8EA3C9773B1", type: "advancement" }]
-			x: 33.667d
-			y: 1.5d
+			x: 0d
+			y: 8.2d
 		}
 		{
 			dependencies: ["757FA5A165594DAC"]
@@ -290,8 +291,8 @@
 			optional: true
 			rewards: [{ id: "25E54A5738A68746", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/air_mill_grindstone", criterion: "", id: "0EB740454299DD21", type: "advancement" }]
-			x: 35.267d
-			y: 1.5d
+			x: 1.6d
+			y: 8.2d
 		}
 		{
 			dependencies: ["4F60D94AED695E5C"]
@@ -300,8 +301,8 @@
 			optional: true
 			rewards: [{ id: "41C44AA145C86091", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "775BE48144EC08C8", item: { count: 1, id: "elementalcraft:inscriber" }, type: "item" }, { count: 1L, id: "20931558830AB838", item: { count: 1, id: "elementalcraft:drenched_iron_chisel" }, type: "item" }]
-			x: 35.267d
-			y: -1.5d
+			x: 1.6d
+			y: 5.2d
 		}
 		{
 			dependencies: ["48CFB563C805E096"]
@@ -309,8 +310,8 @@
 			optional: true
 			rewards: [{ id: "655D78B31B442FDC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "47AA734B49D293F7", item: { count: 1, id: "elementalcraft:instrument_retriever" }, type: "item" }]
-			x: 36.867d
-			y: -1.5d
+			x: 3.2d
+			y: 5.2d
 		}
 		{
 			dependencies: ["34E6B59C90960C7E"]
@@ -319,8 +320,8 @@
 			id: "30F69217CF587530"
 			rewards: [{ count: 4, id: "1BCDF9FA5B52F752", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "052E48F710A4B77F", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/element_holders", criterion: "", id: "2CFC5D843D1BECF8", type: "advancement" }]
-			x: 39.767d
-			y: 0d
+			x: 6.9d
+			y: 6.7d
 		}
 		{
 			dependencies: ["30F69217CF587530"]
@@ -329,8 +330,8 @@
 			optional: true
 			rewards: [{ id: "7B23C6B8E2316EBA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/diffuser", criterion: "", id: "7784646E67EC1920", type: "advancement" }]
-			x: 39.767d
-			y: -1.5d
+			x: 6.9d
+			y: 5.2d
 		}
 		{
 			dependencies: ["30F69217CF587530"]
@@ -338,16 +339,16 @@
 			id: "6084338681534EEB"
 			rewards: [{ count: 8, id: "6E16246AF4E3D748", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { count: 4, id: "7849838ABF23E46F", item: { count: 1, id: "minecraft:ink_sac" }, type: "item" }, { id: "1EB4791980736AF3", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "41B6FFAC839E6712", item: { count: 1, id: "elementalcraft:spell_desk" }, type: "item" }, { count: 1L, id: "60CA46D092869939", item: { count: 1, id: "elementalcraft:scroll" }, type: "item" }]
-			x: 41.367d
-			y: 0d
+			x: 8.5d
+			y: 6.7d
 		}
 		{
 			dependencies: ["6084338681534EEB"]
 			id: "406125C4AE8D6F51"
 			rewards: [{ count: 1, id: "6E1B319ACC57677B", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "52D26A614B077C55", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0624AA85C6BEE6B4", item: { count: 1, id: "elementalcraft:focus" }, type: "item" }]
-			x: 42.967d
-			y: 0d
+			x: 10.1d
+			y: 6.7d
 		}
 		{
 			dependencies: ["6084338681534EEB"]
@@ -356,8 +357,8 @@
 			optional: true
 			rewards: [{ id: "1038DCA8E649B641", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "75EC388A578DE739", item: { count: 1, id: "elementalcraft:unset_jewel" }, type: "item" }]
-			x: 41.367d
-			y: 1.5d
+			x: 8.5d
+			y: 8.2d
 		}
 		{
 			dependencies: ["0EB2119F5E6CB28D"]
@@ -366,24 +367,24 @@
 			id: "124BFF90BB84CF1E"
 			rewards: [{ count: 8, id: "42810910E69CD67B", item: { count: 1, id: "elementalcraft:whiterock" }, type: "item" }, { id: "785D9D4C03D6A662", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "70D0619A8B758FE4", item: { count: 1, id: "elementalcraft:shrinebase" }, type: "item" }]
-			x: 47.467d
-			y: 0d
+			x: 13.925d
+			y: 6.7d
 		}
 		{
 			dependencies: ["124BFF90BB84CF1E"]
 			id: "3DDEA8728DDF70C6"
 			rewards: [{ count: 16, id: "19CC0A712FDAD8A4", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }, { id: "4B19DB73B28620AB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "1BA7CE0D98D17085", item: { count: 1, id: "elementalcraft:growthshrine" }, type: "item" }]
-			x: 49.067d
-			y: -1.5d
+			x: 15.525d
+			y: 5.2d
 		}
 		{
 			dependencies: ["124BFF90BB84CF1E"]
 			id: "137B33FFD504F33B"
 			rewards: [{ count: 16, id: "282B8955CFE1898C", item: { count: 1, id: "minecraft:wheat_seeds" }, type: "item" }, { id: "3AB8F4B77B26DC07", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "699B3B81D7794A7E", item: { count: 1, id: "elementalcraft:harvestshrine" }, type: "item" }]
-			x: 49.067d
-			y: 0d
+			x: 15.525d
+			y: 6.7d
 		}
 		{
 			dependencies: ["124BFF90BB84CF1E"]
@@ -391,8 +392,8 @@
 			optional: true
 			rewards: [{ id: "19E72B67D7574901", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0264719D980F497C", item: { count: 1, id: "elementalcraft:vacuumshrine" }, type: "item" }]
-			x: 49.067d
-			y: 1.5d
+			x: 15.525d
+			y: 8.2d
 		}
 		{
 			dependencies: ["124BFF90BB84CF1E"]
@@ -400,8 +401,8 @@
 			id: "79828FB5451B03AC"
 			rewards: [{ count: 16, id: "1A09196C77BEE535", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "2EDB1A99B1DCECA8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "2A2BF63BEEF436BB", item: { count: 1, id: "elementalcraft:shrine_upgrade_core" }, type: "item" }, { count: 1L, id: "1F8BD9AE7BFD81C7", item: { count: 1, id: "elementalcraft:shrine_upgrade_range" }, type: "item" }]
-			x: 47.467d
-			y: 1.5d
+			x: 13.925d
+			y: 8.2d
 		}
 		{
 			dependencies: ["34E6B59C90960C7E"]
@@ -410,8 +411,8 @@
 			id: "7D61DEF2ABEE39CD"
 			rewards: [{ count: 16, id: "1650309736C0BBD1", item: { count: 1, id: "elementalcraft:whiterock" }, type: "item" }, { id: "2F1CB6D89C43DED1", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5860D6EFCF410BC3", item: { count: 1, id: "elementalcraft:pedestal_fire" }, type: "item" }, { count: 1L, id: "5D5F0E4BE5E264E6", item: { count: 1, id: "elementalcraft:pedestal_water" }, type: "item" }, { count: 1L, id: "153C06F871745FC6", item: { count: 1, id: "elementalcraft:pedestal_earth" }, type: "item" }, { count: 1L, id: "5DC4F9749D355AEA", item: { count: 1, id: "elementalcraft:pedestal_air" }, type: "item" }]
-			x: 52.217d
-			y: 0d
+			x: 18.55d
+			y: 6.7d
 		}
 		{
 			dependencies: ["7D61DEF2ABEE39CD"]
@@ -419,8 +420,8 @@
 			id: "05977014736DF3D7"
 			rewards: [{ count: 4, id: "2459758DA4BB85A0", item: { count: 1, id: "elementalcraft:contained_crystal" }, type: "item" }, { id: "57D93F01DA3EDF1A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/improved_pipe", criterion: "", id: "0B7F176971911D82", type: "advancement" }]
-			x: 52.217d
-			y: -1.5d
+			x: 18.55d
+			y: 5.2d
 		}
 		{
 			dep_line_visibility: { "05977014736DF3D7": false }
@@ -429,8 +430,8 @@
 			id: "6E910DD0C902D6FF"
 			rewards: [{ count: 2, id: "56542CDFCE990FC9", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "1071384F340E2676", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/pure_infusion", criterion: "", id: "2D1B00717C6B769A", type: "advancement" }]
-			x: 55.417d
-			y: 0d
+			x: 21.75d
+			y: 6.7d
 		}
 		{
 			dependencies: ["6E910DD0C902D6FF"]
@@ -438,8 +439,8 @@
 			id: "4DE004B271DBAEA5"
 			rewards: [{ count: 2, id: "0C46FF6CC7D15542", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "3F5A3F4C9721981A", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/pure_crystal", criterion: "", id: "3B64E625EA4FD5F9", type: "advancement" }]
-			x: 57.017d
-			y: 0d
+			x: 23.35d
+			y: 6.7d
 		}
 		{
 			dependencies: ["4DE004B271DBAEA5"]
@@ -447,8 +448,8 @@
 			id: "19E5B7E668858C95"
 			rewards: [{ count: 8, id: "7B4C264F98DF6DC2", item: { count: 1, id: "elementalcraft:inert_crystal" }, type: "item" }, { id: "4BBB965EF3A407D6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "33CB823997B5915C", item: { count: 1, id: "elementalcraft:pristine_shard" }, type: "item" }]
-			x: 58.617d
-			y: 0d
+			x: 24.95d
+			y: 6.7d
 		}
 		{
 			dependencies: ["19E5B7E668858C95"]
@@ -456,8 +457,8 @@
 			id: "4DBEB3F705176B46"
 			rewards: [{ count: 2, id: "3F9B04A22DD90591", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "12290948C134EE6D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/pristine_gems", criterion: "", id: "030EF9F51E259BAB", type: "advancement" }]
-			x: 60.217d
-			y: 0d
+			x: 26.55d
+			y: 6.7d
 		}
 		{
 			dependencies: ["4DE004B271DBAEA5"]
@@ -466,8 +467,8 @@
 			optional: true
 			rewards: [{ id: "387E120F2592EE02", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/improved_extractor", criterion: "", id: "233540A28D1BFD17", type: "advancement" }]
-			x: 58.617d
-			y: -1.5d
+			x: 24.95d
+			y: 5.2d
 		}
 		{
 			dependencies: ["4DBEB3F705176B46"]
@@ -475,8 +476,8 @@
 			optional: true
 			rewards: [{ id: "69A0C1BCB8B43517", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "50F759543D53EDEB", item: { count: 1, id: "elementalcraft:oreshrine" }, type: "item" }]
-			x: 61.817d
-			y: 0d
+			x: 28.15d
+			y: 6.7d
 		}
 		{
 			dependencies: ["4DE004B271DBAEA5"]
@@ -484,8 +485,8 @@
 			optional: true
 			rewards: [{ id: "4C4110A66FD29A49", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0F23A2C029FEEFE9", item: { count: 1, id: "elementalcraft:binder_improved" }, type: "item" }]
-			x: 57.017d
-			y: 1.5d
+			x: 23.35d
+			y: 8.2d
 		}
 		{
 			dependencies: ["467E7D2DC6683F1D"]
@@ -494,8 +495,8 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ count: 1L, id: "512874B1FD370F6E", item: { count: 1, id: "elementalcraft:staff" }, type: "item" }]
-			x: 66.317d
-			y: 0d
+			x: 33d
+			y: 6.7d
 		}
 		{
 			dependencies: ["467E7D2DC6683F1D"]
@@ -503,8 +504,8 @@
 			id: "5F153B5AB5613FAC"
 			rewards: [{ count: 8, id: "529EFED562C61DD8", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "5627B4ADDBE2D9FE", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/pure_element_holder", criterion: "", id: "6D72B1A92BB2686C", type: "advancement" }]
-			x: 66.317d
-			y: -1.5d
+			x: 33d
+			y: 5.2d
 		}
 		{
 			dependencies: ["467E7D2DC6683F1D"]
@@ -512,8 +513,8 @@
 			optional: true
 			rewards: [{ id: "3044C4FE39EC58FE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "3F3963E341AC3AAD", item: { count: 1, id: "elementalcraft:source_breeder" }, type: "item" }]
-			x: 66.317d
-			y: 1.5d
+			x: 33d
+			y: 8.2d
 		}
 		{
 			dependencies: ["1D28F15492425C58"]
@@ -522,8 +523,8 @@
 			optional: true
 			rewards: [{ id: "44EDC0A28026A4F5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "2E7ACB51E5011F2D", item: { count: 1, id: "elementalcraft:combustion_fire_synthesizer" }, type: "item" }]
-			x: 0d
-			y: 5.5d
+			x: 0.842d
+			y: 11.9d
 		}
 		{
 			dependencies: ["7F3DD5B1B2A42F4A"]
@@ -531,8 +532,8 @@
 			optional: true
 			rewards: [{ id: "357288EDF51CB936", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "287240ADE927FA70", item: { count: 1, id: "elementalcraft:draining_water_synthesizer" }, type: "item" }]
-			x: 1.6d
-			y: 5.5d
+			x: 2.442d
+			y: 11.9d
 		}
 		{
 			dependencies: ["115049D5A483361E"]
@@ -540,8 +541,8 @@
 			optional: true
 			rewards: [{ id: "4C1EFEF821283B26", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "18D4AB94F0B88FE6", item: { count: 1, id: "elementalcraft:vibration_air_synthesizer" }, type: "item" }]
-			x: 3.2d
-			y: 5.5d
+			x: 4.042d
+			y: 11.9d
 		}
 		{
 			dependencies: ["45F394C34A082226"]
@@ -549,8 +550,8 @@
 			optional: true
 			rewards: [{ id: "750922BCE8AD580F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "775201AE454C4135", item: { count: 1, id: "elementalcraft:solar_fire_synthesizer" }, type: "item" }]
-			x: 4.8d
-			y: 5.5d
+			x: 5.642d
+			y: 11.9d
 		}
 		{
 			dependencies: ["4CE5DA9E4C3E0E0B"]
@@ -561,7 +562,7 @@
 			rewards: [{ id: "1A4D6C92E9CB1FF0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/empty_receptacle", criterion: "", id: "0736B7A157146AD1", type: "advancement" }]
 			x: 9.383d
-			y: 5.5d
+			y: 11.9d
 		}
 		{
 			dependencies: ["6D1B31097A943574"]
@@ -571,7 +572,7 @@
 			rewards: [{ id: "6D2F6DE579FC0C58", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "elementalcraft:main/receptacles", criterion: "", id: "7BF23E0A7BD37956", type: "advancement" }]
 			x: 10.983d
-			y: 5.5d
+			y: 11.9d
 		}
 		{
 			dependencies: ["55AA79CA74F3CA8A"]
@@ -580,7 +581,7 @@
 			rewards: [{ id: "5BD586D4D85ADE69", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6CBF087AECE51AB8", item: { count: 1, id: "elementalcraft:source_analysis_glass" }, type: "item" }]
 			x: 12.583d
-			y: 5.5d
+			y: 11.9d
 		}
 		{
 			dependencies: ["1F53D75AA998B536"]
@@ -589,7 +590,7 @@
 			rewards: [{ id: "75B27F509E2F55E7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "628C624FA50E5FB4", item: { count: 1, id: "elementalcraft:source_stabilizer" }, type: "item" }]
 			x: 14.183d
-			y: 5.5d
+			y: 11.9d
 		}
 	]
 }

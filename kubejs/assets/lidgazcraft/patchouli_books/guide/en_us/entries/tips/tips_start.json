@@ -1,0 +1,20 @@
+{
+  "name": "Tips: Starting Out",
+  "category": "lidgazcraft:tips",
+  "icon": "minecraft:bread",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Hover everything: tooltips say which tier an item needs and which tier a material unlocks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Eat a bit of everything. 20 new foods is a heart, and hearts are kept when you die.$(li)Lootr chests are per player: each teammate gets their own loot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Set your one /home early.$(li)Ships beat walking until Tier 3. Create Aeronautics is open from the start.$(li)Spawn protection ends the moment you walk 3 blocks: look around first.$(li)Bank spare coins with your ATM card: they are safe when you die."
+    }
+  ]
+}

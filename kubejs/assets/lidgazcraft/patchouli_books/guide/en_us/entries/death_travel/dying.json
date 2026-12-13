@@ -1,0 +1,20 @@
+{
+  "name": "Dying",
+  "category": "lidgazcraft:death_travel",
+  "icon": "minecraft:skeleton_skull",
+  "sortnum": 35,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your items stay in your $(l)corpse$() where you died. Go back for them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)/back$() after a death takes you to your corpse (Corpse moves it out of lava, the void or a wall). 5 s warmup, 2 min cooldown.$(br2)$(l)F6$() opens your death history."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "After respawning:$(li)spawn protection until you walk 3 blocks (60 s at most)$(li)a full mana bar$(li)your Spice of Life hearts are kept$(li)no Create Wizardry depletion"
+    }
+  ]
+}

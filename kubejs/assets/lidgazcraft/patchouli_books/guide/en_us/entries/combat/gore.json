@@ -1,0 +1,28 @@
+{
+  "name": "Blood & Gore",
+  "category": "lidgazcraft:combat",
+  "icon": "minecraft:redstone",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hits make mobs and players $(l)bleed$(): a spray from the side the hit came from, splatters on floors and walls that dry darker and fade after 30-60 s, and a pool under anything that dies."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Walk through blood and you leave $(l)footprints$() for a while (paw prints for animals)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The spray depends on $(l)how you hit$(): blades fling a line of blood along the swing, spears and tridents spurt back at you, arrows and bullets spray out the far side, blunt hits splash in a short fan, explosions throw it everywhere. Crits bleed more. Stains point the way the blood flew."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Blood colour depends on the mob: red, green (slimes, bugs), purple (ender mobs), orange (fire mobs), blue (sculk) or pale $(l)ectoplasm$() for ghosts. Skeletons and golems don't bleed. Fire, magic and drowning never draw blood."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Settings:$() Mods > Lidgazcraft > Config, $(l)gore$() = OFF, LOW or NORMAL.$(br2)Particles on Decreased counts as LOW, on Minimal gore is off. It is all on your own screen, so it never slows the server."
+    }
+  ]
+}

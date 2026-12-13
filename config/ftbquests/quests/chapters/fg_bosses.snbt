@@ -29,7 +29,7 @@
 			dependencies: ["4848B2378E482620"]
 			id: "2D12257C4C22270D"
 			optional: true
-			rewards: [{ id: "7E72C0C87DB30A23", type: "xp", xp: 100 }, { id: "74D1A9FF7BAA6FB3", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "517D772D153C5C24", table_id: 701778095825584719L, type: "loot" }]
+			rewards: [{ id: "7E72C0C87DB30A23", type: "xp", xp: 300 }, { id: "74D1A9FF7BAA6FB3", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "517D772D153C5C24", table_id: 4808119888677770368L, type: "loot" }]
 			shape: "circle"
 			tasks: [{ entity: "born_in_chaos_v1:lord_pumpkinhead", id: "5D4B437C8D8E308D", type: "kill", value: 1L }]
 			x: -14.1d
@@ -39,7 +39,7 @@
 			dependencies: ["4848B2378E482620"]
 			id: "5BD3FB5704A17898"
 			optional: true
-			rewards: [{ id: "21363C6DD9C20512", type: "xp", xp: 100 }, { id: "036A9F1A2A43C4ED", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "5421844114E2524D", table_id: 701778095825584719L, type: "loot" }]
+			rewards: [{ id: "21363C6DD9C20512", type: "xp", xp: 300 }, { id: "036A9F1A2A43C4ED", item: { count: 5, id: "lightmanscurrency:coin_gold" }, type: "item" }, { id: "5421844114E2524D", table_id: 4808119888677770368L, type: "loot" }]
 			shape: "circle"
 			tasks: [{ entity: "born_in_chaos_v1:lord_the_headless", id: "71819C6820FC5F75", type: "kill", value: 1L }]
 			x: -12.9d

@@ -1,0 +1,16 @@
+{
+  "name": "Better Combat",
+  "category": "lidgazcraft:combat",
+  "icon": "tconstruct:sword",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every weapon swings with $(l)Better Combat$(): real swing arcs, combos and two-handed weapons, including modded ones.$(br2)Tinkers weapons have their own: the cleaver swings as a claymore, the sledge and vein hammer as two-handed hammers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pickaxes, drills, shovels and hoes keep vanilla attacks.$(br2)Parry works with any weapon or a shield."
+    }
+  ]
+}

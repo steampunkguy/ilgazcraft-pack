@@ -18,41 +18,41 @@
 		{ id: "3DF1A3BF220FAA24", x: 30d, y: -0.4d, width: 10.4d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
 		{ id: "644CB9F4401CE048", x: 29d, y: -2.8d, width: 8d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "434D0E8A7CDB265A", x: 34.05d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "782499380282E54A", x: 39.55d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "37778706EC04B3E7", x: 38d, y: -2.8d, width: 1.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "018D5839CCB7F211", x: 39.6d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "77C3D725044A8AA8", x: 48.05d, y: -0.4d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
-		{ id: "5BE0053B24C3A5F2", x: 46.25d, y: -2.8d, width: 4.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7C55B07A8588D01C", x: 49.45d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2A65E335E616B2F8", x: 58.45d, y: -0.4d, width: 9.9d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
-		{ id: "3ED92126AA474030", x: 57.2d, y: -2.8d, width: 5.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "66E33CD35240592F", x: 60.7d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "459EC13611F6A9D7", x: 68.05d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "364E6E0AD40DFEDE", x: 66.275d, y: -2.8d, width: 1.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2A858D0A4D40EEDA", x: 67.95d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5ACC23694C9E8433", x: 3.2d, y: 4.8d, width: 8.3d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
-		{ id: "497825C8949B5C7C", x: 1.95d, y: 3.9d, width: 5.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4FC65F2E70C6153F", x: 5.45d, y: 3.95d, width: 1.2d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "782499380282E54A", x: 2.4d, y: 6.3d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "37778706EC04B3E7", x: 0.85d, y: 3.9d, width: 1.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "018D5839CCB7F211", x: 2.45d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "77C3D725044A8AA8", x: 10.9d, y: 6.3d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "5BE0053B24C3A5F2", x: 9.1d, y: 3.9d, width: 4.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7C55B07A8588D01C", x: 12.3d, y: 3.95d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2A65E335E616B2F8", x: 21d, y: 6.3d, width: 9.9d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "3ED92126AA474030", x: 19.75d, y: 3.9d, width: 5.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "66E33CD35240592F", x: 23.25d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "459EC13611F6A9D7", x: 30.3d, y: 6.3d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "364E6E0AD40DFEDE", x: 28.525d, y: 3.9d, width: 1.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2A858D0A4D40EEDA", x: 30.2d, y: 3.95d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5ACC23694C9E8433", x: 3.2d, y: 11.5d, width: 8.3d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "497825C8949B5C7C", x: 1.95d, y: 10.6d, width: 5.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4FC65F2E70C6153F", x: 5.45d, y: 10.65d, width: 1.2d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "44B64327B7D0C95C", x: -0.706d, y: -4.7d, width: 4.989d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 5
 	quest_links: [
 		{ id: "511720FDA1B6E0D6", linked_quest: "1E87624A1242B58D", x: -0.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "09A20103BAC6FC3A", linked_quest: "7CA9D2CF72D74CB4", x: 36.7d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "2DED068BE142C4D8", linked_quest: "71F00B0E1D9AA8CE", x: 54d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "534208A94747772C", linked_quest: "5F66EE8DC4228ABB", x: 65.2d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "09A20103BAC6FC3A", linked_quest: "7CA9D2CF72D74CB4", x: -0.45d, y: 3.9d, shape: "hexagon", size: 0.75d }
+		{ id: "2DED068BE142C4D8", linked_quest: "71F00B0E1D9AA8CE", x: 16.55d, y: 3.9d, shape: "hexagon", size: 0.75d }
+		{ id: "534208A94747772C", linked_quest: "5F66EE8DC4228ABB", x: 27.45d, y: 3.9d, shape: "hexagon", size: 0.75d }
 		{ id: "661119399F0E09CD", linked_quest: "77D763FC8BADA9A6", x: 0d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "77DF98AC420FC4EF", linked_quest: "120AA2F5352A2FC5", x: 16d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "697BC22FFF770E61", linked_quest: "06C66E225328F8BE", x: 28.95d, y: -0.75d, shape: "rsquare", size: 1.35d }
-		{ id: "35DCF067F073202C", linked_quest: "38FB32E6CB9919BE", x: 30.55d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "4E43A1B2325C202F", linked_quest: "45D2FA91203A122A", x: 32.15d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "25D0204D5FBFAAC1", linked_quest: "0C4A2BC0225EA5CE", x: 38.75d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "0C5E0BE6A4EC0C2A", linked_quest: "22DC1E3A50B42E9E", x: 51.25d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "424BDFE4ECDB2737", linked_quest: "0163C0C6BC04B0F8", x: 54.45d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "122103A12A2FDE68", linked_quest: "0B6F345D27A67070", x: 56.05d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "36C3A9C58A6642B3", linked_quest: "026E3746EF8F4196", x: 68.85d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "775F0E4D8F6F7368", linked_quest: "76D8C63657CE392A", x: 68.85d, y: 1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "5AE4AB72A677E243", linked_quest: "08C09658F2A149DB", x: 6.4d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "77DF98AC420FC4EF", linked_quest: "120AA2F5352A2FC5", x: 17.825d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "697BC22FFF770E61", linked_quest: "06C66E225328F8BE", x: 30d, y: -0.75d, shape: "rsquare", size: 1.35d }
+		{ id: "35DCF067F073202C", linked_quest: "38FB32E6CB9919BE", x: 31.6d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "4E43A1B2325C202F", linked_quest: "45D2FA91203A122A", x: 33.2d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "25D0204D5FBFAAC1", linked_quest: "0C4A2BC0225EA5CE", x: 1.6d, y: 6.7d, shape: "rsquare", size: 1.35d }
+		{ id: "0C5E0BE6A4EC0C2A", linked_quest: "22DC1E3A50B42E9E", x: 14.1d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "424BDFE4ECDB2737", linked_quest: "0163C0C6BC04B0F8", x: 17d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "122103A12A2FDE68", linked_quest: "0B6F345D27A67070", x: 18.6d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "36C3A9C58A6642B3", linked_quest: "026E3746EF8F4196", x: 31.1d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "775F0E4D8F6F7368", linked_quest: "76D8C63657CE392A", x: 31.1d, y: 8.2d, shape: "rsquare", size: 1.35d }
+		{ id: "5AE4AB72A677E243", linked_quest: "08C09658F2A149DB", x: 6.4d, y: 11.9d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -124,7 +124,7 @@
 			id: "4B2DE10B72B0AFF3"
 			rewards: [{ count: 32, id: "69C53B5FB0CA804E", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "6F71D647328BD9D1", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "471B61357E563F09", item: { count: 1, id: "neovitae:rune_blank" }, type: "item" }]
-			x: 7.7d
+			x: 8d
 			y: 0d
 		}
 		{
@@ -133,7 +133,7 @@
 			optional: true
 			rewards: [{ id: "3D70372CEF046DE9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "1C63B2B0DDDC2CA8", item: { count: 1, id: "neovitae:rune_speed" }, type: "item" }]
-			x: 7.7d
+			x: 8d
 			y: 1.5d
 		}
 		{
@@ -142,7 +142,7 @@
 			id: "3A5B7ED6E7BB938E"
 			rewards: [{ count: 16, id: "1A2ADCF2C51583D3", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "417D4494416B7CCD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/tabula_robur", criterion: "", id: "3D3757E15F598E54", type: "advancement" }]
-			x: 9.3d
+			x: 9.6d
 			y: 0d
 		}
 		{
@@ -151,7 +151,7 @@
 			id: "257A8E28FDAA9E9E"
 			rewards: [{ count: 2, id: "5B2EE8F6D82D291B", item: { count: 1, id: "minecraft:redstone_block" }, type: "item" }, { id: "0BE2E658B7C2F768", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/apprentice_blood_orb", criterion: "", id: "154C4CA92B0D37D0", type: "advancement" }]
-			x: 9.3d
+			x: 9.6d
 			y: 1.5d
 		}
 		{
@@ -160,7 +160,7 @@
 			id: "42399CA236DEAC9C"
 			rewards: [{ count: 8, id: "4FB32F97262F265C", item: { count: 1, id: "minecraft:glowstone_dust" }, type: "item" }, { id: "08136AEE53CF008B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "06557BD091C02461", item: { count: 1, id: "neovitae:rune_sacrifice" }, type: "item" }, { count: 1L, id: "72C39F8314DEC4CB", item: { count: 1, id: "neovitae:rune_sacrifice_self" }, type: "item" }]
-			x: 10.9d
+			x: 11.2d
 			y: -1.5d
 		}
 		{
@@ -169,7 +169,7 @@
 			id: "421B48AC009D6ECC"
 			rewards: [{ count: 4, id: "47E2779469115706", item: { count: 1, id: "minecraft:soul_sand" }, type: "item" }, { id: "5FBD84DD7500EA29", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "33E3ED3AA17E92A3", item: { count: 1, id: "neovitae:blood_stained_glass" }, type: "item" }, { count: 16L, id: "7BD030D67399DB3A", item: { count: 1, id: "neovitae:rune_blank" }, type: "item" }]
-			x: 10.9d
+			x: 11.2d
 			y: 0d
 		}
 		{
@@ -178,7 +178,7 @@
 			rewards: [{ count: 32, id: "687FDE0F155EA560", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "1FFC57EA5D16189F", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ count: 1L, id: "102A4BF76E657771", item: { count: 1, id: "neovitae:tabula_animata" }, type: "item" }]
-			x: 12.5d
+			x: 12.8d
 			y: 0d
 		}
 		{
@@ -187,7 +187,7 @@
 			id: "6F32D24D2A511FD2"
 			rewards: [{ count: 1, id: "2825300B5755B565", item: { count: 1, id: "minecraft:gold_block" }, type: "item" }, { id: "6F0439EB77F4D1BA", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/magician_blood_orb", criterion: "", id: "2D689B1F59AD2A16", type: "advancement" }]
-			x: 12.5d
+			x: 12.8d
 			y: 1.5d
 		}
 		{
@@ -196,7 +196,7 @@
 			optional: true
 			rewards: [{ id: "6AC0E7C306D5D79D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "38091AA38C92DCF2", item: { count: 1, id: "neovitae:rune_capacity" }, type: "item" }]
-			x: 12.5d
+			x: 12.8d
 			y: -1.5d
 		}
 		{
@@ -206,7 +206,7 @@
 			id: "7CF0D3F2C19F205D"
 			rewards: [{ count: 16, id: "21616482D098ABC0", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "3ADA5A8DF3D81AF7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/arcane_scribe", criterion: "", id: "426BAE07D2BB02DD", type: "advancement" }]
-			x: 16d
+			x: 17.825d
 			y: 0d
 		}
 		{
@@ -215,7 +215,7 @@
 			id: "5DC0A917DAC853AB"
 			rewards: [{ count: 2, id: "410246EE712F986E", item: { count: 1, id: "minecraft:bucket" }, type: "item" }, { id: "6A99BE7AD28CFBB5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "69B7E3FB889CCF53", item: { count: 1, id: "neovitae:sigil_water" }, type: "item" }, { count: 1L, id: "252D3F163F80FC92", item: { count: 1, id: "neovitae:sigil_lava" }, type: "item" }]
-			x: 17.6d
+			x: 19.425d
 			y: 0d
 		}
 		{
@@ -224,7 +224,7 @@
 			optional: true
 			rewards: [{ id: "11400A4213F13F36", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "043F02090CFD137F", item: { count: 1, id: "neovitae:sigil_air" }, type: "item" }]
-			x: 17.6d
+			x: 19.425d
 			y: 1.5d
 		}
 		{
@@ -233,7 +233,7 @@
 			id: "5E95FAFE9BFD78FB"
 			rewards: [{ count: 8, id: "604248D46A69B5A5", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "7FC7598F6CFE9B88", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/sentient_armor", criterion: "", id: "5042A1C17B5C474C", type: "advancement" }]
-			x: 17.6d
+			x: 19.425d
 			y: -1.5d
 		}
 		{
@@ -241,7 +241,7 @@
 			id: "6D8F99A1F931C44E"
 			rewards: [{ count: 4, id: "6620A015438B5CBD", item: { count: 1, id: "minecraft:glass_bottle" }, type: "item" }, { id: "30CB0C76D3DE65CD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "1474B23BDFD3F1D9", item: { count: 1, id: "neovitae:alchemy_flask" }, type: "item" }]
-			x: 19.2d
+			x: 21.025d
 			y: 0d
 		}
 		{
@@ -251,7 +251,7 @@
 			optional: true
 			rewards: [{ id: "4CFC1D3E92ADCE21", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "25A9ECFBA839C366", item: { count: 1, id: "neovitae:melee_anointment" }, type: "item" }]
-			x: 19.2d
+			x: 21.025d
 			y: 1.5d
 		}
 		{
@@ -261,7 +261,7 @@
 			id: "26FC2906D8D10B59"
 			rewards: [{ count: 4, id: "117CDA2F63282A70", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "149D9D5DC5724172", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/throwing_dagger", criterion: "", id: "419E019BA7B86E76", type: "advancement" }]
-			x: 25.75d
+			x: 26.8d
 			y: 0d
 		}
 		{
@@ -270,7 +270,7 @@
 			id: "4204F9ADCF246EE4"
 			rewards: [{ count: 8, id: "2C37B3DC0938007F", item: { count: 1, id: "neovitae:throwing_dagger" }, type: "item" }, { id: "7D729CA881083EA3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/spiritus", criterion: "", id: "0EE8DBCCA9196F9C", type: "advancement" }]
-			x: 27.35d
+			x: 28.4d
 			y: 0d
 		}
 		{
@@ -280,7 +280,7 @@
 			id: "6C95931CB966FB88"
 			rewards: [{ count: 8, id: "358323A264919FFD", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "50C5646EE7CC98E4", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/hellfire_forge", criterion: "", id: "3FEC3B8187584B69", type: "advancement" }]
-			x: 27.35d
+			x: 28.4d
 			y: -1.5d
 		}
 		{
@@ -289,7 +289,7 @@
 			id: "1CCE6B217B3BFF61"
 			rewards: [{ count: 4, id: "69BC11B703879797", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "519641D122DF539A", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/sentient_sword", criterion: "", id: "722F4EFA381E58E7", type: "advancement" }]
-			x: 30.55d
+			x: 31.6d
 			y: -1.5d
 		}
 		{
@@ -298,7 +298,7 @@
 			optional: true
 			rewards: [{ id: "545C76FE51B95F94", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0961767CD9D4A524", item: { count: 1, id: "neovitae:sentient_pickaxe" }, type: "item" }]
-			x: 32.15d
+			x: 33.2d
 			y: -1.5d
 		}
 		{
@@ -307,7 +307,7 @@
 			id: "0DE612FF0A9A38EE"
 			rewards: [{ count: 8, id: "6C6A8A8E1E9042BB", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }, { id: "7B5E99A4E94FEA7D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/vas_maleficum", criterion: "", id: "1FD79D02E7EABD4D", type: "advancement" }]
-			x: 30.55d
+			x: 31.6d
 			y: 1.5d
 		}
 		{
@@ -316,7 +316,7 @@
 			optional: true
 			rewards: [{ id: "75C2B6105F3404B9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "09DCE8F785413932", item: { count: 1, id: "neovitae:crystallarium_maleficum" }, type: "item" }]
-			x: 32.15d
+			x: 33.2d
 			y: 1.5d
 		}
 		{
@@ -325,8 +325,8 @@
 			id: "17D84BDE38D544D2"
 			rewards: [{ count: 8, id: "737EEB80107F94AF", item: { count: 1, id: "minecraft:obsidian" }, type: "item" }, { id: "1041469AC24F0D09", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "45CF86F110CBB6DB", item: { count: 1, id: "neovitae:ritual_stone" }, type: "item" }]
-			x: 37.15d
-			y: 0d
+			x: 0d
+			y: 6.7d
 		}
 		{
 			dependencies: ["0CC1397157A982AF"]
@@ -335,8 +335,8 @@
 			id: "546127FDEEED4533"
 			rewards: [{ count: 2, id: "62ABE0BF3862C1FE", item: { count: 1, id: "minecraft:magma_cream" }, type: "item" }, { id: "384C84E0A0FAB363", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6B08CF6EC17200AB", item: { count: 1, id: "neovitae:air_scribe_tool" }, type: "item" }, { count: 1L, id: "5ADA8BC90250B75C", item: { count: 1, id: "neovitae:earth_scribe_tool" }, type: "item" }, { count: 1L, id: "57F6BE00C9004210", item: { count: 1, id: "neovitae:fire_scribe_tool" }, type: "item" }, { count: 1L, id: "63DD18E088AC8AA8", item: { count: 1, id: "neovitae:water_scribe_tool" }, type: "item" }]
-			x: 37.15d
-			y: -1.5d
+			x: 0d
+			y: 5.2d
 		}
 		{
 			dependencies: ["546127FDEEED4533", "17D84BDE38D544D2"]
@@ -344,8 +344,8 @@
 			id: "42E2EC3DA93474A2"
 			rewards: [{ count: 1, id: "4D0D6382A3C34E63", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "6247F4C062B9E119", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/ritual_diviner", criterion: "", id: "6423AC7771980442", type: "advancement" }]
-			x: 38.75d
-			y: -1.5d
+			x: 1.6d
+			y: 5.2d
 		}
 		{
 			dependencies: ["0CC1397157A982AF"]
@@ -353,8 +353,8 @@
 			id: "3862583D0614F6FD"
 			rewards: [{ count: 4, id: "723582F271825C93", item: { count: 1, id: "minecraft:obsidian" }, type: "item" }, { id: "0B55AA10A26BF98B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "39DC69F7A5994178", item: { count: 1, id: "neovitae:activation_crystal_weak" }, type: "item" }]
-			x: 38.75d
-			y: 1.5d
+			x: 1.6d
+			y: 8.2d
 		}
 		{
 			dependencies: ["42E2EC3DA93474A2", "0C4A2BC0225EA5CE", "3862583D0614F6FD"]
@@ -364,8 +364,8 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ advancement: "neovitae:neovitae/first_ritual", criterion: "", id: "40C4CBD7F47B4158", type: "advancement" }]
-			x: 40.35d
-			y: 0d
+			x: 3.2d
+			y: 6.7d
 		}
 		{
 			dependencies: ["0F021FD87A555200"]
@@ -375,8 +375,8 @@
 			optional: true
 			rewards: [{ id: "4654BACA89FDC257", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/imperfect_ritual", criterion: "", id: "3CC5972C5656AAF6", type: "advancement" }]
-			x: 37.15d
-			y: 1.5d
+			x: 0d
+			y: 8.2d
 		}
 		{
 			dependencies: ["14AA6598436E63E4"]
@@ -385,8 +385,8 @@
 			optional: true
 			rewards: [{ id: "38971D884B29B747", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/well_of_suffering", criterion: "", id: "7F6F77138A8B45E9", type: "advancement" }]
-			x: 41.95d
-			y: -1.5d
+			x: 4.8d
+			y: 5.2d
 		}
 		{
 			dep_line_visibility: { "5E95FAFE9BFD78FB": false }
@@ -396,8 +396,8 @@
 			optional: true
 			rewards: [{ id: "3DE589C3C7E8B878", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/sentient_evolution", criterion: "", id: "4046E10C84D05981", type: "advancement" }]
-			x: 41.95d
-			y: 1.5d
+			x: 4.8d
+			y: 8.2d
 		}
 		{
 			dependencies: ["14AA6598436E63E4"]
@@ -405,8 +405,8 @@
 			id: "6C71BD6F2A4D6949"
 			rewards: [{ count: 16, id: "1EF3119F5292A779", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "273A2BA00C0E6802", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/edge_of_hidden_realm", criterion: "", id: "1514F56264C201E4", type: "advancement" }]
-			x: 44.85d
-			y: 0d
+			x: 7.7d
+			y: 6.7d
 		}
 		{
 			dependencies: ["6C71BD6F2A4D6949"]
@@ -414,16 +414,16 @@
 			id: "071345B4CC43F998"
 			rewards: [{ count: 16, id: "55CEDF13E1052B53", item: { count: 1, id: "minecraft:bone_meal" }, type: "item" }, { id: "4427D10679FBAE77", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4B81E5080B1B45A1", item: { count: 1, id: "neovitae:weak_tau" }, type: "item" }]
-			x: 46.45d
-			y: -1.5d
+			x: 9.3d
+			y: 5.2d
 		}
 		{
 			dependencies: ["071345B4CC43F998"]
 			id: "67A36FAA9F431F0B"
 			rewards: [{ count: 16, id: "399B9979D92ACB83", item: { count: 1, id: "minecraft:wheat" }, type: "item" }, { id: "26B362D76A2F7127", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "10947A9DE0938E24", item: { count: 1, id: "neovitae:strong_tau" }, type: "item" }]
-			x: 48.05d
-			y: -1.5d
+			x: 10.9d
+			y: 5.2d
 		}
 		{
 			dependencies: ["0CC1397157A982AF"]
@@ -432,8 +432,8 @@
 			id: "3C3BB4F8284D7E52"
 			rewards: [{ count: 1, id: "362803B477A9B8E8", item: { count: 1, id: "minecraft:water_bucket" }, type: "item" }, { id: "22C66E09C0FE2112", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/athanor", criterion: "", id: "0519CD894DF2D5DF", type: "advancement" }, { count: 1L, id: "5373FBB1FEAE1362", item: { count: 1, id: "neovitae:primitive_hydration_cell" }, type: "item" }]
-			x: 46.45d
-			y: 1.5d
+			x: 9.3d
+			y: 8.2d
 		}
 		{
 			dependencies: ["67A36FAA9F431F0B", "3C3BB4F8284D7E52"]
@@ -441,8 +441,8 @@
 			rewards: [{ count: 2, id: "7D406638CAF4D4AB", item: { count: 1, id: "minecraft:bucket" }, type: "item" }, { id: "18D01A038C951FE4", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ count: 1L, id: "281AC095AAB09D01", item: { count: 1, id: "neovitae:weak_blood_shard" }, type: "item" }]
-			x: 48.05d
-			y: 0d
+			x: 10.9d
+			y: 6.7d
 		}
 		{
 			dependencies: ["488BEAF04D5A44CF"]
@@ -450,8 +450,8 @@
 			id: "39D3F232636C44FD"
 			rewards: [{ count: 32, id: "2A26AC563404CE48", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "4FCFBB9C5B362E6D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "67BBC122ECC50368", item: { count: 1, id: "neovitae:bloodstone_brick" }, type: "item" }]
-			x: 49.65d
-			y: 0d
+			x: 12.5d
+			y: 6.7d
 		}
 		{
 			dependencies: ["39D3F232636C44FD"]
@@ -459,8 +459,8 @@
 			id: "2DC6B9C31CA9EA85"
 			rewards: [{ count: 1, id: "1269B213D92C4A6A", item: { count: 1, id: "minecraft:gold_block" }, type: "item" }, { id: "1A631B8C498F1560", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/master_blood_orb", criterion: "", id: "7BE1327ACD68E1AB", type: "advancement" }]
-			x: 51.25d
-			y: 1.5d
+			x: 14.1d
+			y: 8.2d
 		}
 		{
 			dependencies: ["39D3F232636C44FD"]
@@ -468,8 +468,8 @@
 			id: "721FE91B5B2408DF"
 			rewards: [{ count: 32, id: "6B75FA34A44165B0", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "0583168D7B58911A", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/tabula_spiritus", criterion: "", id: "56A07F69936208FC", type: "advancement" }]
-			x: 51.25d
-			y: 0d
+			x: 14.1d
+			y: 6.7d
 		}
 		{
 			dependencies: ["721FE91B5B2408DF"]
@@ -477,8 +477,8 @@
 			id: "606E87BD15B4D0C7"
 			rewards: [{ count: 2, id: "6EED040C50D00E7F", item: { count: 1, id: "minecraft:coal_block" }, type: "item" }, { id: "621C7FE9B1575C47", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "1CD8A94FFC3D951E", item: { count: 1, id: "neovitae:ritual_diviner_tenebrae" }, type: "item" }]
-			x: 54.45d
-			y: 0d
+			x: 17d
+			y: 6.7d
 		}
 		{
 			dependencies: ["606E87BD15B4D0C7"]
@@ -486,8 +486,8 @@
 			id: "7FA0798883763601"
 			rewards: [{ count: 2, id: "1859C79216547D22", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "7872FBFA7BCC3430", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "38500FC1688D7278", item: { count: 1, id: "neovitae:mine_key" }, type: "item" }]
-			x: 56.05d
-			y: 0d
+			x: 18.6d
+			y: 6.7d
 		}
 		{
 			dependencies: ["7FA0798883763601"]
@@ -495,8 +495,8 @@
 			id: "01021C208F131761"
 			rewards: [{ count: 1, id: "3BEC81F35150E5C5", item: { count: 1, id: "minecraft:diamond_pickaxe" }, type: "item" }, { id: "3E04BACD06D3BEEB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/demonite", criterion: "", id: "5270C1876D4972EC", type: "advancement" }]
-			x: 57.65d
-			y: 0d
+			x: 20.2d
+			y: 6.7d
 		}
 		{
 			dependencies: ["01021C208F131761"]
@@ -504,16 +504,16 @@
 			id: "609829C3694B124D"
 			rewards: [{ count: 16, id: "6F30A4789226BF07", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "525375E5AB4AA571", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/hellforged_ingot", criterion: "", id: "47FBC7156D5007C0", type: "advancement" }]
-			x: 59.25d
-			y: 0d
+			x: 21.8d
+			y: 6.7d
 		}
 		{
 			dependencies: ["01021C208F131761"]
 			id: "7000C99B4C1B7741"
 			rewards: [{ id: "0B2FBA283F012E8D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 2L, id: "50B4E0FBB8E2BF01", item: { count: 1, id: "neovitae:hellforged_parts" }, type: "item" }]
-			x: 57.65d
-			y: 1.5d
+			x: 20.2d
+			y: 8.2d
 		}
 		{
 			dependencies: ["609829C3694B124D"]
@@ -521,8 +521,8 @@
 			id: "5FCE44A0FD932096"
 			rewards: [{ count: 64, id: "0A9CFE90B3A39D61", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "09F41C09AA726205", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "0BC2FE6BCBF9B274", item: { count: 1, id: "neovitae:hellforged_block" }, type: "item" }]
-			x: 60.85d
-			y: 0d
+			x: 23.4d
+			y: 6.7d
 		}
 		{
 			dependencies: ["5FCE44A0FD932096"]
@@ -530,8 +530,8 @@
 			id: "64D1A613D0438109"
 			rewards: [{ id: "0B77BD78ABCF40FB", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/archmage_blood_orb", criterion: "", id: "0A1298D56DB44F77", type: "advancement" }]
-			x: 62.45d
-			y: 1.5d
+			x: 25d
+			y: 8.2d
 		}
 		{
 			dep_line_visibility: { "22DC1E3A50B42E9E": false }
@@ -540,8 +540,8 @@
 			optional: true
 			rewards: [{ id: "61F2293D333AC694", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "243328DE39B31451", item: { count: 1, id: "neovitae:lex_vitae" }, type: "item" }]
-			x: 60.85d
-			y: 1.5d
+			x: 23.4d
+			y: 8.2d
 		}
 		{
 			dependencies: ["5FCE44A0FD932096"]
@@ -549,18 +549,17 @@
 			optional: true
 			rewards: [{ id: "4E7EDE65C221AF39", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "1D64F52B230E1DC3", item: { count: 1, id: "neovitae:activation_crystal_awakened" }, type: "item" }]
-			x: 62.45d
-			y: -1.5d
+			x: 25d
+			y: 5.2d
 		}
 		{
-			dep_line_visibility: { "5FCE44A0FD932096": false }
 			dependencies: ["5FCE44A0FD932096"]
 			id: "3AB6B9D5F7AE96A6"
 			rewards: [{ count: 64, id: "5F464665B5653326", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "235F0473CB7B4B42", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ count: 1L, id: "21F9B47552AD46D1", item: { count: 1, id: "neovitae:tabula_aetherea" }, type: "item" }]
-			x: 65.65d
-			y: 0d
+			x: 27.9d
+			y: 6.7d
 		}
 		{
 			dep_line_visibility: { "7000C99B4C1B7741": false }
@@ -568,8 +567,8 @@
 			id: "1C23CBD0E70076CC"
 			rewards: [{ count: 16, id: "2F2301439EEFA9EB", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "71F79709FDEED4D0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4DE9315CA5329ADB", item: { count: 1, id: "neovitae:rune_efficiency" }, type: "item" }]
-			x: 67.25d
-			y: -1.5d
+			x: 29.5d
+			y: 5.2d
 		}
 		{
 			dependencies: ["3AB6B9D5F7AE96A6"]
@@ -577,8 +576,8 @@
 			id: "7AB1BDA419F5300C"
 			rewards: [{ count: 8, id: "232F56A99AFEEBC0", item: { count: 1, id: "minecraft:sculk" }, type: "item" }, { id: "2CBD7402C0678766", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "289371DDE7484B59", item: { count: 1, id: "neovitae:crystal_cluster" }, type: "item" }]
-			x: 67.25d
-			y: 0d
+			x: 29.5d
+			y: 6.7d
 		}
 		{
 			dependencies: ["7AB1BDA419F5300C"]
@@ -588,16 +587,16 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ advancement: "neovitae:neovitae/transcendent_blood_orb", criterion: "", id: "365B975669304A30", type: "advancement" }]
-			x: 68.85d
-			y: 0d
+			x: 31.1d
+			y: 6.7d
 		}
 		{
 			dependencies: ["3AB6B9D5F7AE96A6"]
 			id: "344F8DB475FA8B9E"
 			rewards: [{ count: 4, id: "0B9240A2A1FFB48E", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "00EE8AE4A0E22999", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "710983C2067E7156", item: { count: 1, id: "neovitae:prismatic_spiritus_gem" }, type: "item" }]
-			x: 67.25d
-			y: 1.5d
+			x: 29.5d
+			y: 8.2d
 		}
 		{
 			dependencies: ["5EA2E13080F9EA71"]
@@ -606,8 +605,8 @@
 			optional: true
 			rewards: [{ id: "61EA7F5A779033F3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/blood_sweat_and_tears", criterion: "", id: "6CC8CED478AEB6F0", type: "advancement" }]
-			x: 70.45d
-			y: 0d
+			x: 32.7d
+			y: 6.7d
 		}
 		{
 			dependencies: ["421B48AC009D6ECC"]
@@ -618,7 +617,7 @@
 			rewards: [{ id: "3EE1AD3D3887FCEA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "neovitae:neovitae/teleposer", criterion: "", id: "21A3DA24A68F7426", type: "advancement" }]
 			x: 0d
-			y: 5.2d
+			y: 11.9d
 		}
 		{
 			dependencies: ["4B2DE10B72B0AFF3"]
@@ -628,7 +627,7 @@
 			rewards: [{ id: "6C72C9CDEDCD888D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "32EE116FAA19BCE8", item: { count: 1, id: "neovitae:orb_filling_link" }, type: "item" }]
 			x: 1.6d
-			y: 5.2d
+			y: 11.9d
 		}
 		{
 			dependencies: ["6C95931CB966FB88"]
@@ -638,7 +637,7 @@
 			rewards: [{ id: "5B1C28A1A8B6DE03", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "51CDAEE548953324", item: { count: 1, id: "neovitae:master_routing_node" }, type: "item" }]
 			x: 3.2d
-			y: 5.2d
+			y: 11.9d
 		}
 		{
 			dependencies: ["721FE91B5B2408DF"]
@@ -648,7 +647,7 @@
 			rewards: [{ id: "6E5A7F00624A84D6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "46D4B27D095F4EDC", item: { count: 1, id: "neovitae:sanguine_crafter" }, type: "item" }]
 			x: 4.8d
-			y: 5.2d
+			y: 11.9d
 		}
 	]
 }

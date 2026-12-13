@@ -6,33 +6,33 @@
 	icon: { count: 1, id: "deeperdarker:heart_of_the_deep" }
 	id: "254ED0D1848F7AB9"
 	images: [
-		{ id: "51BAAD00A4A8C3C8", x: 2.733d, y: -1.15d, width: 7.367d, height: 4.2d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
-		{ id: "6522F3E30B37F9F3", x: 2.075d, y: -2.8d, width: 4.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1BA53C41840047E1", x: 5.233d, y: -2.75d, width: 1.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "33109319BB58BBC5", x: 10.692d, y: -0.4d, width: 6.55d, height: 2.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
-		{ id: "27656D091E4A635E", x: 9.992d, y: -1.3d, width: 4.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "133F07E30E107DDD", x: 13.117d, y: -1.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2BA24596ED368F2F", x: 18d, y: -0.4d, width: 6.067d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
-		{ id: "11341D33C6B9E725", x: 16.967d, y: -2.8d, width: 3.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "78D8CF452CDA519D", x: 19.85d, y: -2.75d, width: 1.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "224D804041F50175", x: 25.091d, y: -1.15d, width: 6.117d, height: 4.2d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
-		{ id: "75F05182B1D018B3", x: 23.658d, y: -2.8d, width: 2.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "11D3016B31039DC2", x: 26.566d, y: -2.75d, width: 2.567d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4770EF7DBD3920B3", x: 32.633d, y: -0.4d, width: 6.967d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "6A3B6DEE3CB3DF66", x: 32.125d, y: -2.8d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3C45C2C0DBCB3A25", x: 35.083d, y: -2.75d, width: 1.467d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "126820994CC86958", x: 40.95d, y: -1.15d, width: 7.667d, height: 4.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "4B8887238C94DDC3", x: 39.117d, y: -2.8d, width: 3.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "199AC8ACAB8471E9", x: 42.8d, y: -2.75d, width: 3.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "48D3D9ABD81615FD", x: 0.539d, y: -4.7d, width: 7.478d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "51BAAD00A4A8C3C8", x: 2.4d, y: -0.4d, width: 7.367d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "6522F3E30B37F9F3", x: 1.742d, y: -2.8d, width: 4.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1BA53C41840047E1", x: 4.9d, y: -2.75d, width: 1.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "33109319BB58BBC5", x: 10.358d, y: -0.4d, width: 6.55d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "27656D091E4A635E", x: 9.658d, y: -2.8d, width: 4.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "133F07E30E107DDD", x: 12.783d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2BA24596ED368F2F", x: 17.667d, y: -0.4d, width: 6.067d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "11341D33C6B9E725", x: 16.634d, y: -2.8d, width: 3.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "78D8CF452CDA519D", x: 19.517d, y: -2.75d, width: 1.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "224D804041F50175", x: 1.775d, y: 6.3d, width: 6.117d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "75F05182B1D018B3", x: 0.342d, y: 3.9d, width: 2.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "11D3016B31039DC2", x: 3.25d, y: 3.95d, width: 2.567d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4770EF7DBD3920B3", x: 9.317d, y: 6.3d, width: 6.967d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "6A3B6DEE3CB3DF66", x: 8.809d, y: 3.9d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3C45C2C0DBCB3A25", x: 11.767d, y: 3.95d, width: 1.467d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "126820994CC86958", x: 17.633d, y: 6.3d, width: 7.667d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "4B8887238C94DDC3", x: 15.8d, y: 3.9d, width: 3.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "199AC8ACAB8471E9", x: 19.483d, y: 3.95d, width: 3.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "48D3D9ABD81615FD", x: 0.206d, y: -4.7d, width: 7.478d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 6
 	quest_links: [
-		{ id: "4CAB134415A255E0", linked_quest: "1E87624A1242B58D", x: -0.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "1FAD50D93102A547", linked_quest: "7CA9D2CF72D74CB4", x: 29.65d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "4CAB134415A255E0", linked_quest: "1E87624A1242B58D", x: -0.783d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "1FAD50D93102A547", linked_quest: "7CA9D2CF72D74CB4", x: 6.334d, y: 3.9d, shape: "hexagon", size: 0.75d }
 		{ id: "619370D56A2951E1", linked_quest: "0930F062B389300C", x: 3.2d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "43F5EDE71E2F0F01", linked_quest: "3FC1A2836F991003", x: 26.183d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "12414E7122C3DEEA", linked_quest: "08FD45E109480B83", x: 39.667d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "43F5EDE71E2F0F01", linked_quest: "3FC1A2836F991003", x: 3.375d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "12414E7122C3DEEA", linked_quest: "08FD45E109480B83", x: 18.433d, y: 5.2d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -40,7 +40,7 @@
 			shape: "gear"
 			size: 1.8d
 			tasks: [{ id: "628EB9651699D7EC", type: "checkmark" }]
-			x: -2.6d
+			x: -2.933d
 			y: 0d
 		}
 		{
@@ -82,7 +82,7 @@
 			id: "644121A1AB0227BD"
 			rewards: [{ count: 32, id: "2BBD3899C00415B3", item: { count: 1, id: "minecraft:torch" }, type: "item" }, { count: 16, id: "757D494EF8640347", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "485A240BAE671F50", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ dimension: "deeperdarker:otherside", id: "2222E4540673DA86", type: "dimension" }]
-			x: 8.367d
+			x: 10.358d
 			y: 0d
 		}
 		{
@@ -91,7 +91,7 @@
 			id: "19693E6BFD5EC3CE"
 			rewards: [{ id: "34BFA69C95DDE7F0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "26A9C11B28C59855", type: "checkmark" }]
-			x: 15.917d
+			x: 16.867d
 			y: 0d
 		}
 		{
@@ -99,7 +99,7 @@
 			id: "3A7E2ABDE2DE8F8E"
 			rewards: [{ id: "2DCBABE2188BDA09", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "423499EC07A575AC", item: { count: 1, id: "deeperdarker:sculk_bone" }, type: "item" }]
-			x: 17.517d
+			x: 18.467d
 			y: -1.5d
 		}
 		{
@@ -107,7 +107,7 @@
 			id: "65DD5695CFBB2E6C"
 			rewards: [{ id: "1DC3EB6F5FA3E94D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "68C0DB9B40AD8F7E", item: { count: 1, id: "deeperdarker:soul_dust" }, type: "item" }]
-			x: 17.517d
+			x: 18.467d
 			y: 1.5d
 		}
 		{
@@ -117,7 +117,7 @@
 			optional: true
 			rewards: [{ id: "49B50BA17796942D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "deeperdarker:main/explore_otherside", criterion: "", id: "7A983F5045569211", type: "advancement" }]
-			x: 15.917d
+			x: 16.867d
 			y: 1.5d
 		}
 		{
@@ -127,24 +127,25 @@
 			optional: true
 			rewards: [{ id: "6D2C73B5FBA42278", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "deeperdarker:main/kill_all_sculk_mobs", criterion: "", id: "1F001D9D4E50F803", type: "advancement" }]
-			x: 15.917d
+			x: 16.867d
 			y: -1.5d
 		}
 		{
+			dep_line_visibility: { "19693E6BFD5EC3CE": false }
 			dependencies: ["19693E6BFD5EC3CE"]
 			id: "3F8C9E374CC48A43"
 			rewards: [{ count: 4, id: "3F682151B7E2856F", item: { count: 1, id: "minecraft:turtle_scute" }, type: "item" }, { id: "252249309226762C", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "1766AA7569342145", item: { count: 1, id: "deeperdarker:resonarium" }, type: "item" }]
-			x: 22.983d
-			y: 0d
+			x: 0.175d
+			y: 6.7d
 		}
 		{
 			dependencies: ["3F8C9E374CC48A43"]
 			id: "1FE3405C20F98E6A"
 			rewards: [{ id: "1D2B0142172079CC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "789744D00492C8D4", item: { count: 1, id: "deeperdarker:resonarium_plate" }, type: "item" }]
-			x: 24.583d
-			y: 0d
+			x: 1.775d
+			y: 6.7d
 		}
 		{
 			dependencies: ["229545F433E6F37C"]
@@ -152,16 +153,16 @@
 			id: "2E64334A6C773E1C"
 			rewards: [{ count: 4, id: "2A4620F3DED93F0D", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "2C37DFF5F463E435", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0E1E213E8CCFE9A4", item: { count: 1, id: "deeperdarker:resonarium_upgrade_smithing_template" }, type: "item" }]
-			x: 24.583d
-			y: -1.5d
+			x: 1.775d
+			y: 5.2d
 		}
 		{
 			dependencies: ["1FE3405C20F98E6A", "2E64334A6C773E1C"]
 			id: "0EA7CD21157F3726"
 			rewards: [{ id: "55BE0C1EFEAB7008", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "371AEC1FDF78D8D1", item: { count: 1, id: "deeperdarker:resonarium_chestplate" }, type: "item" }]
-			x: 26.183d
-			y: 0d
+			x: 3.375d
+			y: 6.7d
 		}
 		{
 			dependencies: ["0EA7CD21157F3726"]
@@ -169,8 +170,8 @@
 			id: "21EB9B152912ED7B"
 			rewards: [{ id: "268346CA96BD12E8", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "deeperdarker:main/find_ancient_temple", criterion: "", id: "58EC8E666125221B", type: "advancement" }]
-			x: 30.1d
-			y: 0d
+			x: 7.717d
+			y: 6.7d
 		}
 		{
 			dependencies: ["21EB9B152912ED7B"]
@@ -178,16 +179,16 @@
 			id: "1EB7106E0E9EA7A0"
 			rewards: [{ count: 1, id: "4FFBE8ABD981BA7E", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "357ABF8F85B3D336", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ entity: "deeperdarker:stalker", id: "368162DB107B7DE9", type: "kill", value: 1L }]
-			x: 31.7d
-			y: 0d
+			x: 9.317d
+			y: 6.7d
 		}
 		{
 			dependencies: ["1EB7106E0E9EA7A0"]
 			id: "08E358908E7B2915"
 			rewards: [{ id: "3F5772D1EA5949B3", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "325D5A089349DABB", item: { count: 1, id: "deeperdarker:soul_crystal" }, type: "item" }]
-			x: 33.3d
-			y: 0d
+			x: 10.917d
+			y: 6.7d
 		}
 		{
 			dependencies: ["21EB9B152912ED7B"]
@@ -196,8 +197,8 @@
 			optional: true
 			rewards: [{ id: "4A7EFD2419040B15", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "deeperdarker:main/obtain_sculk_transmitter", criterion: "", id: "3190CFB4F2D6D9BA", type: "advancement" }]
-			x: 31.7d
-			y: -1.5d
+			x: 9.317d
+			y: 5.2d
 		}
 		{
 			dependencies: ["08E358908E7B2915"]
@@ -206,8 +207,8 @@
 			optional: true
 			rewards: [{ id: "2176EB10DC42BB22", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "deeperdarker:main/obtain_sonorous_staff", criterion: "", id: "5DCDCDC0C6838C49", type: "advancement" }]
-			x: 33.3d
-			y: -1.5d
+			x: 10.917d
+			y: 5.2d
 		}
 		{
 			dependencies: ["08E358908E7B2915"]
@@ -215,8 +216,8 @@
 			optional: true
 			rewards: [{ id: "447844A4FC7C32B5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "43B6986884A5EAA4", item: { count: 1, id: "deeperdarker:soul_elytra" }, type: "item" }]
-			x: 33.3d
-			y: 1.5d
+			x: 10.917d
+			y: 8.2d
 		}
 		{
 			dep_line_visibility: { "246920049A491609": false }
@@ -225,8 +226,8 @@
 			id: "43D8E438ADAA82FD"
 			rewards: [{ count: 4, id: "40C998C4D9B257D2", item: { count: 1, id: "minecraft:phantom_membrane" }, type: "item" }, { id: "1D2DA467C9A2A431", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "deeperdarker:main/obtain_reinforced_echo_shard", criterion: "", id: "151FACC5E25E1272", type: "advancement" }]
-			x: 38.067d
-			y: 0d
+			x: 16.833d
+			y: 6.7d
 		}
 		{
 			dependencies: ["21EB9B152912ED7B"]
@@ -234,8 +235,8 @@
 			id: "30E5255FC2754B4D"
 			rewards: [{ count: 4, id: "4ABF1D776E16E3D3", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "2E525F36F60B981F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "1AB82896B2ADFC61", item: { count: 1, id: "deeperdarker:warden_upgrade_smithing_template" }, type: "item" }]
-			x: 38.067d
-			y: -1.5d
+			x: 16.833d
+			y: 5.2d
 		}
 		{
 			dependencies: ["43D8E438ADAA82FD", "30E5255FC2754B4D"]
@@ -244,8 +245,8 @@
 			rewards: [{ id: "2BB72E3800B74D3A", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ advancement: "deeperdarker:main/warden_armor", criterion: "", id: "694D75C4FB78DB3C", type: "advancement" }]
-			x: 39.667d
-			y: 0d
+			x: 18.433d
+			y: 6.7d
 		}
 	]
 }

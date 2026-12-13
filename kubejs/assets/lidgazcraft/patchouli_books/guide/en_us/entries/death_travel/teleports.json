@@ -1,0 +1,20 @@
+{
+  "name": "Homes & Teleports",
+  "category": "lidgazcraft:death_travel",
+  "icon": "minecraft:compass",
+  "sortnum": 36,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)FTB Essentials$() commands, each with a 5 s warmup:$(li)/sethome, /home: one home, 2 min cooldown$(li)/spawn"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)/tpa: 1 min cooldown$(li)/rtp: 10 min cooldown$(li)/back: only after dying$(br)Dimension locks still apply."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Teleport items (staffs, dislocators, amulets, teleporting pets) need $(l)Tier 5$().$(br2)Create Expeditions jump stations work from the start.$(br2)For everything else: ships."
+    }
+  ]
+}

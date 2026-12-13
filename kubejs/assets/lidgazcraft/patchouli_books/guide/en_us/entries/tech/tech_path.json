@@ -1,0 +1,22 @@
+{
+  "name": "The Tech Track",
+  "category": "lidgazcraft:tech",
+  "icon": "create:cogwheel",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tech climbs from steam to nuclear to space.$(li)$(l)0-1$() Create, Immersive Engineering, TFMG, Actually Additions$(li)$(l)2$() PneumaticCraft, Modern Industrialization, Immersive Petroleum, CC: Tweaked$(li)$(l)3$() Mekanism, Ender IO, Oritech, AE2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)4$() AE2 addons, Integrated Dynamics, RFTools, Industrial Foregoing$(li)$(l)5$() HBM, NuclearCraft, Mekanism fission, MI HV/EV$(li)$(l)6$() space: NTM Space and Sable ships$(li)$(l)7-8$() Draconic Evolution, MI fusion, the Ultimate Table"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersiveengineering:ingot_steel",
+      "text": "Your first $(item)steel$() comes from Immersive Engineering's coke oven and Blast Furnace. Steel is a Tier 2 material and the usual tech way out of Tier 1.",
+      "title": "First steel"
+    }
+  ]
+}

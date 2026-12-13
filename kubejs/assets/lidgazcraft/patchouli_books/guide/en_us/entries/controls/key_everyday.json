@@ -1,0 +1,12 @@
+{
+  "name": "Everyday Keys",
+  "category": "lidgazcraft:controls",
+  "icon": "minecraft:chest",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)B$(): backpack$(li)$(l)G$(): Curios$(li)$(l)Alt+I$(): Accessories$(li)$(l)Alt+B$(): belt and bag curios$(li)$(l)Alt+E$(): magnet$(li)$(l)Alt+Q$(): swap tool$(li)$(l)N$(): tool modes (3x3 mining...)$(li)$(l)F6$(): death history$(li)$(l)F9$(): calculator$(li)$(l)Home$(): swap hotbar"
+    }
+  ]
+}

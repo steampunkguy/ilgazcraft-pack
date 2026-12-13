@@ -79,13 +79,11 @@ levelingData:
     step: 20
 lootData:
     # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
-    # Pack (2026-12-08, pack_tools/relic_loot.py): only in chests of Tier 4+ dimensions.
+    # Pack (2026-12-08, pack_tools/relic_loot.py): only in chests of Tier 6+ dimensions.
     entries:
     -   biomes:
         - .*
         dimensions:
-        - macabre:the_pit
-        - nuclearcraft:wasteland
         - eternal_starlight:starlight
         - thaumaturge:outer_lands
         tables:

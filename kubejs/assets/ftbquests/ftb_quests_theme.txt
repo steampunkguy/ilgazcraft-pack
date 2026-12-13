@@ -1,5 +1,5 @@
 [*]
-background:          kubejs:textures/gui/quests/steel_plate.png; color=#FFFFFFFF; tile_size=128
+background:          kubejs:textures/gui/quests/starfield.png; color=#FFFFFFFF; tile_size=256
 chapter_panel_background:          hollow_rectangle:{{widget_border}}; round_edges + {{background}}; color=#C8B8A0; padding=1
 key_reference_background:          kubejs:textures/gui/quests/parchment.png; color=#FFFFFFFF; tile_size=64
 selected_chapter_highlight_1: #60D9A441

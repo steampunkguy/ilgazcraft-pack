@@ -1,0 +1,32 @@
+{
+  "name": "Gate Materials",
+  "category": "lidgazcraft:progression",
+  "icon": "immersiveengineering:ingot_steel",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There are no keys or seals. Each tier has $(l)gate materials$(): things made or won in the tier before, in three routes: $(3)tech$(), $(5)magic$() and $(4)explore$() (bosses and new places).$(br2)$(l)Holding any Tier N material once unlocks Tier N$() for you, and every tier below it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A tier's first machines are built from its materials, often next to parts from other mods. From Tier 5 on, many recipes want both tracks.$(br2)Big one-off machines from Tier 4 up take $(l)blocks$() of their metals, not ingots.$(br2)A material's tooltip says \"Tier N material\"."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "immersiveengineering:ingot_steel",
+      "text": "Leaving Tier 1: $(item)steel$() (IE's Blast Furnace), $(item)brass$() (Create), $(item)dawnstone$() (Embers) or $(item)zanite$() (the Aether). Any one does it.",
+      "title": "Into Tier 2"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "twilightforest:naga_scale",
+      "text": "Explore materials count just like crafted ones: a $(item)Naga Scale$() from the Twilight Forest opens Tier 3 for a magic player and a tech player alike.",
+      "title": "Any route counts"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Teams:$() each teammate unlocks on their own by holding a material once. Pass one around.$(br2)A locked dimension, item or block tells you in chat which tier it needs."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Veil Danger by Biome",
+  "category": "lidgazcraft:magic",
+  "icon": "minecraft:sculk_sensor",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "In the Veil danger goes by $(l)biome$(), not distance. Mobs, structures and their loot match the biome's tier.$(li)$(l)2$() archwood, cascading forest, blossom valleys, flower fields, seas, river$(li)$(l)3$() flourishing forest, meneglin, vexing caves"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)4$() blazing, flashing forest, frosted caves$(li)$(l)5$() blight forest, grimwoods, lost caves$(li)$(l)6$() degraded$(li)$(l)7$() windswept peaks, tainted lands$(li)$(l)8$() eerie, magical forest and its caves$(br2)The arrival pad is always in a Tier 2 biome."
+    }
+  ]
+}

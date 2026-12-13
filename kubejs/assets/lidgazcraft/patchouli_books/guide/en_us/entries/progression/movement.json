@@ -1,0 +1,20 @@
+{
+  "name": "Movement & Flight",
+  "category": "lidgazcraft:progression",
+  "icon": "minecraft:elytra",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Early travel is by foot, horse, boat, train and $(l)Create Aeronautics ships$().$(li)$(l)Tier 3$(): movement gear (grapples, boots, glider, blink)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Tier 4$(): any gliding, elytra included.$(li)$(l)Tier 5$(): jetpacks and teleport items.$(li)$(l)Tier 6$(): better jetpacks.$(li)$(l)Tier 7$(): creative-style flight."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "An elytra from an End city still needs Tier 4 to glide.$(br2)Some Inventory Pets are locked by tier too: teleporting pets need Tier 5, the flying saddle 6, the cloud 7.$(br2)Commands still work: see $(l:lidgazcraft:death_travel/teleports)Homes & Teleports$(/l)."
+    }
+  ]
+}

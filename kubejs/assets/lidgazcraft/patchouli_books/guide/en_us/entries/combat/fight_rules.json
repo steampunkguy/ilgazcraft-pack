@@ -1,0 +1,16 @@
+{
+  "name": "Fight Rules",
+  "category": "lidgazcraft:combat",
+  "icon": "minecraft:totem_of_undying",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)No one-shots, either way.$()$(br2)For you: at least 13% of every hit gets through armor, and no single hit can take more than half your max health. Falls and /kill are vanilla."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For bosses: the first time you fight a boss, it can't lose more than 1/30 of its health per second, so a first fight lasts at least 30 seconds.$(br2)Everyone within 64 blocks of the kill has beaten it: the limit is gone for them.$(br2)When a boss kills you, chat gives a tip for that fight."
+    }
+  ]
+}

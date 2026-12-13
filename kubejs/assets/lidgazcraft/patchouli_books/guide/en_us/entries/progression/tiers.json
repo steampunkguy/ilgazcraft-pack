@@ -1,0 +1,28 @@
+{
+  "name": "The Eight Tiers",
+  "category": "lidgazcraft:progression",
+  "icon": "create:precision_mechanism",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tiers 0-1 are free. After that each tier opens new machines, dimensions, planets and mining levels.$(li)$(l)1$() Create, IE, Actually Additions; Embers, Nature's Aura, Eidolon; the Aether."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)2$() PneumaticCraft, MI; Thaumaturge, Botania, Occultism, Forbidden Arcanus; Twilight Forest, the Veil."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)3$() Mekanism, Ender IO, Oritech, AE2; Astral Sorcery, Neo Vitae, Malum, Witchery; Undergarden, Otherside.$(li)$(l)4$() AE2 addons, Industrial Foregoing, Integrated Dynamics; Gaia, EvilCraft, ElementalCraft; dragons, the Pit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)5$() HBM, NuclearCraft, Mekanism fission; late Iron's Spells, Mahou Tsukai; orbit, Mun, Minmus.$(li)$(l)6$() NuclearCraft alloys, Evolved Mekanism; Eternal Starlight; Duna, Ike, Moho."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)7$() Draconic Evolution, pure infusion; Eve, Dres, Laythe, Tekto, Thatmo.$(li)$(l)8$() Draconic's top tier and the Ultimate Table."
+    }
+  ]
+}

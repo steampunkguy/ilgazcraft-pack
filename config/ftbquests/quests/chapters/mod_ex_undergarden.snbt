@@ -6,35 +6,35 @@
 	icon: { count: 1, id: "undergarden:catalyst" }
 	id: "77EE549004918D53"
 	images: [
-		{ id: "2D50EBB3631CEB4F", x: 2.6d, y: -0.4d, width: 7.1d, height: 2.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
-		{ id: "1E502DF1A49E88BF", x: 2.275d, y: -1.3d, width: 4.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5AA8BF40894CAA15", x: 5.3d, y: -1.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "717E46FB4D05138C", x: 12.492d, y: -0.4d, width: 10.683d, height: 8.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
-		{ id: "1F46BC0459C1F553", x: 10.15d, y: -4.3d, width: 4.1d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5617AD83A4709BDC", x: 14.967d, y: -4.25d, width: 5.133d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "29E681DD41807119", x: 22.766d, y: -0.4d, width: 7.867d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
-		{ id: "4A0C401FB75AF4E0", x: 20.933d, y: -2.8d, width: 3.8d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0075B1555961F714", x: 24.716d, y: -2.75d, width: 3.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "679DD19BEE149F3D", x: 31.775d, y: -0.4d, width: 8.15d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "513E785BCA3151E3", x: 30.275d, y: -2.8d, width: 4.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "34CB5FB86F7951A4", x: 34.2d, y: -2.75d, width: 2.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "21D8C01E882944FE", x: 41.258d, y: -0.4d, width: 8.817d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "46A31D1DC298F35F", x: 39.075d, y: -2.8d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "32B83FD338AA2B13", x: 43.333d, y: -2.75d, width: 4.067d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3F3C1553766A80D8", x: 2.4d, y: 7.05d, width: 6.7d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
-		{ id: "247549F57CDA10A8", x: 0.775d, y: 5.4d, width: 3.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5FAAD33B3B62E1C3", x: 3.183d, y: 5.45d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5226377E1F9310B0", x: 1.428d, y: -6.2d, width: 9.256d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2D50EBB3631CEB4F", x: 0.8d, y: -0.4d, width: 7.1d, height: 8.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "1E502DF1A49E88BF", x: 0.475d, y: -4.3d, width: 4.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5AA8BF40894CAA15", x: 3.5d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "717E46FB4D05138C", x: 10.692d, y: -0.4d, width: 10.683d, height: 8.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "1F46BC0459C1F553", x: 8.35d, y: -4.3d, width: 4.1d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5617AD83A4709BDC", x: 13.167d, y: -4.25d, width: 5.133d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "29E681DD41807119", x: 1.183d, y: 7.8d, width: 7.867d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "4A0C401FB75AF4E0", x: -0.65d, y: 5.4d, width: 3.8d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0075B1555961F714", x: 3.133d, y: 5.45d, width: 3.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "679DD19BEE149F3D", x: 10.192d, y: 7.8d, width: 8.15d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "513E785BCA3151E3", x: 8.692d, y: 5.4d, width: 4.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "34CB5FB86F7951A4", x: 12.617d, y: 5.45d, width: 2.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "21D8C01E882944FE", x: 19.675d, y: 7.8d, width: 8.817d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "46A31D1DC298F35F", x: 17.492d, y: 5.4d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "32B83FD338AA2B13", x: 21.75d, y: 5.45d, width: 4.067d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3F3C1553766A80D8", x: 0.6d, y: 13.75d, width: 6.7d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "247549F57CDA10A8", x: -1.025d, y: 12.1d, width: 3.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5FAAD33B3B62E1C3", x: 1.383d, y: 12.15d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5226377E1F9310B0", x: -0.373d, y: -6.2d, width: 9.256d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 5
 	quest_links: [
-		{ id: "06262C6A8E33B23B", linked_quest: "1E87624A1242B58D", x: -0.45d, y: -1.3d, shape: "hexagon", size: 0.75d }
-		{ id: "39E996038F72A022", linked_quest: "7CA9D2CF72D74CB4", x: 7.65d, y: -4.3d, shape: "hexagon", size: 0.75d }
-		{ id: "505A061347C522BE", linked_quest: "7A99E0B7C3F954F5", x: 11.3d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "35D46BF2101C6F48", linked_quest: "63F955D1A79E6589", x: 11.3d, y: 1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "7D3BF045E22219FB", linked_quest: "4A7B61CD02A97AFD", x: 12.9d, y: 1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "2C6AEAAD02E87EEE", linked_quest: "74D890712A28D473", x: 28.65d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "0D9AD5B03AD93C38", linked_quest: "22FB3F4514586ED4", x: 42.6d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "06262C6A8E33B23B", linked_quest: "1E87624A1242B58D", x: -2.25d, y: -4.3d, shape: "hexagon", size: 0.75d }
+		{ id: "39E996038F72A022", linked_quest: "7CA9D2CF72D74CB4", x: 5.85d, y: -4.3d, shape: "hexagon", size: 0.75d }
+		{ id: "505A061347C522BE", linked_quest: "7A99E0B7C3F954F5", x: 11.492d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "35D46BF2101C6F48", linked_quest: "63F955D1A79E6589", x: 11.492d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "7D3BF045E22219FB", linked_quest: "4A7B61CD02A97AFD", x: 13.092d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "2C6AEAAD02E87EEE", linked_quest: "74D890712A28D473", x: 9.392d, y: 8.2d, shape: "rsquare", size: 1.35d }
+		{ id: "0D9AD5B03AD93C38", linked_quest: "22FB3F4514586ED4", x: 21.275d, y: 9.7d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -42,7 +42,7 @@
 			shape: "gear"
 			size: 1.8d
 			tasks: [{ id: "2DCF255C3EBA1E22", type: "checkmark" }]
-			x: -2.6d
+			x: -4.4d
 			y: 0d
 		}
 		{
@@ -68,7 +68,7 @@
 			id: "62BF98526BCBA8AB"
 			rewards: [{ count: 16, id: "1F0B35927CDA2D03", item: { count: 1, id: "minecraft:torch" }, type: "item" }, { id: "59EDDF07B4E73414", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/mine_ore", criterion: "", id: "67EEE03B271E1226", type: "advancement" }]
-			x: 8.1d
+			x: 8.292d
 			y: 0d
 		}
 		{
@@ -76,7 +76,7 @@
 			id: "584E76517EC393E4"
 			rewards: [{ count: 16, id: "1F911B14967BFFB5", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "0F5E04B9C096A8E7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "0CADA748F3F5D986", item: { count: 1, id: "undergarden:cloggrum_ingot" }, type: "item" }]
-			x: 9.7d
+			x: 9.892d
 			y: 0d
 		}
 		{
@@ -85,7 +85,7 @@
 			id: "5B8532ED2BDE3272"
 			rewards: [{ id: "7B9AAFA846778145", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/cloggrum_armor", criterion: "", id: "0D8FF0E120CBB7B5", type: "advancement" }]
-			x: 11.3d
+			x: 11.492d
 			y: 0d
 		}
 		{
@@ -93,7 +93,7 @@
 			id: "6C6A799AD4101A3A"
 			rewards: [{ id: "0C8FA9C58215B7CB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "4F15F5D34FE46608", item: { count: 1, id: "undergarden:regalium_crystal" }, type: "item" }]
-			x: 9.7d
+			x: 9.892d
 			y: -1.5d
 		}
 		{
@@ -103,7 +103,7 @@
 			optional: true
 			rewards: [{ id: "2B379E61A925550B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/stoneborn_trade", criterion: "", id: "67BBBEE91726D2A6", type: "advancement" }]
-			x: 9.7d
+			x: 9.892d
 			y: -3d
 		}
 		{
@@ -112,7 +112,7 @@
 			id: "2505ABC9A1E1B2DA"
 			rewards: [{ count: 16, id: "1128AD09C90A7659", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "263E85BA09F7AD65", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "3B60686C6961F8F3", item: { count: 1, id: "undergarden:raw_froststeel" }, type: "item" }]
-			x: 9.7d
+			x: 9.892d
 			y: 1.5d
 		}
 		{
@@ -120,17 +120,18 @@
 			id: "66358E625A5B8C30"
 			rewards: [{ id: "2C422A3EA59041E9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "484E936322FCD770", item: { count: 1, id: "undergarden:froststeel_chestplate" }, type: "item" }]
-			x: 11.3d
+			x: 11.492d
 			y: 3d
 		}
 		{
+			dep_line_visibility: { "5B8532ED2BDE3272": false }
 			dependencies: ["5B8532ED2BDE3272"]
 			icon: { count: 1, id: "undergarden:cloggrum_tiles" }
 			id: "443B5B247BE11225"
 			rewards: [{ count: 2, id: "63F864ADCFBEEA1F", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "1F191099415470AB", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/catacombs", criterion: "", id: "0772E7F750B1796C", type: "advancement" }]
-			x: 19.783d
-			y: 0d
+			x: -0.417d
+			y: 8.2d
 		}
 		{
 			dependencies: ["443B5B247BE11225"]
@@ -139,8 +140,8 @@
 			optional: true
 			rewards: [{ id: "281B44DDBE44F4A3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/cloggrum_battleaxe", criterion: "", id: "7CB0CADF752F6735", type: "advancement" }]
-			x: 19.783d
-			y: -1.5d
+			x: -0.417d
+			y: 6.7d
 		}
 		{
 			dependencies: ["443B5B247BE11225"]
@@ -150,24 +151,24 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ advancement: "undergarden:undergarden/kill_forgotten_guardian", criterion: "", id: "015A50F7E20D3FED", type: "advancement" }]
-			x: 21.383d
-			y: 0d
+			x: 1.183d
+			y: 8.2d
 		}
 		{
 			dependencies: ["443B5B247BE11225"]
 			id: "126049FD0613B354"
 			rewards: [{ count: 4, id: "6FF924B1BA4A8206", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "41B28A047A83DD38", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "1223CB03BAADB20F", item: { count: 1, id: "undergarden:forgotten_upgrade_smithing_template" }, type: "item" }]
-			x: 21.383d
-			y: 1.5d
+			x: 1.183d
+			y: 9.7d
 		}
 		{
 			dependencies: ["58F07C165AF06C5B"]
 			id: "0140F950433B2E68"
 			rewards: [{ id: "5F2A94882EF1E374", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "18D9D9479B1151AD", item: { count: 1, id: "undergarden:forgotten_ingot" }, type: "item" }]
-			x: 22.983d
-			y: 0d
+			x: 2.783d
+			y: 8.2d
 		}
 		{
 			dependencies: ["0140F950433B2E68"]
@@ -176,8 +177,8 @@
 			optional: true
 			rewards: [{ id: "6BEEB50AFFD1D2CE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/summon_minion", criterion: "", id: "2182DEA8AB448223", type: "advancement" }]
-			x: 28.65d
-			y: 1.5d
+			x: 9.392d
+			y: 9.7d
 		}
 		{
 			dependencies: ["74D890712A28D473"]
@@ -187,8 +188,8 @@
 			rewards: [{ id: "35E7DD7AD2B9BB8E", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ advancement: "undergarden:undergarden/forgotten_tools", criterion: "", id: "548BEDEAA91AF468", type: "advancement" }]
-			x: 30.25d
-			y: -1.5d
+			x: 10.992d
+			y: 6.7d
 		}
 		{
 			dependencies: ["74D890712A28D473"]
@@ -196,16 +197,16 @@
 			id: "646C88DF57895560"
 			rewards: [{ count: 32, id: "2627AF0F56BA2A80", item: { count: 1, id: "minecraft:torch" }, type: "item" }, { id: "7A7CD0DB31AEFE16", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/enter_depths", criterion: "", id: "14B2B8AFC0EC1CEB", type: "advancement" }]
-			x: 37.8d
-			y: 0d
+			x: 16.475d
+			y: 8.2d
 		}
 		{
 			dependencies: ["646C88DF57895560"]
 			id: "458459865E9B95B9"
 			rewards: [{ count: 16, id: "3D645C0C95148C72", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "6572AB6B90ADCB23", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "583F4370E5EFCB0C", item: { count: 1, id: "undergarden:rogdorium" }, type: "item" }]
-			x: 39.4d
-			y: 0d
+			x: 18.075d
+			y: 8.2d
 		}
 		{
 			dependencies: ["458459865E9B95B9"]
@@ -214,8 +215,8 @@
 			optional: true
 			rewards: [{ id: "02B3975F2B1BB794", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/cure_utheric_infection", criterion: "", id: "400B8895B3AFBA9F", type: "advancement" }]
-			x: 39.4d
-			y: -1.5d
+			x: 18.075d
+			y: 6.7d
 		}
 		{
 			dependencies: ["458459865E9B95B9"]
@@ -223,24 +224,24 @@
 			id: "7BDAA81A81DE7FBD"
 			rewards: [{ count: 4, id: "0039A370786DCCAE", item: { count: 1, id: "undergarden:rogdorium" }, type: "item" }, { id: "63FDFED0B40CFB9B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/craft_infuser", criterion: "", id: "6363286CC3423CF4", type: "advancement" }]
-			x: 41d
-			y: 0d
+			x: 19.675d
+			y: 8.2d
 		}
 		{
 			dependencies: ["7BDAA81A81DE7FBD"]
 			id: "1A72F696C97D5AEF"
 			rewards: [{ count: 4, id: "3D6B9D96ECE28BCF", item: { count: 1, id: "undergarden:rogdorium" }, type: "item" }, { id: "42B2C40878CF2A73", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "05F7DD30BE108660", item: { count: 1, id: "undergarden:utherium_crystal" }, type: "item" }]
-			x: 42.6d
-			y: 0d
+			x: 21.275d
+			y: 8.2d
 		}
 		{
 			dependencies: ["1A72F696C97D5AEF"]
 			id: "18C3080C09797441"
 			rewards: [{ id: "2D1D5A6E0D35F79E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "352212BA1E17BC3C", item: { count: 1, id: "undergarden:utherium_chestplate" }, type: "item" }]
-			x: 42.6d
-			y: -1.5d
+			x: 21.275d
+			y: 6.7d
 		}
 		{
 			dependencies: ["646C88DF57895560"]
@@ -249,8 +250,8 @@
 			optional: true
 			rewards: [{ id: "4B4F2042428872C2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/enter_denizen_camp", criterion: "", id: "5DA7C370889E83A6", type: "advancement" }]
-			x: 37.8d
-			y: 1.5d
+			x: 16.475d
+			y: 9.7d
 		}
 		{
 			dependencies: ["2D56086CB6DB52DD"]
@@ -259,8 +260,8 @@
 			optional: true
 			rewards: [{ id: "3CA6E5A38C6A5938", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/obtain_denizen_mask", criterion: "", id: "5F4A5DB3F0A6F582", type: "advancement" }]
-			x: 39.4d
-			y: 1.5d
+			x: 18.075d
+			y: 9.7d
 		}
 		{
 			dependencies: ["1A72F696C97D5AEF"]
@@ -269,8 +270,8 @@
 			optional: true
 			rewards: [{ id: "3C30F65AADBCB324", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/all_ore_blocks", criterion: "", id: "181A2C34745609F2", type: "advancement" }]
-			x: 44.2d
-			y: 0d
+			x: 22.875d
+			y: 8.2d
 		}
 		{
 			dependencies: ["558F0BCD2F5C3EF3"]
@@ -280,8 +281,8 @@
 			optional: true
 			rewards: [{ id: "0541338588C91DB1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/underbeans", criterion: "", id: "73C7C6524543CF22", type: "advancement" }]
-			x: 0d
-			y: 6.7d
+			x: -1.8d
+			y: 13.4d
 		}
 		{
 			dependencies: ["558F0BCD2F5C3EF3"]
@@ -291,8 +292,8 @@
 			optional: true
 			rewards: [{ id: "1212D9D9377D1B5A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/plant_gloomgourd", criterion: "", id: "5E7C3525E29EAADD", type: "advancement" }]
-			x: 1.6d
-			y: 6.7d
+			x: -0.2d
+			y: 13.4d
 		}
 		{
 			dependencies: ["558F0BCD2F5C3EF3"]
@@ -302,8 +303,8 @@
 			optional: true
 			rewards: [{ id: "5EFEBFF75A570F69", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/kill_rotling", criterion: "", id: "660F3CE648356E0F", type: "advancement" }]
-			x: 3.2d
-			y: 6.7d
+			x: 1.4d
+			y: 13.4d
 		}
 		{
 			dependencies: ["6BBF48A2F82EF186"]
@@ -312,8 +313,8 @@
 			optional: true
 			rewards: [{ id: "601A41D86FAFB77F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/shard_torch", criterion: "", id: "52999BD55E91EBB8", type: "advancement" }]
-			x: 4.8d
-			y: 6.7d
+			x: 3d
+			y: 13.4d
 		}
 		{
 			dependencies: ["6BBF48A2F82EF186"]
@@ -322,8 +323,8 @@
 			optional: true
 			rewards: [{ id: "39AFE9CF41CCA6FA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/kill_all_rotspawn", criterion: "", id: "0BA5C42CA0C53778", type: "advancement" }]
-			x: 4.8d
-			y: 8.2d
+			x: 3d
+			y: 14.9d
 		}
 		{
 			dependencies: ["558F0BCD2F5C3EF3"]
@@ -333,8 +334,8 @@
 			optional: true
 			rewards: [{ id: "044F58664CD6ACBD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/slingshot", criterion: "", id: "3EA0EBF1A413D245", type: "advancement" }]
-			x: 0d
-			y: 8.2d
+			x: -1.8d
+			y: 14.9d
 		}
 		{
 			dependencies: ["558F0BCD2F5C3EF3"]
@@ -344,8 +345,8 @@
 			optional: true
 			rewards: [{ id: "1387F2375F6C95B5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/catch_gwibling", criterion: "", id: "6A08D1B19F554350", type: "advancement" }]
-			x: 1.6d
-			y: 8.2d
+			x: -0.2d
+			y: 14.9d
 		}
 		{
 			dependencies: ["558F0BCD2F5C3EF3"]
@@ -355,8 +356,8 @@
 			optional: true
 			rewards: [{ id: "76B91B810C109C2D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "undergarden:undergarden/all_undergarden_biomes", criterion: "", id: "2C43B5CEA2F22ECF", type: "advancement" }]
-			x: 3.2d
-			y: 8.2d
+			x: 1.4d
+			y: 14.9d
 		}
 	]
 }

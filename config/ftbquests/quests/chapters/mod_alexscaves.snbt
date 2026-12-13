@@ -6,40 +6,40 @@
 	icon: { count: 1, id: "alexscaves:cave_book" }
 	id: "6AB4A059807B0511"
 	images: [
-		{ id: "3A4E551A5F3A73A5", x: 36.042d, y: 0.35d, width: 8.283d, height: 4.2d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
-		{ id: "1D03481120E61145", x: 34.375d, y: -1.3d, width: 4.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4E2513FEEEBC2A31", x: 38.367d, y: -1.25d, width: 3.033d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3371B464D7F8A0A0", x: 2.4d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
-		{ id: "19F97A4F89726FEF", x: 1.2d, y: -2.8d, width: 3.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "59B929872DBCBCCC", x: 4.217d, y: -2.75d, width: 1.733d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0245462640E16E9A", x: 10.9d, y: -0.4d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
-		{ id: "088245197A2A004F", x: 9.075d, y: -2.8d, width: 4.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "054AE3A7D2881195", x: 12.267d, y: -2.75d, width: 1.733d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3C578D6196D819A4", x: 19.4d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "5A61DA85AF0F74DF", x: 17.8d, y: -2.8d, width: 3.1d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0392D5184ECED980", x: 20.317d, y: -2.75d, width: 1.533d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7CBDA5D8F8A1E250", x: 45.208d, y: -0.4d, width: 8.05d, height: 2.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
-		{ id: "08E4B09572264C57", x: 44.883d, y: -1.3d, width: 5.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "380EAFE793E8D742", x: 48.383d, y: -1.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4AEDF3E3C286F2A5", x: 27.325d, y: -1.15d, width: 7.15d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
-		{ id: "6F632452106A0240", x: 27d, y: -2.8d, width: 4.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "35622388BD1995DA", x: 30.05d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0EE1F82B602919E6", x: 3.2d, y: 6.3d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
-		{ id: "23F7F9200D855FE3", x: 1.125d, y: 3.9d, width: 3.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7E07E4E9F1B399EF", x: 4.667d, y: 3.95d, width: 2.933d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2234BBFBCED5C06A", x: 12.5d, y: 6.3d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
-		{ id: "0D2888387ACD50E3", x: 10.575d, y: 3.9d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "39B7CE74AA9F5D13", x: 13.617d, y: 3.95d, width: 1.633d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "135AFF032F8C5F05", x: 21.417d, y: 6.3d, width: 7.533d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "7214E19A67A8CCAE", x: 19.5d, y: 3.9d, width: 3.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "689AFC7D13608FDA", x: 23.117d, y: 3.95d, width: 3.533d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "46F4065AB2528479", x: 0.183d, y: -4.7d, width: 6.767d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3A4E551A5F3A73A5", x: 18.917d, y: -0.4d, width: 8.283d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "1D03481120E61145", x: 17.25d, y: -2.8d, width: 4.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4E2513FEEEBC2A31", x: 21.242d, y: -2.75d, width: 3.033d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3371B464D7F8A0A0", x: 0.925d, y: 6.3d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "19F97A4F89726FEF", x: -0.275d, y: 3.9d, width: 3.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "59B929872DBCBCCC", x: 2.742d, y: 3.95d, width: 1.733d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0245462640E16E9A", x: 9.425d, y: 6.3d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "088245197A2A004F", x: 7.6d, y: 3.9d, width: 4.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "054AE3A7D2881195", x: 10.792d, y: 3.95d, width: 1.733d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3C578D6196D819A4", x: 17.925d, y: 6.3d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "5A61DA85AF0F74DF", x: 16.325d, y: 3.9d, width: 3.1d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0392D5184ECED980", x: 18.842d, y: 3.95d, width: 1.533d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7CBDA5D8F8A1E250", x: 1.6d, y: -0.4d, width: 8.05d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "08E4B09572264C57", x: 1.275d, y: -2.8d, width: 5.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "380EAFE793E8D742", x: 4.775d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4AEDF3E3C286F2A5", x: 10.2d, y: -0.4d, width: 7.15d, height: 5.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "6F632452106A0240", x: 9.875d, y: -2.8d, width: 4.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "35622388BD1995DA", x: 12.925d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0EE1F82B602919E6", x: 10.258d, y: 13d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "23F7F9200D855FE3", x: 8.183d, y: 10.6d, width: 3.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7E07E4E9F1B399EF", x: 11.725d, y: 10.65d, width: 2.933d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2234BBFBCED5C06A", x: 19.558d, y: 13d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "0D2888387ACD50E3", x: 17.633d, y: 10.6d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "39B7CE74AA9F5D13", x: 20.675d, y: 10.65d, width: 1.633d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "135AFF032F8C5F05", x: 1.342d, y: 13d, width: 7.533d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "7214E19A67A8CCAE", x: -0.575d, y: 10.6d, width: 3.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "689AFC7D13608FDA", x: 3.042d, y: 10.65d, width: 3.533d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "46F4065AB2528479", x: -1.292d, y: -4.7d, width: 6.767d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 1
 	quest_links: [
-		{ id: "04BD7E091A46DBA2", linked_quest: "71F00B0E1D9AA8CE", x: 41.683d, y: -1.3d, shape: "hexagon", size: 0.75d }
-		{ id: "5BEC87E7D5989220", linked_quest: "6F0530C76D61AAF0", x: 24.25d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "330977D310EDDEE0", linked_quest: "14584FD94D3B28E9", x: 42.133d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "04BD7E091A46DBA2", linked_quest: "71F00B0E1D9AA8CE", x: -1.925d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "5BEC87E7D5989220", linked_quest: "6F0530C76D61AAF0", x: 7.125d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "330977D310EDDEE0", linked_quest: "14584FD94D3B28E9", x: 0d, y: 0d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -47,7 +47,7 @@
 			shape: "gear"
 			size: 1.8d
 			tasks: [{ id: "01817DA1CF4D3F0E", type: "checkmark" }]
-			x: -2.6d
+			x: -4.075d
 			y: 0d
 		}
 		{
@@ -55,7 +55,7 @@
 			id: "3EF8B4013351A194"
 			rewards: [{ count: 32, id: "29F66C7BC9CB0ADA", item: { count: 1, id: "minecraft:torch" }, type: "item" }, { count: 8, id: "511C6FEE976F3AF7", item: { count: 1, id: "minecraft:bread" }, type: "item" }, { id: "4C11218145D2B602", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "1E76907EC53A67BE", type: "checkmark" }]
-			x: 32.85d
+			x: 16.517d
 			y: 0d
 		}
 		{
@@ -64,7 +64,7 @@
 			id: "665A5AF54B0D0B53"
 			rewards: [{ count: 16, id: "1C0FC9C3F0B52A54", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { id: "5EB96769042EB174", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/cave_tablet", criterion: "", id: "589C50750CAE8044", type: "advancement" }]
-			x: 34.45d
+			x: 18.117d
 			y: 0d
 		}
 		{
@@ -73,7 +73,7 @@
 			id: "32FE16CADCAFE54C"
 			rewards: [{ count: 16, id: "50DA6F4872E902CC", item: { count: 1, id: "minecraft:paper" }, type: "item" }, { id: "761919A837930CA1", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/cave_codex", criterion: "", id: "4C5249A7EB54E757", type: "advancement" }]
-			x: 36.05d
+			x: 19.717d
 			y: 0d
 		}
 		{
@@ -84,7 +84,7 @@
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [{ advancement: "alexscaves:alexscaves/cave_map", criterion: "", id: "41495D18CB20F0B4", type: "advancement" }]
-			x: 37.65d
+			x: 21.317d
 			y: 0d
 		}
 		{
@@ -93,7 +93,7 @@
 			id: "70F8C56BBE374D17"
 			rewards: [{ count: 9, id: "34F228C6ADFF5431", item: { count: 1, id: "minecraft:gold_nugget" }, type: "item" }, { id: "08E89A7A52EF9613", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/cave_book", criterion: "", id: "2FA9320038EC0122", type: "advancement" }]
-			x: 36.05d
+			x: 19.717d
 			y: 1.5d
 		}
 		{
@@ -103,8 +103,8 @@
 			id: "3EE4F49044EC2175"
 			rewards: [{ count: 16, id: "63026F6A0B934E29", item: { count: 1, id: "minecraft:leather" }, type: "item" }, { id: "1BDB54236B52974D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/discover_magnetic_caves", criterion: "", id: "20A72240E07A70EC", type: "advancement" }]
-			x: 0d
-			y: 0d
+			x: -1.475d
+			y: 6.7d
 		}
 		{
 			dependencies: ["3EE4F49044EC2175"]
@@ -112,8 +112,8 @@
 			id: "3508E94C68753998"
 			rewards: [{ count: 12, id: "1FAA89C81D9152F3", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "03FE369E008F9235", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/neodymium_ingot", criterion: "", id: "4AB58733AEE3FCA0", type: "advancement" }]
-			x: 1.6d
-			y: 0d
+			x: 0.125d
+			y: 6.7d
 		}
 		{
 			dependencies: ["3508E94C68753998"]
@@ -121,8 +121,8 @@
 			id: "7A3EE7EC3990CA6B"
 			rewards: [{ count: 8, id: "75D38C48AFC05488", item: { count: 1, id: "minecraft:slime_ball" }, type: "item" }, { id: "303C2528491F88A9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/magnet", criterion: "", id: "1BE6FCA1B9F44033", type: "advancement" }]
-			x: 3.2d
-			y: -1.5d
+			x: 1.725d
+			y: 5.2d
 		}
 		{
 			dependencies: ["3508E94C68753998"]
@@ -130,16 +130,16 @@
 			id: "74044617D0D7FEA2"
 			rewards: [{ count: 2, id: "2A28B63A754DB1E4", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "5A25A56620C09081", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/defeat_magnetron", criterion: "", id: "2B428A4CE4D889B6", type: "advancement" }]
-			x: 3.2d
-			y: 0d
+			x: 1.725d
+			y: 6.7d
 		}
 		{
 			dependencies: ["3508E94C68753998"]
 			id: "7FE9C3422A08B7BA"
 			rewards: [{ id: "395DBFC889AF29C3", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0FB1F3F70690E9C9", item: { count: 1, id: "alexscaves:galena_gauntlet" }, type: "item" }]
-			x: 3.2d
-			y: 1.5d
+			x: 1.725d
+			y: 8.2d
 		}
 		{
 			dependencies: ["74044617D0D7FEA2"]
@@ -147,8 +147,8 @@
 			id: "7E8E5FC6BC45CA59"
 			rewards: [{ id: "1110EEF138EBE944", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/resistor_shield", criterion: "", id: "110EE32BA5168799", type: "advancement" }]
-			x: 4.8d
-			y: -1.5d
+			x: 3.325d
+			y: 5.2d
 		}
 		{
 			dependencies: ["74044617D0D7FEA2"]
@@ -156,8 +156,8 @@
 			id: "2ABC4A1F00DB0727"
 			rewards: [{ count: 2, id: "3C3086C51C002550", item: { count: 1, id: "minecraft:diamond" }, type: "item" }, { id: "3B062C0A6C609905", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/quarry", criterion: "", id: "58295E212A587421", type: "advancement" }]
-			x: 4.8d
-			y: 1.5d
+			x: 3.325d
+			y: 8.2d
 		}
 		{
 			dep_line_visibility: { "7AF7B117208970AC": false }
@@ -166,8 +166,8 @@
 			id: "455FE8991457FB5E"
 			rewards: [{ count: 16, id: "6950351177185F9A", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }, { id: "524BA5178A34C57F", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/discover_primordial_caves", criterion: "", id: "35EA9A2E1AB35AD5", type: "advancement" }]
-			x: 7.7d
-			y: 0d
+			x: 6.225d
+			y: 6.7d
 		}
 		{
 			dependencies: ["455FE8991457FB5E"]
@@ -175,8 +175,8 @@
 			id: "1CE05209EBC740FD"
 			rewards: [{ count: 8, id: "48D67395F6850877", item: { count: 1, id: "minecraft:bowl" }, type: "item" }, { id: "66184E24ABC85664", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/serene_salad", criterion: "", id: "0E25EE954DF0F0F3", type: "advancement" }]
-			x: 9.3d
-			y: -1.5d
+			x: 7.825d
+			y: 5.2d
 		}
 		{
 			dependencies: ["455FE8991457FB5E"]
@@ -184,8 +184,8 @@
 			id: "19215BF441BC0E72"
 			rewards: [{ count: 8, id: "5CCC076B7333FD67", item: { count: 1, id: "minecraft:bone_block" }, type: "item" }, { id: "2A131DAB0D102465", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "0679B4EF23A1D491", item: { count: 1, id: "alexscaves:tough_hide" }, type: "item" }, { count: 4L, id: "0D41A5C7953AD5C7", item: { count: 1, id: "alexscaves:heavy_bone" }, type: "item" }]
-			x: 9.3d
-			y: 0d
+			x: 7.825d
+			y: 6.7d
 		}
 		{
 			dependencies: ["19215BF441BC0E72"]
@@ -193,8 +193,8 @@
 			id: "2D5E0400367CD0AC"
 			rewards: [{ id: "57C6CD57EE568EF8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/primitive_club", criterion: "", id: "366B9438319BCA38", type: "advancement" }]
-			x: 10.9d
-			y: -1.5d
+			x: 9.425d
+			y: 5.2d
 		}
 		{
 			dependencies: ["19215BF441BC0E72"]
@@ -202,8 +202,8 @@
 			id: "69C25F463E20C9B0"
 			rewards: [{ id: "0F5B6DA5BFEA604C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/primordial_armor", criterion: "", id: "4777E762FF46979C", type: "advancement" }]
-			x: 10.9d
-			y: 1.5d
+			x: 9.425d
+			y: 8.2d
 		}
 		{
 			dependencies: ["19215BF441BC0E72"]
@@ -211,8 +211,8 @@
 			id: "4F22E89CE3C17A66"
 			rewards: [{ id: "190B79342D11B787", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/ominous_catalyst", criterion: "", id: "2A00D5482D776EBE", type: "advancement" }]
-			x: 10.9d
-			y: 0d
+			x: 9.425d
+			y: 6.7d
 		}
 		{
 			dependencies: ["4F22E89CE3C17A66"]
@@ -222,8 +222,8 @@
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [{ advancement: "alexscaves:alexscaves/defeat_luxtructosaurus", criterion: "", id: "1DFA94E62DFC8CE0", type: "advancement" }]
-			x: 12.5d
-			y: 0d
+			x: 11.025d
+			y: 6.7d
 		}
 		{
 			dependencies: ["1493716DBE4FAA70"]
@@ -231,8 +231,8 @@
 			id: "6FAE32905983E277"
 			rewards: [{ id: "4483F6B843AE63D3", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/extinction_spear", criterion: "", id: "3B54909707B30C1A", type: "advancement" }]
-			x: 14.1d
-			y: 0d
+			x: 12.625d
+			y: 6.7d
 		}
 		{
 			dependencies: ["7AF7B117208970AC"]
@@ -241,8 +241,8 @@
 			id: "565810A2BB39A703"
 			rewards: [{ count: 4, id: "1D4EB4A3EEEE0909", item: { count: 1, id: "alexscaves:spelunkie" }, type: "item" }, { id: "292B0EC1B6B1DC99", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/discover_toxic_caves", criterion: "", id: "3B0F8CD78A1C8E26", type: "advancement" }]
-			x: 17d
-			y: 0d
+			x: 15.525d
+			y: 6.7d
 		}
 		{
 			dependencies: ["565810A2BB39A703"]
@@ -250,8 +250,8 @@
 			id: "621B02E94517EFC7"
 			rewards: [{ count: 2, id: "71FFEECC20413535", item: { count: 1, id: "minecraft:blaze_rod" }, type: "item" }, { id: "5C8217F9EF6D5F9A", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/uranium_rod", criterion: "", id: "16F691FD5A7F90BD", type: "advancement" }]
-			x: 18.6d
-			y: -1.5d
+			x: 17.125d
+			y: 5.2d
 		}
 		{
 			dependencies: ["565810A2BB39A703"]
@@ -259,24 +259,24 @@
 			id: "7BCFDCF83DF8A696"
 			rewards: [{ count: 16, id: "062BE6666937011D", item: { count: 1, id: "minecraft:sugar" }, type: "item" }, { id: "4F2DE826A4B98923", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/sulfur_dust", criterion: "", id: "48BCFDD07BB0703B", type: "advancement" }]
-			x: 18.6d
-			y: 0d
+			x: 17.125d
+			y: 6.7d
 		}
 		{
 			dependencies: ["565810A2BB39A703"]
 			id: "124C5285C90E31AF"
 			rewards: [{ id: "450E1F784057757B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "228AA07D1B9B07C7", item: { count: 1, id: "alexscaves:charred_remnant" }, type: "item" }]
-			x: 18.6d
-			y: 1.5d
+			x: 17.125d
+			y: 8.2d
 		}
 		{
 			dependencies: ["621B02E94517EFC7"]
 			id: "607652097D35D648"
 			rewards: [{ count: 8, id: "69B2D233AC2A417E", item: { count: 1, id: "minecraft:gunpowder" }, type: "item" }, { id: "53E8643155FE9D25", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "3A23CC4DC2955DCB", item: { count: 1, id: "alexscaves:fissile_core" }, type: "item" }]
-			x: 20.2d
-			y: -1.5d
+			x: 18.725d
+			y: 5.2d
 		}
 		{
 			dependencies: ["7BCFDCF83DF8A696"]
@@ -284,8 +284,8 @@
 			id: "64F91F5C7E3B0145"
 			rewards: [{ count: 8, id: "05F9C748572D2702", item: { count: 1, id: "minecraft:glass_bottle" }, type: "item" }, { id: "0B9C40BD57BBD3B1", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/polymer_plate", criterion: "", id: "1E158B694CA515EE", type: "advancement" }]
-			x: 20.2d
-			y: 0d
+			x: 18.725d
+			y: 6.7d
 		}
 		{
 			dependencies: ["607652097D35D648", "64F91F5C7E3B0145"]
@@ -293,8 +293,8 @@
 			id: "3165B27EBBCBD894"
 			rewards: [{ id: "4A1BC540DF064E6D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/raygun", criterion: "", id: "56E4692A09AE1779", type: "advancement" }]
-			x: 21.8d
-			y: -1.5d
+			x: 20.325d
+			y: 5.2d
 		}
 		{
 			dependencies: ["64F91F5C7E3B0145"]
@@ -302,8 +302,8 @@
 			id: "5EE52018D7A954C6"
 			rewards: [{ id: "60475FE7B97489C6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/hazmat_armor", criterion: "", id: "1935FC5E05372659", type: "advancement" }]
-			x: 21.8d
-			y: 1.5d
+			x: 20.325d
+			y: 8.2d
 		}
 		{
 			dep_line_visibility: { "124C5285C90E31AF": false }
@@ -312,7 +312,7 @@
 			id: "3B7215EE8EF15184"
 			rewards: [{ id: "4899214F082E729F", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/nuclear_furnace_component", criterion: "", id: "30A7EF97ED094560", type: "advancement" }]
-			x: 43.733d
+			x: 1.6d
 			y: 0d
 		}
 		{
@@ -321,11 +321,11 @@
 			id: "7AD7F375FAC19AD2"
 			rewards: [{ count: 16, id: "6733A208A35CBB0C", item: { count: 1, id: "minecraft:iron_ingot" }, type: "item" }, { id: "32CAE8E8AC7685DB", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4B45BDDFEEAB8F12", item: { count: 1, id: "alexscaves:waste_drum" }, type: "item" }]
-			x: 45.333d
+			x: 3.2d
 			y: 0d
 		}
 		{
-			dep_line_visibility: { "7AD7F375FAC19AD2": false, "607652097D35D648": false }
+			dep_line_visibility: { "607652097D35D648": false }
 			dependencies: ["7AD7F375FAC19AD2", "607652097D35D648"]
 			icon: { count: 1, id: "alexscaves:nuclear_bomb" }
 			id: "5532457EDE5C9D1F"
@@ -333,7 +333,7 @@
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [{ advancement: "alexscaves:alexscaves/nuclear_bomb", criterion: "", id: "2049F60D9DA06685", type: "advancement" }]
-			x: 24.7d
+			x: 8.6d
 			y: 0d
 		}
 		{
@@ -343,7 +343,7 @@
 			optional: true
 			rewards: [{ id: "58AF430203DA4101", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/defuse_nuclear_bomb", criterion: "", id: "79B589BC111FA1A5", type: "advancement" }]
-			x: 26.3d
+			x: 10.2d
 			y: -1.5d
 		}
 		{
@@ -354,7 +354,7 @@
 			optional: true
 			rewards: [{ id: "210A38DD60489424", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/tremorzilla_egg", criterion: "", id: "211F6C1D8A50781C", type: "advancement" }]
-			x: 26.3d
+			x: 10.2d
 			y: 0d
 		}
 		{
@@ -364,7 +364,7 @@
 			optional: true
 			rewards: [{ id: "3C5755D5A376A6C7", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/tame_tremorzilla", criterion: "", id: "001F8A3EE4A2B27D", type: "advancement" }]
-			x: 27.9d
+			x: 11.8d
 			y: 0d
 		}
 		{
@@ -374,8 +374,8 @@
 			id: "55EE56F020344581"
 			rewards: [{ count: 1, id: "1ACBAD3F4FF8EF51", item: { count: 1, id: "minecraft:turtle_helmet" }, type: "item" }, { id: "018D6362491A4D47", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/discover_abyssal_chasm", criterion: "", id: "770E119E4D8C779A", type: "advancement" }]
-			x: 0d
-			y: 6.7d
+			x: 7.058d
+			y: 13.4d
 		}
 		{
 			dependencies: ["55EE56F020344581"]
@@ -383,8 +383,8 @@
 			id: "58F389C28ECB23C5"
 			rewards: [{ id: "3E26BB2F5A583047", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/pearl", criterion: "", id: "0ED93A5D895D1F63", type: "advancement" }]
-			x: 1.6d
-			y: 5.2d
+			x: 8.658d
+			y: 11.9d
 		}
 		{
 			dependencies: ["58F389C28ECB23C5"]
@@ -392,8 +392,8 @@
 			id: "650A0D2F7E4D1EDF"
 			rewards: [{ id: "379DD2049B6A7077", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/pearl_on_abyssal_altar", criterion: "", id: "4890FF874402CAA3", type: "advancement" }]
-			x: 3.2d
-			y: 5.2d
+			x: 10.258d
+			y: 11.9d
 		}
 		{
 			dependencies: ["650A0D2F7E4D1EDF"]
@@ -401,8 +401,8 @@
 			id: "491EF2EDA991CD8A"
 			rewards: [{ id: "597DBC266090C826", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/trade_with_deep_one", criterion: "", id: "7F5CB54B30A4B983", type: "advancement" }]
-			x: 4.8d
-			y: 5.2d
+			x: 11.858d
+			y: 11.9d
 		}
 		{
 			dependencies: ["491EF2EDA991CD8A"]
@@ -411,8 +411,8 @@
 			optional: true
 			rewards: [{ id: "264CD77A32EAA68A", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/deep_one_items", criterion: "", id: "519BCADBAA99C8D5", type: "advancement" }]
-			x: 6.4d
-			y: 5.2d
+			x: 13.458d
+			y: 11.9d
 		}
 		{
 			dependencies: ["55EE56F020344581"]
@@ -420,8 +420,8 @@
 			id: "041E9BB5E7091B6E"
 			rewards: [{ id: "703C8AA548F88BA6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/discover_abyssal_ruins", criterion: "", id: "3AD4C382DF26F10D", type: "advancement" }]
-			x: 1.6d
-			y: 8.2d
+			x: 8.658d
+			y: 14.9d
 		}
 		{
 			dependencies: ["041E9BB5E7091B6E"]
@@ -429,8 +429,8 @@
 			id: "05E5CFC27301F12E"
 			rewards: [{ id: "2C097E5AA6198103", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/diving_armor", criterion: "", id: "7999A7F2C620A108", type: "advancement" }]
-			x: 3.2d
-			y: 6.7d
+			x: 10.258d
+			y: 13.4d
 		}
 		{
 			dependencies: ["041E9BB5E7091B6E"]
@@ -438,8 +438,8 @@
 			id: "3DAB7B9652BA42EB"
 			rewards: [{ id: "7A2D82BA02D1BD57", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/ride_submarine", criterion: "", id: "18B4D0252FA5D1B3", type: "advancement" }]
-			x: 3.2d
-			y: 8.2d
+			x: 10.258d
+			y: 14.9d
 		}
 		{
 			dependencies: ["7AF7B117208970AC"]
@@ -448,8 +448,8 @@
 			id: "1FAE34612CB658DB"
 			rewards: [{ count: 4, id: "51BB5571BFA43A39", item: { count: 1, id: "alexscaves:moth_ball" }, type: "item" }, { id: "3ECC5D43B896DC97", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/discover_forlorn_hollows", criterion: "", id: "76409B7AEAC58421", type: "advancement" }]
-			x: 9.3d
-			y: 6.7d
+			x: 16.358d
+			y: 13.4d
 		}
 		{
 			dependencies: ["1FAE34612CB658DB"]
@@ -457,8 +457,8 @@
 			id: "60C0AC87213654CC"
 			rewards: [{ id: "32986977B5F78D18", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/underzealot_sacrifice", criterion: "", id: "44F572C3B0F75E4E", type: "advancement" }]
-			x: 10.9d
-			y: 6.7d
+			x: 17.958d
+			y: 13.4d
 		}
 		{
 			dependencies: ["60C0AC87213654CC"]
@@ -466,8 +466,8 @@
 			id: "5499739D53588336"
 			rewards: [{ count: 2, id: "635CE4D5B12B3116", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "6AE4D716BED33CDD", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/defeat_forsaken", criterion: "", id: "402B0746D1A0809F", type: "advancement" }]
-			x: 12.5d
-			y: 5.2d
+			x: 19.558d
+			y: 11.9d
 		}
 		{
 			dependencies: ["5499739D53588336"]
@@ -475,8 +475,8 @@
 			id: "136C4FDDBDE6F42B"
 			rewards: [{ id: "2774887F2180A974", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/shadow_silk", criterion: "", id: "2A7A9CC8CEE4C4B3", type: "advancement" }]
-			x: 14.1d
-			y: 5.2d
+			x: 21.158d
+			y: 11.9d
 		}
 		{
 			dependencies: ["136C4FDDBDE6F42B"]
@@ -484,8 +484,8 @@
 			id: "08E8B61985D8F887"
 			rewards: [{ count: 64, id: "6B8308D36C30BEEC", item: { count: 1, id: "minecraft:arrow" }, type: "item" }, { id: "62515AF13D012B59", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/dreadbow", criterion: "", id: "410915584A4FB60C", type: "advancement" }]
-			x: 15.7d
-			y: 5.2d
+			x: 22.758d
+			y: 11.9d
 		}
 		{
 			dependencies: ["136C4FDDBDE6F42B"]
@@ -493,8 +493,8 @@
 			id: "0DE337BB568C8C2D"
 			rewards: [{ id: "7D4D6EE4B83F7BFC", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/shadow_armor", criterion: "", id: "55D506C8CD55E905", type: "advancement" }]
-			x: 15.7d
-			y: 6.7d
+			x: 22.758d
+			y: 13.4d
 		}
 		{
 			dependencies: ["60C0AC87213654CC"]
@@ -502,8 +502,8 @@
 			id: "40C06D436824623E"
 			rewards: [{ id: "0D370D293D1DC184", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/defeat_watcher", criterion: "", id: "6CCA788D219C79AB", type: "advancement" }]
-			x: 12.5d
-			y: 8.2d
+			x: 19.558d
+			y: 14.9d
 		}
 		{
 			dependencies: ["40C06D436824623E"]
@@ -512,8 +512,8 @@
 			optional: true
 			rewards: [{ id: "31EB0F39540497E5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/totem_of_possession", criterion: "", id: "00456EBCBB7E3E27", type: "advancement" }]
-			x: 14.1d
-			y: 8.2d
+			x: 21.158d
+			y: 14.9d
 		}
 		{
 			dependencies: ["7AF7B117208970AC"]
@@ -522,8 +522,8 @@
 			id: "50CC34959678882B"
 			rewards: [{ id: "426DDE0E09E42AC2", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/discover_candy_cavity", criterion: "", id: "36CB36DDE6820501", type: "advancement" }]
-			x: 18.6d
-			y: 6.7d
+			x: -1.058d
+			y: 13.4d
 		}
 		{
 			dependencies: ["50CC34959678882B"]
@@ -531,8 +531,8 @@
 			id: "129CBB6B6E854B1F"
 			rewards: [{ id: "6EA9A66D37ACD2FD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/candy_cane_hook", criterion: "", id: "7DE9BDCA61236A05", type: "advancement" }]
-			x: 20.2d
-			y: 5.2d
+			x: 0.542d
+			y: 11.9d
 		}
 		{
 			dependencies: ["129CBB6B6E854B1F"]
@@ -540,8 +540,8 @@
 			id: "28E993DCE1F15AF0"
 			rewards: [{ id: "1038F863824A2D0C", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/defeat_gum_worm", criterion: "", id: "30B7B92B84233BF8", type: "advancement" }]
-			x: 21.8d
-			y: 5.2d
+			x: 2.142d
+			y: 11.9d
 		}
 		{
 			dependencies: ["28E993DCE1F15AF0"]
@@ -549,8 +549,8 @@
 			id: "432980AB323CD016"
 			rewards: [{ id: "284C2C7B4487BC4E", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/sack_of_sating", criterion: "", id: "42EBB7FDF1C5F459", type: "advancement" }]
-			x: 23.4d
-			y: 5.2d
+			x: 3.742d
+			y: 11.9d
 		}
 		{
 			dependencies: ["50CC34959678882B"]
@@ -558,8 +558,8 @@
 			id: "57AB08F6978C2B75"
 			rewards: [{ id: "1993C5E5144772AB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/gelatin", criterion: "", id: "153E3967AA66E62F", type: "advancement" }, { advancement: "alexscaves:alexscaves/caramel", criterion: "", id: "44ED3094DB6B6B9F", type: "advancement" }]
-			x: 20.2d
-			y: 6.7d
+			x: 0.542d
+			y: 13.4d
 		}
 		{
 			dependencies: ["50CC34959678882B"]
@@ -567,8 +567,8 @@
 			id: "1FDEF06369B5B172"
 			rewards: [{ id: "1ED2B80CD70F67F8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/licowitch_tower", criterion: "", id: "7DCAC117BC692F39", type: "advancement" }]
-			x: 20.2d
-			y: 8.2d
+			x: 0.542d
+			y: 14.9d
 		}
 		{
 			dependencies: ["1FDEF06369B5B172"]
@@ -576,8 +576,8 @@
 			id: "153927C4E61B6059"
 			rewards: [{ id: "3F1440EB35195024", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/radiant_essence", criterion: "", id: "2C05D33CABC728FB", type: "advancement" }]
-			x: 21.8d
-			y: 8.2d
+			x: 2.142d
+			y: 14.9d
 		}
 		{
 			dependencies: ["57AB08F6978C2B75", "153927C4E61B6059"]
@@ -585,8 +585,8 @@
 			id: "74FE0FD10725F285"
 			rewards: [{ id: "6EF2A03F4BCE81C1", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/rainbounce_boots", criterion: "", id: "437BBA8B2572D9BB", type: "advancement" }]
-			x: 21.8d
-			y: 6.7d
+			x: 2.142d
+			y: 13.4d
 		}
 		{
 			dependencies: ["153927C4E61B6059"]
@@ -594,8 +594,8 @@
 			id: "636DA0CE61E01380"
 			rewards: [{ count: 9, id: "41A3E44729729040", item: { count: 1, id: "minecraft:gold_ingot" }, type: "item" }, { id: "1651D8D075A4D56F", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "alexscaves:alexscaves/conversion_crucible", criterion: "", id: "2174AEB29E9E69DA", type: "advancement" }]
-			x: 23.4d
-			y: 8.2d
+			x: 3.742d
+			y: 14.9d
 		}
 	]
 }

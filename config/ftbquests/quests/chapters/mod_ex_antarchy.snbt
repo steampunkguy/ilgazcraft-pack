@@ -12,20 +12,20 @@
 		{ id: "3C55D2759A4FB5F8", x: 10.1d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
 		{ id: "55856A0B372F7A32", x: 8.025d, y: -2.8d, width: 2.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "1B0F82322B4B56A3", x: 10.033d, y: -2.75d, width: 1.467d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "30FBF6888C4ABC5B", x: 21d, y: -0.4d, width: 13.1d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
-		{ id: "24FB14965358C87A", x: 15.775d, y: -2.8d, width: 2.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "187DF8F3039C29B5", x: 17.883d, y: -2.75d, width: 1.567d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7BB9EA49F07EE3D2", x: 32.108d, y: -0.4d, width: 7.117d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "08E805E2C21FAFE8", x: 31.525d, y: -2.8d, width: 5.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "308C6A932CC4D0AB", x: 34.933d, y: -2.75d, width: 0.867d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1BFD4BCABA845D7D", x: 2.008d, y: 5.6d, width: 5.917d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
-		{ id: "6FFAE69CCA4B705C", x: 1.175d, y: 4.7d, width: 3.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "11B17D4239B01A86", x: 3.983d, y: 4.75d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "30FBF6888C4ABC5B", x: 5.6d, y: 6.3d, width: 13.1d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "24FB14965358C87A", x: 0.375d, y: 3.9d, width: 2.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "187DF8F3039C29B5", x: 2.483d, y: 3.95d, width: 1.567d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7BB9EA49F07EE3D2", x: 16.708d, y: 6.3d, width: 7.117d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "08E805E2C21FAFE8", x: 16.125d, y: 3.9d, width: 5.55d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "308C6A932CC4D0AB", x: 19.533d, y: 3.95d, width: 0.867d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1BFD4BCABA845D7D", x: 2.008d, y: 11.5d, width: 5.917d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "6FFAE69CCA4B705C", x: 1.175d, y: 10.6d, width: 3.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "11B17D4239B01A86", x: 3.983d, y: 10.65d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "4E09425A1BA6D3EB", x: 1.65d, y: -4.7d, width: 9.7d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 3
 	quest_links: [
-		{ id: "3488285185531FF2", linked_quest: "4E0A3C29BBD62930", x: 29.5d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "3488285185531FF2", linked_quest: "4E0A3C29BBD62930", x: 15.108d, y: 5.2d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -170,8 +170,8 @@
 			id: "41E50ED2D17C19F5"
 			rewards: [{ count: 1, id: "7EE01538E2669067", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "77CAD7959F21D9E9", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "antarchy:visit_thoraxis", criterion: "", id: "70566A92021F6A39", type: "advancement" }]
-			x: 15.4d
-			y: 0d
+			x: 0d
+			y: 6.7d
 		}
 		{
 			dependencies: ["41E50ED2D17C19F5"]
@@ -179,8 +179,8 @@
 			id: "5A8E8543B3338819"
 			rewards: [{ id: "3F58468C17EA9824", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "antarchy:lucid_dreams", criterion: "", id: "64DD793405CC96E5", type: "advancement" }]
-			x: 17d
-			y: 0d
+			x: 1.6d
+			y: 6.7d
 		}
 		{
 			dependencies: ["5A8E8543B3338819"]
@@ -188,8 +188,8 @@
 			id: "73D47732B6EFC18F"
 			rewards: [{ id: "4D5E30C58ED3ADA0", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "293A7E723EEDFAF6", structure: "#packtweaks:antarchy_ultimate_dungeon", type: "structure" }]
-			x: 18.6d
-			y: 0d
+			x: 3.2d
+			y: 6.7d
 		}
 		{
 			dependencies: ["73D47732B6EFC18F"]
@@ -197,8 +197,8 @@
 			id: "45E0359FB7B9D310"
 			rewards: [{ id: "5E0D205E7EA22A96", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "antarchy:sting_operation", criterion: "", id: "6D729997AE67A441", type: "advancement" }]
-			x: 20.2d
-			y: -1.5d
+			x: 4.8d
+			y: 5.2d
 		}
 		{
 			dependencies: ["73D47732B6EFC18F"]
@@ -206,16 +206,16 @@
 			id: "577F26A2ABB53880"
 			rewards: [{ id: "1D63CA0D36820DA8", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "antarchy:sweater_dreams", criterion: "", id: "0DA26CBCE5013613", type: "advancement" }]
-			x: 20.2d
-			y: 1.5d
+			x: 4.8d
+			y: 8.2d
 		}
 		{
 			dependencies: ["577F26A2ABB53880"]
 			id: "5899575B585D9B8F"
 			rewards: [{ id: "45074C93CE93AF90", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "56DEC52C31A9C789", item: { count: 1, id: "antarchy:nightmare_scale" }, type: "item" }]
-			x: 21.8d
-			y: 1.5d
+			x: 6.4d
+			y: 8.2d
 		}
 		{
 			dependencies: ["73D47732B6EFC18F"]
@@ -223,8 +223,8 @@
 			id: "7BA8BE4D685F7A2B"
 			rewards: [{ id: "28EC13EF440A44E1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "antarchy:through_the_throat", criterion: "", id: "34DC4CCC7A1AD0AC", type: "advancement" }]
-			x: 21.8d
-			y: 0d
+			x: 6.4d
+			y: 6.7d
 		}
 		{
 			dependencies: ["7BA8BE4D685F7A2B"]
@@ -232,8 +232,8 @@
 			id: "36BBB9AF349F0686"
 			rewards: [{ id: "5A003E7821BA3D02", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "antarchy:underside_castle", criterion: "", id: "220200218FDFFE05", type: "advancement" }]
-			x: 23.4d
-			y: 0d
+			x: 8d
+			y: 6.7d
 		}
 		{
 			dep_line_visibility: { "5A8E8543B3338819": false }
@@ -244,24 +244,24 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ advancement: "antarchy:down_with_the_queen", criterion: "", id: "6A59E0419CD85696", type: "advancement" }]
-			x: 25d
-			y: 0d
+			x: 9.6d
+			y: 6.7d
 		}
 		{
 			dependencies: ["6EBDB141F68C5E46"]
 			id: "79D6E1AC08FE5C3B"
 			rewards: [{ id: "56E27FB128B652F7", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "48971CCE63346019", item: { count: 1, id: "antarchy:queen_scale" }, type: "item" }]
-			x: 26.6d
-			y: 0d
+			x: 11.2d
+			y: 6.7d
 		}
 		{
 			dependencies: ["6EBDB141F68C5E46"]
 			id: "5E4E00E5535D6D61"
 			rewards: [{ id: "33949632ABF35249", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "3665C921AAE6E4AA", item: { count: 1, id: "antarchy:blood_crystal_shard" }, type: "item" }]
-			x: 26.6d
-			y: 1.5d
+			x: 11.2d
+			y: 8.2d
 		}
 		{
 			dependencies: ["73D47732B6EFC18F"]
@@ -270,8 +270,8 @@
 			id: "16D8EF800140F41F"
 			rewards: [{ id: "7A2604BEE0878DF1", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "antarchy:ultimate_armor", criterion: "", id: "0341E3C178355E5F", type: "advancement" }]
-			x: 29.5d
-			y: 0d
+			x: 15.108d
+			y: 6.7d
 		}
 		{
 			dep_line_visibility: { "5CA5575BFCD2996E": false }
@@ -279,8 +279,8 @@
 			id: "79FAE2238AC7C7AA"
 			rewards: [{ id: "698CCDEA98EDBE79", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "767F759723C8BA68", item: { count: 1, id: "antarchy:royal_guardian_chestplate" }, type: "item" }]
-			x: 31.1d
-			y: -1.5d
+			x: 16.708d
+			y: 5.2d
 		}
 		{
 			dep_line_visibility: { "79D6E1AC08FE5C3B": false }
@@ -288,8 +288,8 @@
 			id: "7FC26D7C5F4A3A6A"
 			rewards: [{ id: "475ECB22C7AC6B7D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "7A8B2BDF8A0109A9", item: { count: 1, id: "antarchy:royal_assailant_chestplate" }, type: "item" }]
-			x: 31.1d
-			y: 1.5d
+			x: 16.708d
+			y: 8.2d
 		}
 		{
 			dependencies: ["16D8EF800140F41F"]
@@ -297,8 +297,8 @@
 			rewards: [{ id: "768236514B0F1159", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ count: 1L, id: "5D4E968CE988ECE0", item: { count: 1, id: "antarchy:big_bertha" }, type: "item" }]
-			x: 32.7d
-			y: 0d
+			x: 18.308d
+			y: 6.7d
 		}
 		{
 			dependencies: ["5899575B585D9B8F"]
@@ -306,8 +306,8 @@
 			id: "71468603B402B0F9"
 			rewards: [{ id: "47BCF6086B927534", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "43C716A9974C25F1", item: { count: 1, id: "antarchy:portal_gun" }, type: "item" }]
-			x: 32.7d
-			y: -1.5d
+			x: 18.308d
+			y: 5.2d
 		}
 		{
 			dependencies: ["0723BFA53F923E55"]
@@ -315,8 +315,8 @@
 			id: "047CC04AD6F340ED"
 			rewards: [{ id: "058539560FBA0CF1", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0DBF82B6F12BC00B", item: { count: 1, id: "antarchy:brutalfly_elytra" }, type: "item" }]
-			x: 32.7d
-			y: 1.5d
+			x: 18.308d
+			y: 8.2d
 		}
 		{
 			dependencies: ["3C7E111B7323DE4A"]
@@ -325,8 +325,8 @@
 			optional: true
 			rewards: [{ id: "2B48DB02E2DFC42B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "591DA09E42451FC5", item: { count: 1, id: "antos:computer" }, type: "item" }]
-			x: 0d
-			y: 6d
+			x: 0.408d
+			y: 11.9d
 		}
 		{
 			dependencies: ["2C75EBCB5322AE9B"]
@@ -336,8 +336,8 @@
 			optional: true
 			rewards: [{ id: "361FF7F2098BF3D6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "54F0CF7D8C3A9001", item: { count: 1, id: "antarchy:tigers_eye" }, type: "item" }]
-			x: 1.6d
-			y: 6d
+			x: 2.008d
+			y: 11.9d
 		}
 		{
 			dependencies: ["3C7E111B7323DE4A"]
@@ -346,8 +346,8 @@
 			optional: true
 			rewards: [{ id: "461222BD06416BAA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "3A638EB9452BC255", item: { count: 1, id: "antarchy:rainbow_sugar" }, type: "item" }]
-			x: 3.2d
-			y: 6d
+			x: 3.608d
+			y: 11.9d
 		}
 	]
 }

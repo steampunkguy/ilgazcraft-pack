@@ -802,7 +802,7 @@ hash = "d6a38dc1b524e3c13964f060d2ec19c6f04fdd944c4e821e3c4791f854ab198c"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "ab3961ee1b9e8b611e5e412002040812fd0f4773357c5b32531f6d5fb6cac953"
+hash = "32337bff7cc31905d0ce76a4783bad65e4b22c4e3617230807a56df8179e2d88"
 
 [[files]]
 file = "config/antarchy/.config_generation"
@@ -838,7 +838,7 @@ hash = "d44a28ad5ba29bd441c06aa30938bc6ccac38d844a7517a9c965c99b67657abd"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "1a61f48ffba5ede3849cb180a370f6a8e6bab1acea4bd78d119b4c63507019b3"
+hash = "e7b9f101cd6ed41e410eae381ee7eca4289b1b27101b1a68ade36379f5ac60a0"
 
 [[files]]
 file = "config/apotheosis/name_generation.cfg"
@@ -1114,7 +1114,7 @@ hash = "0962116ebbf26e1d8df347cb1903c086dc6884e72a802026af78260f7a098350"
 
 [[files]]
 file = "config/ars_nouveau-client.toml"
-hash = "87c1015e06e4a91f9009d504607f8363e7ae34c2196789a2c8744a347ad483c2"
+hash = "e46f43aa27d620601131d8e6e9ef1ce20f41d9e2a798b8c5a0b58dc4dd39a242"
 
 [[files]]
 file = "config/ars_nouveau-common.toml"
@@ -3577,6 +3577,10 @@ file = "config/create_enchantment_industry-server.toml"
 hash = "b87028c1e17b49836c0b76266af22a3790e39c668cb4ace199aff7292163f825"
 
 [[files]]
+file = "config/create_expeditions-server.toml"
+hash = "1c6ea5e3440b0d13b6ed126ff11d8652c662b1d499b8dcdf80216308269bfe91"
+
+[[files]]
 file = "config/create_high_seas-client.toml"
 hash = "b9f4d44210733ee498ddcca37808d971d40fcd444415a256817ddfbd4eb4ddec"
 
@@ -4310,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "e5479b91063cac56878bd5b14298a616c30a03c5e99e4740dc74fefdea61af6e"
+hash = "5b5a571e4b1e648b56ce16acefad7ba7187de0c9a7bf23da2560f3095872206e"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4322,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "80988c5f6437d002ce6d276d6d72696f0e7f9a7079bafb6e14922cbc5c9973cc"
+hash = "3023e5231ebef8aaa0b553a5784b7998781a55e8f79dcd51e9741e13a742e753"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4542,291 +4546,283 @@ hash = "cbb5e9d8dcbc316e202bb2c80c8569eb2266d71d0d9b5fda1455584e63ab6d20"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fg_bosses.snbt"
-hash = "b11e629fe2923d94f252cd519b5386aa31abea068ea5df70181aee0c380cd3b8"
+hash = "890c5dde15507b5a718b42f4db422220a8db70155b56190eb06c5ee782f42550"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fg_mining.snbt"
 hash = "e8f50c6ac9fc2de7881dcacd69830d8ae3677f3396ea0cabb7ecaea6a41a7ba1"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/fg_progression.snbt"
-hash = "9862d5f615fb7a088d96470bf72ad46df0843e0cc3790e2480759408e05c6054"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/fg_storage.snbt"
 hash = "4b747d8372face9bbe7250c4825bf018bfa90309125b28c39cdea1051425b454"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/fg_welcome.snbt"
-hash = "a8f206b4a8d15c390bb04dabfaa7c1c59e06629ff2cc69d7a57bc923208853f3"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/mod_actuallyadditions.snbt"
-hash = "4fd5944f5a8f97c39086d49c9c3b70887384ed3371bbb0ef8667258f5a4612e5"
+hash = "477fd50a3134269a98aa695e1bb01447aa9317c0a8c810d57e4d032051e3ebd0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ae2.snbt"
-hash = "aa79a575d405bc1649c9031755d88e393dbe9bea201e2af410e37d3a4e41d818"
+hash = "d3f6749d571935d8dec69af241c6699f2faa742ee44d695646e755c6fcfeb1f1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_alchemistry.snbt"
-hash = "0b0f2870646a5a440f4242fc1fd6a4793c1aecaa91d718c4f29b8210c91c23a3"
+hash = "6523d3e7d8ff647518a6eb88168348464b4bfa6ed675ac84c69c98564f18b8b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_alexscaves.snbt"
-hash = "4a7990c0728197e42026f9cd9816f21dc6d8deea436596244a3cc03bf198c6a7"
+hash = "4dc30e6ff98935170d032a10f0baa3bf1addf2c9c52c15322baca3f9f6ba5f62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_apotheosis.snbt"
-hash = "1e475e3c3304a03d031b15d79ddc24e1f118e63bb326b148a9a2a91cb6b9a750"
+hash = "b80ded6d98c1eb3c17c878aeb3c14a3770ecb14d6ccfb7f0ffc37baee9944778"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_apothic_enchanting.snbt"
-hash = "2a6203b6ff911d61a20be8a4a0cf65f0a8efa0482c48909a0fd7b8ce247b3cea"
+hash = "7f6a2bba643184f0e7fafa7d1887ea01ad8b1528f959f49d4387336125435cfd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ars_nouveau.snbt"
-hash = "28f80d9dceb388631bf081d72e3f741191d994df604ae817bca4b3ae9e2e9215"
+hash = "d3a59cdcd82d72c132becfc356bbd370e9e0807f0ce232269d9f74054eb83bf0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_astralsorcery.snbt"
-hash = "d615f706fdf92c27bf6663bb3f112e5a15647e72acfaa39c7defc465c6f700a4"
+hash = "a998b0fb8a2275e1e1ca07ce43751a5cf90ff7ba2602e90376cc6ccc36677cb8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_botania.snbt"
-hash = "8dea467af6ea95da641f20022957303e3dcf4bba045fcfb77ed9b7997f1e27e9"
+hash = "d3d70bf130e7d255bf541354c0c8e988cf38417311255d07a3954009b841032c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_computers.snbt"
-hash = "9020678a7284b37aed5c4091aebd6d6add5b71961f636e614fd0ac6aca0e5885"
+hash = "cf8f5b6d2e4f3624cc2751018cdeaf2eaeb9b905722e96787ae879f46ac0a461"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_create.snbt"
-hash = "f59989bae120981a0f33dec9e47f48c245c519865a7f3e3e3dc9aee4fadfff4d"
+hash = "9ec780ad94850d7f263d4b435039c78b74033b34fe4490283eb1c05b78b862e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_create_addons.snbt"
-hash = "ae0c555ca4d7c38fae7c1853615b64a4ff1db613881daf32f764d99e67583699"
+hash = "ea06cf9c60eab276f944f1e7d8e5dd10d5ab4bbb2a28d8779a4d839385adb759"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_createbigcannons.snbt"
-hash = "4216236255c1f23583404f7f5a8456121b401cbeb9259dea7ec32072010f35bf"
+hash = "ee58d591e45943b6fc4527de7f30d43cfff53de95c3d48f2fbd8e2a81a6f28a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_cyclic.snbt"
-hash = "0ccfcb2d904763747e08b1db2b6873e819c1927f83f951ee00def665d9804041"
+hash = "b848521d0cc24dc1d0cfac59592d7efa09eada22c5869cb76090ced2b30c5258"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_draconicevolution.snbt"
-hash = "a7344a1c6df91dcde076f3b0259c9c766935e7fca4e6296726699d01afffc83b"
+hash = "3d39f3c5024347892fdee3c3519fda7e82effd329b30fa61880be539e9d69f08"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_elementalcraft.snbt"
-hash = "9f2d7cac021672e7b2598335bd2f7a4d602544bff8f72b4e9f73e3bae5b938e6"
+hash = "ccfb287f0b9449caa189174db264ee90222e57f332dd0838e37b06716c1af5b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_embers.snbt"
-hash = "b77378aeb1cac30015d6428d21543065aaaefdb1143a3d5cc8e21c556c319993"
+hash = "0a3b5b69ecf3fb2a9577e5e4b9eb5809a19313ea25900c6fbb9d5c1f9464da0a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_enderio.snbt"
-hash = "74ae31523b14ac69d7558c4ebbfc86b8e751b1541f5f276b9af5d2ef7b62e30c"
+hash = "d7aa2a65589c59d9de733b6a9858ff68ea5f292425e6b385dd59221d0e215b16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_envirotech.snbt"
-hash = "3d698ca9c73dac2cb0441c64f72b5b8e7162a56022d89287381555334044299b"
+hash = "09e13712057c67c6942d0b774a3909771a3b011cf2edb8801566fc4e6c03c18f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_eternal_starlight.snbt"
-hash = "fd9c59b768aae3f912576fa3da84839eee125057e689c58dfae6180175f06b8b"
+hash = "16df8df6574235e47633a13f14180b50dff2fae98bcd8e7bb4f1b0fdb42df1cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_etlunar.snbt"
-hash = "11bf62f03d92e36a3ecf078f58e5ac3682a4d122dee040541e104916782b7b2b"
+hash = "7bf28715d9899cf38c8f8983aa456d54a641d13a79325b5f451e5d6f337f5e09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_evilcraft.snbt"
-hash = "a3a4d4aadd7dbc1eec9e12f5bfe825847901e4d223e54385d3921110ac05fdb9"
+hash = "2687cf12852cff21c116b34aef1bf6381a8543e12839697990eb4f0065288b71"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_aether.snbt"
-hash = "72322fed27199457ec1f7280d60cc48fc7a995090717bd272a3cb52c66cf636c"
+hash = "d095c1d0529e2e019f0a876d7c551eefd805e9dc649ce53fd66042ade73d0ca0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_antarchy.snbt"
-hash = "4cdff084f29f91eaba72445dc5edc5d9b851f7eb55258c068fcd42573c0abaf6"
+hash = "6281e182d576ec4729f5e3856f865fa45b179280eb4f50bc59b9884ba1e59cc2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_end.snbt"
-hash = "1cef62dc355a3da68596b798698b3210623f1844bae30958dbff38e9a9a892ee"
+hash = "3f1676f6251755f9fd25f6431bcf0eaa6ec2954851083f3ab55850ec4e0809b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_nether.snbt"
-hash = "d4b007046705ffc6ce54a317140637e95347ee6832136381ebee633c22e6c399"
+hash = "730e4ea939860770248101faa8eee596cbb7a6d1af454092ace5506535e4bd47"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_otherside.snbt"
-hash = "9802046c07cf359178b79aba524485d49ed15297e53aa61c65076aadf9c11dda"
+hash = "812b8312aad32dd34dc43b99891b2901e9c90dabd08797bc3aae796dd32c4ad4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_pit.snbt"
-hash = "7ad8fce4a317045a3e61daca467e7764ebf386790f22c11697882575037c751a"
+hash = "3d4344e789598ce262259a87f6e6fe42f6a5da4abc5ca7d6581fc06b1ca7de84"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_twilight.snbt"
-hash = "1fbf399f88785c2d008b01e13ab4edea3ff0f6270ca03d8137a02eeac2ac3384"
+hash = "955bd08cc3708b448154554bce49a9033950676ff02002c5a43949794da7653c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_ex_undergarden.snbt"
-hash = "ce6ec065e76c0b9cb46d44d067cd1bb57dc0db03288444559587e3837d48e125"
+hash = "d9ef682df48ae14421d6ef83f0e0f795ccfa69d46aefc239dc7429a22e7e0dba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_excessive_utilities.snbt"
-hash = "50eaa61c2d6e8a3540243b2b5a8024c90961d911c9b9351b2cd36aa44551fd93"
+hash = "de873404c0885c8ad44212fb16116678ab66cd41a3b0d30f7f1454ff5cf746f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_extendedcrafting.snbt"
-hash = "ef3bfd8414ffe7062a550f6657f86e0bb48cfcb844a513bb815a5763ea4d534c"
+hash = "25bb9cb9970693ba8edb253038f6a7da5de03b66357d3eed27d50ebafb598f13"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_forbidden_arcanus.snbt"
-hash = "884707c4241d877a229dfd4213e3f5ea3c787d466e37335e6242e681a6e93bf7"
+hash = "5b0023a787652e416c6a96ef9872ff7b756a37a5d77a2d971ed056b3150af378"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_goety.snbt"
-hash = "dcc366847798d93f337f1157d85e4be47bbef521bc4434fa1d12bc822edcb6c2"
+hash = "b9a053d81733f64a93e47a28a6f5230f181b78e51d429c220bd6b724ea490e16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_hbm.snbt"
-hash = "a42dfc67f94b796bf48a79da9321ea72a7a4f23eebc9f1f49b1dfdb6a0e927ea"
+hash = "8b530f0c6118eb2e9ebedb2c36cc04008a47badde4fd6d8297155a62086e9aae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_immersive.snbt"
-hash = "58d3b1c1779940b4deec3535981069eb07517b16fed3c3532c3ccae0c51664d7"
+hash = "27dd1e6b7bfabb6708b8a5676435ea70f0dcaeaa4a342992331486d6757a0ca2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_industrialforegoing.snbt"
-hash = "7766a27cd9f901270f045af386ee80bcb55612043270ebdf193c44a17886468b"
+hash = "4f97c6b5bd6e6d7ea608c2cbe586cc834dea9c9a25c9ca6d88d88420508cf6f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_integrateddynamics.snbt"
-hash = "70798df511b280318c2bcbc1e746949a429f0ff0027ac714c3dddf2ae80cb44e"
+hash = "00355cdb1dce18ae5cc16130aa6ed15878f0ee37961eb5b0731dad070c3a8aa2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_irons.snbt"
-hash = "3ea508f45947c2dec70d981ba0010641c26702a0f69d751749caa964afcd70ed"
+hash = "4292d5d2092b7d269ba5c4b758d024cfe415782bafdd6f84c397a8aabb0f5f49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_irons_artifice.snbt"
-hash = "31feb9852416248bf993761d60322e7fc5dfc5e6e05c869bab239926e5370140"
+hash = "9f6488bc0a4f20250338102ffe348b63740fe7e4e418806490c562e3fe0f1333"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_justdirethings.snbt"
-hash = "8574e76b1bef9d6755a1123be87c8e5ff0c66ec44d08a4f8bddd975201d61b5a"
+hash = "8a569f9970fe3ad8fba4a8ba3db534d12b4f1136dfa56f2925a27b55c8d735ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_mahoutsukai.snbt"
-hash = "417916736e9f65cfb063b667b866b4a53bca8f22ad801a7e4f3e3cf2fc410afe"
+hash = "570fb3af123b6ee0c2ab47e80f7a02728efc187907bcca92bcbb5a9cf79ec939"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_malum.snbt"
-hash = "294c10c106948983dca91e343f0a5a03191c2ed191ef8a0c302e4ac69ada8fe5"
+hash = "bf95f93667e443239452a8eae9fdc2bed8adce273e58c1ad03969c6b988cf53e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_mekanism.snbt"
-hash = "abf14ae075e6709b215f9a4d5844db39e15e92a7adbdbf181eea0f18f0ee751f"
+hash = "83774190b65b747b6a47fad64039258eb1ae64ffb2f6a0a39a7ac3d6fadbe438"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_mffs.snbt"
-hash = "2f048dbdf6ce14e3aee0a872ee9d9b3cb245873318f534ec53d923e4b6304438"
+hash = "63974fe908358e5106c813a45a07211cea05a70e1179331c079a09ea6f6b9aad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_mob_farming.snbt"
-hash = "0496f1ac2c4350be1935361e91787c112d4f2cff5d61b45798c901b2c3dc021b"
+hash = "4b85a823c2cb51e8537994f79bc269a20d0fef9419a86f6c6b678018beb971f6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_modern_industrialization.snbt"
-hash = "7f186c8ddd1df8e3688d9a7c9fa9d27c85028d5785f9174089eb9d5bac85dfda"
+hash = "2af4b961e9155139db5bd11795b3a759903b1d3e7f37b3f57d58675bde3f6a93"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_neovitae.snbt"
-hash = "bb6ae870437b15b89d6eafa9b213f18e402c45e883e07a7d16e2b117f32c10a9"
+hash = "f437b2ae3e5985065b3dabdb53dfd82c0617babe27b3a14c3b6af3856e36d819"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_nuclearcraft.snbt"
-hash = "5b818638b311cddfb6ed6eb9d3224a6e74551a56ba01fda4b7ebc2b4192af6a9"
+hash = "c6dc8d6ed18c4049b1a7e9f2c68808571cd08ea1f4c9845870f484bf20258917"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_occultism.snbt"
-hash = "141abb4b39e515eec7507fbda8dab37026bacd9f6435bd3f526c758ac131c87e"
+hash = "16ed0b745bbac521fc34dcc452c070f78a232115bc8270a446762b4c88945289"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_oritech.snbt"
-hash = "1557384ca63d836579ba15ecbbb78ebc2504aa1304461cd7cad07e19fc86910a"
+hash = "1bd0ea050f7481a14862ffec5bc890f6b5cec6d92ed9ec296b2520a26afef57d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_quarryplus.snbt"
-hash = "473e068bc9eb6df663b830646e75d8db6b3056cedbda5f567915fd048076d8f4"
+hash = "3bdcd3af2f24df5a5cc6f4d5ccf000e53aedf571b2db6b6d7335f97a0aab71f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_reliquary.snbt"
-hash = "000bdf1925024f2d7d36f2d597f6d51f6ed2859c337e1f8775f5e89048e9369a"
+hash = "73c5b6ab390cfdbb7f3e6780785181285cca0e20cc71e5046d139b15d114bbac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_rftools.snbt"
-hash = "3d50f390bed10a3b1b7f091db758f5a0566e6909add78a29387a02fde712952f"
+hash = "c973adea3443762678b81cd4b9a4ae8b4550cc182c09ea80f67bc50cf12d52fd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_tconstruct.snbt"
-hash = "9639d2e388f82eb8e92a0e9fc6162b5c5c79cb68ef84e59faf7232c7f1617617"
+hash = "b765696dc49a3b165f00daab765a78d5dd0ceeb15a0b2e6f8d48cdc198f2d23b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_thaumaturge.snbt"
-hash = "c6dedb11519c7c4bcd638788e5d47ff2e715d5c19bfc392a449a034eadd07d22"
+hash = "c654ca4b8944279f6793e4be9743d8eac1d20c9236b8bf722e044ddca467434f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_theurgy.snbt"
-hash = "a0c9429cf133929704ee8a384ab6a231908d7868acd487b968e17669b48878a3"
+hash = "a5d100fe36f5120271b3cb3ed6bd742d3a207e29f8d410768ad4fe67532789b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_wariumce.snbt"
-hash = "9d479c9c8fd56257390deb05afccbdcd11f3272e28c751f6bc181033ce103097"
+hash = "ec7075ff2edb6b4b8f8d3dfd3ef43a477051a369f897daccfcaf58e79a4812d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_witchery.snbt"
-hash = "de26a31eb706999ec5b2bc1dc32a9eb408de3f64db108d5bc7e80ca414c392b6"
+hash = "cf253a3cc13683b5c37246eb7dccaed9d9d083266636a5e08e42e4474654ca1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_0_start.snbt"
-hash = "1de1a4cd785639ac29b64ad4f6e19c2d1eaeebc99e15a5277932a1616b004a12"
+hash = "1b55b218a0e075c6f8a4aa7eb280c3a4465bb3599856836467fd9be75a5572e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_2.snbt"
-hash = "88dd9e6bb17cae97228530669f85f2dffbbae4c49aced216ab0f1488cc1d850e"
+hash = "e81b883f510eda8c96e1f4b41cf731545085d34bc86911389d77820f2fa60778"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_3.snbt"
-hash = "4b91d908f91b48a4ccad5d23ae12b84879de9e35655c04e3d8ad12352ef5a3c3"
+hash = "81d02adf19b46c89fead7467c822b859fc57cafab1423abcd7f9a58dc5c020ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_4.snbt"
-hash = "b28b3ecb754c34626a0cd829fc1637edee132875db52cc66eb243464b2a5100f"
+hash = "28d1fb49674c0d1837b36896cdc75d0b79299c510bb20a28fcafb2cb9f417ffb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_5.snbt"
-hash = "3d70648af0ce114aafc6b77e2d3dce6a581da8dfcd9619b5ffce7d8e8a91df27"
+hash = "6fab0a6aa05bc69ce6c02d52734eb549f7c763162c808c8534f829c46284e70a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_6.snbt"
-hash = "9fd145b11096be353218e766d8fdecf56530ef3ebd92ab57d880cc3972f0f085"
+hash = "f5f5ece61284ca7de0638feab4c08c9c06a4d34a92f2ecb76c4159d0340ee92f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_7.snbt"
-hash = "09bc3776df43f96c7236ff0c18bbfd1b13a06ec076365513f877a03d2be42332"
+hash = "72643c31320b62fdcf91e8228338b417e71993b8b1ed4ec93a9d78b395915b60"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_8.snbt"
-hash = "fd6cb10811111f69c950ce9dc31af3ec59b2cfa4a6c0f37a820acdef5dff97c0"
+hash = "b2a9d28b3f5111b30ad77a0b493cc682477b944a3a1d36fe3e9cb5abeafaed84"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_9_bragging.snbt"
@@ -4838,7 +4834,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "9e6f72bcf4766ec0797abd32693cf4bb810d571081efd5f42df214e5f5a6b979"
+hash = "2865cbaad541b3bbd13652a81989aab06da16aa93f0d377e636ac14d6ded8618"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/tier_2.snbt"
@@ -6462,7 +6458,7 @@ hash = "e98f2edd5b4153c02d5797862c1754f3aef0108ac4213f75ec02e88822ba4f8b"
 
 [[files]]
 file = "config/morerelics-common.toml"
-hash = "b3f629e674787adb8db872df026f1411edf202697286002591c6d3fa636dd206"
+hash = "d0d2731a80376683197ba9eef6115e2c050557e620783842cd7063ddf1303cea"
 
 [[files]]
 file = "config/morerelics/relics/axolotl_cream.yaml"
@@ -6470,11 +6466,11 @@ hash = "c74fd573ddcda3cb321c99c57c264267e52d5a111258813df6d5ac96724066dc"
 
 [[files]]
 file = "config/morerelics/relics/biojoint.yaml"
-hash = "f6e40a086d294945a615ccf1267d62e93e4b75c761b31eb4dffb41854933bd7e"
+hash = "aace8e779bf58390a313f13cd54c0ab2a44121a31495c473e20f5a34a6d57c1e"
 
 [[files]]
 file = "config/morerelics/relics/bionic_eye.yaml"
-hash = "045159b81ce01e0785846bbe4e0c02e78511c8147deb88de4a4add6138a94ea3"
+hash = "d2b4907ce891e169aa30b60f9f8e2ee3fd71ade6d7e2db9ee92473eea1f5cf6b"
 
 [[files]]
 file = "config/morerelics/relics/converging_orb.yaml"
@@ -6482,7 +6478,7 @@ hash = "11aa363d4e00cd25c1e11c9619fa71ff16cc9a004076e68c8d70532f6fe481a7"
 
 [[files]]
 file = "config/morerelics/relics/crown_of_the_legend.yaml"
-hash = "999757948176de349b0e47afff0f4f2450cff525499b8514b79f1b1e03f26a51"
+hash = "cbe6eb38e355f35d48189f63bd3efa54a9dcf1f5a8bca84febc16c11d5a72469"
 
 [[files]]
 file = "config/morerelics/relics/depleted_spool.yaml"
@@ -6498,11 +6494,15 @@ hash = "73ee27ee14914f83e9533d56df46ca120685bff10f13537b0ebd0b61b2419e9d"
 
 [[files]]
 file = "config/morerelics/relics/gravitum_glove.yaml"
-hash = "b97ca175a86f87ba262fc40a7c2d8959664c2d60546ad59799727b390d2c60d5"
+hash = "04feed9b08e1a889d44775af5e3d71dce52e0437d74292ddf176d5d80bcfab5b"
+
+[[files]]
+file = "config/morerelics/relics/gravitum_strider.yaml"
+hash = "ba03ae42b1466fd6d4dcb005676287fb7c63844d687198b7925c1712ce2a05f4"
 
 [[files]]
 file = "config/morerelics/relics/guts_orb.yaml"
-hash = "de48f6dcc01ae7cd82aafd528df4f955a662dbe1fe9e5e3a334b5bb8d64dda71"
+hash = "e28ae19d3d5b73ff9b67064e50c4a3c3fffc06e8afc46435682b17b8a5e25c68"
 
 [[files]]
 file = "config/morerelics/relics/homesick.yaml"
@@ -6522,27 +6522,35 @@ hash = "29f1f72291d1456ab40c3c8412d9d5653605fe342f4096c6236352c1f39ee85e"
 
 [[files]]
 file = "config/morerelics/relics/mass_gauntlet.yaml"
-hash = "5978f276e7dba6f4723842bf7a1d804fbd22072416274f0c0c57ec54d020f860"
+hash = "ed3e2876505643a393fb6d9dca3dd1af81fc3a0e1b3339f2b3d78c0f4a668e3c"
 
 [[files]]
 file = "config/morerelics/relics/moodworm.yaml"
 hash = "ac905832d515c0183873a4caefe7e31a8254dc35db3a7dd504b3b2bb0ebd9aec"
 
 [[files]]
+file = "config/morerelics/relics/opal_necklace.yaml"
+hash = "359dedd9c922974c4e5e232424934273f77455eba0cb8e6f18b0c613a6327937"
+
+[[files]]
 file = "config/morerelics/relics/runic_plate.yaml"
-hash = "7d063ece905bdb7087a14bd8e4a47965664b314547658acae33d3934c69a295d"
+hash = "5b5da03e1df3e7dd060eea9e462f02c44fb89a2392fbfc902c53cd616d7ba7b7"
 
 [[files]]
 file = "config/morerelics/relics/shieldweave_cape.yaml"
-hash = "b897b6b707d52ad0381d140482a21daa0f2b85d6ec730c18cf99e9e337aafc77"
+hash = "d604f588ccfa96df72ffd0bf07a63addf118a917dff3ce122a1d89a60d02e0c2"
 
 [[files]]
 file = "config/morerelics/relics/slumbering_amulet.yaml"
 hash = "a6d6e797cd7204f55b88614bb75ca498f32d19cdde361052a005411f033f0f01"
 
 [[files]]
+file = "config/morerelics/relics/swiftedge.yaml"
+hash = "0e590cb61ff612d7c24febbd14e765287ba102aa24d96523fef742c3ce5d5e28"
+
+[[files]]
 file = "config/morerelics/relics/thermoseismic_heart.yaml"
-hash = "bf8c448223ecce63d8f37dc84888acf773d7dd6486c1cfebdb85593a1d81b5e9"
+hash = "613549b52fb6370b907ff7865ff0ea2d4f8d0034347ef19869d6c335a35ae809"
 
 [[files]]
 file = "config/morerelics/relics/twin_fangs.yaml"
@@ -6550,11 +6558,11 @@ hash = "461647789587bd1f6b80e66e7fe31cc4ae5f5ce25c2934df14bf6e7faddcad91"
 
 [[files]]
 file = "config/morerelics/relics/tyrant_mask.yaml"
-hash = "24a91a6fe9b784201e7ff6f3f98b544cb9be63514f23271b6581f7d96a35316d"
+hash = "d13d8d0f00a40e56284669b3225f8f4c7196fe8739c05d325659e6d14199534e"
 
 [[files]]
 file = "config/morerelics/relics/vertebrax.yaml"
-hash = "47696d332266b6bc9eeb1c95d9b5eee3dd736577fd2a24a74b30286b85c232ea"
+hash = "765952d83e7fc5a3eea15b5b59de15298be7ee01fce4f3c62a1fb9425596edb7"
 
 [[files]]
 file = "config/morerelics/relics/weavers_spool.yaml"
@@ -6562,7 +6570,7 @@ hash = "d03b046ac260f1384987b8c71acc7e3c25d8005204cdb33244e31d4520f859fa"
 
 [[files]]
 file = "config/morerelics/relics/whims_of_fate.yaml"
-hash = "f761fcb8821078983858f9c749fa1007bd8a11725e294ce56e1eab8c0a45ac50"
+hash = "00a9d928ff319a7c77e6e24842bcd41240b4a85ce39b77b805dc34d4eac3bbb8"
 
 [[files]]
 file = "config/morerelics/relics/whispering_amulet.yaml"
@@ -8129,12 +8137,16 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/apotheosis/lang/en_us.json"
+hash = "df8fa02167a5670f724d4045a79761d9526bd588ef7232e131bb79b6447ede4f"
+
+[[files]]
 file = "kubejs/assets/estrogen/splashes/splashes.json"
 hash = "8d715edc08e41415590d9008717fdef828fa8688d7ae97b3d1902e8abe368151"
 
 [[files]]
 file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
-hash = "7238a060ea41d164df396c35b8593fd7a3955f5d5a020cabd493b28a35875156"
+hash = "7168929bae8fcbe5ad793c336f1bf14417e28ce9d470e91e8cf0256227ae96d1"
 
 [[files]]
 file = "kubejs/assets/hbm/lang/en_us.json"
@@ -8149,12 +8161,256 @@ file = "kubejs/assets/kubejs/textures/gui/quests/parchment.png"
 hash = "b0f9b23f795a4c820294fde18bf50dc296fc07ddd85056645d44b12a78c3718e"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/starfield.png"
+hash = "c26bb1f07aa5becf4872b058e6893755969ee538754c53bb7f5729b59cc4222a"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/gui/quests/steel_plate.png"
 hash = "6496dd04ef8380290b77c7327d25aca2cf520776ca4f116b39a40279e69435f5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/combat.json"
+hash = "0c4d539731d9bc71c8a02947a75eadd10fc4be633c2339c7a7ade9f4d913d52b"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/controls.json"
+hash = "9439951c1386ece2f1a0297eee4293564242e6a01c2c0aa6f81bab2e3494ab0d"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/death_travel.json"
+hash = "8329836ccd3f774c1c0cf4ca6805b95a256f075a3cf2c8c09b3c5bef80eb1944"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/economy.json"
+hash = "a442e85d122c65511b1dd1b07f7252d296a587eeca4b148d9f0d72d674f7ba80"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/gear.json"
+hash = "7d8fbf60a20d466ed48db59a05b4d4d5ba8271a61b7bfcab93ab870b019edbe8"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/getting_started.json"
+hash = "2c55e5d506ccf3913ea60f8232989b54858086f214d5e2f9f92e9dd9a5c38e9f"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/magic.json"
+hash = "8f7b1308ef79a4e8716d3bb3e87eac718f0ffa68c6d69551a39c27b48e055d5e"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/performance.json"
+hash = "2046c0c5c2873cee6dec4250c87b7e0ec6957610734e19b656ffab43f046702e"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/progression.json"
+hash = "87319d79f6444435ba32cea69e54edf0f23ff76addf3e5b63ab912e4bd8ae1a4"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/tech.json"
+hash = "e747a2d936f6e2404b271a826cdc3e3fc3e364a39e89354454d64effe86d6db9"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/categories/tips.json"
+hash = "9b7463e56ddd443e26c49bb9e95097a03dd355715f399c45466b782d7753d8f6"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/better_combat.json"
+hash = "a7c8c47ea44bee20886b1e873cbac1e4f86ab1e5f8c9a469673d6d2678e9db93"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/bosses.json"
+hash = "619c696212af3e50490edb4b063e38e4b8ad3051b9dd7bea6c7c70d97c8e5703"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/cooldown_icons.json"
+hash = "f030fb4a8759954d5b940670c9a4f99cff2bab210848cb2d58c4824c9965d052"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/dodge.json"
+hash = "9244dc13888bc0adf6845abfe2393a5f60d16e5ecd4bf308a002fb9be24ceff8"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/fight_rules.json"
+hash = "2ac6801d8bb2fd1e24c7f21d025b7ff91598bfc861e9655687ed53e65ff4adf5"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/gore.json"
+hash = "2d09129f017aff75488d36d05c0255ce922728b6ed53edd78af061f939a1d515"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/parry.json"
+hash = "fbd1be1ec5ec1286dc705ab1f78c57a185e099036e2bf71ef0c7001bcdfaf176"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/parry_rings.json"
+hash = "13d25de0919b45a9e61ef555d49b6c110d1fc104531c4f6c749fa04377d6fad3"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/perfect_parry.json"
+hash = "c2c09c1142b18ca096d1ee0e22704d97a5fd3de31f00869cb062e372e0293cce"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/controls/key_basics.json"
+hash = "7ac81c1889269029379aaa326bc6b442151ef601893c5fb38f4288523ad5bb27"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/controls/key_combat.json"
+hash = "5088b9400d9a13addf5758880bb34e76223c0036692ee903bd643d922d59d215"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/controls/key_everyday.json"
+hash = "0044bb82afa42f63073dc6f4e0ae79c95d24608cb38f70771119e24f27beb725"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/controls/key_magic.json"
+hash = "49c141e08e4153bbff9d652b202f8a30f61e02819a5a8a5ef135202fc12fc02e"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/controls/key_travel.json"
+hash = "0d7a542219daee6c37065355889782c14916179230ee5e5833694a7d94b9d769"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/death_travel/dying.json"
+hash = "952ce23acdaab84176872476e2b748d8d575de29bb1a895531b38950fd68ff4f"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/death_travel/maps.json"
+hash = "c4d59bcdfcee7fb84c6976777f0f810ad19dac2d4bbcb49bbc871a7aa5a076dc"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/death_travel/teleports.json"
+hash = "99c535cc9ee6fb94fa8591aaf6bf2c974aaab3019e46c5bc3406b1a04bb65971"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/economy/bank.json"
+hash = "236376f321e30782d5ddc07a39841b4f7299f0ffe68ba2a22cb3be73d510e40a"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/economy/cards.json"
+hash = "8dd07e6e08665bbff2caf3f9c8d7eef5830102b7a51e884431abdc85283e7f55"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/economy/coins.json"
+hash = "a91a238ae0b3feb0951558ed9acd3e7bc7b12ebdbba9f88841a9f62ca21a413a"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/economy/traders.json"
+hash = "2efd3337f263df3cd350f9932331d449405a74ad85056fcc434880576a0286f5"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/gear/accessories.json"
+hash = "53730fe216cc2aeb5b14bad8c301ae427078f9058ac727993937a200efe81e1d"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/gear/apotheosis.json"
+hash = "5975475d47af2c0dadda18ffd79af6632856f752a8fff2bc55fd46b51bdb126c"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/gear/hearts.json"
+hash = "07dbbc7725d445894e7de1a231f124b14125f45fc2b67e428891506d519791b6"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/gear/tinkers.json"
+hash = "16baa8231c5a69bb5145d6a4c02dfb7978c0cc6aa6c5d98ea872237ce5643d96"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/getting_started/classes.json"
+hash = "bdd085dc6796ccf20d3dd148a08c516259cf4eb3ff8cf2c54be58c77475ebbd3"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/getting_started/first_steps.json"
+hash = "0ca1ccf88b4bc3b9a432b5ad37a33f79d60da1f2d90a1af0437a12224d823ec0"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/getting_started/quest_book.json"
+hash = "87a09a13b5b49ee5a519de34746fe6e92c9ea1580900eefbf015a34b80dc3acd"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/getting_started/teams.json"
+hash = "5a8bce7f50fb0918a5bcd865a398cd007ede790b3f28d30bae510cc019339a2c"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/getting_started/welcome.json"
+hash = "feac08ae3409c20f11d8b856684da44ffd43ffd5865eaea5982a2482d9487c81"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/magic/magic_path.json"
+hash = "9ffe1d3f29c95157cbd5048c64ad8b69ab0c6c20e1ed38bac0f4f20cccd6e53e"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/magic/mana.json"
+hash = "ce82870eb56ecd52d55504815f1ed27716f573493007a383f6aad5c11b5bafd8"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/magic/the_veil.json"
+hash = "b3ae9e6b716064ca72ac80d41f26edc9871ce207e450fb4c7ef78a49b440caa3"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/magic/veil_danger.json"
+hash = "cd5c17139e86974fa8a79c8c4d35e9cce0e657e544eae1a4ddb227c1111b92d9"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/performance/distant_horizons.json"
+hash = "aee7993e5d8cdd0685bd421cfe241b5f44b65447a31d1e463792ba6dae7386af"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/performance/lite.json"
+hash = "5599dd9ad0855a1b6d844dae5caec86d47101629554c9f5dcc838ce57735419e"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/progression/difficulty.json"
+hash = "7ea98d5d325cf4ca241b7996bede96f224116049fad98cf1a4915227ba315b69"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/progression/dimensions.json"
+hash = "07a26a2da9afda53b357218b501b06edfe11814be58f72f31072d80e539a7987"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/progression/gate_materials.json"
+hash = "d85868917f996dd11904592580ab8043d3bdf1ee035b8479b7edbf9222310cbc"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/progression/mining_levels.json"
+hash = "f8bf9cd8b082a8771b14895d5a14d540c680919681f7b470eb87fd2a0b9923e1"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/progression/movement.json"
+hash = "33933a388e13cdd300a5cdfd015001e89617936a8b1bf6fb5e36710178914464"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/progression/tiers.json"
+hash = "485e69f156142acb350c92860a698908b74d7f975234a0913fa95053968524ac"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tech/radiation.json"
+hash = "93449dac25fcc56e6e4117fe06aead602c765a58daddb5f4f3bcd758bbfe8d3b"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tech/space.json"
+hash = "143537e9ab3df82427f807ac77ede99731ee280133809f358aad1c1d7fa942e6"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tech/tech_path.json"
+hash = "743d0691eaaf7372452ba18030a32c2bd96fc35c6f67930c313ffe1839e85dcb"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tips/tips_combat.json"
+hash = "d57b73fd23c29446673cb4c6720db90fc79cdce103c5bebe9ab3e3ef510e3e4b"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tips/tips_more.json"
+hash = "62eac1ef32b5dbcce92003860fb1c4e19021695d60083c975e39309c01220825"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tips/tips_progress.json"
+hash = "d1869ce36079b38f6f1f635ecd8ba9725935e976d19cb24010168d697080fe90"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tips/tips_start.json"
+hash = "8087224ccef0e51e909ab187ff15e489e0caf4bf3a1f463deea1169364b70897"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
@@ -8869,6 +9125,22 @@ file = "kubejs/data/antarchy/tags/block/duplicator_tree_blacklist.json"
 hash = "aa0bd730418fc14abf588b72ce4255124bbda9256da39431179a070b3b8eaf4b"
 
 [[files]]
+file = "kubejs/data/apotheosis/advancement/progression/ascent.json"
+hash = "ae2ca6f1654bbe526a9a263002c0178ce733e1bacc3e3577066929fd9c5aba04"
+
+[[files]]
+file = "kubejs/data/apotheosis/advancement/progression/frontier.json"
+hash = "ad3a003339506bf206d30c451057d49dcc947b0a361c441fa00e33e5777b65c8"
+
+[[files]]
+file = "kubejs/data/apotheosis/advancement/progression/pinnacle.json"
+hash = "d6701aae3a9a76e733c45386b87b92556778719d7ddadcf87294293d6102f269"
+
+[[files]]
+file = "kubejs/data/apotheosis/advancement/progression/summit.json"
+hash = "87a24fef050579afcb1143274b437b92e5aaa730925ead891d17c1b6792b80a0"
+
+[[files]]
 file = "kubejs/data/apotheosis/data_maps/item/loot_category_overrides.json"
 hash = "14a148e5ff156a792a0c6b21e629715c032e8eb023e856a6aa03b46bcd8f6908"
 
@@ -9367,34 +9639,6 @@ hash = "c5e091e0e649c610943c907a32f88523245e31b1b26e8ace4c68a2de13f462a1"
 [[files]]
 file = "kubejs/data/block_factorys_bosses/worldgen/structure_set/yeti_hideout.json"
 hash = "762e20b2720ec9f8b7227fecb6d7ca3445e9ea7c22fbc7f1a9a29ab8b4396589"
-
-[[files]]
-file = "kubejs/data/bloodybits/tags/entity_type/bleeds_blue.json"
-hash = "30463dee28033a4507b65413117ce90e202a0a495a4c36f3e42bf72d7b6121a1"
-
-[[files]]
-file = "kubejs/data/bloodybits/tags/entity_type/bleeds_ectoplasm.json"
-hash = "6ad09c360f5605f1267d69be482e5f3a40a33acd63146576b5260e5c4fb89c11"
-
-[[files]]
-file = "kubejs/data/bloodybits/tags/entity_type/bleeds_green.json"
-hash = "91ac6b12cf3209f530082eb74b8d9a86f396028fdab0ddf7be395b03e077304e"
-
-[[files]]
-file = "kubejs/data/bloodybits/tags/entity_type/bleeds_grey.json"
-hash = "3012a6a48350de789bfb552048da63c909cd2ff1d69ee0e0ce96e6f9bda6c008"
-
-[[files]]
-file = "kubejs/data/bloodybits/tags/entity_type/bleeds_orange.json"
-hash = "6d13aa24a1325f4e45363bc49e87b7b9855a124ccd8627b4998ebc4b62f20598"
-
-[[files]]
-file = "kubejs/data/bloodybits/tags/entity_type/bleeds_purple.json"
-hash = "45d0979ca29234f87d1f5410b7ff8b1d1eca1197d1f9672930bad0818aa5a13b"
-
-[[files]]
-file = "kubejs/data/bloodybits/tags/entity_type/does_not_bleed.json"
-hash = "4eff0d903c47c7152b0524283403e8c61812de4f9dcbdb4e8eb3e53d2796c8c8"
 
 [[files]]
 file = "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/baby_skeleton_biome_modifier.json"
@@ -15509,6 +15753,14 @@ file = "kubejs/data/icys-better-horses/recipe/upgraded_saddle.json"
 hash = "7feeeaa4bc68952666c5418d4c763c1d4d8b029d58849fef2935c962723e2b98"
 
 [[files]]
+file = "kubejs/data/immersiveengineering/loot_modifiers/hemp_from_grass.json"
+hash = "4c472ce81b6fb065f60c28827aa598c642e2c2de53ecc27502b9ef0943ba5ab8"
+
+[[files]]
+file = "kubejs/data/immersiveengineering/loot_modifiers/hemp_from_tall_grass.json"
+hash = "fe1b322a888d42a4124fb83ba7fbda19c87e93e5634f0b26ecdc71b09fd36e78"
+
+[[files]]
 file = "kubejs/data/immersiveengineering/recipe/arc_recycling_list.json"
 hash = "590b19bc33917eeb92d4d7f7443edee17da581d38a90786790dbd66a4bbdd300"
 
@@ -15575,6 +15827,10 @@ hash = "f755a626336225aefddd5a7920d480c27d3369414a7af20cb835b910bf2d26ab"
 [[files]]
 file = "kubejs/data/immersiveengineering/recipe/arcfurnace/raw_ore_uranium.json"
 hash = "ca3ddbb6d5e4d83c679ad175babf0846c925e82c8973818a5d3e0afa744db344"
+
+[[files]]
+file = "kubejs/data/immersiveengineering/recipe/cokeoven/coke.json"
+hash = "0250c2021a38e1391dc12a9d6ce512eba6e85cfc4265f124822c365c414feba6"
 
 [[files]]
 file = "kubejs/data/immersiveengineering/recipe/crafting/glider.json"
@@ -17098,23 +17354,23 @@ hash = "f307967806a9f4e5ad3de90d60558ffe485550ed188596a42e4300513c4309bb"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
-hash = "44dded56ad3e14642b58972beb8ed221576378a980830e6e657fb066b68a7d4a"
+hash = "2a61764f2e76238e1353aa2c4b2dfda51dcd254cebc71c5d37b934f643447e7d"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/non_treasure.json"
-hash = "44dded56ad3e14642b58972beb8ed221576378a980830e6e657fb066b68a7d4a"
+hash = "2a61764f2e76238e1353aa2c4b2dfda51dcd254cebc71c5d37b934f643447e7d"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/on_random_loot.json"
-hash = "44dded56ad3e14642b58972beb8ed221576378a980830e6e657fb066b68a7d4a"
+hash = "2a61764f2e76238e1353aa2c4b2dfda51dcd254cebc71c5d37b934f643447e7d"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/tradeable.json"
-hash = "44dded56ad3e14642b58972beb8ed221576378a980830e6e657fb066b68a7d4a"
+hash = "2a61764f2e76238e1353aa2c4b2dfda51dcd254cebc71c5d37b934f643447e7d"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/treasure.json"
-hash = "862b0dde401caa9f457866f90d1f0cece27ab003cfc615cb5cd4a0f6ee62727c"
+hash = "fea7d822150ff7eee25b65686e5cb7186a7f5e283bebf96fff7bfa723a1152bc"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/entity_type/aquatic.json"
@@ -18267,6 +18523,14 @@ hash = "c8201ad0a2c4f1c9495aae2fb0bce84339539b8f975c0b6984fa11cb0aac0e15"
 [[files]]
 file = "kubejs/data/nuclearcraft/worldgen/structure_set/wasteland_village.json"
 hash = "57c1f37c6aef8847d718ccf094f4fa9eb7075e52727560cfa2ad7e581ece3bfc"
+
+[[files]]
+file = "kubejs/data/occultism/loot_modifiers/datura_seed_from_grass.json"
+hash = "721612094f3c6f1748dc99b1bcae6c0ad0e5735ac73b63888d80e67913a50e4e"
+
+[[files]]
+file = "kubejs/data/occultism/loot_modifiers/datura_seed_from_tall_grass.json"
+hash = "ca2f425fd2901121a024e6b2fda56a00a4a66e2acdd40575144969828ea27699"
 
 [[files]]
 file = "kubejs/data/occultism/neoforge/biome_modifier/add_ore_silver.json"
@@ -21338,71 +21602,71 @@ hash = "ddfc28f5dc32cbdece8a0050902ee30ba3cdc6e8c4553226c1f0a7e96acb1adb"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_aquamarine_shale_ore.json"
-hash = "6b64b68455f7527c74edc3e471ee67697bb8109b8cceb10d8821b7a6626d4044"
+hash = "c829d62c0ffb2378486bdf207fc341c661e26e3fff35707f56bc6471af334251"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_marble_ore.json"
-hash = "876460a2fe59156ace7be193840845aceb5854213aed08026ebddf4bb34ee0f7"
+hash = "afea6e6a4a804e2cc656ccd01293193de6c2b31bff22cae51ab10c4ddc4d0624"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_rock_crystal_ore.json"
-hash = "ce5d27a352ae9d459cad5cdafd2b2d1277cfd3619420e996b3fd3c91d08648a4"
+hash = "9261a286c33a1e51f7170a4e3848119e00b9de8504b068c9d4e9168dfd20f707"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/elementalcraft__inert_crystal_ore.json"
-hash = "6aa7ed592e659479015c5307058027e653ff0dabb11812f7c07aa07c92c1b19a"
+hash = "db16ad26f377b80b5e5df9e50fe33da59dac281ce72679fdd1cd524ca2613973"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/evilcraft__add_feature_dark_ore.json"
-hash = "24c9a4994d34cc0225ce9e07210b924f941652e8b05d96f6d0a7d2bb704273b2"
+hash = "06d812efee279ad1187cf29ca887621561aa789f472e64f63a1c54228de276ae"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/forbidden_arcanus__add_arcane_crystal_ore.json"
-hash = "1dbdb98ef7734b10f06f7a29d34b530c2a2aecee23334e7aa2b307698b564876"
+hash = "247460bb1e1385fcb39de0ff7e68194aaf4b779c872e66962ef08da35120babe"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/goety__add_jade_ore.json"
-hash = "4deff5c6cae79e7911b7804633a020ca9ba119d795b72198e92090769a1bade2"
+hash = "63a3243548e62ab0a54df8dbcde37be82c6d8b8b519de97504eab502e2f7aa2f"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/irons_spellbooks__add_mithril_ore.json"
-hash = "c921b12fd95385bbf7074f12ebb998560e0167344dc2fbbdfc8c6f19d1fa2935"
+hash = "d98ad9d9acebc50d5261c74c9b69b58a86b9a7a38336d3209d2c1d7cedcb025d"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__brilliant_ore.json"
-hash = "771e7a479590fb7a434cf2eaa2188eb3fd7f2a1dec89f90b69e7b0ec1adf4479"
+hash = "3def8417e37fdca66716761519c83e83133e4aa271512893d2844dfef9b1964b"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__cthonic_gold_ore.json"
-hash = "4d31af3ddefa466ef701a32c6a40c73270856a68a30ea189c4aaa82c212f8975"
+hash = "646ea727a42e85bb82564958592c727c047f73007bcd6bb6c6a4eed21be19ca5"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__deepslate_quartz_geode.json"
-hash = "539aad112df8428cbae6fbd461e92d5efb0178940bf53f46a2bcadaf373bf35a"
+hash = "8296200ab4db2964291c2ec96652f073112256b96b3dedbd69b97e01cacce323"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__natural_quartz_ore.json"
-hash = "3148c9ec08754eb118acbaa0c226005b0d17c693f5a03bf890406cc39a3136c9"
+hash = "af1c41c71eb53c9f98c002a7041d0400f20787ec0e9ee90828e5478e648faadf"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__quartz_geode.json"
-hash = "f6ae90f9db1dc9cb65ca3c5cf0ec8a9a3d8fad630817f7e46aacb002fb99e2b0"
+hash = "3fb0748b99e77edbf31bd650fd3c5062d1e7d031f2b88fe6b2f54a3eb3ebc009"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__soulstone_ore.json"
-hash = "bb8586c1d33b6602490bc6c7c415017a07883d447aad1f6ab5beb42fbd982d7f"
+hash = "c3a23c6df9bfaa900f6c308b7df95c24f6bc32a773838b70379256efc0d9e008"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/thaumaturge__add_crystals.json"
-hash = "ce2518fc4890a935c6e7499cded10676a5925d253c69a58d23d2c3bf9a95a4bc"
+hash = "aee2acd1560739fb67b94983fac769aa2b5ec4a315500cbbe45aef63457cd259"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/thaumaturge__add_ores.json"
-hash = "1f8e020b60fbcdb25ac7906d05e3c8f1805d5e093e91309a814799583912db8c"
+hash = "895f86a2bf94efd8b05d94472fcfa58398d68b0ed5f6020f57a2a9034c5c87fc"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/theurgy__add_sal_ammoniac_ore.json"
-hash = "80e65c90bc22d2a2c50ef8729ac72455c03ee0f78f9ea734424ee4261d635afc"
+hash = "19ce8ffe4444315d03828c0d7f953f39cab404bbce0891ca5f8401814ac708e6"
 
 [[files]]
 file = "kubejs/data/packtweaks/nuclear_radiation/armor_protection/alexscaves_hazmat_boots.json"
@@ -33217,6 +33481,86 @@ file = "kubejs/data/packtweaks/worldgen/noise_settings/the_veil.json"
 hash = "fc6fd5d943a48667129c98a8b8446d5e535fc9aaa612d62418ef32fe0b48649c"
 
 [[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/astralsorcery__placed_aquamarine_shale_ore.json"
+hash = "26532e1cd3f487a02e38bc49f5d0608ad5534bbfddc6995a06d54de6ca4ef6f1"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/astralsorcery__placed_marble_ore.json"
+hash = "b58281f78fae59ec7eb62acf6b0ffa1e640ba7b6a770c29fafaeeb64c1887eac"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/astralsorcery__placed_rock_crystal_ore.json"
+hash = "06ec69d7c0ad79f28a109c19844bc995c6f0186bb9f048fcc9fdfd2e783bebd5"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/elementalcraft__inert_crystal_ore_middle.json"
+hash = "854dc5338c48eb1eef77e8eb4c7c646e8466ec3ecec96a7120cc5288970e9dc9"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/evilcraft__ore_dark.json"
+hash = "347848de393cf570eed2eb3b7da708d7cca0c5671e90cb576a5bb910ea422201"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/evilcraft__ore_dark_lower.json"
+hash = "894a59caba0c5733ddd7388c0f848c6c5e3b30e10d3a911fff507a8d9e35eb64"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/forbidden_arcanus__arcane_crystal_ore.json"
+hash = "ba85f64e8a8844739a09d4381a9e9c30bc29c78505d287038ef4d2f2889c7410"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/goety__jade_ore.json"
+hash = "3530f98da21f0430c377565a5870292362ae633fd4022f20df0dcf51be4374f8"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/irons_spellbooks__ore_mithril_placement.json"
+hash = "d90e32667e96e931b64807a7b3ae12ff40530817ded7c27de31e16610e90b08f"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/malum__cthonic_gold_ore.json"
+hash = "5ccc8058dc0e028b2afd173dbd1407d0fc447798b56b88c33dfb85612034e09b"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/malum__deepslate_quartz_geode.json"
+hash = "0433cc2c55b1f8d9fb9a6d06ec93343ff59b6be82f9ebf32e3422156ba1adb8b"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/malum__ore_brilliant.json"
+hash = "0ed11637b6684dc6f9a68b6a4f696a921ac47ae7307bf4dcf61cc9cb6b6d0664"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/malum__ore_natural_quartz.json"
+hash = "222e8aa2ef799ba52eed4c74da7cbec2ab429348f9d462a019447de52f8cd2c0"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/malum__ore_soulstone.json"
+hash = "0296fd3c4ed2f925653945c0bc02ecd6e65db6e32fa02702cc2fe9d9bbba0133"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/malum__quartz_geode.json"
+hash = "8ab8364dc782dce312ead6c06e20266721c0fdd433ea3d230e63ed9f1f459379"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/thaumaturge__crystals.json"
+hash = "4841bed3464c7fd962dcefbd4c4f0eb984f6130d8a7daeb677f1af382418205e"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/thaumaturge__ore_amber.json"
+hash = "9fd52ae3926979ffbf66ec317a03cb74ce49ef9cb3dbc6fca32353192f369d3a"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/thaumaturge__ore_cinnabar.json"
+hash = "e83de9093c328c95a4b29a01bb006846a71b806b67911834737627ae621207c8"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/thaumaturge__ore_quartz.json"
+hash = "d360a2b622a0aa8a51519929770e762496fba193879b1cf6f1ffbb9f59ddd04b"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/theurgy__sal_ammoniac_ore.json"
+hash = "73575a545d0402bbebddcc8abc5b4dbb3f10f0ac191ad5ea7b034001748889d8"
+
+[[files]]
 file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/badaling.json"
 hash = "9e535f83f0952ba6cea8136ba2b8523a2382c770281f952bf0db16fe7f571e92"
 
@@ -34893,6 +35237,54 @@ file = "kubejs/data/wariumce/worldgen/structure/sea_base.json"
 hash = "cbeb08cb5718df191790110d38b4034909a599d2427368e6787bcfd3e6aa6530"
 
 [[files]]
+file = "kubejs/data/witchery/loot_modifiers/belladonna_seeds_to_short_grass.json"
+hash = "2e171286b9154695ac5695265f3bdeb6c8f919da8162678623e4298170e8ed81"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/belladonna_seeds_to_tall_grass.json"
+hash = "c145f49f6cb35bdf56ae141cb25d2df6263867ba000c2c22c138ec7871696d14"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/garlic_seeds_to_short_grass.json"
+hash = "b8913650c2e13328bbbf3e8cf9a2a1e301afbd7c98ba1ce46e380201ba1df931"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/garlic_seeds_to_tall_grass.json"
+hash = "e26b0c94521dba3b261e13dcbf43b2236f4b78785a84dabdb9cde949367e8b0f"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/mandrake_seeds_to_short_grass.json"
+hash = "56fc35852a73abc932c57eaffb913ed6497005bd89bf1e3326594e06249e67ef"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/mandrake_seeds_to_tall_grass.json"
+hash = "f17c40dd0b58bb42df0e97e0aeeaf8ac2c44b0a5cb505ec251f9d9b64e27df56"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/snowbell_seeds_to_short_grass.json"
+hash = "10da3c80b3d15ff04c80ed33b5f85a700804ce519356dab3ab8148e36c569330"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/snowbell_seeds_to_tall_grass.json"
+hash = "a84da62e4fc236c85f9df0bedb90aafae11edeb6f2cc69a5e3df44a8702de11d"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/water_artichoke_seeds_to_short_grass.json"
+hash = "b2fffa5f0c7a7313e7034681cd33e139e3d62362aa604af3d701bb6171dd17d7"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/water_artichoke_seeds_to_tall_grass.json"
+hash = "db12f10f007f0250e4c6238ca3b7ed850f5da5938264810c6276e63a2cc54065"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/wolfsbane_seeds_to_short_grass.json"
+hash = "ac5b7f0edc26988c565e7c172b4233c4f1b5707cc148f75e2558752f86740829"
+
+[[files]]
+file = "kubejs/data/witchery/loot_modifiers/wolfsbane_seeds_to_tall_grass.json"
+hash = "28cafd1396f0a75fc59776a3077728c7c4b262dcd87bf68daad3cfee0e8888f8"
+
+[[files]]
 file = "kubejs/data/witchery/recipe/blood_crucible.json"
 hash = "4f9991249df6fc5317eaf0d04007dd1d21f29005517df18abe0cbfca9787da0f"
 
@@ -35025,6 +35417,10 @@ file = "kubejs/server_scripts/starting_bank_card.js"
 hash = "345b84a6c57a486b3225ffc7ef0bca1ac9fcb52285522143333bea2c38359620"
 
 [[files]]
+file = "kubejs/server_scripts/starting_guide_book.js"
+hash = "deed8fda6e7e153578dd18007e38dcc0d40d6bbe686b488862410b0f4c2431ea"
+
+[[files]]
 file = "kubejs/server_scripts/tier_locks.js"
 hash = "5bba9b8a65619643eb59674e1745f783d2658045188de67602e42f97b496f591"
 
@@ -35047,6 +35443,10 @@ hash = "70013eafef8768aa3a7a33eba82aab4e694f41bbed1dd95ffa9f83464b24629d"
 [[files]]
 file = "kubejs/server_scripts/veil.js"
 hash = "3fcfe71ce82a9e7a2c6dd81f56034bc8b4c922bfa588d26febd60bf7448931d4"
+
+[[files]]
+file = "kubejs/server_scripts/world_tier_unlocks.js"
+hash = "7f85f865c6a6c86fa21837f44720cab4af0f73fda88a05245a66b2512cdeb2c1"
 
 [[files]]
 file = "kubejs/startup_scripts/apotheosis_guns.js"
@@ -35665,11 +36065,6 @@ hash = "2343daf2ffc4cfe832e18d51cf8de4879689e5557e9c399de9376e66ec1235ae"
 metafile = true
 
 [[files]]
-file = "mods/cravencrafts-bloody-bits.pw.toml"
-hash = "9fc15a9e0fa80a7f7a537bdef7fbea2fa96799624b129af6e5157b253e317d76"
-metafile = true
-
-[[files]]
 file = "mods/create-aero-radars.pw.toml"
 hash = "563d518f0d859322dc6379187169eeb53c80cf87f46c368ae038c9b1b9d51cf5"
 metafile = true
@@ -35891,7 +36286,7 @@ metafile = true
 
 [[files]]
 file = "mods/earthgen-0.1.0.jar"
-hash = "f7742bbb114396b9acbf96554cce88230d3cce6a0c7dbbe50fa9dd2b47fff880"
+hash = "59afbc6d249bf31f574f768403c64d3e1707fc3bac3e8d2641b5a29e4576dc1c"
 
 [[files]]
 file = "mods/easy-villagers.pw.toml"
@@ -35936,6 +36331,11 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "b63f9f1cc3a61615a8cdf53dc842bf1ac6ee3e002c85cc9eecf6ed1ee02bc30c"
+metafile = true
+
+[[files]]
+file = "mods/emixx.pw.toml"
+hash = "90e77212ef7aa76bc7af8a4e6a3e48118baddfb18b5fbf7dcfc070b2494ecb9a"
 metafile = true
 
 [[files]]
@@ -36515,7 +36915,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "0a38fd2ec6a212b6ad7d4c6601696ceeaf3bdf469f3f01f4839e4761d6731b7a"
+hash = "eb145960dc57d6b199c6d32f9ff81c5e4320da6a79956148e09c7910f4947f50"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
@@ -36778,7 +37178,7 @@ metafile = true
 
 [[files]]
 file = "mods/packfixes-1.0.0.jar"
-hash = "c30b4cba8721bebd42d4268460aedec712cf3a8e394cf2798b40d447bb0d4eb9"
+hash = "be286e5d0ffd47869e2c2c2fab226614cb515ca96904deef6016a6f969770640"
 
 [[files]]
 file = "mods/packperf-0.4.21.jar"

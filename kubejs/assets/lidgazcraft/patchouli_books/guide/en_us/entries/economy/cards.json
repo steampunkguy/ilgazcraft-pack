@@ -1,0 +1,26 @@
+{
+  "name": "Trading Cards",
+  "category": "lidgazcraft:economy",
+  "icon": "lidgazcraft:card_pack",
+  "sortnum": 34,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "lidgazcraft:card_pack",
+      "text": "A $(item)Card Pack$() (2 iron coins + paper) holds 5 cards. A $(item)Premium Card Pack$() (gold coin, paper, gold nugget) gives Uncommon or better."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "There is a card for every mob and boss, from Common up to Legendary and Mythic, and holo and shiny versions.$(br2)Kills can drop the mob's card: rare for common mobs, half the time for bosses. Apotheosis bosses can drop a shiny card."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "lidgazcraft:card_album",
+      "text": "The $(item)Card Album$() (book + 2 paper) keeps one of each card. Worn in its Curios slot it files new cards by itself."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A $(l)set$() is every card of one mod. Each completed set gives a small bonus while the album is worn: hearts, damage against a mob type, speed, armor, XP. +1 Luck per 10 sets.$(br2)Show off a card on a $(l)Card Display Stand$()."
+    }
+  ]
+}

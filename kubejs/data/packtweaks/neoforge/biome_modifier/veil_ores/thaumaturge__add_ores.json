@@ -6,9 +6,9 @@
     "packtweaks:veil_river"
   ],
   "features": [
-    "thaumaturge:ore_cinnabar",
-    "thaumaturge:ore_quartz",
-    "thaumaturge:ore_amber"
+    "packtweaks:veil_ores/thaumaturge__ore_cinnabar",
+    "packtweaks:veil_ores/thaumaturge__ore_quartz",
+    "packtweaks:veil_ores/thaumaturge__ore_amber"
   ],
   "step": "underground_ores"
 }

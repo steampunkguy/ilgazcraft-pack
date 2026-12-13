@@ -1,0 +1,16 @@
+{
+  "name": "Travel Keys",
+  "category": "lidgazcraft:controls",
+  "icon": "minecraft:elytra",
+  "sortnum": 41,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)V$(): jetpack, flight and engine toggles$(li)$(l)H$(): hover modes$(li)$(l)I$(): start engine$(li)$(l), and .$(): throttle down / up"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)J, K, P$(): mounts and horses$(li)$(l)Insert$(): manage horses$(li)$(l)Alt+V$(): jetpack mode$(li)$(l)Alt+Backslash$(): leave vehicle"
+    }
+  ]
+}

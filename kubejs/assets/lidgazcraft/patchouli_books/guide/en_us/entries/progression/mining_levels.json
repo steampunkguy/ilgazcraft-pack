@@ -1,0 +1,25 @@
+{
+  "name": "Mining Levels",
+  "category": "lidgazcraft:progression",
+  "icon": "minecraft:diamond_pickaxe",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every pick has a $(l)mining level$() from 1 to 7. Too low: the block mines slowly and drops $(4)nothing$(). The action bar says the level needed.$(br2)1-3 are vanilla: stone, iron, diamond."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)4$() netherite, Tier 2-3 tools: titanium, tungsten, platinum, chromium, uranium ores; ores in Tier 3 worlds.$(li)$(l)5$() Tier 4 tools: draconium; ores in the Pit.$(li)$(l)6$() Tier 5-6: schrabidium, australium; Tier 5-6 planets.$(li)$(l)7$() Tier 7 tools: Tier 7 planets."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packtweaks:mining_reinforcement_4",
+      "text": "Like your pick? A $(item)Mining Reinforcement$() kit on an anvil raises it one level (IV at Tier 2, V at 4, VI at 5, VII at 7). Tinkers tools level up instead."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Machines mine too$(), with levels of their own. Above it, the machine breaks the block but gets nothing.$(li)3 Create drills$(li)4 most breakers, drones, turtles, explosions$(li)5 ender quarry, IF block breaker, laser arm$(li)6 digital miner, HBM laser$(li)7 QuarryPlus, quantum quarry"
+    }
+  ]
+}

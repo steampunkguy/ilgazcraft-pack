@@ -1,0 +1,24 @@
+{
+  "name": "Tips: Progression",
+  "category": "lidgazcraft:tips",
+  "icon": "create:precision_mechanism",
+  "sortnum": 46,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Any route counts: a boss drop or a magic metal opens a tier just like a tech part."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Each teammate must hold a material once. Pass one around.$(li)Wandering traders sell gate materials of tiers you have: handy for a route you skipped."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)A pick too weak for an ore gets nothing. Check the action bar.$(li)Keep a favourite pick with Reinforcement kits.$(li)A Create drill can't harvest level 4 ores. Use a better miner for titanium and friends.$(li)Big Tier 4+ machines want metal blocks: stockpile."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Planet-only ores (australium, lanthanium, iodine, schrabidium) feed late machines: plan trips.$(li)Hunt gems outside the Overworld; Overworld gems stop at flawed.$(li)Spawner farms give no affix gear, backpacks or cards. Fight wild mobs for those."
+    }
+  ]
+}

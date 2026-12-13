@@ -1,0 +1,16 @@
+{
+  "name": "The Lite Version",
+  "category": "lidgazcraft:performance",
+  "icon": "minecraft:redstone_torch",
+  "sortnum": 44,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There is a $(l)lite$() version of the pack for weaker PCs. It drops the resource packs, the entity model and texture extras, Distant Horizons and the fancy menus. Gameplay is the same.$(br2)Ask whoever runs the server for the lite install."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The pack aims at a GTX 1060-class PC with 16 GB of RAM.$(br2)Slow to load into the world? Spawn protection keeps you safe for up to 60 s while chunks arrive."
+    }
+  ]
+}

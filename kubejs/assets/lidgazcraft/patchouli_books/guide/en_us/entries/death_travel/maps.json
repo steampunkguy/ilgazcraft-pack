@@ -1,0 +1,12 @@
+{
+  "name": "Maps & Waypoints",
+  "category": "lidgazcraft:death_travel",
+  "icon": "minecraft:filled_map",
+  "sortnum": 37,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Xaero's minimap and world map are installed.$(li)M: world map$(li)U: waypoints$(li)Alt+U: new waypoint$(li)Z: enlarge minimap$(li)': minimap settings$(br)Z is shared with the Class Skill key."
+    }
+  ]
+}

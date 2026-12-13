@@ -1,0 +1,16 @@
+{
+  "name": "Warning Rings",
+  "category": "lidgazcraft:combat",
+  "icon": "minecraft:ender_eye",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A small $(l)target ring$() sits on every mob about to hit you and on every projectile that will hit you soon.$(br2)A larger ring appears 0.8 s before the hit and $(l)closes in$(), touching the target ring as the hit lands."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Press Parry as the rings meet. In the last moment they turn $(4)red$(): that is the $(l:lidgazcraft:combat/perfect_parry)perfect$(/l) window.$(br2)A stunned mob's rings vanish. Players' attacks show no rings: read their swing."
+    }
+  ]
+}

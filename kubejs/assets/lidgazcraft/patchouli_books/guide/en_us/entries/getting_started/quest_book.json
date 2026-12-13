@@ -1,0 +1,16 @@
+{
+  "name": "The Quest Book",
+  "category": "lidgazcraft:getting_started",
+  "icon": "ftbquests:book",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)The Path$() is the main line: one chapter per tier, and the tech, magic and explore routes to the next tier's materials.$(br2)The $(l)Field Guide$() lists every boss, accessory and storage block. The mod chapters go mod by mod."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Bragging Rights$() opens after the Ultimate Table: hard, optional, for showing off.$(br2)Recipes are in $(l)EMI$(). Boss rituals show under the Summoning Rituals altar.$(br2)Quests are the only source of coins. See $(l:lidgazcraft:economy/coins)Coins$(/l)."
+    }
+  ]
+}

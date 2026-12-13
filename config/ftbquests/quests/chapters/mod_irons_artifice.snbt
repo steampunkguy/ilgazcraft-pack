@@ -30,7 +30,7 @@
 	quest_links: [
 		{ id: "4C2F59EA0E01A78E", linked_quest: "1E87624A1242B58D", x: 16.3d, y: -2.8d, shape: "hexagon", size: 0.75d }
 		{ id: "274DCAAFC9BF0627", linked_quest: "71F00B0E1D9AA8CE", x: 25.7d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "47D59E4897301DCE", linked_quest: "5D2CC7BC81CFAA1C", x: 16.75d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "47D59E4897301DCE", linked_quest: "5D2CC7BC81CFAA1C", x: 18.4d, y: 0d, shape: "rsquare", size: 1.35d }
 		{ id: "1A00565238A81D1F", linked_quest: "354643D6B39D7C10", x: 26.15d, y: 0d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
@@ -100,7 +100,7 @@
 			id: "094806AED2750368"
 			rewards: [{ count: 16, id: "6CA7392CB6683AE0", item: { count: 1, id: "irons_artifice:bullet" }, type: "item" }, { id: "2C1C57974C44F038", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "54551BE7A50982D6", item: { count: 1, id: "irons_artifice:musket" }, type: "item" }]
-			x: 7.7d
+			x: 9.175d
 			y: 0d
 		}
 		{
@@ -108,7 +108,7 @@
 			id: "6C68CFEEFDBCCA7E"
 			rewards: [{ count: 16, id: "6273BCEEB8869EC9", item: { count: 1, id: "irons_artifice:bullet" }, type: "item" }, { id: "1172E66AAB36F1A3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0FFDED6D7C9E866B", item: { count: 1, id: "irons_artifice:blunderbuss" }, type: "item" }]
-			x: 7.7d
+			x: 9.175d
 			y: -1.5d
 		}
 		{
@@ -117,7 +117,7 @@
 			id: "722E650F4498D5B3"
 			rewards: [{ count: 2, id: "76C2098B33489341", item: { count: 1, id: "irons_artifice:simple_mechanical_components" }, type: "item" }, { id: "11DCD07260FB1F7B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "irons_artifice:artifice", criterion: "", id: "60CBC5BAE4FA0F39", type: "advancement" }]
-			x: 9.3d
+			x: 10.775d
 			y: 0d
 		}
 		{
@@ -126,7 +126,7 @@
 			optional: true
 			rewards: [{ id: "73F2B4C24C762C9C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "060D55D4D64BEE37", item: { count: 1, id: "irons_artifice:scope_attachment_modifier" }, type: "item" }]
-			x: 10.9d
+			x: 12.375d
 			y: -1.5d
 		}
 		{
@@ -135,7 +135,7 @@
 			optional: true
 			rewards: [{ id: "0624DF9E3840D4F1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5D234637A5161CCB", item: { count: 1, id: "irons_artifice:bayonet_attachment_modifier" }, type: "item" }]
-			x: 10.9d
+			x: 12.375d
 			y: 0d
 		}
 		{
@@ -144,7 +144,7 @@
 			optional: true
 			rewards: [{ id: "328F862467CC6E67", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "33388232797540F2", item: { count: 1, id: "irons_artifice:incendiary_tip_modifier" }, type: "item" }]
-			x: 10.9d
+			x: 12.375d
 			y: 1.5d
 		}
 		{
@@ -154,7 +154,7 @@
 			optional: true
 			rewards: [{ id: "2A95FD8BC89B9B12", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "3CD5456C047FB616", item: { count: 1, id: "irons_artifice:blackpowder_charge_modifier" }, type: "item" }]
-			x: 9.3d
+			x: 10.775d
 			y: 1.5d
 		}
 		{
@@ -162,7 +162,7 @@
 			id: "6E970DCEEFCF6CC9"
 			rewards: [{ count: 32, id: "11331F3B2E29927C", item: { count: 1, id: "irons_artifice:bullet" }, type: "item" }, { id: "5A16262BAD380892", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5ABC61095227840C", item: { count: 1, id: "irons_artifice:six_shooter" }, type: "item" }]
-			x: 18.35d
+			x: 20d
 			y: -1.5d
 		}
 		{
@@ -170,7 +170,7 @@
 			id: "3307D5EC7EF3DEB4"
 			rewards: [{ count: 32, id: "6FA07116FE2702C2", item: { count: 1, id: "irons_artifice:bullet" }, type: "item" }, { id: "0CAAA582F01FCD98", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "7D54CABD765AC4EB", item: { count: 1, id: "irons_artifice:blackpowder_revolver" }, type: "item" }]
-			x: 18.35d
+			x: 20d
 			y: 1.5d
 		}
 		{
@@ -179,7 +179,7 @@
 			rewards: [{ count: 4, id: "53AF6EBCDDC45978", item: { count: 1, id: "irons_artifice:simple_mechanical_components" }, type: "item" }, { id: "0D71C4158D3D9B28", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ advancement: "irons_artifice:fully_loaded", criterion: "", id: "3C81C184F6085064", type: "advancement" }]
-			x: 19.95d
+			x: 21.6d
 			y: 0d
 		}
 		{
@@ -234,7 +234,7 @@
 			optional: true
 			rewards: [{ id: "3374D97D6EE7FFCE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "402E62B2F0229775", item: { count: 1, id: "irons_artifice:cowboy_hat" }, type: "item" }]
-			x: 0d
+			x: 1.208d
 			y: 5.5d
 		}
 		{
@@ -244,7 +244,7 @@
 			optional: true
 			rewards: [{ id: "49C930A946FEEB29", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "irons_artifice:fistful_of_lead", criterion: "", id: "0155B375AA945CE8", type: "advancement" }]
-			x: 0d
+			x: 1.208d
 			y: 7d
 		}
 		{
@@ -252,7 +252,7 @@
 			optional: true
 			rewards: [{ id: "26730764047AFDA9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "7BFFCA7EB1F1A053", item: { count: 1, id: "irons_artifice:tricorne" }, type: "item" }]
-			x: 1.6d
+			x: 2.808d
 			y: 5.5d
 		}
 		{
@@ -262,7 +262,7 @@
 			optional: true
 			rewards: [{ id: "5EAAA1B2DF57E67B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "irons_artifice:pistols_at_dawn", criterion: "", id: "0572E5E55FDA4E5C", type: "advancement" }]
-			x: 1.6d
+			x: 2.808d
 			y: 7d
 		}
 		{
@@ -271,7 +271,7 @@
 			optional: true
 			rewards: [{ id: "7C74ABCE8D0CCEA9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "0A4A9E6CD89D15BE", type: "checkmark" }]
-			x: 3.2d
+			x: 4.408d
 			y: 5.5d
 		}
 		{

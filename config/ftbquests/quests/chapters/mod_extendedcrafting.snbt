@@ -6,10 +6,10 @@
 	icon: { count: 1, id: "extendedcrafting:ultimate_table" }
 	id: "44B95DFA9EB428B0"
 	images: [
-		{ id: "61C4AF3B05AC9C8F", x: 1.6d, y: 0.35d, width: 5.1d, height: 4.2d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
-		{ id: "10CD47B7D2C5C9E5", x: 0.6d, y: -1.3d, width: 2.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "042AA834A9ED12DE", x: 2.867d, y: -1.25d, width: 1.433d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "131C4D4671671302", x: 9.3d, y: -1.15d, width: 8.3d, height: 4.2d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "61C4AF3B05AC9C8F", x: 1.6d, y: -0.4d, width: 5.1d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "10CD47B7D2C5C9E5", x: 0.6d, y: -2.8d, width: 2.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "042AA834A9ED12DE", x: 2.867d, y: -2.75d, width: 1.433d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "131C4D4671671302", x: 9.3d, y: -0.4d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
 		{ id: "769ABA0526F988EE", x: 6.775d, y: -2.8d, width: 2.85d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "3BCDD83FE202A915", x: 9.117d, y: -2.75d, width: 1.433d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "2D62659F4E329B6B", x: 19.3d, y: -0.4d, width: 9.7d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
@@ -24,7 +24,7 @@
 		{ id: "33AD8AD0D17F57E4", x: 9.4d, y: 5.55d, width: 5.3d, height: 4.2d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
 		{ id: "0860A9D824C2AE32", x: 8.65d, y: 3.9d, width: 3.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "3265B0BE165121C3", x: 11.15d, y: 3.95d, width: 1.2d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3D75E2E692129E83", x: 15.85d, y: 4.8d, width: 5.6d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "3D75E2E692129E83", x: 15.85d, y: 5.55d, width: 5.6d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
 		{ id: "6DCA155AA006F5DC", x: 15.1d, y: 3.9d, width: 3.7d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "63B37DEFCCC41591", x: 17.75d, y: 3.95d, width: 1.2d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "5F06FB290675E77C", x: 1.65d, y: -4.7d, width: 9.7d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
@@ -32,7 +32,7 @@
 	order_index: 2
 	quest_links: [
 		{ id: "007C386F1D348FB0", linked_quest: "79D0EB4051C87262", x: 25.65d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "1966A451B8617A3D", linked_quest: "432765DDE7100B1B", x: 27.7d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "1966A451B8617A3D", linked_quest: "432765DDE7100B1B", x: 28.75d, y: 0d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -122,7 +122,7 @@
 			id: "549E64675E073482"
 			rewards: [{ id: "5F70A31161AE4D61", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 2L, id: "3D4470F32B379A59", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
-			x: 15.4d
+			x: 16.9d
 			y: -1.5d
 		}
 		{
@@ -131,14 +131,14 @@
 			id: "604ECBD20B0374EA"
 			rewards: [{ count: 16, id: "0E8E27BB08ABF189", item: { count: 1, id: "minecraft:lapis_lazuli" }, type: "item" }, { id: "4E486D70B93B18FF", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "2D349A859E63A1CD", item: { count: 1, id: "extendedcrafting:crystaltine_ingot" }, type: "item" }]
-			x: 17d
+			x: 18.5d
 			y: 0d
 		}
 		{
 			id: "2A5E796C1FB6B863"
 			rewards: [{ count: 16, id: "41BD325B58C6728A", item: { count: 1, id: "minecraft:redstone" }, type: "item" }, { id: "3255E62B2C8F9BCC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "08B961744F8241EB", item: { count: 1, id: "extendedcrafting:redstone_ingot" }, type: "item" }]
-			x: 15.4d
+			x: 16.9d
 			y: 1.5d
 		}
 		{
@@ -146,7 +146,7 @@
 			id: "7B7FECDABC0FA161"
 			rewards: [{ id: "46D03CCA31B889FB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 2L, id: "078D75B772EA009B", item: { count: 1, id: "extendedcrafting:crystaltine_component" }, type: "item" }]
-			x: 18.6d
+			x: 20.1d
 			y: 0d
 		}
 		{
@@ -154,7 +154,7 @@
 			id: "591B31F8B5B8AFA5"
 			rewards: [{ id: "2D4841D070E90D32", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 2L, id: "5D2E23040689A8A3", item: { count: 1, id: "extendedcrafting:redstone_component" }, type: "item" }]
-			x: 17d
+			x: 18.5d
 			y: 1.5d
 		}
 		{
@@ -162,7 +162,7 @@
 			id: "64E563D93D1A9A98"
 			rewards: [{ count: 4, id: "683F63E94E5778F1", item: { count: 1, id: "extendedcrafting:redstone_ingot" }, type: "item" }, { id: "68A04D306FC2E3B8", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "21215BB35AD8C898", item: { count: 1, id: "extendedcrafting:basic_auto_table" }, type: "item" }]
-			x: 20.2d
+			x: 21.7d
 			y: 1.5d
 		}
 		{
@@ -172,7 +172,7 @@
 			id: "2603EE52032361D3"
 			rewards: [{ count: 8, id: "488A128A364349D1", item: { count: 1, id: "minecraft:emerald" }, type: "item" }, { id: "38F73F056C79CB01", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "151185982EF5E03C", item: { count: 1, id: "extendedcrafting:ultimate_component" }, type: "item" }, { count: 1L, id: "650EE4DF46CD585A", item: { count: 1, id: "extendedcrafting:ultimate_catalyst" }, type: "item" }]
-			x: 26.1d
+			x: 27.15d
 			y: 0d
 		}
 		{
@@ -182,7 +182,7 @@
 			optional: true
 			rewards: [{ id: "2B9E3A6FF3C6434B", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5CAE8CDEEAFA0296", item: { count: 1, id: "extendedcrafting:ultimate_auto_table" }, type: "item" }]
-			x: 29.3d
+			x: 30.35d
 			y: -1.5d
 		}
 		{
@@ -191,7 +191,7 @@
 			optional: true
 			rewards: [{ id: "63CF3304665E48BF", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "23EAF60B33814F19", item: { count: 1, id: "extendedcrafting:compressor" }, type: "item" }]
-			x: 27.7d
+			x: 28.75d
 			y: 1.5d
 		}
 		{
@@ -200,7 +200,7 @@
 			optional: true
 			rewards: [{ id: "2F9A44E3189AC5BC", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			tasks: [{ count: 1L, id: "00D20BECEDDBFC8A", item: { count: 1, id: "extendedcrafting:ultimate_singularity" }, type: "item" }]
-			x: 29.3d
+			x: 30.35d
 			y: 1.5d
 		}
 		{
@@ -254,7 +254,7 @@
 			optional: true
 			rewards: [{ id: "02568ADFB3B8981D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "50EE833A0A4F787B", item: { count: 1, id: "extendedcrafting:flux_crafter" }, type: "item" }]
-			x: 7.7d
+			x: 7.8d
 			y: 5.2d
 		}
 		{
@@ -263,7 +263,7 @@
 			optional: true
 			rewards: [{ id: "586808DF569158C7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 2L, id: "5960D6B6331604D1", item: { count: 1, id: "extendedcrafting:flux_alternator" }, type: "item" }]
-			x: 7.7d
+			x: 7.8d
 			y: 6.7d
 		}
 		{
@@ -272,7 +272,7 @@
 			optional: true
 			rewards: [{ id: "6FE558D48FED3880", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "64BFE26246B42CD3", item: { count: 1, id: "extendedcrafting:flux_star" }, type: "item" }]
-			x: 9.3d
+			x: 9.4d
 			y: 5.2d
 		}
 		{
@@ -281,7 +281,7 @@
 			optional: true
 			rewards: [{ id: "77ACCAEA8A228E16", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "5A19E81A647CA3AB", item: { count: 1, id: "extendedcrafting:enhanced_redstone_ingot" }, type: "item" }]
-			x: 10.9d
+			x: 11d
 			y: 5.2d
 		}
 		{
@@ -289,7 +289,7 @@
 			optional: true
 			rewards: [{ id: "0B23EFCCF981F724", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4281A0D69FDB3E7F", item: { count: 1, id: "extendedcrafting:handheld_table" }, type: "item" }]
-			x: 14d
+			x: 15.05d
 			y: 5.2d
 		}
 		{
@@ -299,7 +299,7 @@
 			optional: true
 			rewards: [{ id: "6BB2F696F66D1839", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5046FCC56D9879F7", item: { count: 1, id: "extendedcrafting:crafting_core" }, type: "item" }, { count: 2L, id: "56CE47C3C49854E9", item: { count: 1, id: "extendedcrafting:pedestal" }, type: "item" }]
-			x: 15.6d
+			x: 16.65d
 			y: 5.2d
 		}
 	]

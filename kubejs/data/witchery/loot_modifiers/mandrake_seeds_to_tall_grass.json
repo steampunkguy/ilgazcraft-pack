@@ -1,0 +1,15 @@
+{
+  "type": "witchery:add_item",
+  "conditions": [
+    {
+      "block": "minecraft:tall_grass",
+      "condition": "minecraft:block_state_property"
+    },
+    {
+      "chance": 0.01,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "item": "witchery:mandrake_seeds",
+  "priority": 1000
+}

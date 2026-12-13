@@ -1,0 +1,16 @@
+{
+  "name": "How Keys Are Set",
+  "category": "lidgazcraft:controls",
+  "icon": "minecraft:oak_sign",
+  "sortnum": 38,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The pack sets its key layout on your first start. Your own changes in Controls stay."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Many keys do several things: each action only works with its own item held, worn or ridden. C, N, R and V are like that.$(br2)Most mod extras are on $(l)Alt+$() keys."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dodge",
+  "category": "lidgazcraft:combat",
+  "icon": "minecraft:feather",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Press $(l)Dodge$() (mouse button 5, a side button) for a quick burst of about 4 blocks the way you are walking. With no movement keys held you dodge backwards.$(br2)You get $(l)0.4 s of i-frames$(): nothing but the void and /kill can hurt you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cooldown: 1.5 s per charge. Most players have one; the $(l)Rogue$() has two, so two dodges in a row (Dodge Charges is an attribute, up to 5)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dodge covers what parry can't: magic, fire, explosions and big boss attacks. Parry for the swings you can read, dodge for the rest.$(br2)The old Block Factory roll is turned off."
+    }
+  ]
+}

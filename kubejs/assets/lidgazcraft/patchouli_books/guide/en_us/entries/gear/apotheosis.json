@@ -1,0 +1,16 @@
+{
+  "name": "Apotheosis Gear",
+  "category": "lidgazcraft:gear",
+  "icon": "apotheosis:gem",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gems rolled in the $(l)Overworld$() are capped at flawed purity. Other dimensions roll normally. Gem cutting still upgrades anywhere.$(br2)Mobs from $(l)spawners$() drop no affix gear, gems, backpacks or trading cards; their normal loot stays."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The strongest enchants (Infinity, Life Mending, Soulbound, Excavate and others) are treasure: they only come from an enchanting table with Apothic's $(l)Treasure Shelf$() (Tier 4).$(br2)Apotheosis world tiers are per player and stack on top of the pack's own mob scaling."
+    }
+  ]
+}

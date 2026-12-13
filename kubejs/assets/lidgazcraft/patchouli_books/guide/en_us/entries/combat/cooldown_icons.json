@@ -1,0 +1,16 @@
+{
+  "name": "Cooldown Icons",
+  "category": "lidgazcraft:combat",
+  "icon": "minecraft:clock",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Two icons sit right of the hotbar (left of it if your main hand is left):$(li)an $(l)enhanced shield$() for parry, dimmed while you hold nothing you can parry with"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Speed Force$() for dodge, with a pip per charge if you have more than one$(br)Both show a grey sweep while they cool down."
+    }
+  ]
+}

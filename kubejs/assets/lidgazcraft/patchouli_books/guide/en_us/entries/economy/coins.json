@@ -1,0 +1,21 @@
+{
+  "name": "Coins",
+  "category": "lidgazcraft:economy",
+  "icon": "lightmanscurrency:coin_gold",
+  "sortnum": 31,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "lightmanscurrency:coin_gold",
+      "text": "Money is $(l)Lightman's Currency$(): copper, iron, gold, emerald, diamond and netherite coins, each worth 10 of the one before."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Coins come only from quests.$() Mobs don't drop them, chests don't hold them, and the coin mint can't make them.$(br2)Rewards are 1, 2 or 5 of one coin. Boss kills, Path steps and each new accessory or storage block pay.$(br2)Chocolate coins are not money."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Spend them on card packs, wandering traders, banker and cashier trades, and other players' shops.$(br2)Build your own shop with Lightman's traders to sell what your team makes."
+    }
+  ]
+}

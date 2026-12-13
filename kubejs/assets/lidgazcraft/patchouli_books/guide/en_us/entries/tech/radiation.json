@@ -1,0 +1,21 @@
+{
+  "name": "Radiation",
+  "category": "lidgazcraft:tech",
+  "icon": "nuclear_radiation:geiger_counter",
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There is one radiation system: $(l)Nuclear Radiation$(). HBM, Mekanism and the others all feed the same dose.$(br2)HBM medicine (RadAway, Rad-X, iodine) works through it too."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "nuclear_radiation:geiger_counter",
+      "text": "Craft the Nuclear Radiation $(item)Geiger counter$() and $(item)dosimeter$(). Other mods' counters craft into these."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nukes leave fallout at ground zero. Bigger bombs, more fallout."
+    }
+  ]
+}

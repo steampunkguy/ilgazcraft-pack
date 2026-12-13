@@ -6,45 +6,45 @@
 	icon: { count: 1, id: "eternal_starlight:orb_of_prophecy" }
 	id: "6F1E18B528141100"
 	images: [
-		{ id: "73DC981313EC888E", x: 2.35d, y: -0.4d, width: 6.6d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
-		{ id: "0142022632305D49", x: 2.025d, y: -2.8d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5F15EC73889AF8FC", x: 4.8d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1F46ED04FE408AEB", x: 9.775d, y: -0.4d, width: 6.25d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
-		{ id: "2F6702A35DB851C2", x: 8.675d, y: -2.8d, width: 3.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "52D2AAE0E5E29DA4", x: 11.65d, y: -2.75d, width: 1.9d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5700D33F4078D3D2", x: 17.3d, y: -0.4d, width: 6.8d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
-		{ id: "1EC478225E0325C1", x: 16.675d, y: -2.8d, width: 3.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7B7F8486C9FEF73D", x: 19.55d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0BE5897F8578449F", x: 25.85d, y: -1.15d, width: 8.3d, height: 4.2d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
-		{ id: "3D0AA807D8E48B8C", x: 24.05d, y: -2.8d, width: 4.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7006F7C17CB188F9", x: 27.683d, y: -2.75d, width: 2.567d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1B28801F9C4D72C0", x: 35.858d, y: -0.4d, width: 9.717d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "0116FD6A7D40E89A", x: 34.325d, y: -2.8d, width: 6.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "09E0EA6A3B6D578D", x: 39.033d, y: -2.75d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "51B91AD0C4BC0183", x: 46.175d, y: -0.4d, width: 8.917d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
-		{ id: "590191FA2708BABA", x: 44.442d, y: -2.8d, width: 5.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "345B94A9A4EFDA41", x: 48.75d, y: -2.75d, width: 3.167d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1AF555EA09433FAB", x: 54.316d, y: -1.15d, width: 5.367d, height: 4.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "3F751263EBA9266B", x: 53.033d, y: -2.8d, width: 2.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0FDFCE115B8B6EA8", x: 55.566d, y: -2.75d, width: 2.267d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5709AC07B4C44FD1", x: 3.058d, y: 5.85d, width: 8.017d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
-		{ id: "15CDDAD1893E6992", x: 2.225d, y: 4.2d, width: 5.95d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0C2882DB1DEA43DE", x: 6.083d, y: 4.25d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0AF88CF99996A43F", x: 12.05d, y: 5.85d, width: 7.967d, height: 4.2d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
-		{ id: "1915F54B93067D65", x: 11.217d, y: 4.2d, width: 5.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "42F7AC2371E278D2", x: 15.05d, y: 4.25d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7D59231A9C824042", x: 19.641d, y: 5.1d, width: 5.217d, height: 2.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
-		{ id: "6A424076ADF2124F", x: 18.808d, y: 4.2d, width: 3.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0631D81764BA44CB", x: 21.266d, y: 4.25d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "6E84348F42A19E8C", x: 1.339d, y: -4.7d, width: 9.078d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "73DC981313EC888E", x: 1.6d, y: -0.4d, width: 6.6d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "0142022632305D49", x: 1.275d, y: -2.8d, width: 4.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5F15EC73889AF8FC", x: 4.05d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1F46ED04FE408AEB", x: 9.025d, y: -0.4d, width: 6.25d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "2F6702A35DB851C2", x: 7.925d, y: -2.8d, width: 3.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "52D2AAE0E5E29DA4", x: 10.9d, y: -2.75d, width: 1.9d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5700D33F4078D3D2", x: 16.55d, y: -0.4d, width: 6.8d, height: 5.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "1EC478225E0325C1", x: 15.925d, y: -2.8d, width: 3.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7B7F8486C9FEF73D", x: 18.8d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0BE5897F8578449F", x: 25.1d, y: -0.4d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "3D0AA807D8E48B8C", x: 23.3d, y: -2.8d, width: 4.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7006F7C17CB188F9", x: 26.933d, y: -2.75d, width: 2.567d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1B28801F9C4D72C0", x: 3.158d, y: 6.3d, width: 9.717d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "0116FD6A7D40E89A", x: 1.625d, y: 3.9d, width: 6.25d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "09E0EA6A3B6D578D", x: 6.333d, y: 3.95d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "51B91AD0C4BC0183", x: 13.475d, y: 6.3d, width: 8.917d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "590191FA2708BABA", x: 11.742d, y: 3.9d, width: 5.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "345B94A9A4EFDA41", x: 16.05d, y: 3.95d, width: 3.167d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1AF555EA09433FAB", x: 21.617d, y: 6.3d, width: 5.367d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "3F751263EBA9266B", x: 20.334d, y: 3.9d, width: 2.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0FDFCE115B8B6EA8", x: 22.867d, y: 3.95d, width: 2.267d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5709AC07B4C44FD1", x: 2.308d, y: 12.25d, width: 8.017d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "15CDDAD1893E6992", x: 1.475d, y: 10.6d, width: 5.95d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0C2882DB1DEA43DE", x: 5.333d, y: 10.65d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0AF88CF99996A43F", x: 11.3d, y: 12.25d, width: 7.967d, height: 4.2d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "1915F54B93067D65", x: 10.467d, y: 10.6d, width: 5.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "42F7AC2371E278D2", x: 14.3d, y: 10.65d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7D59231A9C824042", x: 18.892d, y: 12.25d, width: 5.217d, height: 4.2d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "6A424076ADF2124F", x: 18.059d, y: 10.6d, width: 3.15d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0631D81764BA44CB", x: 20.517d, y: 10.65d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6E84348F42A19E8C", x: 0.589d, y: -4.7d, width: 9.078d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 6
 	quest_links: [
-		{ id: "2EC0F78F1613D691", linked_quest: "5F66EE8DC4228ABB", x: -0.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "5E9E9BFE31ABF8E9", linked_quest: "6F0530C76D61AAF0", x: 14.4d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "2EC0F78F1613D691", linked_quest: "5F66EE8DC4228ABB", x: -1.2d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "5E9E9BFE31ABF8E9", linked_quest: "6F0530C76D61AAF0", x: 13.65d, y: -2.8d, shape: "hexagon", size: 0.75d }
 		{ id: "0D463E28EF8DDE00", linked_quest: "44F59E2B07C07DCB", x: 1.6d, y: 1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "09E27B46C0833123", linked_quest: "01BEC083FA6CB2BC", x: 16.45d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "6D570DCD31C7F824", linked_quest: "2DD491F209997096", x: 29.05d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "09E27B46C0833123", linked_quest: "01BEC083FA6CB2BC", x: 16.55d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "6D570DCD31C7F824", linked_quest: "2DD491F209997096", x: 28.3d, y: -1.5d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -52,7 +52,7 @@
 			shape: "gear"
 			size: 1.8d
 			tasks: [{ id: "3ECA03591C2A91E5", type: "checkmark" }]
-			x: -2.6d
+			x: -3.35d
 			y: 0d
 		}
 		{
@@ -89,7 +89,7 @@
 			id: "37E67300513A16B8"
 			rewards: [{ count: 4, id: "0B6309094098D841", item: { count: 1, id: "minecraft:ender_pearl" }, type: "item" }, { id: "2A26E39C40B4CDE4", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_seeking_eye", criterion: "", id: "3E87654E174C9A1E", type: "advancement" }]
-			x: 7.6d
+			x: 7.425d
 			y: 0d
 		}
 		{
@@ -98,7 +98,7 @@
 			id: "4DD279DC92BDC41D"
 			rewards: [{ count: 16, id: "59BD6442901F6B9B", item: { count: 1, id: "minecraft:cobbled_deepslate" }, type: "item" }, { id: "2A8F17D230A214D4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_raw_amaramber", criterion: "", id: "541C3FD71B132605", type: "advancement" }]
-			x: 7.6d
+			x: 7.425d
 			y: -1.5d
 		}
 		{
@@ -107,7 +107,7 @@
 			id: "1BEE233C3D3E0B9E"
 			rewards: [{ id: "4E76FEE82CE648E9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:in_ether_fluid", criterion: "", id: "03F8C6E38FD6DA7B", type: "advancement" }]
-			x: 7.6d
+			x: 7.425d
 			y: 1.5d
 		}
 		{
@@ -116,7 +116,7 @@
 			id: "0A11B06E4AC2B40C"
 			rewards: [{ id: "2BDBA330796D9D51", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:enter_crystallized_desert", criterion: "", id: "7B2E160CC37F6087", type: "advancement" }]
-			x: 9.2d
+			x: 9.025d
 			y: -1.5d
 		}
 		{
@@ -125,7 +125,7 @@
 			id: "711CDF5905814973"
 			rewards: [{ id: "7260B45A560B12D1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:under_permafrost_forest", criterion: "", id: "70BD8BEB0869A58D", type: "advancement" }]
-			x: 9.2d
+			x: 9.025d
 			y: 0d
 		}
 		{
@@ -134,7 +134,7 @@
 			id: "0F24C31795F934E7"
 			rewards: [{ id: "3ED6CA6A47A65CF2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:enter_abyss", criterion: "", id: "6A5156F5FFED8E01", type: "advancement" }]
-			x: 9.2d
+			x: 9.025d
 			y: 1.5d
 		}
 		{
@@ -144,7 +144,7 @@
 			optional: true
 			rewards: [{ id: "03D8765CDC1F60FE", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:all_starlight_biomes", criterion: "", id: "6E8A8F51AE3CC951", type: "advancement" }]
-			x: 10.8d
+			x: 10.625d
 			y: 0d
 		}
 		{
@@ -153,7 +153,7 @@
 			id: "5516D88039ECBD4D"
 			rewards: [{ count: 16, id: "74F1D43DD55A824F", item: { count: 1, id: "minecraft:coal" }, type: "item" }, { id: "7BFE65A5B4576DA5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "469CC47E748E1058", item: { count: 1, id: "eternal_starlight:saltpeter_powder" }, type: "item" }]
-			x: 14.85d
+			x: 14.95d
 			y: -1.5d
 		}
 		{
@@ -163,7 +163,7 @@
 			id: "227DF08C73E9CCB7"
 			rewards: [{ count: 8, id: "2DDA13193AD43D47", item: { count: 1, id: "eternal_starlight:saltpeter_powder" }, type: "item" }, { id: "23FBDEA8DFFA475D", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_deepsilver_ingot", criterion: "", id: "03B241E8B093E380", type: "advancement" }]
-			x: 14.85d
+			x: 14.95d
 			y: 0d
 		}
 		{
@@ -171,7 +171,7 @@
 			id: "476FBF34EE4D30B9"
 			rewards: [{ id: "615E9B6B22943768", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4C1618C72CBCC2AA", item: { count: 1, id: "eternal_starlight:deepsilver_chestplate" }, type: "item" }]
-			x: 14.85d
+			x: 14.95d
 			y: 1.5d
 		}
 		{
@@ -180,7 +180,7 @@
 			id: "702B6829C7705CE0"
 			rewards: [{ id: "1E5FF0F3AF7AA709", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_starlit_diamond", criterion: "", id: "269EF9FBE981D3C7", type: "advancement" }]
-			x: 16.45d
+			x: 16.55d
 			y: 0d
 		}
 		{
@@ -190,7 +190,7 @@
 			id: "6CE1ACA4CFFD4123"
 			rewards: [{ id: "6375994E8E95DD68", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_glacite_shard", criterion: "", id: "06EE472CDD86A49E", type: "advancement" }]
-			x: 16.45d
+			x: 16.55d
 			y: 1.5d
 		}
 		{
@@ -198,7 +198,7 @@
 			id: "0E686EC43D9373EA"
 			rewards: [{ id: "0325D6A25B2E683F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "43070A8E0FBFD1F1", item: { count: 1, id: "eternal_starlight:glacite_chestplate" }, type: "item" }]
-			x: 18.05d
+			x: 18.15d
 			y: 1.5d
 		}
 		{
@@ -208,7 +208,7 @@
 			id: "52759E07700D02AB"
 			rewards: [{ count: 4, id: "50C46A9BB4DAFD67", item: { count: 1, id: "eternal_starlight:seeking_eye" }, type: "item" }, { id: "316DE6E5B4E82377", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:enter_golem_forge", criterion: "", id: "0D0C2BA205947360", type: "advancement" }]
-			x: 22.65d
+			x: 21.9d
 			y: 0d
 		}
 		{
@@ -216,7 +216,7 @@
 			id: "463AB4BC424F3B36"
 			rewards: [{ count: 16, id: "5C5B753AFC63F1E4", item: { count: 1, id: "eternal_starlight:saltpeter_powder" }, type: "item" }, { id: "01499004F386DA54", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4B67204DDFC392A0", item: { count: 1, id: "eternal_starlight:alloy_furnace" }, type: "item" }]
-			x: 22.65d
+			x: 21.9d
 			y: -1.5d
 		}
 		{
@@ -225,7 +225,7 @@
 			id: "7487A50F1A1D65D0"
 			rewards: [{ id: "346B307D5732513B", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:kill_permafrost", criterion: "", id: "25F222A5FB13E9F0", type: "advancement" }]
-			x: 24.25d
+			x: 23.5d
 			y: 0d
 		}
 		{
@@ -234,7 +234,7 @@
 			id: "0BE26B095965B86F"
 			rewards: [{ id: "1AD8DD014614871C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:freeze_starlight_golem", criterion: "", id: "0310B51ECB494AEA", type: "advancement" }]
-			x: 25.85d
+			x: 25.1d
 			y: 0d
 		}
 		{
@@ -243,7 +243,7 @@
 			id: "7440E0FBA373FFC6"
 			rewards: [{ id: "08C180066D8389BB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:deactivate_energy_block", criterion: "", id: "6892FB7355D700AE", type: "advancement" }]
-			x: 27.45d
+			x: 26.7d
 			y: 0d
 		}
 		{
@@ -254,7 +254,7 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ advancement: "eternal_starlight:kill_golem", criterion: "", id: "410C9C7A9A95CEFF", type: "advancement" }]
-			x: 27.45d
+			x: 26.7d
 			y: -1.5d
 		}
 		{
@@ -263,7 +263,7 @@
 			optional: true
 			rewards: [{ id: "75D8114435A7789D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5B2347433A1AED11", item: { count: 1, id: "eternal_starlight:energy_sword" }, type: "item" }]
-			x: 25.85d
+			x: 25.1d
 			y: -1.5d
 		}
 		{
@@ -272,7 +272,7 @@
 			optional: true
 			rewards: [{ id: "2E5CF9714F82A85E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "48426F93F927B594", item: { count: 1, id: "eternal_starlight:golem_steel_greatsword" }, type: "item" }]
-			x: 29.05d
+			x: 28.3d
 			y: 0d
 		}
 		{
@@ -282,8 +282,8 @@
 			id: "353765C0E6350ACB"
 			rewards: [{ id: "549FBE11DDC1EA9C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:witness_meteor_shower", criterion: "", id: "28B55AD4D6CAECA5", type: "advancement" }]
-			x: 31.95d
-			y: 0d
+			x: 1.558d
+			y: 6.7d
 		}
 		{
 			dependencies: ["353765C0E6350ACB"]
@@ -291,8 +291,8 @@
 			id: "63D20883ECD88756"
 			rewards: [{ count: 1, id: "204F25EAF2B335F9", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }, { id: "7C96CDB6211A795A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:kill_creteor", criterion: "", id: "55D241BD68C70BB4", type: "advancement" }]
-			x: 33.55d
-			y: 0d
+			x: 3.158d
+			y: 6.7d
 		}
 		{
 			dependencies: ["63D20883ECD88756"]
@@ -300,16 +300,16 @@
 			id: "068AE7E2716DAD9B"
 			rewards: [{ id: "0F913051160364E8", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_aethersent_ingot", criterion: "", id: "7EA176BB0FEA3664", type: "advancement" }]
-			x: 35.15d
-			y: 0d
+			x: 4.758d
+			y: 6.7d
 		}
 		{
 			dependencies: ["068AE7E2716DAD9B"]
 			id: "217D5B3BB81EEDF3"
 			rewards: [{ id: "397AAB5BF95C9BBC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4B49DF10DAF64752", item: { count: 1, id: "eternal_starlight:aethersent_cape" }, type: "item" }]
-			x: 35.15d
-			y: -1.5d
+			x: 4.758d
+			y: 5.2d
 		}
 		{
 			dependencies: ["068AE7E2716DAD9B"]
@@ -318,8 +318,8 @@
 			optional: true
 			rewards: [{ id: "6E103719CCF8C9DC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:summon_aethersent_golem", criterion: "", id: "627F620C382660A6", type: "advancement" }]
-			x: 35.15d
-			y: 1.5d
+			x: 4.758d
+			y: 8.2d
 		}
 		{
 			dependencies: ["63D20883ECD88756"]
@@ -328,8 +328,8 @@
 			optional: true
 			rewards: [{ id: "2136F699B913E98C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_aetherstrike_rocket", criterion: "", id: "6C412A69486CB3B0", type: "advancement" }]
-			x: 33.55d
-			y: -1.5d
+			x: 3.158d
+			y: 5.2d
 		}
 		{
 			dep_line_visibility: { "463AB4BC424F3B36": false }
@@ -337,16 +337,16 @@
 			id: "54FECD8543CCD2CE"
 			rewards: [{ count: 16, id: "71901C617947C48F", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }, { id: "3EED49D0C0ADB2A8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "2F5789B80898497E", item: { count: 1, id: "eternal_starlight:magic_stone" }, type: "item" }]
-			x: 31.95d
-			y: 1.5d
+			x: 1.558d
+			y: 8.2d
 		}
 		{
 			dependencies: ["54FECD8543CCD2CE"]
 			id: "7F15A949ABE7901C"
 			rewards: [{ id: "6E73BE9E744A37D8", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "330F4F09C28C38F9", item: { count: 1, id: "eternal_starlight:starcore" }, type: "item" }]
-			x: 33.55d
-			y: 1.5d
+			x: 3.158d
+			y: 8.2d
 		}
 		{
 			dep_line_visibility: { "09691843C9F09425": false }
@@ -355,16 +355,16 @@
 			id: "11D91F2209C2DA7E"
 			rewards: [{ count: 1, id: "0A1F2328BAAE16AB", item: { count: 1, id: "minecraft:flint_and_steel" }, type: "item" }, { id: "214ED8286EF42034", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:ignite_lunar_monstrosity", criterion: "", id: "6FD23B8EB16FF26E", type: "advancement" }]
-			x: 42.667d
-			y: 0d
+			x: 11.875d
+			y: 6.7d
 		}
 		{
 			dependencies: ["11D91F2209C2DA7E"]
 			id: "0F3B0DCE40015A54"
 			rewards: [{ id: "25E7454729B51028", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "4293F6C38433A23B", item: { count: 1, id: "eternal_starlight:soul_dew" }, type: "item" }]
-			x: 42.667d
-			y: 1.5d
+			x: 11.875d
+			y: 8.2d
 		}
 		{
 			dependencies: ["11D91F2209C2DA7E"]
@@ -374,32 +374,32 @@
 			shape: "gear"
 			size: 1.3d
 			tasks: [{ advancement: "eternal_starlight:kill_lunar_monstrosity", criterion: "", id: "0ED5322404BA704A", type: "advancement" }]
-			x: 44.267d
-			y: 0d
+			x: 13.475d
+			y: 6.7d
 		}
 		{
 			dependencies: ["16F87D3DB7F0C5CD"]
 			id: "0E3F04D91045F2A7"
 			rewards: [{ count: 2, id: "15D460B550C8D005", item: { count: 1, id: "eternal_starlight:soul_dew" }, type: "item" }, { id: "3290664E21A098C5", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4E9BA6BB90587BBB", item: { count: 1, id: "eternal_starlight:wand_of_teleportation" }, type: "item" }]
-			x: 44.267d
-			y: -1.5d
+			x: 13.475d
+			y: 5.2d
 		}
 		{
 			dependencies: ["16F87D3DB7F0C5CD"]
 			id: "4E007B00167E26A1"
 			rewards: [{ id: "7028EE44BBF8E51C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "66FA13A25F16F103", item: { count: 1, id: "eternal_starlight:crescent_pendant" }, type: "item" }]
-			x: 44.267d
-			y: 1.5d
+			x: 13.475d
+			y: 8.2d
 		}
 		{
 			dependencies: ["16F87D3DB7F0C5CD"]
 			id: "27E02FC4C99DC9C9"
 			rewards: [{ id: "76FCE22B51F63282", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 10L, id: "7C60AABEB2BAED04", item: { count: 1, id: "eternal_starlight:tenacious_petal" }, type: "item" }]
-			x: 45.867d
-			y: 0d
+			x: 15.075d
+			y: 6.7d
 		}
 		{
 			dependencies: ["27E02FC4C99DC9C9"]
@@ -407,8 +407,8 @@
 			id: "419CD44368211DA6"
 			rewards: [{ id: "01CA4E6944D4ADBF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_crescent_spear", criterion: "", id: "5513D8F97BEB1F49", type: "advancement" }]
-			x: 45.867d
-			y: -1.5d
+			x: 15.075d
+			y: 5.2d
 		}
 		{
 			dep_line_visibility: { "01BEC083FA6CB2BC": false }
@@ -416,8 +416,8 @@
 			id: "33E63802DFDA2FBF"
 			rewards: [{ id: "7210E8FE7F55ADA6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "5969F75876BCB91B", item: { count: 1, id: "eternal_starlight:thermal_springstone_chestplate" }, type: "item" }]
-			x: 52.583d
-			y: -1.5d
+			x: 20.817d
+			y: 5.2d
 		}
 		{
 			dep_line_visibility: { "2DD491F209997096": false, "0F3B0DCE40015A54": false, "54FECD8543CCD2CE": false }
@@ -425,8 +425,8 @@
 			id: "123F8CFD8E86DD2C"
 			rewards: [{ count: 16, id: "0F4C97365B6DC30D", item: { count: 1, id: "eternal_starlight:saltpeter_powder" }, type: "item" }, { id: "6A23C003D76F3A23", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "07A7CF2B8FD17E57", item: { count: 1, id: "eternal_starlight:unrealium_ingot" }, type: "item" }]
-			x: 52.583d
-			y: 0d
+			x: 20.817d
+			y: 6.7d
 		}
 		{
 			dependencies: ["123F8CFD8E86DD2C"]
@@ -435,8 +435,8 @@
 			rewards: [{ id: "69C9D984BFB2A2F9", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ count: 1L, id: "21AFDE9EE7BDCC66", item: { count: 1, id: "eternal_starlight:unrealium_helmet" }, type: "item" }, { count: 1L, id: "73F261B064F24B9A", item: { count: 1, id: "eternal_starlight:unrealium_chestplate" }, type: "item" }, { count: 1L, id: "4B4757D5BB7CDC68", item: { count: 1, id: "eternal_starlight:unrealium_leggings" }, type: "item" }, { count: 1L, id: "01A72B4F1983A42C", item: { count: 1, id: "eternal_starlight:unrealium_boots" }, type: "item" }]
-			x: 54.183d
-			y: 0d
+			x: 22.417d
+			y: 6.7d
 		}
 		{
 			dependencies: ["0A11B06E4AC2B40C"]
@@ -446,8 +446,8 @@
 			optional: true
 			rewards: [{ id: "7D0914A3E5198AFA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_tooth_of_hunger", criterion: "", id: "37F9A20B908E34EB", type: "advancement" }]
-			x: 0d
-			y: 5.5d
+			x: 0.708d
+			y: 11.9d
 		}
 		{
 			dependencies: ["4A15D9B29FEB6205"]
@@ -456,8 +456,8 @@
 			optional: true
 			rewards: [{ id: "3EA86301C9F37A7D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:saturate_dagger_of_hunger", criterion: "", id: "42D46E7D901C371E", type: "advancement" }]
-			x: 1.6d
-			y: 5.5d
+			x: 2.308d
+			y: 11.9d
 		}
 		{
 			dependencies: ["4A15D9B29FEB6205"]
@@ -466,8 +466,8 @@
 			optional: true
 			rewards: [{ id: "58A048BEF0D872CF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_crystalborn_catalyst", criterion: "", id: "103301E8E71B3304", type: "advancement" }]
-			x: 1.6d
-			y: 7d
+			x: 2.308d
+			y: 13.4d
 		}
 		{
 			dependencies: ["0A11B06E4AC2B40C"]
@@ -477,8 +477,8 @@
 			optional: true
 			rewards: [{ id: "343455D800CAEB11", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:tame_crystallized_moth", criterion: "", id: "1F53E8BF6F7716ED", type: "advancement" }]
-			x: 0d
-			y: 7d
+			x: 0.708d
+			y: 13.4d
 		}
 		{
 			dependencies: ["447A6450DDE2E4B0"]
@@ -488,8 +488,8 @@
 			optional: true
 			rewards: [{ id: "28CE28C23D6B32EE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:hire_stranghoul", criterion: "", id: "2A12A74867CBA6F4", type: "advancement" }]
-			x: 3.2d
-			y: 5.5d
+			x: 3.908d
+			y: 11.9d
 		}
 		{
 			dependencies: ["1BEE233C3D3E0B9E"]
@@ -498,8 +498,8 @@
 			optional: true
 			rewards: [{ id: "3F4831E8B03E9894", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "62EFEE2D3572C51B", item: { count: 1, id: "eternal_starlight:etheric_eye" }, type: "item" }]
-			x: 3.2d
-			y: 7d
+			x: 3.908d
+			y: 13.4d
 		}
 		{
 			dependencies: ["37E67300513A16B8"]
@@ -509,8 +509,8 @@
 			optional: true
 			rewards: [{ id: "7A5744E86055CD9E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_starfire", criterion: "", id: "61EC6DE54AD25D72", type: "advancement" }]
-			x: 9.017d
-			y: 5.5d
+			x: 10.5d
+			y: 11.9d
 		}
 		{
 			dependencies: ["47CB8A7CCB0E8EDD"]
@@ -519,8 +519,8 @@
 			optional: true
 			rewards: [{ id: "0CD822872EF275F8", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "eternal_starlight:obtain_flowglaze", criterion: "", id: "6E80F6C5E78BD8B6", type: "advancement" }]
-			x: 10.617d
-			y: 5.5d
+			x: 12.1d
+			y: 11.9d
 		}
 		{
 			dependencies: ["47CB8A7CCB0E8EDD"]
@@ -528,8 +528,8 @@
 			optional: true
 			rewards: [{ id: "5BBF03E08A0C6D95", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4A996E5205E979CB", item: { count: 1, id: "eternal_starlight:starfire_upgrade_smithing_template" }, type: "item" }]
-			x: 10.617d
-			y: 7d
+			x: 12.1d
+			y: 13.4d
 		}
 		{
 			dependencies: ["447A6450DDE2E4B0"]
@@ -539,8 +539,8 @@
 			optional: true
 			rewards: [{ id: "7CD8C4520CB34B55", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "081B0757290AA727", type: "checkmark" }]
-			x: 17.983d
-			y: 5.5d
+			x: 18.092d
+			y: 11.9d
 		}
 		{
 			dependencies: ["4E559EA10003DC56"]
@@ -548,8 +548,8 @@
 			optional: true
 			rewards: [{ id: "4838F3B148019A82", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "7BB74FEAE13B2996", item: { count: 1, id: "eternal_starlight:butterfly_wings_amulet" }, type: "item" }]
-			x: 19.583d
-			y: 5.5d
+			x: 19.692d
+			y: 11.9d
 		}
 	]
 }

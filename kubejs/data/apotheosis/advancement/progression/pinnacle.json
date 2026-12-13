@@ -1,0 +1,28 @@
+{
+  "parent": "apotheosis:progression/summit",
+  "criteria": {
+    "pack_tier": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "background": "apotheosis:textures/advancements/bg/apoth.png",
+    "description": {
+      "translate": "advancements.apotheosis.progression.pinnacle.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:end_crystal"
+    },
+    "title": {
+      "translate": "advancements.apotheosis.progression.pinnacle.title"
+    }
+  },
+  "requirements": [
+    [
+      "pack_tier"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

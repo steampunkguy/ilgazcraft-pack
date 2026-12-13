@@ -1,0 +1,16 @@
+{
+  "name": "One Mana Bar",
+  "category": "lidgazcraft:magic",
+  "icon": "minecraft:lapis_lazuli",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every spell mod shares the $(9)Iron's Spellbooks mana bar$(). Ars Nouveau spends it too, and every Ars glyph and spellbook tier adds max mana and regen on top.$(br2)Mahou Tsukai keeps its own bar on screen, but it mirrors the shared one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Botania mana items, Goety soul energy and Neo Vitae LP are linked: below half a bar it draws from them; when full it tops them up at half rate. Round trips always lose.$(br2)Your Iron's spell power also counts for Goety spells.$(br2)You respawn with a full mana bar."
+    }
+  ]
+}

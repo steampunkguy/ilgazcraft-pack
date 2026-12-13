@@ -1,0 +1,20 @@
+{
+  "name": "Welcome to the Aftermath",
+  "category": "lidgazcraft:getting_started",
+  "icon": "minecraft:book",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The last server didn't end. A nuclear war $(4)ended$() it.$(br2)This is the world after: the Earth is the same shape but empty. Only scraps of the old landmarks stand, craters mark where the bombs fell, and nobody is in charge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The blasts also tore open $(5)the Veil$(), a world where the old magic still lives.$(br2)Rebuild with steel and steam, step through the Veil, then reach for the sky and the other planets."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Using this book$()$(br)Each category explains one part of what makes this pack different. The quest book still lists what to make and pays coins; this book explains the rules.$(br2)Hover items often: tooltips say which tier an item needs and which tier a material unlocks."
+    }
+  ]
+}

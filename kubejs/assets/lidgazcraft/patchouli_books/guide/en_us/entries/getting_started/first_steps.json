@@ -1,0 +1,21 @@
+{
+  "name": "Your First Hour",
+  "category": "lidgazcraft:getting_started",
+  "icon": "minecraft:bread",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Pick a class.$() On your first join a screen asks you to choose one. It can't be skipped. See $(l:lidgazcraft:getting_started/classes)Classes$(/l).$(br2)$(l)Spawn protection.$() After joining or respawning you take no damage until you walk 3 blocks away, for up to 60 seconds."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "lightmanscurrency:atm_card",
+      "text": "Everyone starts with an $(item)ATM card$() for the Lightman's Currency bank. See $(l:lidgazcraft:economy/bank)The Bank$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tiers 0 and 1 are free.$() No recipe is gated yet: build, farm, explore, start Create and the first magic.$(br2)$(l)Travel by ship.$() Create Aeronautics ships are the early way to get around. Personal movement gear starts at Tier 3, gliding at Tier 4."
+    }
+  ]
+}

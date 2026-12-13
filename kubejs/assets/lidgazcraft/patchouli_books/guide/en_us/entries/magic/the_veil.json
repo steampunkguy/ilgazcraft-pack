@@ -1,0 +1,26 @@
+{
+  "name": "The Veil",
+  "category": "lidgazcraft:magic",
+  "icon": "packtweaks:veil_key",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The war tore open $(5)the Veil$(), a whole dimension of magic woods, peaks and caves. The old magic ruins and their guardians are there, and many magic structures exist only there.$(br2)It opens at $(l)Tier 2$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "packtweaks:veil_key",
+      "text": "Recipe: amethyst shards, crying obsidian, an eye of ender and two Tier 2 magic metals. Reusable, 5 s cooldown.",
+      "title": "Veil Key"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Going in:$() use the key anywhere. It remembers where you stood and takes you to the arrival pad, a stone platform with soul lanterns in a calm biome.$(br2)$(l)Coming back:$() use it in the Veil to return to that spot (or world spawn if there is none)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Sleeping:$() the Veil follows the Overworld clock. Players in the Overworld and the Veil count together, so sleeping in the Veil can skip the night for everyone."
+    }
+  ]
+}

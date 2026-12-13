@@ -1,0 +1,16 @@
+{
+  "name": "Teams & Claims",
+  "category": "lidgazcraft:getting_started",
+  "icon": "minecraft:white_banner",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Make a team of 1 to 3 with $(l)FTB Teams$(). Quest progress is shared by the team; coin rewards are per player.$(br2)Claim your base on the map ($(l)FTB Chunks$()): 150 claimed and 16 force-loaded chunks per team. Force-loading needs a team member online."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "PvP is on, but off inside claims unless the team turns it on for its own land.$(br2)Explosions can't hurt claimed land.$(br2)Loot chests ($(l)Lootr$()) are per player, so every teammate gets their own loot from the same chest."
+    }
+  ]
+}

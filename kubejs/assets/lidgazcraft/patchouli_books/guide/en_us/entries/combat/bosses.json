@@ -1,0 +1,27 @@
+{
+  "name": "Bosses & Trophies",
+  "category": "lidgazcraft:combat",
+  "icon": "lidgazcraft:boss_trophy",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "lidgazcraft:boss_trophy",
+      "text": "Every boss drops a $(item)trophy$() of itself on a pedestal when a player kills it. Twilight Forest bosses drop their own."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A team's first kill of each boss is announced to the server.$(br2)The $(l)Bosses$() chapter of the quest book lists every boss by where it lives; first kills pay coins and a loot cache.$(br2)Many bosses drop a later tier's gate materials."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "summoningrituals:altar",
+      "text": "The $(item)Summoning Rituals altar$() (Tier 2) calls many bosses back. EMI shows each ritual under the altar; the Bosses chapter names the catalyst.",
+      "title": "Fight them again"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Ritual:$() put the inputs in the altar (right-click), then the catalyst. Sacrifice animals stand within 3 blocks. After 5 s (10 for dragons) the boss appears above the altar and never despawns.$(br2)Dragons come as grown adults: farm their scales this way."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "The Bank",
+  "category": "lidgazcraft:economy",
+  "icon": "lightmanscurrency:atm_card",
+  "sortnum": 32,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "lightmanscurrency:atm_card",
+      "text": "Every player gets one $(item)ATM card$() on first join. Use it to reach your bank account."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep coins in a wallet or the bank. Banked coins are safe when you die.$(br2)The bank pays no interest."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Getting to Space",
+  "category": "lidgazcraft:tech",
+  "icon": "hbm:rocket_fuel",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Space is $(l)NTM Space$(), reached by $(l)Sable ships$(): build the Orbital Station Computer and a planet drive, then fly up past Y=900.$(br2)Each planet has its own tier (see $(l:lidgazcraft:progression/dimensions)Dimensions$(/l)). If your tier is too low, the trip is refused."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Surviving:$() airless worlds need oxygen and a sealed suit; Eve's air is acid.$(br2)$(4)Moho$() is scorching; $(9)Dres$() and $(9)Thatmo$() are freezing. Without a full suit for it you take damage every 2 s. Sealed, breathable bases are safe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Heat suits:$() HBM asbestos, HEV and power armor, MekaSuit, NuclearCraft HEV.$(br2)$(l)Cold suits:$() HBM environment suit, HEV and power armor, MekaSuit, NuclearCraft HEV.$(br2)Mixed pieces are fine as long as all four fit the hazard."
+    }
+  ]
+}

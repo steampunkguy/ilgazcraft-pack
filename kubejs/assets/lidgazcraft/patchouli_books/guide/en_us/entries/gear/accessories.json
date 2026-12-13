@@ -1,0 +1,16 @@
+{
+  "name": "Accessories",
+  "category": "lidgazcraft:gear",
+  "icon": "minecraft:totem_of_undying",
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Field Guide has a chapter for each curio slot, listing every accessory by mod and tier. Each new one you pick up pays an iron coin. Use them as a catalogue: hover an item to see what it does."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Open the Curios inventory with G, Accessories with Alt+I."
+    }
+  ]
+}

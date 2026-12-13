@@ -6,45 +6,45 @@
 	icon: { count: 1, id: "occultism:golden_sacrificial_bowl" }
 	id: "3199F01C2E0CCCA2"
 	images: [
-		{ id: "372286BCDC844D6F", x: 3.2d, y: -0.4d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
-		{ id: "06B30A19E432D779", x: 1.075d, y: -2.8d, width: 3.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3AF3D57A6E7CC4A8", x: 3.95d, y: -2.75d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0481713E1432D215", x: 11.7d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
-		{ id: "37502E0B8A0B1C65", x: 11.3d, y: -2.8d, width: 4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "74CB72610B5BE9D3", x: 14.05d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "406F59142B3466F3", x: 18.6d, y: 0.35d, width: 5.1d, height: 7.2d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
-		{ id: "74EFF4A8D10FE793", x: 17.9d, y: -2.8d, width: 3.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "395F5843D0D22A87", x: 20.3d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "372286BCDC844D6F", x: 3.2d, y: -0.4d, width: 8.3d, height: 8.7d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "06B30A19E432D779", x: 1.075d, y: -4.3d, width: 3.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3AF3D57A6E7CC4A8", x: 3.95d, y: -4.25d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0481713E1432D215", x: 11.7d, y: -0.4d, width: 6.7d, height: 8.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "37502E0B8A0B1C65", x: 11.3d, y: -4.3d, width: 4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "74CB72610B5BE9D3", x: 14.05d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "406F59142B3466F3", x: 18.6d, y: -0.4d, width: 5.1d, height: 8.7d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "74EFF4A8D10FE793", x: 17.9d, y: -4.3d, width: 3.3d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "395F5843D0D22A87", x: 20.3d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "405AFF23E855DCC1", x: 26.3d, y: -0.4d, width: 8.3d, height: 8.7d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
 		{ id: "7B2D8AA3D0439403", x: 23.65d, y: -4.3d, width: 2.6d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "2F77563CAC97204B", x: 25.7d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "779BFBAF475312DF", x: 34.8d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "6A800538ED0048B4", x: 33.575d, y: -2.8d, width: 2.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3BCE283630FB6856", x: 35.5d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4A7E3960F73F3603", x: 42.5d, y: -0.4d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
-		{ id: "0E53F5046F6FE26D", x: 40.6d, y: -2.8d, width: 2.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "64C2E90C4C469BA6", x: 43.267d, y: -2.75d, width: 2.433d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "779BFBAF475312DF", x: 34.8d, y: -0.4d, width: 6.7d, height: 8.7d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "6A800538ED0048B4", x: 33.575d, y: -4.3d, width: 2.35d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3BCE283630FB6856", x: 35.5d, y: -4.25d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4A7E3960F73F3603", x: 42.5d, y: -0.4d, width: 6.7d, height: 8.7d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 45, order: -10 }
+		{ id: "0E53F5046F6FE26D", x: 40.6d, y: -4.3d, width: 2.5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "64C2E90C4C469BA6", x: 43.267d, y: -4.25d, width: 2.433d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "542F153EBF51D9E4", x: 3.2d, y: 7.8d, width: 8.3d, height: 5.7d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
 		{ id: "2138D8DB46753422", x: 1.775d, y: 5.4d, width: 5.05d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "5FE1932153FD9260", x: 5.35d, y: 5.45d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7113EC7BF4AD1237", x: 13.3d, y: 7.05d, width: 9.9d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "7113EC7BF4AD1237", x: 13.3d, y: 7.8d, width: 9.9d, height: 5.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
 		{ id: "6863AE9B97EC2EC4", x: 11.875d, y: 5.4d, width: 6.65d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "61E6B30A7AE89409", x: 16.25d, y: 5.45d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0418783FA9F92EFB", x: 22.7d, y: 6.3d, width: 6.7d, height: 2.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "679EC49DC421144F", x: 20.65d, y: 5.4d, width: 2.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2ADC4C6DC0E332E4", x: 22.5d, y: 5.45d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0418783FA9F92EFB", x: 22.6d, y: 7.8d, width: 6.7d, height: 5.7d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "679EC49DC421144F", x: 20.55d, y: 5.4d, width: 2.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2ADC4C6DC0E332E4", x: 22.4d, y: 5.45d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "46FDFB3EF791E65E", x: -0.794d, y: -6.2d, width: 4.811d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 0
 	quest_links: [
-		{ id: "1577A479931B6AAF", linked_quest: "7C255D1904D02873", x: 8.85d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "3CC72BF6B441D1AE", linked_quest: "1E87624A1242B58D", x: 31.95d, y: -2.8d, shape: "hexagon", size: 0.75d }
+		{ id: "1577A479931B6AAF", linked_quest: "7C255D1904D02873", x: 8.85d, y: -4.3d, shape: "hexagon", size: 0.75d }
+		{ id: "3CC72BF6B441D1AE", linked_quest: "1E87624A1242B58D", x: 31.95d, y: -4.3d, shape: "hexagon", size: 0.75d }
 		{ id: "06986C7BDE519A30", linked_quest: "0784A12ADD95A1ED", x: 10.9d, y: -1.5d, shape: "rsquare", size: 1.35d }
 		{ id: "365B02F2A39092F7", linked_quest: "455D2A0601BCFE32", x: 27.9d, y: -3d, shape: "rsquare", size: 1.35d }
 		{ id: "19131849BCB6FB43", linked_quest: "1E86DC4BC7CA4724", x: 44.9d, y: -1.5d, shape: "rsquare", size: 1.35d }
 		{ id: "2AADE67955144DE9", linked_quest: "71AC41C74853C105", x: 4.8d, y: 8.2d, shape: "rsquare", size: 1.35d }
 		{ id: "28B413A1EEAE25AA", linked_quest: "2A9EEC0FA9F73540", x: 6.4d, y: 8.2d, shape: "rsquare", size: 1.35d }
-		{ id: "4FE19B96DF5AD0CA", linked_quest: "27CA77B5F4662FDB", x: 23.5d, y: 6.7d, shape: "rsquare", size: 1.35d }
+		{ id: "4FE19B96DF5AD0CA", linked_quest: "27CA77B5F4662FDB", x: 23.4d, y: 6.7d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -536,7 +536,7 @@
 			id: "5C17DB8D0595EE93"
 			rewards: [{ id: "2E59B968211A3DCD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "occultism:occultism/familiar_greedy", criterion: "", id: "35B263485EE8A32B", type: "advancement" }]
-			x: 20.3d
+			x: 20.2d
 			y: 6.7d
 		}
 		{
@@ -546,7 +546,7 @@
 			id: "6D0C4877F6C3F360"
 			rewards: [{ id: "1EA01B919666175B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "occultism:occultism/craft_soul_gem", criterion: "", id: "4F9DDDD6D262616E", type: "advancement" }]
-			x: 21.9d
+			x: 21.8d
 			y: 6.7d
 		}
 		{
@@ -555,7 +555,7 @@
 			id: "0E17629E12391385"
 			rewards: [{ id: "4F5FE3DED7D1DD61", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "occultism:occultism/familiar/capture", criterion: "", id: "6332A1CAE9C7D06A", type: "advancement" }]
-			x: 25.1d
+			x: 25d
 			y: 6.7d
 		}
 	]

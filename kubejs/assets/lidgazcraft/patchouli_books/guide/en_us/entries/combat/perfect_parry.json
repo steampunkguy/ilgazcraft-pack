@@ -1,0 +1,16 @@
+{
+  "name": "Perfect Parry",
+  "category": "lidgazcraft:combat",
+  "icon": "minecraft:golden_sword",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "If the hit lands in the $(l)first 0.2 s$() of your window (press right as the rings meet and go red), it is a $(6)perfect parry$().$(br2)You get everything a parry gives, and you deal $(l)30% more damage$() to everything for the 2 s of the stun."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bosses aren't stunned, but the damage bonus still counts against them. Time a perfect parry, then hit hard.$(br2)There are advancements for your first parry and first perfect parry."
+    }
+  ]
+}

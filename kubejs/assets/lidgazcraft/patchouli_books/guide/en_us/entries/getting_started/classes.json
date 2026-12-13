@@ -1,0 +1,21 @@
+{
+  "name": "Classes",
+  "category": "lidgazcraft:getting_started",
+  "icon": "lidgazcraft:rebirth_tome",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There are 11 classes: Warrior, Guardian, Berserker, Ranger, Rogue, Mage, Cleric, Miner, Engineer, Farmer and Merchant.$(br2)Each has stat ups and downs, a small starting kit (given once), maybe a passive, and an $(l)active skill$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use the skill with the $(l)Class Skill$() key (Z). Its cooldown is kept through death and relogging.$(br2)Upsides grow 8% for each tier you reach; downsides don't.$(br2)$(l)/class$() opens the class screen if you haven't chosen yet."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "lidgazcraft:rebirth_tome",
+      "text": "The $(item)Tome of Rebirth$() (book, eye of ender, diamond, two Tier 3 gate materials) clears your class so you can pick again. No second kit."
+    }
+  ]
+}

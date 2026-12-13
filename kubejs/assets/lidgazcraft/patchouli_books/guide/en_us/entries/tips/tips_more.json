@@ -1,0 +1,20 @@
+{
+  "name": "Tips: Coins, Cards & More",
+  "category": "lidgazcraft:tips",
+  "icon": "lidgazcraft:card_album",
+  "sortnum": 48,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Tick quests: they are the only coin income.$(li)Each new accessory and storage block you pick up pays an iron coin."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Wear the Card Album in its Curios slot so new cards file themselves.$(li)Finished card sets give bonuses only while the album is worn."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Refight bosses at the Summoning Rituals altar for drops like dragon scales.$(li)Sleeping in the Veil also skips the night in the Overworld.$(li)Tinkers rewards wait for you: run /tinkerlevel.$(li)Carry a Veil Key: it always takes you back to where you entered."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tips: Combat",
+  "category": "lidgazcraft:tips",
+  "icon": "minecraft:iron_sword",
+  "sortnum": 47,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bring food for first boss fights: they last at least 30 s.$(li)Died to a boss? Read chat for a tip."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Fight bosses together: everyone within 64 blocks counts as having beaten it.$(li)Parry needs a weapon or shield in hand. A dim shield icon means you can't."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Parry for swings, dodge for magic, fire and boss specials.$(li)Bosses aren't stunned, but a perfect parry still gives +30% damage.$(li)Parried arrows fly where you look: aim at the archer.$(li)Better gear and more hearts make mobs tougher too."
+    }
+  ]
+}

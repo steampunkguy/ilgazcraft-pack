@@ -6,43 +6,43 @@
 	icon: { count: 1, id: "apotheosis:reforging_table" }
 	id: "1BB7361FA571472A"
 	images: [
-		{ id: "49AE3298EC38AC45", x: 2.85d, y: -1.15d, width: 7.6d, height: 7.2d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
-		{ id: "31FAADBCE1C4C19F", x: 1.85d, y: -4.3d, width: 5.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "76A788C721645790", x: 5.5d, y: -4.25d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "77C0D737D55FFE8A", x: 10.425d, y: -1.15d, width: 5.55d, height: 7.2d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
-		{ id: "5E65ACDCB1407402", x: 9.8d, y: -4.3d, width: 2.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2B6C51E5B7D42919", x: 12.05d, y: -4.25d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "36DCB6E3304534FF", x: 19.15d, y: 0.35d, width: 9.9d, height: 4.2d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
-		{ id: "3929151345823625", x: 18.525d, y: -1.3d, width: 6.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4FDB5F6BF7265AAC", x: 22.95d, y: -1.25d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2723FF8BAC89E45A", x: 29.333d, y: -1.15d, width: 8.467d, height: 4.2d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
-		{ id: "2B4C58A5D697305A", x: 27.8d, y: -2.8d, width: 5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "05301FD442B1B8BC", x: 31.883d, y: -2.75d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3D317317E9BFC602", x: 37.217d, y: -1.15d, width: 5.3d, height: 4.2d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
-		{ id: "3EFD9F6834E907BB", x: 36.892d, y: -2.8d, width: 2.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "6B64F585F743D0F4", x: 39.017d, y: -2.75d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5AF3E4657EBCD7F3", x: 2.4d, y: 5.55d, width: 6.7d, height: 4.2d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
-		{ id: "368C384FDECBEAB9", x: 1.35d, y: 3.9d, width: 4.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4BDF89ACCB84CBA0", x: 4.333d, y: 3.95d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "62FEE773C077A636", x: 11.267d, y: 5.55d, width: 7.633d, height: 4.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
-		{ id: "458C03D3251569FC", x: 9.6d, y: 3.9d, width: 3.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "532041E0626B81FB", x: 13.267d, y: 3.95d, width: 3.033d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "310EEA88E6F75225", x: 17.991d, y: 4.8d, width: 3.817d, height: 2.7d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
-		{ id: "2101673B94B5F6C9", x: 17.158d, y: 3.9d, width: 1.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "73C7F4FB88EC6EC0", x: 18.916d, y: 3.95d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0364237FA8B23B29", x: -0.35d, y: -6.2d, width: 5.7d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "49AE3298EC38AC45", x: 1.6d, y: -1.15d, width: 7.6d, height: 7.2d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 45, order: -10 }
+		{ id: "31FAADBCE1C4C19F", x: 0.6d, y: -4.3d, width: 5.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "76A788C721645790", x: 4.25d, y: -4.25d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "77C0D737D55FFE8A", x: 9.175d, y: -1.15d, width: 5.55d, height: 7.2d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 45, order: -10 }
+		{ id: "5E65ACDCB1407402", x: 8.55d, y: -4.3d, width: 2.4d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2B6C51E5B7D42919", x: 10.8d, y: -4.25d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "36DCB6E3304534FF", x: 17.9d, y: -1.15d, width: 9.9d, height: 7.2d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 45, order: -10 }
+		{ id: "3929151345823625", x: 17.275d, y: -4.3d, width: 6.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4FDB5F6BF7265AAC", x: 21.7d, y: -4.25d, width: 1.7d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2723FF8BAC89E45A", x: 2.033d, y: 5.55d, width: 8.467d, height: 4.2d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 45, order: -10 }
+		{ id: "2B4C58A5D697305A", x: 0.5d, y: 3.9d, width: 5d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "05301FD442B1B8BC", x: 4.583d, y: 3.95d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3D317317E9BFC602", x: 9.917d, y: 5.55d, width: 5.3d, height: 4.2d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 45, order: -10 }
+		{ id: "3EFD9F6834E907BB", x: 9.592d, y: 3.9d, width: 2.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6B64F585F743D0F4", x: 11.717d, y: 3.95d, width: 1.1d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5AF3E4657EBCD7F3", x: 1.15d, y: 10.75d, width: 6.7d, height: 4.2d, rotation: 0.0d, image: "#B05A2F", color: 11557423, alpha: 45, order: -10 }
+		{ id: "368C384FDECBEAB9", x: 0.1d, y: 9.1d, width: 4.2d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4BDF89ACCB84CBA0", x: 3.083d, y: 9.15d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "62FEE773C077A636", x: 9.317d, y: 10.75d, width: 7.633d, height: 4.2d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 45, order: -10 }
+		{ id: "458C03D3251569FC", x: 7.65d, y: 9.1d, width: 3.9d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "532041E0626B81FB", x: 11.317d, y: 9.15d, width: 3.033d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "310EEA88E6F75225", x: 16.042d, y: 10.75d, width: 3.817d, height: 4.2d, rotation: 0.0d, image: "#6A6A6A", color: 6974058, alpha: 45, order: -10 }
+		{ id: "2101673B94B5F6C9", x: 15.209d, y: 9.1d, width: 1.75d, height: 0.45d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "73C7F4FB88EC6EC0", x: 16.967d, y: 9.15d, width: 1.367d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0364237FA8B23B29", x: -1.6d, y: -6.2d, width: 5.7d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 1
 	quest_links: [
-		{ id: "37CAA6FF06D8BD27", linked_quest: "7C255D1904D02873", x: 8.15d, y: -4.3d, shape: "hexagon", size: 0.75d }
-		{ id: "39E281C59FDB7864", linked_quest: "1E87624A1242B58D", x: 14.7d, y: -1.3d, shape: "hexagon", size: 0.75d }
-		{ id: "263CE9B7537C14B4", linked_quest: "71F00B0E1D9AA8CE", x: 35.067d, y: -2.8d, shape: "hexagon", size: 0.75d }
-		{ id: "0FBD8AB841A62B2C", linked_quest: "091191A6E0295A97", x: 8.6d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "177237B2256CC088", linked_quest: "34055DA059C16582", x: 15.15d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "0AF6BCDACA39EA61", linked_quest: "1AB10F47C0C5D63A", x: 16.75d, y: 1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "55D348DA9C2F2878", linked_quest: "5A2EFA0088CF41B1", x: 27.65d, y: -1.5d, shape: "rsquare", size: 1.35d }
-		{ id: "7E0AD570C3D1AF63", linked_quest: "16871C4D26263C34", x: 35.517d, y: 0d, shape: "rsquare", size: 1.35d }
-		{ id: "31D0473BFC10F335", linked_quest: "1D85777A08DB8CFC", x: 17.033d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "37CAA6FF06D8BD27", linked_quest: "7C255D1904D02873", x: 6.9d, y: -4.3d, shape: "hexagon", size: 0.75d }
+		{ id: "39E281C59FDB7864", linked_quest: "1E87624A1242B58D", x: 13.45d, y: -4.3d, shape: "hexagon", size: 0.75d }
+		{ id: "263CE9B7537C14B4", linked_quest: "71F00B0E1D9AA8CE", x: 7.767d, y: 3.9d, shape: "hexagon", size: 0.75d }
+		{ id: "0FBD8AB841A62B2C", linked_quest: "091191A6E0295A97", x: 7.575d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "177237B2256CC088", linked_quest: "34055DA059C16582", x: 15.5d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "0AF6BCDACA39EA61", linked_quest: "1AB10F47C0C5D63A", x: 17.1d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "55D348DA9C2F2878", linked_quest: "5A2EFA0088CF41B1", x: 2.033d, y: 5.2d, shape: "rsquare", size: 1.35d }
+		{ id: "7E0AD570C3D1AF63", linked_quest: "16871C4D26263C34", x: 8.317d, y: 6.7d, shape: "rsquare", size: 1.35d }
+		{ id: "31D0473BFC10F335", linked_quest: "1D85777A08DB8CFC", x: 15.242d, y: 10.4d, shape: "rsquare", size: 1.35d }
 	]
 	quests: [
 		{
@@ -50,7 +50,7 @@
 			shape: "gear"
 			size: 1.8d
 			tasks: [{ id: "49596605EC18925C", type: "checkmark" }]
-			x: -2.6d
+			x: -3.85d
 			y: 0d
 		}
 		{
@@ -123,7 +123,7 @@
 			id: "5DB0138FB09B7C74"
 			rewards: [{ count: 8, id: "634E2B6D31BB198B", item: { count: 1, id: "apotheosis:gem_dust" }, type: "item" }, { id: "0B304F7AAD96DEEC", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "5B9DCFC205198C7E", type: "checkmark" }]
-			x: 10.2d
+			x: 9.175d
 			y: 0d
 		}
 		{
@@ -131,7 +131,7 @@
 			id: "619D5614E2B84A0F"
 			rewards: [{ id: "59D789BCDDF2B923", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "4A44FDFB16849C71", item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }, type: "item" }]
-			x: 11.8d
+			x: 10.775d
 			y: -1.5d
 		}
 		{
@@ -139,7 +139,7 @@
 			id: "09B5E0A80623A3C2"
 			rewards: [{ id: "724E6096497AE62B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "227A1D2747FB3CB5", item: { count: 1, id: "apotheosis:timeworn_fabric" }, type: "item" }]
-			x: 11.8d
+			x: 10.775d
 			y: 0d
 		}
 		{
@@ -147,7 +147,7 @@
 			id: "29BF720F4C08D808"
 			rewards: [{ id: "77839499DE845E86", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "756E44D7E59EE14A", item: { count: 1, id: "apotheosis:luminous_crystal_shard" }, type: "item" }]
-			x: 11.8d
+			x: 10.775d
 			y: 1.5d
 		}
 		{
@@ -155,7 +155,7 @@
 			id: "57F7D31C2C92885C"
 			rewards: [{ count: 32, id: "74318305980E507D", item: { count: 1, id: "minecraft:deepslate" }, type: "item" }, { id: "290E8B244832FE0D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "2FAD91E1FE531153", item: { count: 1, id: "apotheosis:gem_fused_slate" }, type: "item" }]
-			x: 10.2d
+			x: 9.175d
 			y: -1.5d
 		}
 		{
@@ -163,7 +163,7 @@
 			id: "2E65762291187323"
 			rewards: [{ count: 4, id: "47FBB0746FEE4B4A", item: { count: 1, id: "minecraft:amethyst_shard" }, type: "item" }, { id: "18BD5E07A68D9D91", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6C961AE5CC53EADA", item: { count: 1, id: "apotheosis:sigil_of_socketing" }, type: "item" }]
-			x: 11.8d
+			x: 10.775d
 			y: -3d
 		}
 		{
@@ -172,7 +172,7 @@
 			optional: true
 			rewards: [{ id: "5F6BC62C95A4C4A3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "441BFE0247174962", item: { count: 1, id: "apotheosis:sigil_of_withdrawal" }, type: "item" }]
-			x: 10.2d
+			x: 9.175d
 			y: -3d
 		}
 		{
@@ -181,7 +181,7 @@
 			optional: true
 			rewards: [{ id: "42F36D2CC3FE599D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "21B9FE918503C298", item: { count: 1, id: "apotheosis:iron_upgrade_smithing_template" }, type: "item" }]
-			x: 10.2d
+			x: 9.175d
 			y: 1.5d
 		}
 		{
@@ -189,7 +189,7 @@
 			id: "2B9B3D047F10FA61"
 			rewards: [{ count: 8, id: "7A9DD391BB12573E", item: { count: 1, id: "apotheosis:gem_dust" }, type: "item" }, { id: "35E2941F3CE8C703", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 6L, id: "023200E6EF093BED", item: { count: 1, id: "apotheosis:sigil_of_rebirth" }, type: "item" }]
-			x: 16.75d
+			x: 17.1d
 			y: 0d
 		}
 		{
@@ -198,7 +198,7 @@
 			id: "12FD9F79248489F0"
 			rewards: [{ id: "4B4C09CFCFFF9D90", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "4B95F773098C8DCC", type: "checkmark" }]
-			x: 18.35d
+			x: 18.7d
 			y: 0d
 		}
 		{
@@ -208,7 +208,7 @@
 			id: "3801BDF0B73886BB"
 			rewards: [{ id: "2E4AFFF48B06FADB", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apotheosis:progression/ascent", criterion: "", id: "25BF84F431FE2FB7", type: "advancement" }]
-			x: 19.95d
+			x: 20.3d
 			y: 0d
 		}
 		{
@@ -217,7 +217,7 @@
 			id: "63E8E7BED80EBED2"
 			rewards: [{ count: 16, id: "014270E0DD32D3BA", item: { count: 1, id: "apotheosis:gem_dust" }, type: "item" }, { id: "3A3F063440B3482F", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "1F634D75CEF95D5A", type: "checkmark" }]
-			x: 18.35d
+			x: 18.7d
 			y: 1.5d
 		}
 		{
@@ -226,25 +226,26 @@
 			optional: true
 			rewards: [{ id: "5485D37C63FD5E18", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "6E1F497ACBE30EF6", item: { count: 1, id: "apotheosis:gem_case" }, type: "item" }]
-			x: 19.95d
+			x: 20.3d
 			y: 1.5d
 		}
 		{
+			dep_line_visibility: { "3801BDF0B73886BB": false }
 			dependencies: ["3801BDF0B73886BB"]
 			icon: { count: 1, id: "minecraft:wither_skeleton_skull" }
 			id: "697BFDD3F4ACEB91"
 			rewards: [{ id: "7F6C98FF2176BDAD", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apotheosis:progression/summit", criterion: "", id: "0CA41E1391DC517F", type: "advancement" }]
-			x: 26.05d
-			y: 0d
+			x: 0.433d
+			y: 6.7d
 		}
 		{
 			dependencies: ["697BFDD3F4ACEB91"]
 			id: "7097B2127FA9DA58"
 			rewards: [{ id: "2D89718E8A877DC3", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 4L, id: "45AF68C637AAF9AF", item: { count: 1, id: "apotheosis:arcane_sands" }, type: "item" }]
-			x: 26.05d
-			y: -1.5d
+			x: 0.433d
+			y: 5.2d
 		}
 		{
 			dependencies: ["697BFDD3F4ACEB91"]
@@ -253,16 +254,16 @@
 			rewards: [{ id: "587F236D6F4B9A45", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ advancement: "apotheosis:progression/pinnacle", criterion: "", id: "5E51BCAB2BB9E938", type: "advancement" }]
-			x: 27.65d
-			y: 0d
+			x: 2.033d
+			y: 6.7d
 		}
 		{
 			dependencies: ["7F995DD3F371BFF6"]
 			id: "72D7C0188F75BBB2"
 			rewards: [{ id: "2366DCCA60C336E6", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "50D1172CC1DB735F", item: { count: 1, id: "apotheosis:godforged_pearl" }, type: "item" }]
-			x: 29.25d
-			y: 0d
+			x: 3.633d
+			y: 6.7d
 		}
 		{
 			dep_line_visibility: { "72D7C0188F75BBB2": false }
@@ -270,8 +271,8 @@
 			id: "79533940D680791A"
 			rewards: [{ id: "19D446B01DD67940", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 2L, id: "77732A558B19AE63", item: { count: 1, id: "apotheosis:sigil_of_enhancement" }, type: "item" }]
-			x: 37.117d
-			y: 0d
+			x: 9.917d
+			y: 6.7d
 		}
 		{
 			dependencies: ["79533940D680791A"]
@@ -280,8 +281,8 @@
 			rewards: [{ id: "61D21A332F537959", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ id: "5188E0350DC56BED", type: "checkmark" }]
-			x: 38.717d
-			y: 0d
+			x: 11.517d
+			y: 6.7d
 		}
 		{
 			dependencies: ["51E5E6E892366DDA"]
@@ -290,8 +291,8 @@
 			optional: true
 			rewards: [{ id: "04663E4BE8C11AE3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4F5FCE7AD38A5920", item: { count: 1, id: "apotheosis:sigil_of_malice" }, type: "item" }]
-			x: 37.117d
-			y: -1.5d
+			x: 9.917d
+			y: 5.2d
 		}
 		{
 			dependencies: ["2EEDE53629173CEB"]
@@ -301,8 +302,8 @@
 			optional: true
 			rewards: [{ id: "4EB0DE234293D6D8", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apotheosis:gateways/frontier", criterion: "", id: "7BFC924697443F26", type: "advancement" }]
-			x: 0d
-			y: 5.2d
+			x: -1.25d
+			y: 10.4d
 		}
 		{
 			dependencies: ["680D21D24EAA4832"]
@@ -311,8 +312,8 @@
 			optional: true
 			rewards: [{ id: "644F32067105D8BC", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apotheosis:gateways/ascent", criterion: "", id: "1A29C27E5155317A", type: "advancement" }]
-			x: 1.6d
-			y: 5.2d
+			x: 0.35d
+			y: 10.4d
 		}
 		{
 			dependencies: ["1C1BC94EB2DBC087"]
@@ -321,8 +322,8 @@
 			optional: true
 			rewards: [{ id: "6495EC098FC2304B", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apotheosis:gateways/summit", criterion: "", id: "0B6A1578D77CA451", type: "advancement" }]
-			x: 3.2d
-			y: 5.2d
+			x: 1.95d
+			y: 10.4d
 		}
 		{
 			dependencies: ["1B9408DD102A251A"]
@@ -331,8 +332,8 @@
 			optional: true
 			rewards: [{ id: "2AC408202B2DFFB7", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			tasks: [{ advancement: "apotheosis:gateways/pinnacle", criterion: "", id: "7A36037F3A7AB54A", type: "advancement" }]
-			x: 4.8d
-			y: 5.2d
+			x: 3.55d
+			y: 10.4d
 		}
 		{
 			dependencies: ["4DE5D566D12B2AD5"]
@@ -342,23 +343,23 @@
 			rewards: [{ id: "3B972E4F9724590C", item: { count: 1, id: "lightmanscurrency:coin_gold" }, type: "item" }]
 			shape: "hexagon"
 			tasks: [{ advancement: "apotheosis:gateways/sigil_of_supremacy", criterion: "", id: "16740ACD605FEA4F", type: "advancement" }]
-			x: 4.8d
-			y: 6.7d
+			x: 3.55d
+			y: 11.9d
 		}
 		{
 			icon: { count: 1, id: "minecraft:spawner" }
 			id: "00A5EEB1955F7EDC"
 			rewards: [{ id: "44F657A079263A43", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apothic_spawners:root", criterion: "", id: "52EFA287295E02A2", type: "advancement" }]
-			x: 8.4d
-			y: 5.2d
+			x: 6.917d
+			y: 10.4d
 		}
 		{
 			id: "10503FF7AC099858"
 			rewards: [{ id: "1A69D8E3C28A4388", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 8L, id: "1B574A5D4CFEAF03", item: { count: 1, id: "apotheosis:spawner_chain" }, type: "item" }]
-			x: 8.4d
-			y: 6.7d
+			x: 6.917d
+			y: 11.9d
 		}
 		{
 			dep_line_visibility: { "57F7D31C2C92885C": false }
@@ -366,8 +367,8 @@
 			id: "070C4A44ABCEDF8D"
 			rewards: [{ id: "327F0F46EC895BE0", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 2L, id: "26CF3B9B61C25D13", item: { count: 1, id: "apotheosis:spawner_rune" }, type: "item" }]
-			x: 10d
-			y: 6.7d
+			x: 8.517d
+			y: 11.9d
 		}
 		{
 			dependencies: ["00A5EEB1955F7EDC", "070C4A44ABCEDF8D"]
@@ -375,24 +376,24 @@
 			id: "50EE7A1649C6E614"
 			rewards: [{ id: "3B72EBA8EC0CFCA0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apothic_spawners:modifier", criterion: "", id: "3BB214DEEEC9766C", type: "advancement" }]
-			x: 10d
-			y: 5.2d
+			x: 8.517d
+			y: 10.4d
 		}
 		{
 			dependencies: ["50EE7A1649C6E614"]
 			id: "31FBE67CF76B0FBE"
 			rewards: [{ id: "5CA559D101F5E506", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "0117FA47DB5C4659", item: { count: 1, id: "apotheosis:frontier_spawner_upgrade_rune" }, type: "item" }]
-			x: 11.6d
-			y: 5.2d
+			x: 10.117d
+			y: 10.4d
 		}
 		{
 			dependencies: ["070C4A44ABCEDF8D"]
 			id: "254A731C725CC18B"
 			rewards: [{ id: "2B0C46F15C47AA61", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ count: 1L, id: "4E714E543525D965", item: { count: 1, id: "apotheosis:infused_spawner_rune" }, type: "item" }]
-			x: 11.6d
-			y: 6.7d
+			x: 10.117d
+			y: 11.9d
 		}
 		{
 			dependencies: ["254A731C725CC18B"]
@@ -401,8 +402,8 @@
 			optional: true
 			rewards: [{ id: "43E6041CB116F960", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apothic_spawners:noai", criterion: "", id: "363006F2ACA813A9", type: "advancement" }]
-			x: 13.2d
-			y: 6.7d
+			x: 11.717d
+			y: 11.9d
 		}
 		{
 			dependencies: ["6F47F8D1001AD1CB", "31FBE67CF76B0FBE"]
@@ -411,8 +412,8 @@
 			optional: true
 			rewards: [{ id: "34A1377AAE97B679", item: { count: 5, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ advancement: "apothic_spawners:ultimate_spawner", criterion: "", id: "75BA91848809A8E1", type: "advancement" }]
-			x: 13.2d
-			y: 5.2d
+			x: 11.717d
+			y: 10.4d
 		}
 		{
 			icon: { count: 1, id: "minecraft:emerald" }
@@ -420,8 +421,8 @@
 			optional: true
 			rewards: [{ id: "10EB1B59E8549EF0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			tasks: [{ id: "29696E3288C6EE0C", type: "checkmark" }]
-			x: 18.633d
-			y: 5.2d
+			x: 16.842d
+			y: 10.4d
 		}
 	]
 }

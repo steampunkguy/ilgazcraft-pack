@@ -62,11 +62,13 @@ levelingData:
     step: 30
 lootData:
     # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
+    # Pack (2026-12-08, pack_tools/relic_loot.py): only in chests of Tier 6+ dimensions.
     entries:
     -   biomes:
         - .*
         dimensions:
-        - .*
+        - eternal_starlight:starlight
+        - thaumaturge:outer_lands
         tables:
-        - '[\w]+:chests\/[\w_\/]*(bastion|piglin)[\w_\/]*'
+        - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
         weight: 500

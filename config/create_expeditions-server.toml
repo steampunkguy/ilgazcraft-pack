@@ -1,0 +1,70 @@
+[ships]
+	#How much ship weight (kpg) one Copper Thruster can carry through a jump.
+	#A Brass Thruster carries twice this.
+	# Default: 400.0
+	# Range: 10.0 ~ 1000000.0
+	weightPerThruster = 400.0
+	#The heaviest ship (kpg) that can jump at all, however many Thrusters it has.
+	#Very big ships take longer to move and can make the server pause during the jump.
+	# Default: 16000.0
+	# Range: 100.0 ~ 1.0E7
+	maxShipWeight = 16000.0
+	#The biggest ship that can jump, in blocks, measured along the ship's own directions
+	#(length = front to back, the way its Projector points). A Jump Station's landing area is this size
+	#plus 2 blocks on each side, room for the glide in front of the station, and room for the portal above.
+	#Widest ship (side to side).
+	# Default: 16
+	# Range: 8 ~ 200
+	maxShipWidth = 16
+	#Longest ship (front to back).
+	# Default: 28
+	# Range: 8 ~ 200
+	maxShipLength = 28
+	#Tallest ship.
+	# Default: 16
+	# Range: 8 ~ 200
+	maxShipHeight = 16
+
+[gas]
+	#Gas (mB) each needed Copper Thruster burns for a jump to another dimension.
+	# Default: 1000
+	# Range: 0 ~ 4000
+	perDimensionJump = 1000
+	#Gas (mB) each needed Copper Thruster burns per 1000 blocks when jumping to a Jump Station.
+	# Default: 1000
+	# Range: 0 ~ 4000
+	per1000Blocks = 1000
+	#Lava (mB) a Gas Boiler needs to make 1 mB of Lava Gas.
+	# Default: 4
+	# Range: 1 ~ 100
+	lavaPerGas = 4
+	#Liquid Rift (mB) a Gas Boiler needs to make 1 mB of Rift Gas.
+	# Default: 1
+	# Range: 1 ~ 100
+	liquidRiftPerGas = 1
+
+[openAir]
+	#WARNING: lowering these can let ships jump with blocks right in front of the Projector or
+	#behind the Thrusters. That was never tested and may cause glitches or lost blocks. Change at your own risk.
+	#Blocks of open air needed in front of the Projector.
+	# Default: 10
+	# Range: 1 ~ 32
+	projectorClearance = 10
+	#Blocks of open air needed behind each Thruster's nozzle.
+	# Default: 10
+	# Range: 1 ~ 32
+	thrusterClearance = 10
+
+[portals]
+	#Nether portals can't be lit until someone has jumped a ship to the Nether.
+	lockNetherPortals = false
+	#End portals can't be lit until someone has jumped a ship to the End.
+	lockEndPortals = false
+
+[otherDimensions]
+	#Ships can jump to Jump Stations in dimensions from other mods (like the Aether),
+	#the same as a jump to the Nether (Lava Gas, no compass). From there they can always jump home to the Overworld.
+	allowOtherDimensions = true
+	#Dimensions from other mods that ships can't jump to or from (Jump Stations there don't work).
+	#Use the dimension's id, like "aether:the_aether". Handy for dimensions that don't suit airships.
+	blocked = []

@@ -1,0 +1,25 @@
+{
+  "name": "The Magic Track",
+  "category": "lidgazcraft:magic",
+  "icon": "naturesaura:infused_iron",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Magic follows the classic 1.7.10 / 1.12 chain.$(li)$(l)0-1$() Ars Nouveau, Iron's scrolls, Embers, Nature's Aura, Eidolon$(li)$(l)2$() Thaumaturge, Botania, Occultism, Forbidden Arcanus$(li)$(l)3$() Astral Sorcery, Neo Vitae, Malum, Witchery, Iron's inscription"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)4$() Gaia, EvilCraft, ElementalCraft, Theurgy, Ars archmage$(li)$(l)5$() late Iron's schools, Mahou Tsukai, Witchery rites"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)6$() Eternal Starlight, the Outer Lands$(li)$(l)7-8$() top Forbidden Arcanus, ElementalCraft, EvilCraft$(br2)From Tier 5, gates mix both tracks."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "eidolon_repraised:arcane_gold_ingot",
+      "text": "Tier 2 magic metals: $(item)infused iron$(), $(item)pewter$(), $(item)dawnstone$() and $(item)arcane gold$(). Any of them makes a Veil Key."
+    }
+  ]
+}

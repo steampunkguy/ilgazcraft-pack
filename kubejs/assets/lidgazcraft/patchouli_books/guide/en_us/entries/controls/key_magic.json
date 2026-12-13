@@ -1,0 +1,16 @@
+{
+  "name": "Magic Keys",
+  "category": "lidgazcraft:controls",
+  "icon": "irons_spellbooks:iron_spell_book",
+  "sortnum": 42,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Alt+O$(): curio active abilities$(li)$(l)Alt+T$(): wand focus$(li)$(l)Alt+Home$(): Thaumonomicon$(li)$(l)Alt+1 to 3$(): Sorcerous ring slots"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Alt+0$(): brew circle$(li)$(l)Alt+4 to 9$(): Mahou Tsukai, lich form, potions$(li)$(l)Keypad 1-9$(): Macabre slots$(li)$(l)Alt+'$(): aura view"
+    }
+  ]
+}

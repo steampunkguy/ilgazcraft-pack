@@ -1,0 +1,17 @@
+{
+  "name": "Extra Hearts",
+  "category": "lidgazcraft:gear",
+  "icon": "solonion:food_book",
+  "sortnum": 29,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "solonion:food_book",
+      "text": "Every $(l)20 different foods$() you eat gives +1 heart, up to +20 hearts. They stay when you die. The $(item)Food Book$() shows your list and the next heart."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The last hearts need foods from other dimensions and later tiers.$(br2)Lunchbags and lunchboxes hold food and pick the meal that helps most.$(br2)Note: extra max health counts toward the gear score that scales mobs."
+    }
+  ]
+}

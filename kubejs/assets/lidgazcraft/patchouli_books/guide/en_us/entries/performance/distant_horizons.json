@@ -1,0 +1,12 @@
+{
+  "name": "Distant Horizons",
+  "category": "lidgazcraft:performance",
+  "icon": "minecraft:spyglass",
+  "sortnum": 43,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Distant Horizons$() draws far-away terrain. It is your choice: the pack is balanced and tested to run well $(o)without$() it.$(br2)If your game stutters, lower its distance or turn its rendering off in its settings (the button on the Video Settings screen)."
+    }
+  ]
+}

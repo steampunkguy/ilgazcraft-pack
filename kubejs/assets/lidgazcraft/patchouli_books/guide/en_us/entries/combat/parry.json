@@ -1,0 +1,25 @@
+{
+  "name": "Parry",
+  "category": "lidgazcraft:combat",
+  "icon": "minecraft:shield",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:shield",
+      "text": "Press $(l)Parry$() (Caps Lock) while holding a $(item)weapon or a shield$(). It opens a 0.6 s window."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every hit a shield could stop that lands in the window does no damage, from any direction, so one press can parry several attackers.$(br2)Each parried attacker is $(l)stunned for 2 s$(): it can't move or hit. Players get a 1 s stun. Bosses are not stunned."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Arrows and other projectiles fly back the way you look, and become yours.$(br2)Falls, magic, fire and anything else a shield can't block go through."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each parried hit costs 1 durability. Cooldown: 0.8 s from each press. A clang means it worked; a whoosh means the window closed empty."
+    }
+  ]
+}

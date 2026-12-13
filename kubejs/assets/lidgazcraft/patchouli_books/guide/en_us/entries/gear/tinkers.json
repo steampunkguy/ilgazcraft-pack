@@ -1,0 +1,20 @@
+{
+  "name": "Tinkers Levelling",
+  "category": "lidgazcraft:gear",
+  "icon": "tconstruct:pickaxe",
+  "sortnum": 27,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every Tinkers tool, weapon, armor piece and shield earns XP from use and $(l)levels up$().$(br2)The level cap rises with your tier: 3 at Tiers 0-1, 5 at 2-3, 7 at 4, 9 at 5-6, 12 at 7-8. At the cap, XP waits until your tier rises."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each level-up gives one pick, claimed with $(l)/tinkerlevel$() (the chat message has buttons): +1 upgrade slot, +1 defense slot, or +1 Veteran (stats). Levels 5 and 10 add an ability slot.$(br2)A netherite-tier pick gains a mining level at tool level 6, 9 and 12."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "There are many extra Tinkers materials: one for nearly every metal in the pack, from cast iron up to fireite, stronger the later its tier."
+    }
+  ]
+}

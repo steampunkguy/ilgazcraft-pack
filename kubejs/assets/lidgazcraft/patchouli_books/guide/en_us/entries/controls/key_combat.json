@@ -1,0 +1,16 @@
+{
+  "name": "Combat Keys",
+  "category": "lidgazcraft:controls",
+  "icon": "minecraft:iron_sword",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Caps Lock$(): parry$(li)$(l)Mouse 5$(): dodge$(li)$(l)Z$(): class skill$(li)$(l)X$(): cast selected spell$(li)$(l)Alt+S$(): spell wheel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)= / -$(): next / previous spellbook slot$(li)$(l)R$(): reload, abilities, dragon breath$(li)$(l)Alt+C$(): chest armor ability$(li)$(l)Y$(): helmet ability"
+    }
+  ]
+}

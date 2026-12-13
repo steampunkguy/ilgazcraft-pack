@@ -1,0 +1,20 @@
+{
+  "name": "Wandering Traders",
+  "category": "lidgazcraft:economy",
+  "icon": "minecraft:emerald",
+  "sortnum": 33,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wandering traders are reworked. Each rolls $(l)six offers paid in coins$(), scaled to the nearest player's tier:$(li)a sapling and a crop seed"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)an enchanted book$(li)two gate materials of a tier you already have$(li)a supply (pearls, blaze rods, golden apple, XP...)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "At Tier 1 they sell supplies instead of materials.$(br2)They never sell a locked tier's material, so they help you catch up on a route you skipped, not jump ahead."
+    }
+  ]
+}
