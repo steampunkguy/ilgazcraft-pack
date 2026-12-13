@@ -7,6 +7,6 @@ slideshow-meta {
   x = 0
   y = 0
   duration = 8.0
-  fadespeed = 1.0
-  randomize = false
+  fadespeed = 200.0
+  randomize = true
 }

@@ -11,8 +11,8 @@
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 3,
-                "max": 9
+                "min": 2,
+                "max": 6
               }
             }
           ],
@@ -75,7 +75,7 @@
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
-                "max": 3
+                "max": 2
               }
             }
           ],
@@ -90,7 +90,7 @@
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
-                "max": 3
+                "max": 2
               }
             }
           ],
@@ -102,11 +102,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
+              "count": 1
             }
           ],
           "name": "minecraft:diamond",
@@ -117,11 +113,7 @@
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
+              "count": 1
             }
           ],
           "name": "minecraft:emerald",
@@ -134,8 +126,8 @@
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
+                "min": 1,
+                "max": 3
               }
             }
           ],
@@ -495,38 +487,38 @@
         {
           "type": "minecraft:loot_table",
           "value": "thaumaturge:chests/treasure_rare",
-          "weight": 156
+          "weight": 35
         },
         {
           "type": "minecraft:loot_table",
           "value": "thaumaturge:chests/treasure_uncommon",
-          "weight": 78
+          "weight": 17
         },
         {
           "type": "minecraft:loot_table",
           "value": "minecraft:chests/ancient_city",
-          "weight": 78
+          "weight": 17
         },
         {
           "type": "minecraft:loot_table",
           "value": "minecraft:chests/woodland_mansion",
-          "weight": 78
+          "weight": 17
         },
         {
           "type": "minecraft:loot_table",
           "value": "minecraft:chests/trial_chambers/reward_ominous",
-          "weight": 39
+          "weight": 9
         },
         {
           "type": "minecraft:loot_table",
           "value": "minecraft:chests/stronghold_corridor",
-          "weight": 39
+          "weight": 9
         }
       ],
       "rolls": {
         "type": "minecraft:uniform",
-        "min": 6.0,
-        "max": 9.0
+        "min": 3.0,
+        "max": 5.0
       }
     },
     {

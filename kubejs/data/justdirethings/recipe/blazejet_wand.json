@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "justdirethings",
+  "key": {
+    "b": {
+      "item": "justdirethings:blazegold_ingot"
+    },
+    "i": {
+      "item": "justdirethings:ferricore_ingot"
+    },
+    "T": {
+      "item": "modern_industrialization:analog_circuit"
+    }
+  },
+  "pattern": [
+    "  b",
+    " i ",
+    "T  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "justdirethings:blazejet_wand"
+  }
+}

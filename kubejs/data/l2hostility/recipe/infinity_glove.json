@@ -14,38 +14,9 @@
     "I": {
       "item": "l2hostility:chaos_ingot"
     },
-    "Z": [
-      {
-        "item": "nuclearcraft:extreme_ingot"
-      },
-      {
-        "item": "nuclearcraft:thermoconducting_ingot"
-      },
-      {
-        "item": "evolvedmekanism:quantum_control_circuit"
-      },
-      {
-        "item": "nuclearcraft:basic_processor"
-      },
-      {
-        "item": "eternal_starlight:golem_steel_ingot"
-      },
-      {
-        "item": "eternal_starlight:aethersent_ingot"
-      },
-      {
-        "item": "eternal_starlight:thermal_springstone"
-      },
-      {
-        "item": "eternal_starlight:starcore"
-      },
-      {
-        "item": "eternal_starlight:tenacious_petal"
-      },
-      {
-        "item": "ntmspace:raw_australium"
-      }
-    ]
+    "Z": {
+      "item": "eternal_starlight:thermal_springstone"
+    }
   },
   "pattern": [
     "BAB",

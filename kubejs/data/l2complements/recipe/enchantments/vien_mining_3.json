@@ -16,47 +16,9 @@
     "E": {
       "item": "minecraft:redstone"
     },
-    "Z": [
-      {
-        "item": "botania:manasteel_ingot"
-      },
-      {
-        "item": "botania:rune_mana"
-      },
-      {
-        "item": "botania:terrasteel_ingot"
-      },
-      {
-        "item": "forbidden_arcanus:deorum_ingot"
-      },
-      {
-        "item": "modern_industrialization:analog_circuit"
-      },
-      {
-        "item": "modern_industrialization:electronic_circuit"
-      },
-      {
-        "item": "modern_industrialization:motor"
-      },
-      {
-        "item": "occultism:afrit_essence"
-      },
-      {
-        "item": "tfmg:capacitor"
-      },
-      {
-        "item": "tfmg:transistor"
-      },
-      {
-        "item": "thaumaturge:mechanism_simple"
-      },
-      {
-        "item": "twilightforest:ironwood_ingot"
-      },
-      {
-        "item": "twilightforest:naga_scale"
-      }
-    ]
+    "Z": {
+      "tag": "c:ingots/manasteel"
+    }
   },
   "pattern": [
     "EZE",
