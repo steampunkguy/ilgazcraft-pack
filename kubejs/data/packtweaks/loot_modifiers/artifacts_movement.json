@@ -1,0 +1,155 @@
+{
+  "type": "artifacts:roll_loot_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "undergarden:undergarden"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "deeperdarker:otherside"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "minecraft:the_end"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "macabre:the_pit"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "macabre:limbo"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "nuclearcraft:wasteland"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "thaumaturge_tinkerer:bedrock"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "mahoutsukai:reality_marble"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "thaumaturge:outer_lands"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "eternal_starlight:starlight"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:orbit"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:mun"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:minmus"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:duna"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:ike"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:moho"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:eve"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:dres"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:laythe"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:tekto"
+          }
+        },
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "dimension": "ntmspace:thatmo"
+          }
+        }
+      ]
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "minecraft:match_tool",
+        "predicate": {}
+      }
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "minecraft:player"
+      }
+    },
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.06
+    }
+  ],
+  "lootTable": "packtweaks:artifacts_movement"
+}

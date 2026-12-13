@@ -16158,7 +16158,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "24d4b3cddbb6902e46b63caa57ed1fb8b8642584538288b5ad631941e4597cbe"
+hash = "4f9c60114ceef91acf23e7f304bf2dc331c94b0ee04bf1a00bff3f186a359fc8"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -16170,7 +16170,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "7cbb9455db62237bdf8d47a9a03bf781f999f3862f56f18f8ca6e7bbcd3879ab"
+hash = "75dad851cf04395a4f70c3377bb7638ba3f841132ca2cafdd394919767cdb513"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -19214,7 +19214,7 @@ hash = "d2e3111c3d24349f03e091bb67bdccc5b3c84295d7e100bfce008cd698881c4f"
 
 [[files]]
 file = "config/relics/relics/amphibian_boot.yaml"
-hash = "11920b5485534f1a9a1787424b2c6ea6aec4a7ace805e65660f3d7877ea0b327"
+hash = "3bf8507a9d41a0df2875a6cf38f162f069963f2ee8c43582413252297708df5c"
 
 [[files]]
 file = "config/relics/relics/aqua_walker.yaml"
@@ -19258,7 +19258,7 @@ hash = "9f7d2794eb15d03f1fa8743c00daba40a592db99c8f152302019e561622827c8"
 
 [[files]]
 file = "config/relics/relics/ice_skates.yaml"
-hash = "1df61efe54188b1e302247129462c562ceb69ada8492ce4f10eef48da75d69c4"
+hash = "1cfd4239de51c0e2ef55a6a91f4e3932720513efae91299d6da6d849c06bb588"
 
 [[files]]
 file = "config/relics/relics/infinity_ham.yaml"
@@ -19326,7 +19326,7 @@ hash = "89933c0f94b9d4ec12798c61081441a74bfcaccd61a821d395ea96c642fad78f"
 
 [[files]]
 file = "config/relics/relics/springy_boot.yaml"
-hash = "549eda906098b905f9d7651fef177de6748dafc369a2efbaa34d6f4897e1c4f3"
+hash = "caa7ff9d430ff7244f32b79c7487dc986268192cefc3092613482fa8ad59f033"
 
 [[files]]
 file = "config/relics/relics/wool_mitten.yaml"
@@ -21383,6 +21383,34 @@ hash = "abe4d77001a498bea5e4bfa28721fbcd92b541c6c0227a77caa750c43076546a"
 [[files]]
 file = "kubejs/data/ars_zero/worldgen/structure_set/necropolis.json"
 hash = "52941730d9e571a95aab0b54ae786b81c97a7ca0c9dcf93849e257a591d1261b"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/items/aqua_dashers.json"
+hash = "090e1d47693d08c9c71bb65bd643df056b4f9348d31c3348a4649181673ec453"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/items/bunny_hoppers.json"
+hash = "cb1c627af167beafeab53babbeb0252d2abe975020f027cd036364edb1a5349c"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/items/cloud_in_a_bottle.json"
+hash = "ba3009f2b4da5e36a360b022a773ad0b6d865db7b64a6bc9d7a1067fc215a73d"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/items/flippers.json"
+hash = "bf3ec990d465a141c6bdf0efe045a4d6461fa465474cca83a00d7f0c69dc4d5b"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/items/helium_flamingo.json"
+hash = "97806273a773816d93b12e03755367fce94d5e4166b6672bc7c033dbdc7fb1dd"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/items/running_shoes.json"
+hash = "e8e0870ff9dd8d9eba3f15b9675e5e0f69f130c828717ba349aa867a19119065"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/items/strider_shoes.json"
+hash = "9cae995fe8215fe85c4982df8ea55243a62f1a34416cebf4d1414f37f2cbaac1"
 
 [[files]]
 file = "kubejs/data/astralsorcery/recipe/altar/altar_luminance.json"
@@ -29926,7 +29954,7 @@ hash = "5c2b54520fb466609e0f4f0f4d7412bdaa6f2445ea78dc6190a699a36a6378f3"
 
 [[files]]
 file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "3e200332079083336c8a5c233b7219d613f1a54f760f4e36f20d61a66616d3c8"
+hash = "2b8f80c58439f592a9ed1cdf6d3ea372eb7b7382724fcee767b3d949cf3ed41f"
 
 [[files]]
 file = "kubejs/data/neovitae/recipe/ara_vitae.json"
@@ -31749,6 +31777,10 @@ file = "kubejs/data/packtweaks/lithostitched/worldgen_modifier/veil_only.json"
 hash = "a3d943eb487ce6d3937408d4985525ba1a0813cecd5df3683a49263747819b6f"
 
 [[files]]
+file = "kubejs/data/packtweaks/loot_modifiers/artifacts_movement.json"
+hash = "070ec74aa0682422c7959a7f1efc206f9c3dc548c1d62ae23d2a319fdeb48459"
+
+[[files]]
 file = "kubejs/data/packtweaks/loot_modifiers/boss_drops/block_factorys_bosses_infernal_dragon.json"
 hash = "371fd5e30c109a52cb672071ceefffe3c04266e10768a4bdf1da8f32a9ba96b3"
 
@@ -31787,6 +31819,10 @@ hash = "8caa750caa53268e40cca4e94b7169256f24c0f383aa3f131d84f2834caa45a8"
 [[files]]
 file = "kubejs/data/packtweaks/loot_modifiers/chance_cube_chests.json"
 hash = "942e729a45e0bb3d94f26bfa95c1778251a07bfab4d30049d8cfc229b667ba3f"
+
+[[files]]
+file = "kubejs/data/packtweaks/loot_table/artifacts_movement.json"
+hash = "065e3ae0ec0641a124fce36aa043815ecf46a54237e173eff913ba8f747c7ce7"
 
 [[files]]
 file = "kubejs/data/packtweaks/loot_table/boss_drops/block_factorys_bosses_infernal_dragon.json"
