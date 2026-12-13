@@ -798,11 +798,11 @@ hash = "b4ce4d99b37a679b372fd2d5c34113f0b79adfe67a5b830e4fb5a20f47951278"
 
 [[files]]
 file = "config/almostunified/tags.json"
-hash = "a172447d515f5922da671af3633a35345a1df10dd93e637b6a7c38dff6fc5248"
+hash = "d6a38dc1b524e3c13964f060d2ec19c6f04fdd944c4e821e3c4791f854ab198c"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "31773ca3037d89db1c1eea04f4ae24fac0f7504def1d036e76909211e18b4ed4"
+hash = "ab3961ee1b9e8b611e5e412002040812fd0f4773357c5b32531f6d5fb6cac953"
 
 [[files]]
 file = "config/antarchy/.config_generation"
@@ -3298,11 +3298,11 @@ hash = "4e644f8324221022aed71d39b3d56a6cd189d5bd3f67c4aa72b889fb208421da"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
-hash = "7141ee94f52289bcf62d3568411435530dab414fbc75141de9fb4292bd32248b"
+hash = "a9aed9c05d7ad2be6d6155769bb633cb1a4f5097e2f6bb03a53bdde3b9b57fdf"
 
 [[files]]
 file = "config/block_factorys_bosses-server.toml"
-hash = "ae622dc4e9971b6d47b51ede2458a31a89750eb1454d6a51365de2ea72694b4d"
+hash = "38d8b232f39cafe536469d6160ad37118df7ad6adc8117a6b6ff15a82024527b"
 
 [[files]]
 file = "config/bosses_of_mass_destruction.json5"
@@ -4134,7 +4134,7 @@ hash = "5084c0b3d04797a3b8f07ec6216e25556e012a99356c61cedd9f5fbfca77c7cb"
 
 [[files]]
 file = "config/estrogen/common.json5"
-hash = "62003d966aaa42763e4ec5b55a31b3e0ae965f423cbd530b6cff96a4aa5ea9ee"
+hash = "e8d19c5845a132ae74c1c62f928089921ea57e128c16ae374609f966d1da9f7c"
 
 [[files]]
 file = "config/estrogen/server.json5"
@@ -4474,7 +4474,7 @@ hash = "eb894c6b9c789b8720ac68303d1628551c988865d36e989ce2bb5768bd16d948"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
-hash = "ddeabab122d81fb5a3ee3b078e51e62c4c23331eac26c634bee913fe5d54aae1"
+hash = "25f53079cf1aed3b771180e6082ad582f4c21a604d111b4cbd55d7afb177849b"
 
 [[files]]
 file = "config/ftbessentials.snbt"
@@ -5082,7 +5082,7 @@ hash = "912425e0f8128c386af08b3ffe7caf82b3a01eac44b617e466295d5078696827"
 
 [[files]]
 file = "config/immersiveengineering-server.toml"
-hash = "39970a190320181d13568d0aab0fa3595e263a89bfcaef3a4b3aaf20e0ab2d93"
+hash = "8cd23bbfc519a6e23147005406cec58ce01009e0ba38cfd46687f1a837f1697f"
 
 [[files]]
 file = "config/immersiveengineering-startup.toml"
@@ -7226,7 +7226,7 @@ hash = "a5b02cd5f0c9cce852afe36d9a4fbb7553b781d459e934c99d3dc02b18f93bb7"
 
 [[files]]
 file = "config/packfixes/keymap.txt"
-hash = "91d0627f2a129da299cacb380d24273fa65be4048455b5bfc510391b5a88cf4f"
+hash = "8fb4173269da176cb2ba3f9464ece0df0189e22c6bda7def243d5dec3cf7a8c9"
 
 [[files]]
 file = "config/packperf-common.toml"
@@ -16625,6 +16625,26 @@ file = "kubejs/data/legendary_monsters/worldgen/structure_set/ruined_pyramid.jso
 hash = "4cbede661c6a95b3b3ea31903ee5a82ab068928c5347c6430a2b6a66fa0b0147"
 
 [[files]]
+file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_2.json"
+hash = "83cdd4841cf2131ce36f49cc54083479aaf90b94527da0271dfc383a439c5a86"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_3.json"
+hash = "739043a983200859ee6f73c9681c4fda2c95b3db492819f241ec5ad54133fa28"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_4.json"
+hash = "b54ace56d86fe33ed560826489ae41d27b822bf93554d771c35314ec7bbafe30"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_5.json"
+hash = "f3c3c0391de0020c0d332d3eb55a120d8bae02be572c4c4f85a2ebc1bd3a2832"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_6.json"
+hash = "0756f282c0f88c7bbb97e70d7134dec3e61fe61aeebd36b1b17f8b50e017257b"
+
+[[files]]
 file = "kubejs/data/lightmanscurrency/loot_table/archaeology/village/desert_banker.json"
 hash = "d8aa282d488a7d71ce2d22e57f77b13b9bcae564930c379379320a0686f14a22"
 
@@ -17149,6 +17169,10 @@ file = "kubejs/data/modern_industrialization/data_maps/fluid/fluid_fuels.json"
 hash = "d115ed6b5efea4e31212a8feca266611637e7335af831937704516d90f996056"
 
 [[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_bauxite.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
 file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_lead.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -17166,6 +17190,10 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_uranium.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/neoforge/biome_modifier/ore_generator_bauxite.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
@@ -21295,6 +21323,74 @@ hash = "09b5367251830fe01f6027f9a7f00f8618321113861ec22d59cc8d248ba04c9f"
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/hbm_sellafield_crater.json"
 hash = "ddfc28f5dc32cbdece8a0050902ee30ba3cdc6e8c4553226c1f0a7e96acb1adb"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_aquamarine_shale_ore.json"
+hash = "229a77907684d9b597ce692bc9fb35f842e4c27ef526b4299e8afe05d3cb6470"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_marble_ore.json"
+hash = "cec2c246dff696c4180d0fdf5da9eea79ff87d01edbeb153db8db39ed7d2ecc5"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_rock_crystal_ore.json"
+hash = "6a6e36c8ae007eb39198f1a44b1c73626fc8f81cdace15b898b40490bccb2aef"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/elementalcraft__inert_crystal_ore.json"
+hash = "c659e8cf7d6b5054d3d768d45641137ae16687ac01c6d0261ed56d7c2fa2e6b7"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/evilcraft__add_feature_dark_ore.json"
+hash = "d69990bb0dad32afaca80dbcfafb13851d504fb6ea5efe5edc249893e709beef"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/forbidden_arcanus__add_arcane_crystal_ore.json"
+hash = "157fe0f845376b6700cbdbff9daf5af765cfa405366ba68e5732357058b1e70f"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/goety__add_jade_ore.json"
+hash = "cfdffa39b6119bda35e03cddb22cb553338adbb065a0c223b3b4bb22b1d7ca6a"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/irons_spellbooks__add_mithril_ore.json"
+hash = "6293fae4f0913bebdd3e46abc92338cd70d859444471cb2f6dddfc05945b8e09"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__brilliant_ore.json"
+hash = "dcb801483927930ffeb6d324951dbd527747a627f7d685ccd9b26a29a14c90b7"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__cthonic_gold_ore.json"
+hash = "e0a529936fbc9babb8eec59e192d2d24fa4079e2b95f1f8220dc05570ad78b99"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__deepslate_quartz_geode.json"
+hash = "67a2a16c46463648ac67478d3678f23a278f160191cebbb06d071e4ee29c1716"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__natural_quartz_ore.json"
+hash = "dbfb2bf9ebc9e7b33fe5f7526c4a78351f65468912658d3a3df0051023b0fe5f"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__quartz_geode.json"
+hash = "b572326eea80b69aa6017178e0939f8669a38e45adda8a265a2e8bfda7f34ee3"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__soulstone_ore.json"
+hash = "293a21cbddf83707ff15097a89878edbdcebcf7de94d48b4d65c2fd28e8ed9dc"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/thaumaturge__add_crystals.json"
+hash = "abf1039bab208d945e8f7b2c380e58668861b5d67e2891b9d2dd12889141173a"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/thaumaturge__add_ores.json"
+hash = "671ee63f92235f3b138624363a79d24335d4d27dbb48f66bd891b36f6d2c6427"
+
+[[files]]
+file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/theurgy__add_sal_ammoniac_ore.json"
+hash = "f3b08934759f9a71e4b9e9651adb1a0fed32b1df1330c34511abe09097aa2f03"
 
 [[files]]
 file = "kubejs/data/packtweaks/nuclear_radiation/armor_protection/alexscaves_hazmat_boots.json"
@@ -34913,10 +35009,6 @@ file = "kubejs/server_scripts/planet_hazards.js"
 hash = "9a829f8871faddcb49548dc43ae1d6f08ded2303cf26e9a860c2f1a6072ab4a5"
 
 [[files]]
-file = "kubejs/server_scripts/starting_backpack.js"
-hash = "c99ab54f4fd7cb8dc3d3eefba012ac7a74c886caac07d2548dac85ffb2df4ca4"
-
-[[files]]
 file = "kubejs/server_scripts/tier_locks.js"
 hash = "5bba9b8a65619643eb59674e1745f783d2658045188de67602e42f97b496f591"
 
@@ -36407,7 +36499,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "46e33d3c4bb99afd510957bbfa4c6935a34112cf4e4d26d51a473d1f99262a9b"
+hash = "3a45de4a3f68e7416b85ff72842501af50efc2f8f14111a40d9fb3eb72a39459"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
@@ -36670,7 +36762,7 @@ metafile = true
 
 [[files]]
 file = "mods/packfixes-1.0.0.jar"
-hash = "2792e2708a9e3541d2881e2e40b0effe07e7f1f9bf2ae03cf79fa8c9b94290cf"
+hash = "c30b4cba8721bebd42d4268460aedec712cf3a8e394cf2798b40d447bb0d4eb9"
 
 [[files]]
 file = "mods/packperf-0.4.21.jar"

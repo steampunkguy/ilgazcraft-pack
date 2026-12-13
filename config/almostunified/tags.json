@@ -7,6 +7,16 @@
     "c:storage_blocks/coal_coke": [
       "modern_industrialization:coke_block",
       "hbm:block_coke_coal"
+    ],
+    "c:nuggets/coal": [
+      "actuallyadditions:tiny_coal",
+      "dndesires:coal_piece",
+      "inventorypets:nugget_coal",
+      "malum:coal_fragment"
+    ],
+    "c:nuggets/charcoal": [
+      "actuallyadditions:tiny_charcoal",
+      "malum:charcoal_fragment"
     ]
   },
   "tag_substitutions": {

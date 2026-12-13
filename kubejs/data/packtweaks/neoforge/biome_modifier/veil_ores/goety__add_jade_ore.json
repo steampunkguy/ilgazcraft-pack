@@ -1,0 +1,29 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "ars_elemental:blazing_forest",
+    "ars_elemental:cascading_forest",
+    "ars_elemental:flourishing_forest",
+    "ars_elemental:vexing_caves",
+    "ars_nouveau:archwood_forest",
+    "ars_zero:blight_forest",
+    "atmospheric:grimwoods",
+    "environmental:blossom_valleys",
+    "evilcraft:degraded",
+    "integrateddynamics:meneglin",
+    "natures_spirit:carnation_fields",
+    "natures_spirit:lavender_fields",
+    "natures_spirit:marigold_meadows",
+    "packtweaks:veil_deep_sea",
+    "packtweaks:veil_river",
+    "packtweaks:veil_sea",
+    "thaumaturge:eerie",
+    "thaumaturge:magical_forest",
+    "thaumaturge:magical_forest_caves",
+    "thaumaturge:tainted_lands",
+    "yungscavebiomes:frosted_caves",
+    "yungscavebiomes:lost_caves"
+  ],
+  "features": "goety:jade_ore",
+  "step": "underground_ores"
+}

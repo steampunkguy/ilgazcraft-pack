@@ -1,0 +1,57 @@
+{
+  "replace": true,
+  "values": [
+    {
+      "id": "botania:manasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "botania:rune_mana",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:deorum_ingot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:analog_circuit",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:electronic_circuit",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:motor",
+      "required": false
+    },
+    {
+      "id": "occultism:afrit_essence",
+      "required": false
+    },
+    {
+      "id": "tfmg:capacitor",
+      "required": false
+    },
+    {
+      "id": "tfmg:transistor",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mechanism_simple",
+      "required": false
+    },
+    {
+      "id": "twilightforest:ironwood_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:naga_scale",
+      "required": false
+    }
+  ]
+}

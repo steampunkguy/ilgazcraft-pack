@@ -3,7 +3,7 @@
     Dash: {
         // Enable dash from the Effect of Estrogen
         // Default: true
-        enabled: true,
+        enabled: false, // off: user asked to remove the dash (playtest 2026-12-12)
         // The multiplier for the dash delta movement
         // Range: 0.0 ~ 100.0
         // Default: 2.0

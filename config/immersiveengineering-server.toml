@@ -446,11 +446,11 @@
 		#The maximum size of a vein. Set to 0 to disable generation
 		# Default: 6
 		# Range: > 0
-		vein_size = 6
+		vein_size = 8
 		#The minimum Y coordinate this ore can spawn at
 		# Default: 32
 		# Range: > -2147483648
-		min_y = 32
+		min_y = -32
 		#The maximum Y coordinate this ore can spawn at
 		# Default: 112
 		# Range: > -2147483648
@@ -458,7 +458,7 @@
 		#The number of veins attempted to be generated per chunk
 		# Default: 16
 		# Range: > 0
-		attempts_per_chunk = 16
+		attempts_per_chunk = 24
 		#Set this to true to allow retro-generation of bauxite Ore.
 		retrogen_enable = false
 

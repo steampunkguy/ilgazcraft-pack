@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "evilcraft:degraded",
+    "packtweaks:veil_sea",
+    "packtweaks:veil_deep_sea",
+    "packtweaks:veil_river"
+  ],
+  "features": "elementalcraft:inert_crystal_ore_middle",
+  "step": "underground_ores"
+}
