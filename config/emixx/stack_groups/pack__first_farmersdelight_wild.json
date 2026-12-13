@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_farmersdelight_wild",
+ "name": "Wild",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:farmersdelight:wild_beetroots",
+  "item:farmersdelight:wild_cabbages",
+  "item:farmersdelight:wild_carrots",
+  "item:farmersdelight:wild_onions",
+  "item:farmersdelight:wild_potatoes",
+  "item:farmersdelight:wild_rice",
+  "item:farmersdelight:wild_tomatoes"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_mekanism_elite",
+ "name": "Elite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:elite_bin",
+  "item:mekanism:elite_combining_factory",
+  "item:mekanism:elite_compressing_factory",
+  "item:mekanism:elite_control_circuit",
+  "item:mekanism:elite_crushing_factory",
+  "item:mekanism:elite_energy_cube",
+  "item:mekanism:elite_enriching_factory",
+  "item:mekanism:elite_induction_cell",
+  "item:mekanism:elite_induction_provider",
+  "item:mekanism:elite_infusing_factory",
+  "item:mekanism:elite_injecting_factory",
+  "item:mekanism:elite_logistical_transporter",
+  "item:mekanism:elite_mechanical_pipe",
+  "item:mekanism:elite_pressurized_tube",
+  "item:mekanism:elite_purifying_factory",
+  "item:mekanism:elite_sawing_factory",
+  "item:mekanism:elite_smelting_factory",
+  "item:mekanism:elite_thermodynamic_conductor",
+  "item:mekanism:elite_tier_installer",
+  "item:mekanism:elite_universal_cable"
+ ]
+}

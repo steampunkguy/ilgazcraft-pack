@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_wariumce_advanced",
+ "name": "Advanced",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:wariumce:advanced_alloy_block",
+  "item:wariumce:advanced_alloy_component",
+  "item:wariumce:advanced_alloy_ingot",
+  "item:wariumce:advanced_alloy_mixture",
+  "item:wariumce:advanced_automatic_rifle_receiver",
+  "item:wariumce:advanced_component",
+  "item:wariumce:advanced_pistol_receiver"
+ ]
+}

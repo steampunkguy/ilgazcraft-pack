@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_chemlib_tin",
+ "name": "Tin",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chemlib:tin_dust",
+  "item:chemlib:tin_ingot",
+  "item:chemlib:tin_metal_block",
+  "item:chemlib:tin_nugget",
+  "item:chemlib:tin_oxide",
+  "item:chemlib:tin_oxide_dust",
+  "item:chemlib:tin_plate",
+  "item:chemlib:tin_sulfate",
+  "item:chemlib:tin_sulfate_dust"
+ ]
+}

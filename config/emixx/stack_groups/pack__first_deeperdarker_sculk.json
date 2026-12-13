@@ -1,0 +1,27 @@
+{
+ "id": "pack:first_deeperdarker_sculk",
+ "name": "Sculk",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:deeperdarker:sculk_bone",
+  "item:deeperdarker:sculk_gleam",
+  "item:deeperdarker:sculk_grime",
+  "item:deeperdarker:sculk_grime_brick_slab",
+  "item:deeperdarker:sculk_grime_brick_stairs",
+  "item:deeperdarker:sculk_grime_brick_wall",
+  "item:deeperdarker:sculk_grime_bricks",
+  "item:deeperdarker:sculk_jaw",
+  "item:deeperdarker:sculk_stone_coal_ore",
+  "item:deeperdarker:sculk_stone_copper_ore",
+  "item:deeperdarker:sculk_stone_diamond_ore",
+  "item:deeperdarker:sculk_stone_emerald_ore",
+  "item:deeperdarker:sculk_stone_gold_ore",
+  "item:deeperdarker:sculk_stone_iron_ore",
+  "item:deeperdarker:sculk_stone_lapis_ore",
+  "item:deeperdarker:sculk_stone_redstone_ore",
+  "item:deeperdarker:sculk_tendrils",
+  "item:deeperdarker:sculk_transmitter",
+  "item:deeperdarker:sculk_vines"
+ ]
+}

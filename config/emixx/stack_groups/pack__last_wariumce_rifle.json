@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_wariumce_rifle",
+ "name": "Rifle",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:wariumce:automatic_rifle",
+  "item:wariumce:battle_rifle",
+  "item:wariumce:breech_rifle",
+  "item:wariumce:burst_rifle",
+  "item:wariumce:lever_rifle",
+  "item:wariumce:scoped_breech_rifle",
+  "item:wariumce:single_shot_rifle"
+ ]
+}

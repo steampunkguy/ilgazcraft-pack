@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_hbm_u235",
+ "name": "U235",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:block_u235",
+  "item:hbm:ingot_u235",
+  "item:hbm:nugget_u235",
+  "item:hbm:rod_dual_u235",
+  "item:hbm:rod_quad_u235",
+  "item:hbm:rod_u235"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:buckets_neovitae",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:neovitae:animated_spiritus_bucket",
+  "item:neovitae:essentia_vitae_bucket",
+  "item:neovitae:liquified_experience_bucket"
+ ]
+}

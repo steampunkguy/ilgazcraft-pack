@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_cyclic_data",
+ "name": "Data",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cyclic:blockstate_data",
+  "item:cyclic:entity_data",
+  "item:cyclic:filter_data",
+  "item:cyclic:fluid_data",
+  "item:cyclic:location_data",
+  "item:cyclic:settings_data",
+  "item:cyclic:shape_data",
+  "item:cyclic:sound_data"
+ ]
+}

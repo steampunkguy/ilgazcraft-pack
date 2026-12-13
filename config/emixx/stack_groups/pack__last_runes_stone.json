@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_runes_stone",
+ "name": "Stone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:runes:arcane_stone",
+  "item:runes:fire_stone",
+  "item:runes:frost_stone",
+  "item:runes:healing_stone",
+  "item:runes:lightning_stone",
+  "item:runes:soul_stone"
+ ]
+}

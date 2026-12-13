@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_undergarden_depthrock",
+ "name": "Depthrock",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:undergarden:depthrock_bed",
+  "item:undergarden:depthrock_cloggrum_ore",
+  "item:undergarden:depthrock_coal_ore",
+  "item:undergarden:depthrock_diamond_ore",
+  "item:undergarden:depthrock_gold_ore",
+  "item:undergarden:depthrock_iron_ore",
+  "item:undergarden:depthrock_pebble",
+  "item:undergarden:depthrock_pot",
+  "item:undergarden:depthrock_regalium_ore",
+  "item:undergarden:depthrock_utherium_ore"
+ ]
+}

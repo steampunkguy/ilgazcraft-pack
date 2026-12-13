@@ -1,0 +1,22 @@
+{
+ "id": "pack:last_create_bricks",
+ "name": "Bricks",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:create:small_andesite_bricks",
+  "item:create:small_asurine_bricks",
+  "item:create:small_calcite_bricks",
+  "item:create:small_crimsite_bricks",
+  "item:create:small_deepslate_bricks",
+  "item:create:small_diorite_bricks",
+  "item:create:small_dripstone_bricks",
+  "item:create:small_granite_bricks",
+  "item:create:small_limestone_bricks",
+  "item:create:small_ochrum_bricks",
+  "item:create:small_scorchia_bricks",
+  "item:create:small_scoria_bricks",
+  "item:create:small_tuff_bricks",
+  "item:create:small_veridium_bricks"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_hbm_laser",
+ "name": "Laser crystal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:laser_crystal_bale",
+  "item:hbm:laser_crystal_bismuth",
+  "item:hbm:laser_crystal_cmb",
+  "item:hbm:laser_crystal_co2",
+  "item:hbm:laser_crystal_digamma",
+  "item:hbm:laser_crystal_dnt"
+ ]
+}

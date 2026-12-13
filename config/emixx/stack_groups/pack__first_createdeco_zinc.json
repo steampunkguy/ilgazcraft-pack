@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_createdeco_zinc",
+ "name": "Zinc",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createdeco:zinc_bars",
+  "item:createdeco:zinc_bars_overlay",
+  "item:createdeco:zinc_catwalk",
+  "item:createdeco:zinc_catwalk_railing",
+  "item:createdeco:zinc_catwalk_stairs",
+  "item:createdeco:zinc_coin",
+  "item:createdeco:zinc_coinstack",
+  "item:createdeco:zinc_door",
+  "item:createdeco:zinc_hull",
+  "item:createdeco:zinc_ladder",
+  "item:createdeco:zinc_mesh_fence",
+  "item:createdeco:zinc_sheet",
+  "item:createdeco:zinc_sheet_metal",
+  "item:createdeco:zinc_support",
+  "item:createdeco:zinc_support_wedge",
+  "item:createdeco:zinc_trapdoor",
+  "item:createdeco:zinc_window",
+  "item:createdeco:zinc_window_pane"
+ ]
+}

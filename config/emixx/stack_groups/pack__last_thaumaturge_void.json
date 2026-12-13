@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_thaumaturge_void",
+ "name": "Void",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:candle_holder_void",
+  "item:thaumaturge:ingot_void",
+  "item:thaumaturge:metal_void",
+  "item:thaumaturge:nugget_void",
+  "item:thaumaturge:plate_void",
+  "item:thaumaturge:smelter_void"
+ ]
+}

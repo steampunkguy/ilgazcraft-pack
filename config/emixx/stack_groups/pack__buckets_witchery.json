@@ -1,0 +1,10 @@
+{
+ "id": "pack:buckets_witchery",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:witchery:flowing_spirit_bucket",
+  "item:witchery:hollow_tears_bucket"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_hbm_drillbit",
+ "name": "Drillbit",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:drillbit_desh",
+  "item:hbm:drillbit_desh_diamond",
+  "item:hbm:drillbit_ferro",
+  "item:hbm:drillbit_ferro_diamond",
+  "item:hbm:drillbit_hss",
+  "item:hbm:drillbit_hss_diamond",
+  "item:hbm:drillbit_steel",
+  "item:hbm:drillbit_steel_diamond",
+  "item:hbm:drillbit_tcalloy",
+  "item:hbm:drillbit_tcalloy_diamond"
+ ]
+}

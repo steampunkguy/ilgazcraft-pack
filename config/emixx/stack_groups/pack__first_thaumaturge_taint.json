@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_thaumaturge_taint",
+ "name": "Taint",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:taint_crust",
+  "item:thaumaturge:taint_feature",
+  "item:thaumaturge:taint_fibre",
+  "item:thaumaturge:taint_geyser",
+  "item:thaumaturge:taint_log",
+  "item:thaumaturge:taint_rock",
+  "item:thaumaturge:taint_soil",
+  "item:thaumaturge:taint_spore_stalk",
+  "item:thaumaturge:taint_tendril"
+ ]
+}

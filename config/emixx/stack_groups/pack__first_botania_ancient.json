@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_botania_ancient",
+ "name": "Ancient will",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:ancient_will_ahrim",
+  "item:botania:ancient_will_dharok",
+  "item:botania:ancient_will_guthan",
+  "item:botania:ancient_will_karil",
+  "item:botania:ancient_will_torag",
+  "item:botania:ancient_will_verac"
+ ]
+}

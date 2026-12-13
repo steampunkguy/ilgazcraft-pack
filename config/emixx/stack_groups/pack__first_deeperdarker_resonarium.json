@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_deeperdarker_resonarium",
+ "name": "Resonarium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:deeperdarker:resonarium_axe",
+  "item:deeperdarker:resonarium_boots",
+  "item:deeperdarker:resonarium_chestplate",
+  "item:deeperdarker:resonarium_helmet",
+  "item:deeperdarker:resonarium_hoe",
+  "item:deeperdarker:resonarium_leggings",
+  "item:deeperdarker:resonarium_pickaxe",
+  "item:deeperdarker:resonarium_plate",
+  "item:deeperdarker:resonarium_shovel",
+  "item:deeperdarker:resonarium_sword",
+  "item:deeperdarker:resonarium_upgrade_smithing_template"
+ ]
+}

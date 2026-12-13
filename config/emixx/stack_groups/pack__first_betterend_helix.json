@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_betterend_helix",
+ "name": "Helix tree",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:helix_tree_bar_stool",
+  "item:betterend:helix_tree_bark",
+  "item:betterend:helix_tree_chair",
+  "item:betterend:helix_tree_chiseled_bookshelf",
+  "item:betterend:helix_tree_composter",
+  "item:betterend:helix_tree_crafting_table",
+  "item:betterend:helix_tree_gate",
+  "item:betterend:helix_tree_plate",
+  "item:betterend:helix_tree_stripped_bark",
+  "item:betterend:helix_tree_stripped_log",
+  "item:betterend:helix_tree_taburet",
+  "item:betterend:helix_tree_wall"
+ ]
+}

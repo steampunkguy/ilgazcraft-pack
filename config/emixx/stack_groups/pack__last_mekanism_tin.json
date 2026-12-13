@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_mekanism_tin",
+ "name": "Tin",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:block_raw_tin",
+  "item:mekanism:block_tin",
+  "item:mekanism:dust_tin",
+  "item:mekanism:ingot_tin",
+  "item:mekanism:nugget_tin",
+  "item:mekanism:raw_tin"
+ ]
+}

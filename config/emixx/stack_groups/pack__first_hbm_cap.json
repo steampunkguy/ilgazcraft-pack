@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_hbm_cap",
+ "name": "Cap",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:cap_aluminium",
+  "item:hbm:cap_fritz",
+  "item:hbm:cap_korl",
+  "item:hbm:cap_nuka",
+  "item:hbm:cap_quantum",
+  "item:hbm:cap_rad",
+  "item:hbm:cap_sparkle",
+  "item:hbm:cap_star",
+  "item:hbm:cap_sunset"
+ ]
+}

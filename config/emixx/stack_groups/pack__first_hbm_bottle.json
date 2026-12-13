@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_hbm_bottle",
+ "name": "Bottle",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:bottle_cherry",
+  "item:hbm:bottle_empty",
+  "item:hbm:bottle_mercury",
+  "item:hbm:bottle_nuka",
+  "item:hbm:bottle_opener",
+  "item:hbm:bottle_quantum",
+  "item:hbm:bottle_rad",
+  "item:hbm:bottle_sparkle"
+ ]
+}

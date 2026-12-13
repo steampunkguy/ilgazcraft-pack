@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_ntmspace_nickel",
+ "name": "Nickel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:block_nickel",
+  "item:ntmspace:crystal_nickel",
+  "item:ntmspace:ingot_nickel",
+  "item:ntmspace:nugget_nickel",
+  "item:ntmspace:ore_nickel",
+  "item:ntmspace:plate_nickel",
+  "item:ntmspace:raw_nickel"
+ ]
+}

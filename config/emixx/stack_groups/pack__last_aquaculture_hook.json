@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_aquaculture_hook",
+ "name": "Hook",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aquaculture:diamond_hook",
+  "item:aquaculture:double_hook",
+  "item:aquaculture:gold_hook",
+  "item:aquaculture:heavy_hook",
+  "item:aquaculture:iron_hook",
+  "item:aquaculture:light_hook",
+  "item:aquaculture:nether_star_hook",
+  "item:aquaculture:note_hook",
+  "item:aquaculture:redstone_hook"
+ ]
+}

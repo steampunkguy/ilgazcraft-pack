@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_modern_industrialization_plutonium",
+ "name": "Plutonium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:plutonium_battery",
+  "item:modern_industrialization:plutonium_block",
+  "item:modern_industrialization:plutonium_dust",
+  "item:modern_industrialization:plutonium_ingot",
+  "item:modern_industrialization:plutonium_nugget",
+  "item:modern_industrialization:plutonium_tiny_dust"
+ ]
+}

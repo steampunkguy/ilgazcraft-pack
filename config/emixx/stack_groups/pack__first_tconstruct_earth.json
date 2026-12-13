@@ -1,0 +1,27 @@
+{
+ "id": "pack:first_tconstruct_earth",
+ "name": "Earth",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tconstruct:earth_cake",
+  "item:tconstruct:earth_congealed_slime",
+  "item:tconstruct:earth_earth_slime_grass",
+  "item:tconstruct:earth_ender_slime_grass",
+  "item:tconstruct:earth_enderbark_roots",
+  "item:tconstruct:earth_ichor_slime_grass",
+  "item:tconstruct:earth_sky_slime_grass",
+  "item:tconstruct:earth_slime_bottle",
+  "item:tconstruct:earth_slime_crystal",
+  "item:tconstruct:earth_slime_crystal_block",
+  "item:tconstruct:earth_slime_crystal_cluster",
+  "item:tconstruct:earth_slime_dirt",
+  "item:tconstruct:earth_slime_fern",
+  "item:tconstruct:earth_slime_grass_seeds",
+  "item:tconstruct:earth_slime_leaves",
+  "item:tconstruct:earth_slime_sapling",
+  "item:tconstruct:earth_slime_tall_grass",
+  "item:tconstruct:earth_staff",
+  "item:tconstruct:earth_vanilla_slime_grass"
+ ]
+}

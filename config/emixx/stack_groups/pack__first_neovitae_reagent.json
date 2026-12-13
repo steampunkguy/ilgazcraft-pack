@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_neovitae_reagent",
+ "name": "Reagent",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:reagent_air",
+  "item:neovitae:reagent_binding",
+  "item:neovitae:reagent_blood_light",
+  "item:neovitae:reagent_fast_miner",
+  "item:neovitae:reagent_frost",
+  "item:neovitae:reagent_growth",
+  "item:neovitae:reagent_holding",
+  "item:neovitae:reagent_lava",
+  "item:neovitae:reagent_magnetism",
+  "item:neovitae:reagent_phantom_bridge",
+  "item:neovitae:reagent_sight",
+  "item:neovitae:reagent_suppression",
+  "item:neovitae:reagent_teleposition",
+  "item:neovitae:reagent_void",
+  "item:neovitae:reagent_water"
+ ]
+}

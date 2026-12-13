@@ -1,0 +1,24 @@
+{
+ "id": "pack:first_chemlib_magnesium",
+ "name": "Magnesium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chemlib:magnesium_carbonate",
+  "item:chemlib:magnesium_carbonate_dust",
+  "item:chemlib:magnesium_chloride",
+  "item:chemlib:magnesium_chloride_dust",
+  "item:chemlib:magnesium_dust",
+  "item:chemlib:magnesium_hydroxide",
+  "item:chemlib:magnesium_hydroxide_dust",
+  "item:chemlib:magnesium_ingot",
+  "item:chemlib:magnesium_metal_block",
+  "item:chemlib:magnesium_nitrate",
+  "item:chemlib:magnesium_nitrate_dust",
+  "item:chemlib:magnesium_nugget",
+  "item:chemlib:magnesium_oxide",
+  "item:chemlib:magnesium_oxide_dust",
+  "item:chemlib:magnesium_plate",
+  "item:chemlib:magnesium_sulfate"
+ ]
+}

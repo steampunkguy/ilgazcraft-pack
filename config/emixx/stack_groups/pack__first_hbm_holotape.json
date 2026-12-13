@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_hbm_holotape",
+ "name": "Holotape",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:holotape_damaged",
+  "item:hbm:holotape_image_holo_challenge",
+  "item:hbm:holotape_image_holo_digamma",
+  "item:hbm:holotape_image_holo_f3_iv",
+  "item:hbm:holotape_image_holo_f3_rc",
+  "item:hbm:holotape_image_holo_f3_wm",
+  "item:hbm:holotape_image_holo_fe_corridor",
+  "item:hbm:holotape_image_holo_fe_hall",
+  "item:hbm:holotape_image_holo_fe_server",
+  "item:hbm:holotape_image_holo_feh_dome",
+  "item:hbm:holotape_image_holo_feh_lsc",
+  "item:hbm:holotape_image_holo_nv_bm",
+  "item:hbm:holotape_image_holo_nv_crater",
+  "item:hbm:holotape_image_holo_nv_divide",
+  "item:hbm:holotape_image_holo_o_1",
+  "item:hbm:holotape_image_holo_o_2",
+  "item:hbm:holotape_image_holo_o_3",
+  "item:hbm:holotape_image_holo_restored"
+ ]
+}

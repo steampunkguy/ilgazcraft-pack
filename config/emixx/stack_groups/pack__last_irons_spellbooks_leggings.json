@@ -1,0 +1,19 @@
+{
+ "id": "pack:last_irons_spellbooks_leggings",
+ "name": "Leggings",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:irons_spellbooks:cryomancer_leggings",
+  "item:irons_spellbooks:cultist_leggings",
+  "item:irons_spellbooks:electromancer_leggings",
+  "item:irons_spellbooks:netherite_mage_leggings",
+  "item:irons_spellbooks:plagued_leggings",
+  "item:irons_spellbooks:priest_leggings",
+  "item:irons_spellbooks:pumpkin_leggings",
+  "item:irons_spellbooks:pyromancer_leggings",
+  "item:irons_spellbooks:shadowwalker_leggings",
+  "item:irons_spellbooks:wandering_magician_leggings",
+  "item:irons_spellbooks:wizard_leggings"
+ ]
+}

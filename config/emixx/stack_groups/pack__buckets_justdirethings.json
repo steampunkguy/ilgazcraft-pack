@@ -1,0 +1,19 @@
+{
+ "id": "pack:buckets_justdirethings",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:justdirethings:polymorphic_fluid_bucket",
+  "item:justdirethings:portal_fluid_bucket",
+  "item:justdirethings:refined_t2_fluid_bucket",
+  "item:justdirethings:refined_t3_fluid_bucket",
+  "item:justdirethings:refined_t4_fluid_bucket",
+  "item:justdirethings:time_fluid_bucket",
+  "item:justdirethings:unrefined_t2_fluid_bucket",
+  "item:justdirethings:unrefined_t3_fluid_bucket",
+  "item:justdirethings:unrefined_t4_fluid_bucket",
+  "item:justdirethings:unstable_portal_fluid_bucket",
+  "item:justdirethings:xp_fluid_bucket"
+ ]
+}

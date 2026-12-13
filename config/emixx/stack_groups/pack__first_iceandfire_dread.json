@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_iceandfire_dread",
+ "name": "Dread",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:iceandfire:dread_key",
+  "item:iceandfire:dread_knight_sword",
+  "item:iceandfire:dread_queen_staff",
+  "item:iceandfire:dread_queen_sword",
+  "item:iceandfire:dread_shard",
+  "item:iceandfire:dread_spawner",
+  "item:iceandfire:dread_stone_bricks_chiseled",
+  "item:iceandfire:dread_stone_bricks_cracked",
+  "item:iceandfire:dread_stone_bricks_mossy",
+  "item:iceandfire:dread_stone_face",
+  "item:iceandfire:dread_stone_tile",
+  "item:iceandfire:dread_sword",
+  "item:iceandfire:dread_torch"
+ ]
+}

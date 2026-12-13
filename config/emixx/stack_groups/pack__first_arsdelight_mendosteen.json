@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_arsdelight_mendosteen",
+ "name": "Mendosteen",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:arsdelight:mendosteen_chicken",
+  "item:arsdelight:mendosteen_crate",
+  "item:arsdelight:mendosteen_hornbeer",
+  "item:arsdelight:mendosteen_jelly",
+  "item:arsdelight:mendosteen_pie",
+  "item:arsdelight:mendosteen_pie_slice",
+  "item:arsdelight:mendosteen_tea"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_macabre_grass",
+ "name": "Grass",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:double_blood_grass",
+  "item:macabre:mass_grass",
+  "item:macabre:molten_grass",
+  "item:macabre:rigor_grass",
+  "item:macabre:small_dried_grass",
+  "item:macabre:tall_dried_grass",
+  "item:macabre:waste_grass"
+ ]
+}

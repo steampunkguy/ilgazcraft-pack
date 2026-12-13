@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_apotheosis_sigil",
+ "name": "Sigil of",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:apotheosis:sigil_of_enhancement",
+  "item:apotheosis:sigil_of_malice",
+  "item:apotheosis:sigil_of_rebirth",
+  "item:apotheosis:sigil_of_socketing",
+  "item:apotheosis:sigil_of_supremacy",
+  "item:apotheosis:sigil_of_unnaming",
+  "item:apotheosis:sigil_of_withdrawal"
+ ]
+}

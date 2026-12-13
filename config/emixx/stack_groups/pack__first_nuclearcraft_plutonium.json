@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_nuclearcraft_plutonium",
+ "name": "Plutonium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:plutonium_238_ni",
+  "item:nuclearcraft:plutonium_238_ox",
+  "item:nuclearcraft:plutonium_238_za",
+  "item:nuclearcraft:plutonium_239_ni",
+  "item:nuclearcraft:plutonium_239_ox",
+  "item:nuclearcraft:plutonium_239_za",
+  "item:nuclearcraft:plutonium_241_ni",
+  "item:nuclearcraft:plutonium_241_ox",
+  "item:nuclearcraft:plutonium_241_za",
+  "item:nuclearcraft:plutonium_242_ni",
+  "item:nuclearcraft:plutonium_242_ox",
+  "item:nuclearcraft:plutonium_242_za",
+  "item:nuclearcraft:plutonium_rtg",
+  "item:nuclearcraft:plutonium_spallation_waste"
+ ]
+}

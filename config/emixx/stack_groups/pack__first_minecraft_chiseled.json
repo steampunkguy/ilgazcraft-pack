@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_minecraft_chiseled",
+ "name": "Chiseled",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:minecraft:chiseled_bookshelf",
+  "item:minecraft:chiseled_copper",
+  "item:minecraft:chiseled_deepslate",
+  "item:minecraft:chiseled_nether_bricks",
+  "item:minecraft:chiseled_quartz_block",
+  "item:minecraft:chiseled_stone_bricks",
+  "item:minecraft:chiseled_tuff_bricks"
+ ]
+}

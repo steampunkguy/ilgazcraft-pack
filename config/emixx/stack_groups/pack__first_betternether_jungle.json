@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_betternether_jungle",
+ "name": "Jungle",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betternether:jungle_bar_stool",
+  "item:betternether:jungle_chair",
+  "item:betternether:jungle_grass",
+  "item:betternether:jungle_moss",
+  "item:betternether:jungle_plant",
+  "item:betternether:jungle_taburet"
+ ]
+}

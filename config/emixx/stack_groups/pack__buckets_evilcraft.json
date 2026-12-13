@@ -1,0 +1,11 @@
+{
+ "id": "pack:buckets_evilcraft",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:evilcraft:bucket_blood",
+  "item:evilcraft:bucket_eternal_water",
+  "item:evilcraft:bucket_poison"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_draconicevolution_draconic",
+ "name": "Draconic",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:draconicevolution:draconic_axe",
+  "item:draconicevolution:draconic_bow",
+  "item:draconicevolution:draconic_capacitor",
+  "item:draconicevolution:draconic_chestpiece",
+  "item:draconicevolution:draconic_energy_core",
+  "item:draconicevolution:draconic_hoe",
+  "item:draconicevolution:draconic_io_crystal",
+  "item:draconicevolution:draconic_pickaxe",
+  "item:draconicevolution:draconic_relay_crystal",
+  "item:draconicevolution:draconic_shovel",
+  "item:draconicevolution:draconic_staff",
+  "item:draconicevolution:draconic_sword",
+  "item:draconicevolution:draconic_wireless_crystal"
+ ]
+}

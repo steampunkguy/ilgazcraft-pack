@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_immersiveengineering_armor",
+ "name": "Armor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:armor_faraday_boots",
+  "item:immersiveengineering:armor_faraday_chestplate",
+  "item:immersiveengineering:armor_faraday_helmet",
+  "item:immersiveengineering:armor_faraday_leggings",
+  "item:immersiveengineering:armor_steel_boots",
+  "item:immersiveengineering:armor_steel_chestplate",
+  "item:immersiveengineering:armor_steel_helmet",
+  "item:immersiveengineering:armor_steel_leggings"
+ ]
+}

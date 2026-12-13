@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_sophisticatedstorage_advanced",
+ "name": "Advanced",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:sophisticatedstorage:advanced_alchemy_upgrade",
+  "item:sophisticatedstorage:advanced_compacting_upgrade",
+  "item:sophisticatedstorage:advanced_feeding_upgrade",
+  "item:sophisticatedstorage:advanced_filter_upgrade",
+  "item:sophisticatedstorage:advanced_hopper_upgrade",
+  "item:sophisticatedstorage:advanced_jukebox_upgrade",
+  "item:sophisticatedstorage:advanced_magnet_upgrade",
+  "item:sophisticatedstorage:advanced_pickup_upgrade",
+  "item:sophisticatedstorage:advanced_pump_upgrade",
+  "item:sophisticatedstorage:advanced_void_upgrade"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "pack:last_hbm_titanium",
+ "name": "Titanium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:blade_titanium",
+  "item:hbm:blades_titanium",
+  "item:hbm:block_titanium",
+  "item:hbm:drill_titanium",
+  "item:hbm:fins_quad_titanium",
+  "item:hbm:ingot_titanium",
+  "item:hbm:nugget_raw_titanium",
+  "item:hbm:ore_titanium",
+  "item:hbm:plate_armor_titanium",
+  "item:hbm:plate_cast_titanium",
+  "item:hbm:plate_titanium",
+  "item:hbm:plate_welded_titanium",
+  "item:hbm:raw_titanium",
+  "item:hbm:turbine_titanium"
+ ]
+}

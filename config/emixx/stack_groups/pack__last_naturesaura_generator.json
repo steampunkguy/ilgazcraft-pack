@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_naturesaura_generator",
+ "name": "Generator",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:naturesaura:animal_generator",
+  "item:naturesaura:chorus_generator",
+  "item:naturesaura:firework_generator",
+  "item:naturesaura:flower_generator",
+  "item:naturesaura:moss_generator",
+  "item:naturesaura:oak_generator",
+  "item:naturesaura:potion_generator",
+  "item:naturesaura:projectile_generator",
+  "item:naturesaura:slime_split_generator"
+ ]
+}

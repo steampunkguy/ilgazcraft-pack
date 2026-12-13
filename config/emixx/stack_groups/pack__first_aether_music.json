@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_aether_music",
+ "name": "Music disc",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aether:music_disc_aether_tune",
+  "item:aether:music_disc_ascending_dawn",
+  "item:aether:music_disc_chinchilla",
+  "item:aether:music_disc_high",
+  "item:aether:music_disc_klepto",
+  "item:aether:music_disc_sliders_wrath"
+ ]
+}

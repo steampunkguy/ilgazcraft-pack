@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_oritech_platinum",
+ "name": "Platinum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:oritech:platinum_block",
+  "item:oritech:platinum_clump",
+  "item:oritech:platinum_dust",
+  "item:oritech:platinum_gem",
+  "item:oritech:platinum_ingot",
+  "item:oritech:platinum_nugget"
+ ]
+}

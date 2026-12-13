@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_twilightforest_giant",
+ "name": "Giant",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightforest:giant_cobblestone",
+  "item:twilightforest:giant_leaves",
+  "item:twilightforest:giant_log",
+  "item:twilightforest:giant_obsidian",
+  "item:twilightforest:giant_pickaxe",
+  "item:twilightforest:giant_sword"
+ ]
+}

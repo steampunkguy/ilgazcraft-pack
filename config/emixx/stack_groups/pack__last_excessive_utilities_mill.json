@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_excessive_utilities_mill",
+ "name": "Mill",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:excessive_utilities:dragon_egg_mill",
+  "item:excessive_utilities:fire_mill",
+  "item:excessive_utilities:lava_mill",
+  "item:excessive_utilities:manual_mill",
+  "item:excessive_utilities:water_mill",
+  "item:excessive_utilities:wind_mill"
+ ]
+}

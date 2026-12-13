@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_antarchy_rockite",
+ "name": "Rockite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:antarchy:rockite_coal_ore",
+  "item:antarchy:rockite_copper_ore",
+  "item:antarchy:rockite_diamond_ore",
+  "item:antarchy:rockite_gold_ore",
+  "item:antarchy:rockite_iron_ore",
+  "item:antarchy:rockite_lapis_ore",
+  "item:antarchy:rockite_redstone_ore",
+  "item:antarchy:rockite_titanium_ore",
+  "item:antarchy:rockite_uranium_ore"
+ ]
+}

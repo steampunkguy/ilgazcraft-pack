@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_hbm_conveyor",
+ "name": "Conveyor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:conveyor_chute",
+  "item:hbm:conveyor_double",
+  "item:hbm:conveyor_express",
+  "item:hbm:conveyor_lift",
+  "item:hbm:conveyor_triple",
+  "item:hbm:conveyor_wand_double",
+  "item:hbm:conveyor_wand_express",
+  "item:hbm:conveyor_wand_regular",
+  "item:hbm:conveyor_wand_triple"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_expandeddelight_sweet",
+ "name": "Sweet",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:expandeddelight:sweet_berry_jelly",
+  "item:expandeddelight:sweet_berry_jelly_sandwich",
+  "item:expandeddelight:sweet_berry_juice",
+  "item:expandeddelight:sweet_potato",
+  "item:expandeddelight:sweet_potato_casserole",
+  "item:expandeddelight:sweet_potato_crate",
+  "item:expandeddelight:sweet_potato_salad",
+  "item:expandeddelight:sweet_roll"
+ ]
+}

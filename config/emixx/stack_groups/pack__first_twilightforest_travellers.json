@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_twilightforest_travellers",
+ "name": "Travellers",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightforest:travellers_belt",
+  "item:twilightforest:travellers_boots",
+  "item:twilightforest:travellers_gloves",
+  "item:twilightforest:travellers_goggles",
+  "item:twilightforest:travellers_vest",
+  "item:twilightforest:travellers_wings"
+ ]
+}

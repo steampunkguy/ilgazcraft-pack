@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_modern_industrialization_platinum",
+ "name": "Platinum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:platinum_block",
+  "item:modern_industrialization:platinum_cable",
+  "item:modern_industrialization:platinum_double_ingot",
+  "item:modern_industrialization:platinum_dust",
+  "item:modern_industrialization:platinum_fine_wire",
+  "item:modern_industrialization:platinum_hot_ingot",
+  "item:modern_industrialization:platinum_ingot",
+  "item:modern_industrialization:platinum_nugget",
+  "item:modern_industrialization:platinum_ore",
+  "item:modern_industrialization:platinum_plate",
+  "item:modern_industrialization:platinum_tiny_dust",
+  "item:modern_industrialization:platinum_wire"
+ ]
+}

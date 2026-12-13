@@ -1,0 +1,10 @@
+{
+ "id": "pack:buckets_create",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:create:chocolate_bucket",
+  "item:create:honey_bucket"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_culturaldelights_avocado",
+ "name": "Avocado",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:culturaldelights:avocado_crate",
+  "item:culturaldelights:avocado_leaves",
+  "item:culturaldelights:avocado_log",
+  "item:culturaldelights:avocado_pit",
+  "item:culturaldelights:avocado_sapling",
+  "item:culturaldelights:avocado_toast",
+  "item:culturaldelights:avocado_wood"
+ ]
+}

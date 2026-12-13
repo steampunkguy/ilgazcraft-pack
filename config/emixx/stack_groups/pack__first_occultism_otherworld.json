@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_occultism_otherworld",
+ "name": "Otherworld",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:occultism:otherworld_ashes",
+  "item:occultism:otherworld_essence",
+  "item:occultism:otherworld_goggles",
+  "item:occultism:otherworld_leaves",
+  "item:occultism:otherworld_leaves_natural",
+  "item:occultism:otherworld_log",
+  "item:occultism:otherworld_log_natural",
+  "item:occultism:otherworld_sapling",
+  "item:occultism:otherworld_sapling_natural",
+  "item:occultism:otherworld_wood",
+  "item:occultism:spawn_egg/otherworld_bird"
+ ]
+}

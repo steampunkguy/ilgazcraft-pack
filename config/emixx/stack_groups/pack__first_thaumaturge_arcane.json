@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_thaumaturge_arcane",
+ "name": "Arcane",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:arcane_armor_trim_smithing_template",
+  "item:thaumaturge:arcane_bore",
+  "item:thaumaturge:arcane_door",
+  "item:thaumaturge:arcane_ear",
+  "item:thaumaturge:arcane_ear_toggle",
+  "item:thaumaturge:arcane_grindstone",
+  "item:thaumaturge:arcane_key_gold",
+  "item:thaumaturge:arcane_key_iron",
+  "item:thaumaturge:arcane_pressure_plate",
+  "item:thaumaturge:arcane_workbench",
+  "item:thaumaturge:arcane_workbench_charger"
+ ]
+}

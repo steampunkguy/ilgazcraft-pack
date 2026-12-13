@@ -1,0 +1,22 @@
+{
+ "id": "pack:last_malum_impetus",
+ "name": "Impetus",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:malum:alchemical_impetus",
+  "item:malum:aluminum_impetus",
+  "item:malum:cobalt_impetus",
+  "item:malum:copper_impetus",
+  "item:malum:gold_impetus",
+  "item:malum:iron_impetus",
+  "item:malum:lead_impetus",
+  "item:malum:nickel_impetus",
+  "item:malum:osmium_impetus",
+  "item:malum:silver_impetus",
+  "item:malum:tin_impetus",
+  "item:malum:uranium_impetus",
+  "item:malum:zephyr_impetus",
+  "item:malum:zinc_impetus"
+ ]
+}

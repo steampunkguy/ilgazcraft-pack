@@ -1,0 +1,19 @@
+{
+ "id": "pack:last_macabre_stone",
+ "name": "Stone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:dry_stone",
+  "item:macabre:expanded_stone",
+  "item:macabre:hard_stone",
+  "item:macabre:kidney_stone",
+  "item:macabre:moist_stone",
+  "item:macabre:mold_stone",
+  "item:macabre:molded_stone",
+  "item:macabre:molted_stone",
+  "item:macabre:molten_stone",
+  "item:macabre:weak_stone",
+  "item:macabre:wet_stone"
+ ]
+}

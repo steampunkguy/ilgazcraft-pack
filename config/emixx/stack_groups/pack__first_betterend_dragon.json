@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_betterend_dragon",
+ "name": "Dragon",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:dragon_bone_block",
+  "item:betterend:dragon_bone_slab",
+  "item:betterend:dragon_bone_stairs",
+  "item:betterend:dragon_tree_bar_stool",
+  "item:betterend:dragon_tree_bark",
+  "item:betterend:dragon_tree_chair",
+  "item:betterend:dragon_tree_chiseled_bookshelf",
+  "item:betterend:dragon_tree_composter",
+  "item:betterend:dragon_tree_crafting_table",
+  "item:betterend:dragon_tree_gate",
+  "item:betterend:dragon_tree_plate",
+  "item:betterend:dragon_tree_stripped_bark",
+  "item:betterend:dragon_tree_stripped_log",
+  "item:betterend:dragon_tree_taburet",
+  "item:betterend:dragon_tree_wall"
+ ]
+}

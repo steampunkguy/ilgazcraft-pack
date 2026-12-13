@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_naturesaura_depth",
+ "name": "Depth",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:naturesaura:depth_axe",
+  "item:naturesaura:depth_chest",
+  "item:naturesaura:depth_helmet",
+  "item:naturesaura:depth_hoe",
+  "item:naturesaura:depth_ingot",
+  "item:naturesaura:depth_ingot_block",
+  "item:naturesaura:depth_pants",
+  "item:naturesaura:depth_pickaxe",
+  "item:naturesaura:depth_shoes",
+  "item:naturesaura:depth_shovel",
+  "item:naturesaura:depth_sword"
+ ]
+}

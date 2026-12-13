@@ -1,0 +1,31 @@
+{
+ "id": "pack:first_excessive_utilities_ender",
+ "name": "Ender",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:excessive_utilities:ender_collector",
+  "item:excessive_utilities:ender_core",
+  "item:excessive_utilities:ender_flux_crystal",
+  "item:excessive_utilities:ender_generator",
+  "item:excessive_utilities:ender_infused_obsidian",
+  "item:excessive_utilities:ender_lily",
+  "item:excessive_utilities:ender_marker",
+  "item:excessive_utilities:ender_porcupine",
+  "item:excessive_utilities:ender_quarry",
+  "item:excessive_utilities:ender_quarry_fortune_three_upgrade",
+  "item:excessive_utilities:ender_quarry_fortune_two_upgrade",
+  "item:excessive_utilities:ender_quarry_fortune_upgrade",
+  "item:excessive_utilities:ender_quarry_silk_touch_upgrade",
+  "item:excessive_utilities:ender_quarry_speed_three_upgrade",
+  "item:excessive_utilities:ender_quarry_speed_two_upgrade",
+  "item:excessive_utilities:ender_quarry_speed_upgrade",
+  "item:excessive_utilities:ender_quarry_upgrade_base",
+  "item:excessive_utilities:ender_quarry_world_hole_upgrade",
+  "item:excessive_utilities:ender_receiver",
+  "item:excessive_utilities:ender_sand_alloy",
+  "item:excessive_utilities:ender_shard",
+  "item:excessive_utilities:ender_thermic_pump",
+  "item:excessive_utilities:ender_transmitter"
+ ]
+}

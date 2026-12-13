@@ -1,0 +1,31 @@
+{
+ "id": "pack:first_immersiveengineering_toolupgrade",
+ "name": "Toolupgrade",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:toolupgrade_buzzsaw_spareblades",
+  "item:immersiveengineering:toolupgrade_chemthrower_focus",
+  "item:immersiveengineering:toolupgrade_chemthrower_multitank",
+  "item:immersiveengineering:toolupgrade_drill_capacity",
+  "item:immersiveengineering:toolupgrade_drill_damage",
+  "item:immersiveengineering:toolupgrade_drill_fortune",
+  "item:immersiveengineering:toolupgrade_drill_lube",
+  "item:immersiveengineering:toolupgrade_drill_waterproof",
+  "item:immersiveengineering:toolupgrade_powerpack_antenna",
+  "item:immersiveengineering:toolupgrade_powerpack_induction",
+  "item:immersiveengineering:toolupgrade_powerpack_magnet",
+  "item:immersiveengineering:toolupgrade_powerpack_tesla",
+  "item:immersiveengineering:toolupgrade_railgun_capacitors",
+  "item:immersiveengineering:toolupgrade_railgun_scope",
+  "item:immersiveengineering:toolupgrade_revolver_bayonet",
+  "item:immersiveengineering:toolupgrade_revolver_electro",
+  "item:immersiveengineering:toolupgrade_revolver_magazine",
+  "item:immersiveengineering:toolupgrade_shield_flash",
+  "item:immersiveengineering:toolupgrade_shield_magnet",
+  "item:immersiveengineering:toolupgrade_shield_shock",
+  "item:immersiveengineering:toolupgrade_skyhook_insulation",
+  "item:immersiveengineering:toolupgrade_skyhook_mace",
+  "item:immersiveengineering:toolupgrade_skyhook_slope"
+ ]
+}

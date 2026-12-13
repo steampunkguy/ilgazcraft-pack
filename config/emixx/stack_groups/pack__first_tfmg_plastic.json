@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_tfmg_plastic",
+ "name": "Plastic",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tfmg:plastic_block",
+  "item:tfmg:plastic_fluid_valve",
+  "item:tfmg:plastic_mechanical_pump",
+  "item:tfmg:plastic_pipe",
+  "item:tfmg:plastic_sheet",
+  "item:tfmg:plastic_smart_fluid_pipe"
+ ]
+}

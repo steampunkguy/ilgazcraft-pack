@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_macabre_valamon",
+ "name": "Valamon",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:valamon_armor_boots",
+  "item:macabre:valamon_armor_chestplate",
+  "item:macabre:valamon_armor_helmet",
+  "item:macabre:valamon_armor_leggings",
+  "item:macabre:valamon_axe",
+  "item:macabre:valamon_gut_whip",
+  "item:macabre:valamon_heart",
+  "item:macabre:valamon_pack",
+  "item:macabre:valamon_sickle",
+  "item:macabre:valamon_trophy"
+ ]
+}

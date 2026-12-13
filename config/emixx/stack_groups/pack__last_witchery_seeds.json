@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_witchery_seeds",
+ "name": "Seeds",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:witchery:belladonna_seeds",
+  "item:witchery:mandrake_seeds",
+  "item:witchery:snowbell_seeds",
+  "item:witchery:water_artichoke_seeds",
+  "item:witchery:wolfsbane_seeds",
+  "item:witchery:wormwood_seeds"
+ ]
+}

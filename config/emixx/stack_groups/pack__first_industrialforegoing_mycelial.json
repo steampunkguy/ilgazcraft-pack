@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_industrialforegoing_mycelial",
+ "name": "Mycelial",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:industrialforegoing:mycelial_crimed",
+  "item:industrialforegoing:mycelial_culinary",
+  "item:industrialforegoing:mycelial_death",
+  "item:industrialforegoing:mycelial_disenchantment",
+  "item:industrialforegoing:mycelial_ender",
+  "item:industrialforegoing:mycelial_explosive",
+  "item:industrialforegoing:mycelial_frosty",
+  "item:industrialforegoing:mycelial_furnace",
+  "item:industrialforegoing:mycelial_halitosis",
+  "item:industrialforegoing:mycelial_magma",
+  "item:industrialforegoing:mycelial_meatallurgic",
+  "item:industrialforegoing:mycelial_netherstar",
+  "item:industrialforegoing:mycelial_pink",
+  "item:industrialforegoing:mycelial_potion",
+  "item:industrialforegoing:mycelial_reactor",
+  "item:industrialforegoing:mycelial_rocket",
+  "item:industrialforegoing:mycelial_slimey"
+ ]
+}

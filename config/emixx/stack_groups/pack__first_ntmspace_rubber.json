@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_ntmspace_rubber",
+ "name": "Rubber",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:rubber_farmland",
+  "item:ntmspace:rubber_grass",
+  "item:ntmspace:rubber_leaves",
+  "item:ntmspace:rubber_plant",
+  "item:ntmspace:rubber_plant_fern",
+  "item:ntmspace:rubber_plant_shrub",
+  "item:ntmspace:rubber_silt",
+  "item:ntmspace:rubber_tall",
+  "item:ntmspace:rubber_tall_bush",
+  "item:ntmspace:rubber_tall_flower"
+ ]
+}

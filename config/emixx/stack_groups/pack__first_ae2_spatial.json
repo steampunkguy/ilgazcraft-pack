@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_ae2_spatial",
+ "name": "Spatial",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ae2:spatial_anchor",
+  "item:ae2:spatial_cell_component_128",
+  "item:ae2:spatial_cell_component_16",
+  "item:ae2:spatial_cell_component_2",
+  "item:ae2:spatial_io_port",
+  "item:ae2:spatial_pylon",
+  "item:ae2:spatial_storage_cell_128",
+  "item:ae2:spatial_storage_cell_16",
+  "item:ae2:spatial_storage_cell_2"
+ ]
+}

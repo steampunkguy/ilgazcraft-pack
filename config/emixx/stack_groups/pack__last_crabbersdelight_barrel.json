@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_crabbersdelight_barrel",
+ "name": "Barrel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:crabbersdelight:clam_barrel",
+  "item:crabbersdelight:clawster_barrel",
+  "item:crabbersdelight:cod_barrel",
+  "item:crabbersdelight:frog_leg_barrel",
+  "item:crabbersdelight:glow_squid_barrel",
+  "item:crabbersdelight:pufferfish_barrel",
+  "item:crabbersdelight:salmon_barrel",
+  "item:crabbersdelight:shrimp_barrel",
+  "item:crabbersdelight:squid_barrel",
+  "item:crabbersdelight:tropical_fish_barrel"
+ ]
+}

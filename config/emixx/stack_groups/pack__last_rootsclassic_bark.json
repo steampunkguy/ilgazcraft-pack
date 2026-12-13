@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_rootsclassic_bark",
+ "name": "Bark",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:rootsclassic:acacia_bark",
+  "item:rootsclassic:birch_bark",
+  "item:rootsclassic:dark_oak_bark",
+  "item:rootsclassic:jungle_bark",
+  "item:rootsclassic:oak_bark",
+  "item:rootsclassic:spruce_bark"
+ ]
+}

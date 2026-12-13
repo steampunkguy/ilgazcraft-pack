@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_iceandfire_tide",
+ "name": "Tide",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:iceandfire:tide_bronze_boots",
+  "item:iceandfire:tide_bronze_chestplate",
+  "item:iceandfire:tide_bronze_helmet",
+  "item:iceandfire:tide_bronze_leggings",
+  "item:iceandfire:tide_deepblue_boots",
+  "item:iceandfire:tide_deepblue_chestplate",
+  "item:iceandfire:tide_deepblue_helmet",
+  "item:iceandfire:tide_deepblue_leggings",
+  "item:iceandfire:tide_teal_boots",
+  "item:iceandfire:tide_teal_chestplate",
+  "item:iceandfire:tide_teal_helmet",
+  "item:iceandfire:tide_teal_leggings",
+  "item:iceandfire:tide_trident",
+  "item:iceandfire:tide_trident_inventory"
+ ]
+}

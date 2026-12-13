@@ -1,0 +1,24 @@
+{
+ "id": "pack:last_excessive_utilities_generator",
+ "name": "Generator",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:excessive_utilities:culinary_generator",
+  "item:excessive_utilities:death_generator",
+  "item:excessive_utilities:disenchantment_generator",
+  "item:excessive_utilities:explosive_generator",
+  "item:excessive_utilities:frosty_generator",
+  "item:excessive_utilities:furnace_generator",
+  "item:excessive_utilities:halitosis_generator",
+  "item:excessive_utilities:heated_redstone_generator",
+  "item:excessive_utilities:magmatic_generator",
+  "item:excessive_utilities:nether_star_generator",
+  "item:excessive_utilities:overclocked_generator",
+  "item:excessive_utilities:pink_generator",
+  "item:excessive_utilities:potion_generator",
+  "item:excessive_utilities:rainbow_generator",
+  "item:excessive_utilities:slimy_generator",
+  "item:excessive_utilities:survivalist_generator"
+ ]
+}

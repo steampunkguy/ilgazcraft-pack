@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_sophisticatedstorage_basic",
+ "name": "Basic",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:sophisticatedstorage:basic_tier_upgrade",
+  "item:sophisticatedstorage:basic_to_copper_tier_upgrade",
+  "item:sophisticatedstorage:basic_to_diamond_tier_upgrade",
+  "item:sophisticatedstorage:basic_to_gold_tier_upgrade",
+  "item:sophisticatedstorage:basic_to_iron_tier_upgrade",
+  "item:sophisticatedstorage:basic_to_netherite_tier_upgrade"
+ ]
+}

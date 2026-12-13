@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_createdeco_iron",
+ "name": "Iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createdeco:iron_bars_overlay",
+  "item:createdeco:iron_catwalk",
+  "item:createdeco:iron_catwalk_railing",
+  "item:createdeco:iron_catwalk_stairs",
+  "item:createdeco:iron_coin",
+  "item:createdeco:iron_coinstack",
+  "item:createdeco:iron_hull",
+  "item:createdeco:iron_ladder",
+  "item:createdeco:iron_mesh_fence",
+  "item:createdeco:iron_sheet_metal",
+  "item:createdeco:iron_support",
+  "item:createdeco:iron_support_wedge",
+  "item:createdeco:iron_window",
+  "item:createdeco:iron_window_pane"
+ ]
+}

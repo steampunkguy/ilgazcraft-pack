@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_betterend_moss",
+ "name": "Moss",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:bulb_moss",
+  "item:betterend:creeping_moss",
+  "item:betterend:crystal_moss",
+  "item:betterend:cyan_moss",
+  "item:betterend:jungle_moss",
+  "item:betterend:pink_moss",
+  "item:betterend:tail_moss",
+  "item:betterend:twisted_moss",
+  "item:betterend:twisted_umbrella_moss"
+ ]
+}

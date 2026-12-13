@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_crabbersdelight_crab",
+ "name": "Crab",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:crabbersdelight:crab_barrel",
+  "item:crabbersdelight:crab_cakes",
+  "item:crabbersdelight:crab_claw",
+  "item:crabbersdelight:crab_legs",
+  "item:crabbersdelight:crab_spawn_egg",
+  "item:crabbersdelight:crab_trap"
+ ]
+}

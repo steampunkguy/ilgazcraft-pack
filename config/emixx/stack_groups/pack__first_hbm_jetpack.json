@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_hbm_jetpack",
+ "name": "Jetpack",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:jetpack_boost",
+  "item:hbm:jetpack_break",
+  "item:hbm:jetpack_fly",
+  "item:hbm:jetpack_glider",
+  "item:hbm:jetpack_modular",
+  "item:hbm:jetpack_part_extension_tanks",
+  "item:hbm:jetpack_part_stabilizer",
+  "item:hbm:jetpack_part_thruster_large",
+  "item:hbm:jetpack_part_thrusters",
+  "item:hbm:jetpack_part_wings",
+  "item:hbm:jetpack_vector"
+ ]
+}

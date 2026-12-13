@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_envirocore_kyronite",
+ "name": "Kyronite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:envirocore:kyronite_boule",
+  "item:envirocore:kyronite_brick",
+  "item:envirocore:kyronite_crystal",
+  "item:envirocore:kyronite_frame",
+  "item:envirocore:kyronite_interconnect",
+  "item:envirocore:kyronite_polished_slab",
+  "item:envirocore:kyronite_polished_stairs",
+  "item:envirocore:kyronite_powder",
+  "item:envirocore:kyronite_tile",
+  "item:envirocore:kyronite_wafer"
+ ]
+}

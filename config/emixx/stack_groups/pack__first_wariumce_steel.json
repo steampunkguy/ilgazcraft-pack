@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_wariumce_steel",
+ "name": "Steel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:wariumce:steel_block",
+  "item:wariumce:steel_component",
+  "item:wariumce:steel_crushing_wheel",
+  "item:wariumce:steel_cylinder",
+  "item:wariumce:steel_door",
+  "item:wariumce:steel_gear",
+  "item:wariumce:steel_ingot",
+  "item:wariumce:steel_optic",
+  "item:wariumce:steel_spring",
+  "item:wariumce:steel_trapdoor",
+  "item:wariumce:steel_truss",
+  "item:wariumce:steel_tube",
+  "item:wariumce:steel_wire"
+ ]
+}

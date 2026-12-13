@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_dndecor_pillar",
+ "name": "Pillar",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:dndecor:amethyst_pillar",
+  "item:dndecor:basalt_pillar",
+  "item:dndecor:blackstone_pillar",
+  "item:dndecor:dolomite_pillar",
+  "item:dndecor:gabbro_pillar",
+  "item:dndecor:netherrack_pillar",
+  "item:dndecor:packed_mud_pillar",
+  "item:dndecor:stone_pillar",
+  "item:dndecor:weathered_limestone_pillar"
+ ]
+}

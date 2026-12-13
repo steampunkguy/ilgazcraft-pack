@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_goety_dirty",
+ "name": "Dirty",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:dirty_chiseled_siltstone",
+  "item:goety:dirty_cobbled_end_stone",
+  "item:goety:dirty_cobbled_end_stone_heavy",
+  "item:goety:dirty_cobbled_siltstone",
+  "item:goety:dirty_end_basalt",
+  "item:goety:dirty_end_limestone",
+  "item:goety:dirty_end_limestone_slight",
+  "item:goety:dirty_end_rock",
+  "item:goety:dirty_ominous_stone",
+  "item:goety:dirty_ominous_stone_bricks",
+  "item:goety:dirty_ominous_stone_bricks_heavy",
+  "item:goety:dirty_ominous_stone_bricks_slight",
+  "item:goety:dirty_ominous_stone_pavement",
+  "item:goety:dirty_ominous_stone_pavement_heavy",
+  "item:goety:dirty_ominous_stone_slight",
+  "item:goety:dirty_ominous_stone_tiles",
+  "item:goety:dirty_ominous_stone_tiles_heavy",
+  "item:goety:dirty_ominous_stone_tiles_slight",
+  "item:goety:dirty_siltstone",
+  "item:goety:dirty_siltstone_heavy"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_nuclearcraft_americium",
+ "name": "Americium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:americium_241",
+  "item:nuclearcraft:americium_241_ni",
+  "item:nuclearcraft:americium_241_ox",
+  "item:nuclearcraft:americium_241_za",
+  "item:nuclearcraft:americium_242",
+  "item:nuclearcraft:americium_242_ni",
+  "item:nuclearcraft:americium_242_ox",
+  "item:nuclearcraft:americium_242_za",
+  "item:nuclearcraft:americium_243",
+  "item:nuclearcraft:americium_243_ni",
+  "item:nuclearcraft:americium_243_ox",
+  "item:nuclearcraft:americium_243_za",
+  "item:nuclearcraft:americium_rtg",
+  "item:nuclearcraft:americium_spallation_waste"
+ ]
+}

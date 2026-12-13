@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_create_thaumaturgy_void",
+ "name": "Void",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:create_thaumaturgy:void_bars",
+  "item:create_thaumaturgy:void_bracket",
+  "item:create_thaumaturgy:void_catwalk",
+  "item:create_thaumaturgy:void_chain",
+  "item:create_thaumaturgy:void_door",
+  "item:create_thaumaturgy:void_drain",
+  "item:create_thaumaturgy:void_girder",
+  "item:create_thaumaturgy:void_grate",
+  "item:create_thaumaturgy:void_gyroscopic_stabiliser",
+  "item:create_thaumaturgy:void_ladder",
+  "item:create_thaumaturgy:void_metal_gearbox",
+  "item:create_thaumaturgy:void_scaffolding",
+  "item:create_thaumaturgy:void_sconce",
+  "item:create_thaumaturgy:void_siphon_plate",
+  "item:create_thaumaturgy:void_support",
+  "item:create_thaumaturgy:void_trapdoor",
+  "item:create_thaumaturgy:void_vis_lamp"
+ ]
+}

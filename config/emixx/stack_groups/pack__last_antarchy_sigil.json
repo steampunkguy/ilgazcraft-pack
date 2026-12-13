@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_antarchy_sigil",
+ "name": "Glimmer sigil",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:antarchy:alpha_mantis_glimmer_sigil",
+  "item:antarchy:brutalfly_glimmer_sigil",
+  "item:antarchy:emperor_scorpion_glimmer_sigil",
+  "item:antarchy:hercules_beetle_glimmer_sigil",
+  "item:antarchy:king_glimmer_sigil",
+  "item:antarchy:kraken_glimmer_sigil",
+  "item:antarchy:queen_glimmer_sigil",
+  "item:antarchy:toreterror_glimmer_sigil"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_thaumaturge_void",
+ "name": "Void",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:void_axe",
+  "item:thaumaturge:void_boots",
+  "item:thaumaturge:void_chest",
+  "item:thaumaturge:void_helm",
+  "item:thaumaturge:void_hoe",
+  "item:thaumaturge:void_legs",
+  "item:thaumaturge:void_pickaxe",
+  "item:thaumaturge:void_robe_chest",
+  "item:thaumaturge:void_robe_helm",
+  "item:thaumaturge:void_robe_legs",
+  "item:thaumaturge:void_seed",
+  "item:thaumaturge:void_shield",
+  "item:thaumaturge:void_shovel",
+  "item:thaumaturge:void_siphon",
+  "item:thaumaturge:void_sword"
+ ]
+}

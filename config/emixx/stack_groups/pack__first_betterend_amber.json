@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_betterend_amber",
+ "name": "Amber",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:amber_block",
+  "item:betterend:amber_gem",
+  "item:betterend:amber_grass",
+  "item:betterend:amber_moss",
+  "item:betterend:amber_moss_path",
+  "item:betterend:amber_ore",
+  "item:betterend:amber_root_raw",
+  "item:betterend:amber_root_seed"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_actuallyadditions_crystal",
+ "name": "Crystal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:actuallyadditions:diamatine_crystal",
+  "item:actuallyadditions:emeradic_crystal",
+  "item:actuallyadditions:enori_crystal",
+  "item:actuallyadditions:palis_crystal",
+  "item:actuallyadditions:restonia_crystal",
+  "item:actuallyadditions:void_crystal"
+ ]
+}

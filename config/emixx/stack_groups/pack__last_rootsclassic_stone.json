@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_rootsclassic_stone",
+ "name": "Standing stone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:rootsclassic:accelerator_standing_stone",
+  "item:rootsclassic:aesthetic_standing_stone",
+  "item:rootsclassic:attuned_standing_stone",
+  "item:rootsclassic:entangler_standing_stone",
+  "item:rootsclassic:grower_standing_stone",
+  "item:rootsclassic:healer_standing_stone",
+  "item:rootsclassic:igniter_standing_stone",
+  "item:rootsclassic:mundane_standing_stone",
+  "item:rootsclassic:repulsor_standing_stone",
+  "item:rootsclassic:vacuum_standing_stone"
+ ]
+}

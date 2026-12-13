@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_goetydelight_roast",
+ "name": "Roast",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goetydelight:roast_laowang",
+  "item:goetydelight:roast_laowang_block",
+  "item:goetydelight:roast_laowang_ear",
+  "item:goetydelight:roast_laowang_feet",
+  "item:goetydelight:roast_laowang_head",
+  "item:goetydelight:roast_laowang_leg",
+  "item:goetydelight:roast_spider_egg"
+ ]
+}

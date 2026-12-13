@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_createbigcannons_cast",
+ "name": "Cast iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createbigcannons:cast_iron_autocannon_barrel",
+  "item:createbigcannons:cast_iron_autocannon_breech",
+  "item:createbigcannons:cast_iron_autocannon_breech_extractor",
+  "item:createbigcannons:cast_iron_autocannon_recoil_spring",
+  "item:createbigcannons:cast_iron_block",
+  "item:createbigcannons:cast_iron_cannon_barrel",
+  "item:createbigcannons:cast_iron_cannon_chamber",
+  "item:createbigcannons:cast_iron_cannon_end",
+  "item:createbigcannons:cast_iron_ingot",
+  "item:createbigcannons:cast_iron_nugget",
+  "item:createbigcannons:cast_iron_quickfiring_breech",
+  "item:createbigcannons:cast_iron_sliding_breech",
+  "item:createbigcannons:cast_iron_sliding_breechblock"
+ ]
+}

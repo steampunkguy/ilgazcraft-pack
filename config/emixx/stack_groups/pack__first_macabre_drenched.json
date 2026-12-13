@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_macabre_drenched",
+ "name": "Drenched",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:drenched_axe",
+  "item:macabre:drenched_boomerang",
+  "item:macabre:drenched_dagger",
+  "item:macabre:drenched_gate",
+  "item:macabre:drenched_hoe",
+  "item:macabre:drenched_mace",
+  "item:macabre:drenched_pickaxe",
+  "item:macabre:drenched_shovel",
+  "item:macabre:drenched_slabs",
+  "item:macabre:drenched_spear",
+  "item:macabre:drenched_stick",
+  "item:macabre:drenched_sword"
+ ]
+}

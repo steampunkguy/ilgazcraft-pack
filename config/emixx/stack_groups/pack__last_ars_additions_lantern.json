@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_ars_additions_lantern",
+ "name": "Lantern",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_additions:archwood_lantern",
+  "item:ars_additions:archwood_magelight_lantern",
+  "item:ars_additions:golden_lantern",
+  "item:ars_additions:golden_magelight_lantern",
+  "item:ars_additions:magelight_lantern",
+  "item:ars_additions:soul_magelight_lantern"
+ ]
+}

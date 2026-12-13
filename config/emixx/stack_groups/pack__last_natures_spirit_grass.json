@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_natures_spirit_grass",
+ "name": "Grass",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:natures_spirit:beach_grass",
+  "item:natures_spirit:frigid_grass",
+  "item:natures_spirit:melic_grass",
+  "item:natures_spirit:oat_grass",
+  "item:natures_spirit:scorched_grass",
+  "item:natures_spirit:sedge_grass"
+ ]
+}

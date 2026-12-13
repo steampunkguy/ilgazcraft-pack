@@ -1,0 +1,11 @@
+{
+ "id": "pack:buckets_goety",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:goety:end_mineral_bucket",
+  "item:goety:end_mud_bucket",
+  "item:goety:void_bucket"
+ ]
+}

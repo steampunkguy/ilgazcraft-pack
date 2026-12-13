@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_hbm_oil",
+ "name": "Oil",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:oil_detector",
+  "item:hbm:oil_pipe",
+  "item:hbm:oil_spill",
+  "item:hbm:oil_tar_coal",
+  "item:hbm:oil_tar_crack",
+  "item:hbm:oil_tar_crude",
+  "item:hbm:oil_tar_paraffin",
+  "item:hbm:oil_tar_wax",
+  "item:hbm:oil_tar_wood"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_botania_relay",
+ "name": "Relay",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:detector_light_relay",
+  "item:botania:fork_light_relay",
+  "item:botania:light_relay",
+  "item:botania:piston_relay",
+  "item:botania:red_string_relay",
+  "item:botania:toggle_light_relay"
+ ]
+}

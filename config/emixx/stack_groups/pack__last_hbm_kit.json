@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_hbm_kit",
+ "name": "Kit",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:entanglement_kit",
+  "item:hbm:fleija_kit",
+  "item:hbm:gadget_kit",
+  "item:hbm:key_kit",
+  "item:hbm:man_kit",
+  "item:hbm:mike_kit",
+  "item:hbm:multi_kit",
+  "item:hbm:prototype_kit",
+  "item:hbm:solinium_kit",
+  "item:hbm:tsar_kit"
+ ]
+}

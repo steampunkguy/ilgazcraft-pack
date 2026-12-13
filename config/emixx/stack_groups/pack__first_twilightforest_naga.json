@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_twilightforest_naga",
+ "name": "Naga",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightforest:naga_banner_pattern",
+  "item:twilightforest:naga_boss_spawner",
+  "item:twilightforest:naga_chestplate",
+  "item:twilightforest:naga_courtyard_miniature_structure",
+  "item:twilightforest:naga_leggings",
+  "item:twilightforest:naga_scale",
+  "item:twilightforest:naga_trophy"
+ ]
+}

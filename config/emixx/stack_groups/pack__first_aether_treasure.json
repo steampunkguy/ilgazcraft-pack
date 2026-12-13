@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_aether_treasure",
+ "name": "Treasure",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aether:treasure_chest",
+  "item:aether:treasure_doorway_angelic_stone",
+  "item:aether:treasure_doorway_carved_stone",
+  "item:aether:treasure_doorway_hellfire_stone",
+  "item:aether:treasure_doorway_light_angelic_stone",
+  "item:aether:treasure_doorway_light_hellfire_stone",
+  "item:aether:treasure_doorway_sentry_stone"
+ ]
+}

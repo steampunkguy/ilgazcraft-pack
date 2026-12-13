@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_hbm_arc",
+ "name": "Arc",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:arc_electrode",
+  "item:hbm:arc_electrode_burnt",
+  "item:hbm:arc_electrode_burnt_desh",
+  "item:hbm:arc_electrode_burnt_lanthanium",
+  "item:hbm:arc_electrode_burnt_saturnite",
+  "item:hbm:arc_electrode_desh",
+  "item:hbm:arc_electrode_graphite",
+  "item:hbm:arc_electrode_lanthanium",
+  "item:hbm:arc_electrode_saturnite"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_immersiveengineering_sheetmetal",
+ "name": "Sheetmetal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:sheetmetal_aluminum",
+  "item:immersiveengineering:sheetmetal_constantan",
+  "item:immersiveengineering:sheetmetal_copper",
+  "item:immersiveengineering:sheetmetal_electrum",
+  "item:immersiveengineering:sheetmetal_gold",
+  "item:immersiveengineering:sheetmetal_iron",
+  "item:immersiveengineering:sheetmetal_lead",
+  "item:immersiveengineering:sheetmetal_nickel",
+  "item:immersiveengineering:sheetmetal_silver",
+  "item:immersiveengineering:sheetmetal_steel",
+  "item:immersiveengineering:sheetmetal_uranium"
+ ]
+}

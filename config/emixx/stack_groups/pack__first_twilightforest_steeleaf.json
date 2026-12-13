@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_twilightforest_steeleaf",
+ "name": "Steeleaf",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightforest:steeleaf_axe",
+  "item:twilightforest:steeleaf_block",
+  "item:twilightforest:steeleaf_boots",
+  "item:twilightforest:steeleaf_chestplate",
+  "item:twilightforest:steeleaf_helmet",
+  "item:twilightforest:steeleaf_hoe",
+  "item:twilightforest:steeleaf_ingot",
+  "item:twilightforest:steeleaf_leggings",
+  "item:twilightforest:steeleaf_pickaxe",
+  "item:twilightforest:steeleaf_shovel",
+  "item:twilightforest:steeleaf_sword"
+ ]
+}

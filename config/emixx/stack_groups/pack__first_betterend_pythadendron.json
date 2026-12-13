@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_betterend_pythadendron",
+ "name": "Pythadendron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:pythadendron_bar_stool",
+  "item:betterend:pythadendron_bark",
+  "item:betterend:pythadendron_chair",
+  "item:betterend:pythadendron_chiseled_bookshelf",
+  "item:betterend:pythadendron_composter",
+  "item:betterend:pythadendron_crafting_table",
+  "item:betterend:pythadendron_gate",
+  "item:betterend:pythadendron_plate",
+  "item:betterend:pythadendron_stripped_bark",
+  "item:betterend:pythadendron_stripped_log",
+  "item:betterend:pythadendron_taburet",
+  "item:betterend:pythadendron_wall"
+ ]
+}

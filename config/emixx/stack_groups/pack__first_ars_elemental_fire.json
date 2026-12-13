@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_ars_elemental_fire",
+ "name": "Fire",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_elemental:fire_bangle",
+  "item:ars_elemental:fire_boots",
+  "item:ars_elemental:fire_boots_heavy",
+  "item:ars_elemental:fire_caster_tome",
+  "item:ars_elemental:fire_chestplate",
+  "item:ars_elemental:fire_focus",
+  "item:ars_elemental:fire_hat",
+  "item:ars_elemental:fire_helmet",
+  "item:ars_elemental:fire_hood",
+  "item:ars_elemental:fire_leggings",
+  "item:ars_elemental:fire_leggings_heavy",
+  "item:ars_elemental:fire_pants",
+  "item:ars_elemental:fire_relay",
+  "item:ars_elemental:fire_robes",
+  "item:ars_elemental:fire_shoes",
+  "item:ars_elemental:fire_tunic",
+  "item:ars_elemental:fire_turret"
+ ]
+}

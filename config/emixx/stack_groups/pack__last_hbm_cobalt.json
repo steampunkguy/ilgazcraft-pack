@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_hbm_cobalt",
+ "name": "Cobalt",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:block_cobalt",
+  "item:hbm:ingot_cobalt",
+  "item:hbm:nugget_cobalt",
+  "item:hbm:ore_cobalt",
+  "item:hbm:ore_meteor_cobalt",
+  "item:hbm:ore_nether_cobalt",
+  "item:hbm:raw_cobalt"
+ ]
+}

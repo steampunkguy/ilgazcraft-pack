@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_malum_spirit",
+ "name": "Spirit",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:malum:aerial_spirit",
+  "item:malum:aqueous_spirit",
+  "item:malum:arcane_spirit",
+  "item:malum:earthen_spirit",
+  "item:malum:eldritch_spirit",
+  "item:malum:infernal_spirit",
+  "item:malum:sacred_spirit",
+  "item:malum:umbral_spirit",
+  "item:malum:wicked_spirit"
+ ]
+}

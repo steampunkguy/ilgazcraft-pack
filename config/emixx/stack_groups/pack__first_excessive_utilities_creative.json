@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_excessive_utilities_creative",
+ "name": "Creative",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:excessive_utilities:creative_builders_wand",
+  "item:excessive_utilities:creative_chest",
+  "item:excessive_utilities:creative_destruction_wand",
+  "item:excessive_utilities:creative_drum",
+  "item:excessive_utilities:creative_energy_source",
+  "item:excessive_utilities:creative_harvest",
+  "item:excessive_utilities:creative_mill",
+  "item:excessive_utilities:creative_upgrade"
+ ]
+}

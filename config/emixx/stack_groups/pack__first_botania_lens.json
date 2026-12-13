@@ -1,0 +1,33 @@
+{
+ "id": "pack:first_botania_lens",
+ "name": "Lens",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:lens_bounce",
+  "item:botania:lens_damage",
+  "item:botania:lens_efficiency",
+  "item:botania:lens_explosive",
+  "item:botania:lens_fire",
+  "item:botania:lens_firework",
+  "item:botania:lens_flare",
+  "item:botania:lens_gravity",
+  "item:botania:lens_influence",
+  "item:botania:lens_light",
+  "item:botania:lens_magnet",
+  "item:botania:lens_messenger",
+  "item:botania:lens_mine",
+  "item:botania:lens_normal",
+  "item:botania:lens_paint",
+  "item:botania:lens_phantom",
+  "item:botania:lens_piston",
+  "item:botania:lens_power",
+  "item:botania:lens_redirect",
+  "item:botania:lens_speed",
+  "item:botania:lens_storm",
+  "item:botania:lens_time",
+  "item:botania:lens_tripwire",
+  "item:botania:lens_warp",
+  "item:botania:lens_weight"
+ ]
+}

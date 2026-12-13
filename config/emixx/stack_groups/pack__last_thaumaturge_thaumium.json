@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_thaumaturge_thaumium",
+ "name": "Thaumium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:candle_holder_thaumium",
+  "item:thaumaturge:ingot_thaumium",
+  "item:thaumaturge:metal_thaumium",
+  "item:thaumaturge:nugget_thaumium",
+  "item:thaumaturge:plate_thaumium",
+  "item:thaumaturge:smelter_thaumium"
+ ]
+}

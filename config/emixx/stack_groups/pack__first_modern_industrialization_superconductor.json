@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_modern_industrialization_superconductor",
+ "name": "Superconductor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:superconductor_cable",
+  "item:modern_industrialization:superconductor_coil",
+  "item:modern_industrialization:superconductor_double_ingot",
+  "item:modern_industrialization:superconductor_dust",
+  "item:modern_industrialization:superconductor_energy_input_hatch",
+  "item:modern_industrialization:superconductor_energy_output_hatch",
+  "item:modern_industrialization:superconductor_ev_transformer",
+  "item:modern_industrialization:superconductor_hot_ingot",
+  "item:modern_industrialization:superconductor_ingot",
+  "item:modern_industrialization:superconductor_nugget",
+  "item:modern_industrialization:superconductor_plate",
+  "item:modern_industrialization:superconductor_storage_unit",
+  "item:modern_industrialization:superconductor_tiny_dust",
+  "item:modern_industrialization:superconductor_wire"
+ ]
+}

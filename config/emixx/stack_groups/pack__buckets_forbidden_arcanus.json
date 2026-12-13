@@ -1,0 +1,13 @@
+{
+ "id": "pack:buckets_forbidden_arcanus",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:forbidden_arcanus:edelwood_bucket",
+  "item:forbidden_arcanus:edelwood_lava_bucket",
+  "item:forbidden_arcanus:edelwood_milk_bucket",
+  "item:forbidden_arcanus:edelwood_powder_snow_bucket",
+  "item:forbidden_arcanus:edelwood_water_bucket"
+ ]
+}

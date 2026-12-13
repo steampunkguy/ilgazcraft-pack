@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_hbm_hev",
+ "name": "Hev",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:hev_battery",
+  "item:hbm:hev_battery_block",
+  "item:hbm:hev_boots",
+  "item:hbm:hev_helmet",
+  "item:hbm:hev_legs",
+  "item:hbm:hev_plate"
+ ]
+}

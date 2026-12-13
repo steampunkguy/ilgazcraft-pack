@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_mekanismgenerators_generator",
+ "name": "Generator",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanismgenerators:advanced_solar_generator",
+  "item:mekanismgenerators:bio_generator",
+  "item:mekanismgenerators:gas_burning_generator",
+  "item:mekanismgenerators:heat_generator",
+  "item:mekanismgenerators:solar_generator",
+  "item:mekanismgenerators:wind_generator"
+ ]
+}

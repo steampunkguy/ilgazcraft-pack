@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_tfmg_lithium",
+ "name": "Lithium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tfmg:lithium_blade",
+  "item:tfmg:lithium_block",
+  "item:tfmg:lithium_charge",
+  "item:tfmg:lithium_ingot",
+  "item:tfmg:lithium_nugget",
+  "item:tfmg:lithium_ore",
+  "item:tfmg:lithium_torch"
+ ]
+}

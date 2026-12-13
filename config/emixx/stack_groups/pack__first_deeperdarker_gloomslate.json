@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_deeperdarker_gloomslate",
+ "name": "Gloomslate",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:deeperdarker:gloomslate_brick_fence",
+  "item:deeperdarker:gloomslate_coal_ore",
+  "item:deeperdarker:gloomslate_copper_ore",
+  "item:deeperdarker:gloomslate_diamond_ore",
+  "item:deeperdarker:gloomslate_emerald_ore",
+  "item:deeperdarker:gloomslate_gold_ore",
+  "item:deeperdarker:gloomslate_iron_ore",
+  "item:deeperdarker:gloomslate_lapis_ore",
+  "item:deeperdarker:gloomslate_light",
+  "item:deeperdarker:gloomslate_pot",
+  "item:deeperdarker:gloomslate_redstone_ore"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "pack:buckets_immersiveengineering",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:immersiveengineering:acetaldehyde_bucket",
+  "item:immersiveengineering:biodiesel_bucket",
+  "item:immersiveengineering:bucket_wheel",
+  "item:immersiveengineering:concrete_bucket",
+  "item:immersiveengineering:creosote_bucket",
+  "item:immersiveengineering:ethanol_bucket",
+  "item:immersiveengineering:herbicide_bucket",
+  "item:immersiveengineering:high_power_biodiesel_bucket",
+  "item:immersiveengineering:phenolic_resin_bucket",
+  "item:immersiveengineering:plantoil_bucket",
+  "item:immersiveengineering:potion_bucket",
+  "item:immersiveengineering:redstone_acid_bucket"
+ ]
+}

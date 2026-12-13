@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_atmospheric_yucca",
+ "name": "Yucca",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:atmospheric:yucca_beehive",
+  "item:atmospheric:yucca_boards",
+  "item:atmospheric:yucca_branch",
+  "item:atmospheric:yucca_bundle",
+  "item:atmospheric:yucca_cask",
+  "item:atmospheric:yucca_flower",
+  "item:atmospheric:yucca_fruit",
+  "item:atmospheric:yucca_gateau",
+  "item:atmospheric:yucca_leaf_pile"
+ ]
+}

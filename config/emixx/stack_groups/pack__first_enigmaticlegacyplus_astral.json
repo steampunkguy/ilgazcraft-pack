@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_enigmaticlegacyplus_astral",
+ "name": "Astral",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:enigmaticlegacyplus:astral_dust",
+  "item:enigmaticlegacyplus:astral_dust_sack",
+  "item:enigmaticlegacyplus:astral_fruit",
+  "item:enigmaticlegacyplus:astral_glass",
+  "item:enigmaticlegacyplus:astral_glass_pane",
+  "item:enigmaticlegacyplus:astral_spear"
+ ]
+}

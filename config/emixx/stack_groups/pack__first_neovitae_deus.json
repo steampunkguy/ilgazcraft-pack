@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_neovitae_deus",
+ "name": "Deus",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:deus_cutting_fluid",
+  "item:neovitae:deus_hydration_cell",
+  "item:neovitae:deus_resonator",
+  "item:neovitae:deus_reverter",
+  "item:neovitae:deus_ritual_stone",
+  "item:neovitae:deus_scribe_tool",
+  "item:neovitae:deus_shard"
+ ]
+}

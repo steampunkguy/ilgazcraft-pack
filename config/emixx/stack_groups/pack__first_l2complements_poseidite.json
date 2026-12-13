@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_l2complements_poseidite",
+ "name": "Poseidite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:l2complements:poseidite_axe",
+  "item:l2complements:poseidite_block",
+  "item:l2complements:poseidite_boots",
+  "item:l2complements:poseidite_chestplate",
+  "item:l2complements:poseidite_helmet",
+  "item:l2complements:poseidite_hoe",
+  "item:l2complements:poseidite_ingot",
+  "item:l2complements:poseidite_leggings",
+  "item:l2complements:poseidite_nugget",
+  "item:l2complements:poseidite_pickaxe",
+  "item:l2complements:poseidite_shovel",
+  "item:l2complements:poseidite_sword"
+ ]
+}

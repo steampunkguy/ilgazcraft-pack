@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_betterend_jellyshroom",
+ "name": "Jellyshroom",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:jellyshroom_bar_stool",
+  "item:betterend:jellyshroom_bark",
+  "item:betterend:jellyshroom_cap_purple",
+  "item:betterend:jellyshroom_chair",
+  "item:betterend:jellyshroom_chiseled_bookshelf",
+  "item:betterend:jellyshroom_composter",
+  "item:betterend:jellyshroom_crafting_table",
+  "item:betterend:jellyshroom_gate",
+  "item:betterend:jellyshroom_plate",
+  "item:betterend:jellyshroom_stripped_bark",
+  "item:betterend:jellyshroom_stripped_log",
+  "item:betterend:jellyshroom_taburet",
+  "item:betterend:jellyshroom_wall"
+ ]
+}

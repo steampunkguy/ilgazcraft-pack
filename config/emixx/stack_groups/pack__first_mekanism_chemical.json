@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_mekanism_chemical",
+ "name": "Chemical",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:chemical_crystallizer",
+  "item:mekanism:chemical_dissolution_chamber",
+  "item:mekanism:chemical_infuser",
+  "item:mekanism:chemical_injection_chamber",
+  "item:mekanism:chemical_oxidizer",
+  "item:mekanism:chemical_washer"
+ ]
+}

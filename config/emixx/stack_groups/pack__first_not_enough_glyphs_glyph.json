@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_not_enough_glyphs_glyph",
+ "name": "Glyph",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:not_enough_glyphs:glyph_contingency_blink",
+  "item:not_enough_glyphs:glyph_contingency_death",
+  "item:not_enough_glyphs:glyph_contingency_fall",
+  "item:not_enough_glyphs:glyph_contingency_fire",
+  "item:not_enough_glyphs:glyph_contingency_heal",
+  "item:not_enough_glyphs:glyph_contingency_health",
+  "item:not_enough_glyphs:glyph_contingency_time",
+  "item:not_enough_glyphs:glyph_feed",
+  "item:not_enough_glyphs:glyph_filter_dark",
+  "item:not_enough_glyphs:glyph_filter_light",
+  "item:not_enough_glyphs:glyph_momentum",
+  "item:not_enough_glyphs:glyph_plow",
+  "item:not_enough_glyphs:glyph_propagate_plane",
+  "item:not_enough_glyphs:glyph_ride",
+  "item:not_enough_glyphs:glyph_trail"
+ ]
+}

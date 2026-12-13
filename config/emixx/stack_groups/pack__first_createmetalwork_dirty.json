@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_createmetalwork_dirty",
+ "name": "Dirty",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createmetalwork:dirty_aethersent_dust",
+  "item:createmetalwork:dirty_aluminum_dust",
+  "item:createmetalwork:dirty_amaramber_dust",
+  "item:createmetalwork:dirty_ancient_scrap_dust",
+  "item:createmetalwork:dirty_andesite_dust",
+  "item:createmetalwork:dirty_cincinnasite_dust",
+  "item:createmetalwork:dirty_deepsilver_dust",
+  "item:createmetalwork:dirty_lithium_dust",
+  "item:createmetalwork:dirty_nickel_dust",
+  "item:createmetalwork:dirty_platinum_dust",
+  "item:createmetalwork:dirty_silver_dust",
+  "item:createmetalwork:dirty_thallasium_dust",
+  "item:createmetalwork:dirty_tungsten_dust",
+  "item:createmetalwork:dirty_zinc_dust"
+ ]
+}

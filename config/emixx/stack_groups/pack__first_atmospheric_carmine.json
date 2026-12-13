@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_atmospheric_carmine",
+ "name": "Carmine",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:atmospheric:carmine_block",
+  "item:atmospheric:carmine_husk",
+  "item:atmospheric:carmine_shingle_slab",
+  "item:atmospheric:carmine_shingle_stairs",
+  "item:atmospheric:carmine_shingle_wall",
+  "item:atmospheric:carmine_shingles"
+ ]
+}

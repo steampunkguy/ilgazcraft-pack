@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_goety_trapped",
+ "name": "Trapped",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:trapped_chorus_chest",
+  "item:goety:trapped_corrupt_chorus_chest",
+  "item:goety:trapped_haunted_chest",
+  "item:goety:trapped_marsh_chest",
+  "item:goety:trapped_pine_chest",
+  "item:goety:trapped_raiding_chest",
+  "item:goety:trapped_rotten_chest",
+  "item:goety:trapped_windswept_chest"
+ ]
+}

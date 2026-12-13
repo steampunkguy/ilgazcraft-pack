@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_betterend_music",
+ "name": "Music disc",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:music_disc_ender_hollow",
+  "item:betterend:music_disc_endseeker",
+  "item:betterend:music_disc_eo_dracona",
+  "item:betterend:music_disc_grasping_at_stars",
+  "item:betterend:music_disc_moonlit_undercurrents",
+  "item:betterend:music_disc_strange_and_alien"
+ ]
+}

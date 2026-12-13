@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_endermanoverhaul_pearl",
+ "name": "Pearl",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:endermanoverhaul:ancient_pearl",
+  "item:endermanoverhaul:bubble_pearl",
+  "item:endermanoverhaul:corrupted_pearl",
+  "item:endermanoverhaul:crimson_pearl",
+  "item:endermanoverhaul:icy_pearl",
+  "item:endermanoverhaul:soul_pearl",
+  "item:endermanoverhaul:summoner_pearl",
+  "item:endermanoverhaul:warped_pearl"
+ ]
+}

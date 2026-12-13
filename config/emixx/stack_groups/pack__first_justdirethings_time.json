@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_justdirethings_time",
+ "name": "Time",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:justdirethings:time_crystal",
+  "item:justdirethings:time_crystal_block",
+  "item:justdirethings:time_crystal_budding_block",
+  "item:justdirethings:time_crystal_cluster",
+  "item:justdirethings:time_crystal_cluster_large",
+  "item:justdirethings:time_crystal_cluster_medium",
+  "item:justdirethings:time_crystal_cluster_small",
+  "item:justdirethings:time_wand"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_cataclysm_music",
+ "name": "Music disc",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cataclysm:music_disc_ancient_remnant",
+  "item:cataclysm:music_disc_ender_guardian",
+  "item:cataclysm:music_disc_ignis",
+  "item:cataclysm:music_disc_maledictus",
+  "item:cataclysm:music_disc_netherite_monstrosity",
+  "item:cataclysm:music_disc_scylla",
+  "item:cataclysm:music_disc_the_cataclysmfarer",
+  "item:cataclysm:music_disc_the_harbinger",
+  "item:cataclysm:music_disc_the_leviathan"
+ ]
+}

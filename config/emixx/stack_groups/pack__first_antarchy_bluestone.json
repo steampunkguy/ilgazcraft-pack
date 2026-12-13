@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_antarchy_bluestone",
+ "name": "Bluestone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:antarchy:bluestone_block",
+  "item:antarchy:bluestone_comparator",
+  "item:antarchy:bluestone_lamp",
+  "item:antarchy:bluestone_ore",
+  "item:antarchy:bluestone_repeater",
+  "item:antarchy:bluestone_torch"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_arsdelight_grilled",
+ "name": "Grilled",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:arsdelight:grilled_chimera_meat",
+  "item:arsdelight:grilled_chimera_meat_slice",
+  "item:arsdelight:grilled_chimera_skewer",
+  "item:arsdelight:grilled_wilden_meat",
+  "item:arsdelight:grilled_wilden_meat_slice",
+  "item:arsdelight:grilled_wilden_skewer"
+ ]
+}

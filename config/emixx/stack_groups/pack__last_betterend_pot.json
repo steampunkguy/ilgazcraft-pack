@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_betterend_pot",
+ "name": "Flower pot",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:azure_jadestone_flower_pot",
+  "item:betterend:endstone_flower_pot",
+  "item:betterend:sandy_jadestone_flower_pot",
+  "item:betterend:sulphuric_rock_flower_pot",
+  "item:betterend:umbralith_flower_pot",
+  "item:betterend:violecite_flower_pot",
+  "item:betterend:virid_jadestone_flower_pot"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_advanced_ae_quantum",
+ "name": "Quantum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:advanced_ae:quantum_accelerator",
+  "item:advanced_ae:quantum_alloy_block",
+  "item:advanced_ae:quantum_alloy_plate",
+  "item:advanced_ae:quantum_boots",
+  "item:advanced_ae:quantum_chestplate",
+  "item:advanced_ae:quantum_core",
+  "item:advanced_ae:quantum_crafter",
+  "item:advanced_ae:quantum_crafter_terminal",
+  "item:advanced_ae:quantum_helmet",
+  "item:advanced_ae:quantum_infused_dust",
+  "item:advanced_ae:quantum_infusion_bucket",
+  "item:advanced_ae:quantum_leggings",
+  "item:advanced_ae:quantum_multi_threader",
+  "item:advanced_ae:quantum_processor",
+  "item:advanced_ae:quantum_processor_press",
+  "item:advanced_ae:quantum_storage_128",
+  "item:advanced_ae:quantum_storage_256",
+  "item:advanced_ae:quantum_storage_component",
+  "item:advanced_ae:quantum_structure",
+  "item:advanced_ae:quantum_unit",
+  "item:advanced_ae:quantum_upgrade_base"
+ ]
+}

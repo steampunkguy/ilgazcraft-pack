@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_createbigcannons_incomplete",
+ "name": "Incomplete",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createbigcannons:incomplete_bronze_autocannon_breech",
+  "item:createbigcannons:incomplete_bronze_autocannon_recoil_spring",
+  "item:createbigcannons:incomplete_bronze_sliding_breech",
+  "item:createbigcannons:incomplete_cast_iron_autocannon_breech",
+  "item:createbigcannons:incomplete_cast_iron_autocannon_recoil_spring",
+  "item:createbigcannons:incomplete_cast_iron_sliding_breech",
+  "item:createbigcannons:incomplete_nethersteel_screw_breech",
+  "item:createbigcannons:incomplete_steel_autocannon_breech",
+  "item:createbigcannons:incomplete_steel_autocannon_recoil_spring",
+  "item:createbigcannons:incomplete_steel_screw_breech",
+  "item:createbigcannons:incomplete_steel_sliding_breech"
+ ]
+}

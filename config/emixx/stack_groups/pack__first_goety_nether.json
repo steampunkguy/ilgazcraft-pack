@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_goety_nether",
+ "name": "Nether",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:nether_brick_brazier",
+  "item:goety:nether_brick_soul_brazier",
+  "item:goety:nether_crown",
+  "item:goety:nether_robe",
+  "item:goety:nether_robe_warped",
+  "item:goety:nether_staff"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_hbm_pipe",
+ "name": "Pipe",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:pipe_aluminium",
+  "item:hbm:pipe_anchor",
+  "item:hbm:pipe_anchor_exhaust",
+  "item:hbm:pipe_anchor_pneumatic",
+  "item:hbm:pipe_copper",
+  "item:hbm:pipe_dura_steel",
+  "item:hbm:pipe_iron",
+  "item:hbm:pipe_lead",
+  "item:hbm:pipe_rubber",
+  "item:hbm:pipe_steel"
+ ]
+}

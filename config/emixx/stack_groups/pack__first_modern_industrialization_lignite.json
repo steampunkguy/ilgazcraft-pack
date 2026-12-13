@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_modern_industrialization_lignite",
+ "name": "Lignite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:lignite_coal",
+  "item:modern_industrialization:lignite_coal_block",
+  "item:modern_industrialization:lignite_coal_crushed_dust",
+  "item:modern_industrialization:lignite_coal_dust",
+  "item:modern_industrialization:lignite_coal_ore",
+  "item:modern_industrialization:lignite_coal_tiny_dust"
+ ]
+}

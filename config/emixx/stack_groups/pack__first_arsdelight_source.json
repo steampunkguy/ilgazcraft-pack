@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_arsdelight_source",
+ "name": "Source berry",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:arsdelight:source_berry_cookie",
+  "item:arsdelight:source_berry_crate",
+  "item:arsdelight:source_berry_cupcake",
+  "item:arsdelight:source_berry_hornbeer",
+  "item:arsdelight:source_berry_jam",
+  "item:arsdelight:source_berry_jelly",
+  "item:arsdelight:source_berry_pie_slice",
+  "item:arsdelight:source_berry_tea"
+ ]
+}

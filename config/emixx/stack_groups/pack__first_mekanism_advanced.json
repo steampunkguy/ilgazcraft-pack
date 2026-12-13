@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_mekanism_advanced",
+ "name": "Advanced",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:advanced_bin",
+  "item:mekanism:advanced_combining_factory",
+  "item:mekanism:advanced_compressing_factory",
+  "item:mekanism:advanced_control_circuit",
+  "item:mekanism:advanced_crushing_factory",
+  "item:mekanism:advanced_energy_cube",
+  "item:mekanism:advanced_enriching_factory",
+  "item:mekanism:advanced_induction_cell",
+  "item:mekanism:advanced_induction_provider",
+  "item:mekanism:advanced_infusing_factory",
+  "item:mekanism:advanced_injecting_factory",
+  "item:mekanism:advanced_logistical_transporter",
+  "item:mekanism:advanced_mechanical_pipe",
+  "item:mekanism:advanced_pressurized_tube",
+  "item:mekanism:advanced_purifying_factory",
+  "item:mekanism:advanced_sawing_factory",
+  "item:mekanism:advanced_smelting_factory",
+  "item:mekanism:advanced_thermodynamic_conductor",
+  "item:mekanism:advanced_tier_installer",
+  "item:mekanism:advanced_universal_cable"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_toomanyglyphs_glyph",
+ "name": "Glyph",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:toomanyglyphs:glyph_chaining",
+  "item:toomanyglyphs:glyph_filter_animal",
+  "item:toomanyglyphs:glyph_filter_block",
+  "item:toomanyglyphs:glyph_filter_entity",
+  "item:toomanyglyphs:glyph_filter_is_baby",
+  "item:toomanyglyphs:glyph_filter_is_mature",
+  "item:toomanyglyphs:glyph_filter_item",
+  "item:toomanyglyphs:glyph_filter_living",
+  "item:toomanyglyphs:glyph_filter_living_not_monster",
+  "item:toomanyglyphs:glyph_filter_living_not_player",
+  "item:toomanyglyphs:glyph_filter_monster",
+  "item:toomanyglyphs:glyph_filter_player",
+  "item:toomanyglyphs:glyph_ray",
+  "item:toomanyglyphs:glyph_reverse_direction"
+ ]
+}

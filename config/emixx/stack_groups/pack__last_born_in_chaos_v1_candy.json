@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_born_in_chaos_v1_candy",
+ "name": "Candy",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:born_in_chaos_v1:bagof_candy",
+  "item:born_in_chaos_v1:coffee_candy",
+  "item:born_in_chaos_v1:eternal_candy",
+  "item:born_in_chaos_v1:holiday_candy",
+  "item:born_in_chaos_v1:magical_holiday_candy",
+  "item:born_in_chaos_v1:mint_candy"
+ ]
+}

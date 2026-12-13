@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_alexsdelight_cooked",
+ "name": "Cooked",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:alexsdelight:cooked_bison",
+  "item:alexsdelight:cooked_bunfungus",
+  "item:alexsdelight:cooked_bunfungus_drumstick",
+  "item:alexsdelight:cooked_catfish_slice",
+  "item:alexsdelight:cooked_centipede_leg",
+  "item:alexsdelight:cooked_kangaroo_shank",
+  "item:alexsdelight:cooked_loose_moose_rib"
+ ]
+}

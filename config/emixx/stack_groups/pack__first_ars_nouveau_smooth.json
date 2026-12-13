@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_ars_nouveau_smooth",
+ "name": "Smooth",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_nouveau:smooth_gilded_sourcestone_alternating_slab",
+  "item:ars_nouveau:smooth_gilded_sourcestone_alternating_stairs",
+  "item:ars_nouveau:smooth_gilded_sourcestone_basketweave_slab",
+  "item:ars_nouveau:smooth_gilded_sourcestone_basketweave_stairs",
+  "item:ars_nouveau:smooth_gilded_sourcestone_large_bricks_slab",
+  "item:ars_nouveau:smooth_gilded_sourcestone_large_bricks_stairs",
+  "item:ars_nouveau:smooth_gilded_sourcestone_mosaic_slab",
+  "item:ars_nouveau:smooth_gilded_sourcestone_mosaic_stairs",
+  "item:ars_nouveau:smooth_gilded_sourcestone_small_bricks_slab",
+  "item:ars_nouveau:smooth_gilded_sourcestone_small_bricks_stairs",
+  "item:ars_nouveau:smooth_sourcestone_grate"
+ ]
+}

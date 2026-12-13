@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_create_layered",
+ "name": "Layered",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:create:layered_andesite",
+  "item:create:layered_asurine",
+  "item:create:layered_calcite",
+  "item:create:layered_crimsite",
+  "item:create:layered_deepslate",
+  "item:create:layered_diorite",
+  "item:create:layered_dripstone",
+  "item:create:layered_granite",
+  "item:create:layered_limestone",
+  "item:create:layered_ochrum",
+  "item:create:layered_scorchia",
+  "item:create:layered_scoria",
+  "item:create:layered_tuff",
+  "item:create:layered_veridium"
+ ]
+}

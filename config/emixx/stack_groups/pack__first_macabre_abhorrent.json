@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_macabre_abhorrent",
+ "name": "Abhorrent",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:abhorrent_armor_boots",
+  "item:macabre:abhorrent_armor_chestplate",
+  "item:macabre:abhorrent_armor_helmet",
+  "item:macabre:abhorrent_armor_leggings",
+  "item:macabre:abhorrent_axe",
+  "item:macabre:abhorrent_block",
+  "item:macabre:abhorrent_boomerang",
+  "item:macabre:abhorrent_dagger",
+  "item:macabre:abhorrent_flatfruit",
+  "item:macabre:abhorrent_hoe",
+  "item:macabre:abhorrent_mace",
+  "item:macabre:abhorrent_ore",
+  "item:macabre:abhorrent_pickaxe",
+  "item:macabre:abhorrent_shovel",
+  "item:macabre:abhorrent_spear",
+  "item:macabre:abhorrent_sword",
+  "item:macabre:abhorrent_turret"
+ ]
+}

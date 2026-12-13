@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_ae2_debug",
+ "name": "Debug",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ae2:debug_card",
+  "item:ae2:debug_cube_gen",
+  "item:ae2:debug_energy_gen",
+  "item:ae2:debug_eraser",
+  "item:ae2:debug_item_gen",
+  "item:ae2:debug_meteorite_placer",
+  "item:ae2:debug_phantom_node",
+  "item:ae2:debug_replicator_card"
+ ]
+}

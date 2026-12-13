@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_atmospheric_chiseled",
+ "name": "Chiseled",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:atmospheric:chiseled_aspen_bookshelf",
+  "item:atmospheric:chiseled_carmine_shingles",
+  "item:atmospheric:chiseled_grimwood_bookshelf",
+  "item:atmospheric:chiseled_kousa_bookshelf",
+  "item:atmospheric:chiseled_laurel_bookshelf",
+  "item:atmospheric:chiseled_morado_bookshelf",
+  "item:atmospheric:chiseled_rosewood_bookshelf",
+  "item:atmospheric:chiseled_yucca_bookshelf"
+ ]
+}

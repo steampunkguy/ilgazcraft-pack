@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_expandeddelight_goat",
+ "name": "Goat",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:expandeddelight:goat_cheese_beetroot_salad",
+  "item:expandeddelight:goat_cheese_cask",
+  "item:expandeddelight:goat_cheese_slice",
+  "item:expandeddelight:goat_cheese_wheel",
+  "item:expandeddelight:goat_milk_bottle",
+  "item:expandeddelight:goat_milk_bucket",
+  "item:expandeddelight:goat_milk_cask"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_mekanismtools_paxel",
+ "name": "Paxel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanismtools:diamond_paxel",
+  "item:mekanismtools:gold_paxel",
+  "item:mekanismtools:iron_paxel",
+  "item:mekanismtools:netherite_paxel",
+  "item:mekanismtools:stone_paxel",
+  "item:mekanismtools:wood_paxel"
+ ]
+}

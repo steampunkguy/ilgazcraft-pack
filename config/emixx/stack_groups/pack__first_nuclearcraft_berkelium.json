@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_nuclearcraft_berkelium",
+ "name": "Berkelium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:berkelium_247",
+  "item:nuclearcraft:berkelium_247_ni",
+  "item:nuclearcraft:berkelium_247_ox",
+  "item:nuclearcraft:berkelium_247_za",
+  "item:nuclearcraft:berkelium_248",
+  "item:nuclearcraft:berkelium_248_ni",
+  "item:nuclearcraft:berkelium_248_ox",
+  "item:nuclearcraft:berkelium_248_za",
+  "item:nuclearcraft:berkelium_spallation_waste"
+ ]
+}

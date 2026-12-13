@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_createbigcannons_layer",
+ "name": "Cannon layer",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createbigcannons:large_nethersteel_cannon_layer",
+  "item:createbigcannons:large_steel_cannon_layer",
+  "item:createbigcannons:medium_nethersteel_cannon_layer",
+  "item:createbigcannons:medium_steel_cannon_layer",
+  "item:createbigcannons:small_nethersteel_cannon_layer",
+  "item:createbigcannons:small_steel_cannon_layer"
+ ]
+}

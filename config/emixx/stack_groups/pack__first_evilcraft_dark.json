@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_evilcraft_dark",
+ "name": "Dark",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:evilcraft:dark_block",
+  "item:evilcraft:dark_blood_brick",
+  "item:evilcraft:dark_blood_brick_stairs",
+  "item:evilcraft:dark_brick",
+  "item:evilcraft:dark_brick_stairs",
+  "item:evilcraft:dark_gem",
+  "item:evilcraft:dark_gem_crushed",
+  "item:evilcraft:dark_ore",
+  "item:evilcraft:dark_ore_deepslate",
+  "item:evilcraft:dark_power_gem",
+  "item:evilcraft:dark_power_gem_block",
+  "item:evilcraft:dark_stick"
+ ]
+}

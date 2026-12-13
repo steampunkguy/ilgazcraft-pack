@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_nuclearcraft_active",
+ "name": "Active",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:active_cryotheum_heat_sink",
+  "item:nuclearcraft:active_enderium_heat_sink",
+  "item:nuclearcraft:active_liquid_helium_heat_sink",
+  "item:nuclearcraft:active_liquid_nitrogen_heat_sink",
+  "item:nuclearcraft:active_redstone_heat_sink",
+  "item:nuclearcraft:active_water_heat_sink"
+ ]
+}

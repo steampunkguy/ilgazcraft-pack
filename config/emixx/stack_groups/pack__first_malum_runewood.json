@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_malum_runewood",
+ "name": "Runewood",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:malum:runewood_boards_door",
+  "item:malum:runewood_boards_trapdoor",
+  "item:malum:runewood_item_pedestal",
+  "item:malum:runewood_item_stand",
+  "item:malum:runewood_obelisk",
+  "item:malum:runewood_panel",
+  "item:malum:runewood_totem_base"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_atmospheric_boards",
+ "name": "Boards",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:atmospheric:aspen_boards",
+  "item:atmospheric:grimwood_boards",
+  "item:atmospheric:kousa_boards",
+  "item:atmospheric:laurel_boards",
+  "item:atmospheric:morado_boards",
+  "item:atmospheric:rosewood_boards"
+ ]
+}

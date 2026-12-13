@@ -1,0 +1,13 @@
+{
+ "id": "pack:buckets_macabre",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:macabre:bile_bucket",
+  "item:macabre:blood_bucket",
+  "item:macabre:cerebrospinal_fluid_bucket",
+  "item:macabre:ferrum_bucket",
+  "item:macabre:purge_fluid_bucket"
+ ]
+}

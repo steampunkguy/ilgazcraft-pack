@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_hbm_meteorite",
+ "name": "Meteorite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:meteorite_sword",
+  "item:hbm:meteorite_sword_alloyed",
+  "item:hbm:meteorite_sword_baleful",
+  "item:hbm:meteorite_sword_bred",
+  "item:hbm:meteorite_sword_etched",
+  "item:hbm:meteorite_sword_fused",
+  "item:hbm:meteorite_sword_hardened",
+  "item:hbm:meteorite_sword_irradiated",
+  "item:hbm:meteorite_sword_machined",
+  "item:hbm:meteorite_sword_reforged",
+  "item:hbm:meteorite_sword_seared",
+  "item:hbm:meteorite_sword_treated"
+ ]
+}

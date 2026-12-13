@@ -1,0 +1,32 @@
+{
+ "id": "pack:first_malum_rune",
+ "name": "Rune of",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:malum:rune_of_ailment_cleansing",
+  "item:malum:rune_of_bolstering",
+  "item:malum:rune_of_burning_fervor",
+  "item:malum:rune_of_culling",
+  "item:malum:rune_of_dexterity",
+  "item:malum:rune_of_fiery_embrace",
+  "item:malum:rune_of_flowing_grasp",
+  "item:malum:rune_of_good_tides",
+  "item:malum:rune_of_heresy",
+  "item:malum:rune_of_howling_gale",
+  "item:malum:rune_of_igneous_solace",
+  "item:malum:rune_of_indomitability",
+  "item:malum:rune_of_oaken_might",
+  "item:malum:rune_of_protection",
+  "item:malum:rune_of_radial_empowerment",
+  "item:malum:rune_of_reinforcement",
+  "item:malum:rune_of_scorching",
+  "item:malum:rune_of_sky_tether",
+  "item:malum:rune_of_spell_mastery",
+  "item:malum:rune_of_stone_ward",
+  "item:malum:rune_of_twinned_duration",
+  "item:malum:rune_of_unnatural_stamina",
+  "item:malum:rune_of_vitality",
+  "item:malum:rune_of_volatile_distortion"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_immersiveengineering_conveyor",
+ "name": "Conveyor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:conveyor_basic",
+  "item:immersiveengineering:conveyor_dropper",
+  "item:immersiveengineering:conveyor_extract",
+  "item:immersiveengineering:conveyor_redstone",
+  "item:immersiveengineering:conveyor_splitter",
+  "item:immersiveengineering:conveyor_vertical"
+ ]
+}

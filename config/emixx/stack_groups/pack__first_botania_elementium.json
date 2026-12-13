@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_botania_elementium",
+ "name": "Elementium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:elementium_axe",
+  "item:botania:elementium_backpack",
+  "item:botania:elementium_barrel",
+  "item:botania:elementium_block",
+  "item:botania:elementium_boots",
+  "item:botania:elementium_chest",
+  "item:botania:elementium_chestplate",
+  "item:botania:elementium_helmet",
+  "item:botania:elementium_helmet_revealing",
+  "item:botania:elementium_hoe",
+  "item:botania:elementium_ingot",
+  "item:botania:elementium_item_platform",
+  "item:botania:elementium_leggings",
+  "item:botania:elementium_nugget",
+  "item:botania:elementium_pickaxe",
+  "item:botania:elementium_shears",
+  "item:botania:elementium_shovel",
+  "item:botania:elementium_spreader",
+  "item:botania:elementium_stack_upgrade",
+  "item:botania:elementium_sword",
+  "item:botania:elementium_to_terrasteel_tier_upgrade"
+ ]
+}

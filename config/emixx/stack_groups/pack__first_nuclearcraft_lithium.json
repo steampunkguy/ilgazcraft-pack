@@ -1,0 +1,31 @@
+{
+ "id": "pack:first_nuclearcraft_lithium",
+ "name": "Lithium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:lithium_6",
+  "item:nuclearcraft:lithium_6_ni",
+  "item:nuclearcraft:lithium_6_ox",
+  "item:nuclearcraft:lithium_6_za",
+  "item:nuclearcraft:lithium_7",
+  "item:nuclearcraft:lithium_7_ni",
+  "item:nuclearcraft:lithium_7_ox",
+  "item:nuclearcraft:lithium_7_za",
+  "item:nuclearcraft:lithium_block",
+  "item:nuclearcraft:lithium_cooler",
+  "item:nuclearcraft:lithium_dust",
+  "item:nuclearcraft:lithium_heat_sink",
+  "item:nuclearcraft:lithium_ingot",
+  "item:nuclearcraft:lithium_ion_cell",
+  "item:nuclearcraft:lithium_manganese_dioxide_dust",
+  "item:nuclearcraft:lithium_manganese_dioxide_ingot",
+  "item:nuclearcraft:lithium_manganese_dioxide_plate",
+  "item:nuclearcraft:lithium_manganese_oxide_dust",
+  "item:nuclearcraft:lithium_manganese_oxide_ingot",
+  "item:nuclearcraft:lithium_manganese_oxide_plate",
+  "item:nuclearcraft:lithium_nugget",
+  "item:nuclearcraft:lithium_ore",
+  "item:nuclearcraft:lithium_plate"
+ ]
+}

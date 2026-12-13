@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_mekanism_dirty",
+ "name": "Dirty",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:dirty_dust_copper",
+  "item:mekanism:dirty_dust_gold",
+  "item:mekanism:dirty_dust_iron",
+  "item:mekanism:dirty_dust_lead",
+  "item:mekanism:dirty_dust_osmium",
+  "item:mekanism:dirty_dust_tin",
+  "item:mekanism:dirty_dust_uranium",
+  "item:mekanism:dirty_netherite_scrap"
+ ]
+}

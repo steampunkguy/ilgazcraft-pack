@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_betternether_stool",
+ "name": "Bar stool",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betternether:acacia_bar_stool",
+  "item:betternether:bamboo_bar_stool",
+  "item:betternether:birch_bar_stool",
+  "item:betternether:cherry_bar_stool",
+  "item:betternether:dark_oak_bar_stool",
+  "item:betternether:mangrove_bar_stool",
+  "item:betternether:oak_bar_stool",
+  "item:betternether:spruce_bar_stool"
+ ]
+}

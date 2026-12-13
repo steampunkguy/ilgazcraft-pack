@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_goety_fabric",
+ "name": "Fabric",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:chill_fabric",
+  "item:goety:gale_fabric",
+  "item:goety:magic_fabric",
+  "item:goety:occult_fabric",
+  "item:goety:spirit_fabric",
+  "item:goety:unholy_fabric"
+ ]
+}

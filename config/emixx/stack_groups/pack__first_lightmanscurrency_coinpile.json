@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_lightmanscurrency_coinpile",
+ "name": "Coinpile",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:lightmanscurrency:coinpile_chocolate_copper",
+  "item:lightmanscurrency:coinpile_chocolate_diamond",
+  "item:lightmanscurrency:coinpile_chocolate_emerald",
+  "item:lightmanscurrency:coinpile_chocolate_gold",
+  "item:lightmanscurrency:coinpile_chocolate_iron",
+  "item:lightmanscurrency:coinpile_chocolate_netherite",
+  "item:lightmanscurrency:coinpile_copper",
+  "item:lightmanscurrency:coinpile_diamond",
+  "item:lightmanscurrency:coinpile_emerald",
+  "item:lightmanscurrency:coinpile_gold",
+  "item:lightmanscurrency:coinpile_iron",
+  "item:lightmanscurrency:coinpile_netherite"
+ ]
+}

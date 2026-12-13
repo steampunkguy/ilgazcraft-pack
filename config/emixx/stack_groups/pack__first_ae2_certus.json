@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_ae2_certus",
+ "name": "Certus quartz",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ae2:certus_quartz_axe",
+  "item:ae2:certus_quartz_crystal",
+  "item:ae2:certus_quartz_cutting_knife",
+  "item:ae2:certus_quartz_dust",
+  "item:ae2:certus_quartz_hoe",
+  "item:ae2:certus_quartz_pickaxe",
+  "item:ae2:certus_quartz_shovel",
+  "item:ae2:certus_quartz_sword",
+  "item:ae2:certus_quartz_wrench"
+ ]
+}

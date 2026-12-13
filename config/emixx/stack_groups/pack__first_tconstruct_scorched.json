@@ -1,0 +1,30 @@
+{
+ "id": "pack:first_tconstruct_scorched",
+ "name": "Scorched",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tconstruct:scorched_alloyer",
+  "item:tconstruct:scorched_anvil",
+  "item:tconstruct:scorched_basin",
+  "item:tconstruct:scorched_brick",
+  "item:tconstruct:scorched_channel",
+  "item:tconstruct:scorched_chute",
+  "item:tconstruct:scorched_drain",
+  "item:tconstruct:scorched_duct",
+  "item:tconstruct:scorched_faucet",
+  "item:tconstruct:scorched_fluid_cannon",
+  "item:tconstruct:scorched_fuel_gauge",
+  "item:tconstruct:scorched_glass",
+  "item:tconstruct:scorched_glass_pane",
+  "item:tconstruct:scorched_ingot_gauge",
+  "item:tconstruct:scorched_ladder",
+  "item:tconstruct:scorched_lamp",
+  "item:tconstruct:scorched_lantern",
+  "item:tconstruct:scorched_soul_glass",
+  "item:tconstruct:scorched_soul_glass_pane",
+  "item:tconstruct:scorched_stone",
+  "item:tconstruct:scorched_table",
+  "item:tconstruct:scorched_tinted_glass"
+ ]
+}

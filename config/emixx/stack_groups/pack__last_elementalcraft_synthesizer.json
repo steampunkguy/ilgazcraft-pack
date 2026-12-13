@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_elementalcraft_synthesizer",
+ "name": "Synthesizer",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:elementalcraft:combustion_fire_synthesizer",
+  "item:elementalcraft:cracking_earth_synthesizer",
+  "item:elementalcraft:culinary_water_synthesizer",
+  "item:elementalcraft:draining_water_synthesizer",
+  "item:elementalcraft:sculk_cracking_earth_synthesizer",
+  "item:elementalcraft:solar_fire_synthesizer",
+  "item:elementalcraft:vibration_air_synthesizer"
+ ]
+}

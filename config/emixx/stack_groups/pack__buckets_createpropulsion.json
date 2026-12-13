@@ -1,0 +1,13 @@
+{
+ "id": "pack:buckets_createpropulsion",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:createpropulsion:coral_bucket",
+  "item:createpropulsion:hydrazine_bucket",
+  "item:createpropulsion:oxidizer_bucket",
+  "item:createpropulsion:super_bucket",
+  "item:createpropulsion:turpentine_bucket"
+ ]
+}

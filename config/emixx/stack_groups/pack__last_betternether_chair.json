@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_betternether_chair",
+ "name": "Chair",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betternether:acacia_chair",
+  "item:betternether:bamboo_chair",
+  "item:betternether:birch_chair",
+  "item:betternether:cherry_chair",
+  "item:betternether:dark_oak_chair",
+  "item:betternether:mangrove_chair",
+  "item:betternether:oak_chair",
+  "item:betternether:spruce_chair"
+ ]
+}

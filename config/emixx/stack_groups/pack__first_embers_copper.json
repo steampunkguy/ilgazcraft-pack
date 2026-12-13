@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_embers_copper",
+ "name": "Copper",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:embers:copper_aspectus",
+  "item:embers:copper_cell",
+  "item:embers:copper_charger",
+  "item:embers:copper_crystal_seed",
+  "item:embers:copper_nugget",
+  "item:embers:copper_plate"
+ ]
+}

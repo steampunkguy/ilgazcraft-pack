@@ -1,0 +1,20 @@
+{
+ "id": "pack:last_hbm_copper",
+ "name": "Copper",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:block_red_copper",
+  "item:hbm:board_copper",
+  "item:hbm:cm_circuit_copper",
+  "item:hbm:cm_circuit_red_copper",
+  "item:hbm:ingot_red_copper",
+  "item:hbm:nugget_raw_copper",
+  "item:hbm:ore_gneiss_copper",
+  "item:hbm:ore_meteor_copper",
+  "item:hbm:plate_cast_copper",
+  "item:hbm:plate_copper",
+  "item:hbm:plate_welded_copper",
+  "item:hbm:wiring_red_copper"
+ ]
+}

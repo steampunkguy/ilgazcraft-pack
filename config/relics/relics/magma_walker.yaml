@@ -44,19 +44,17 @@ levelingData:
     step: 200
 lootData:
     # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
+    # Pack (2026-12-08, pack_tools/relic_loot.py): only in chests of Tier 3+ dimensions.
     entries:
     -   biomes:
         - .*
         dimensions:
-        - minecraft:the_nether
+        - undergarden:undergarden
+        - deeperdarker:otherside
+        - macabre:the_pit
+        - nuclearcraft:wasteland
+        - eternal_starlight:starlight
+        - thaumaturge:outer_lands
         tables:
         - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
-        weight: 100
-    -   biomes:
-        - .*
-        dimensions:
-        - .*
-        tables:
-        - '[\w]+:chests\/[\w_\/]*(nether|infern|hell|chasm|lava|magma|m[eo]lt|fire|flame|blaze|ember|pyre)[\w_\/]*'
-        - minecraft:chests/ruined_portal
-        weight: 500
+        weight: 150

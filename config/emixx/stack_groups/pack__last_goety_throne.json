@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_goety_throne",
+ "name": "Throne",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:blackstone_throne",
+  "item:goety:deepslate_throne",
+  "item:goety:frosted_throne",
+  "item:goety:highrock_throne",
+  "item:goety:marble_throne",
+  "item:goety:royal_throne",
+  "item:goety:stone_throne"
+ ]
+}

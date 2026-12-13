@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_evolvedmekanism_refined",
+ "name": "Refined redstone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:evolvedmekanism:refined_redstone_axe",
+  "item:evolvedmekanism:refined_redstone_boots",
+  "item:evolvedmekanism:refined_redstone_chestplate",
+  "item:evolvedmekanism:refined_redstone_helmet",
+  "item:evolvedmekanism:refined_redstone_hoe",
+  "item:evolvedmekanism:refined_redstone_leggings",
+  "item:evolvedmekanism:refined_redstone_paxel",
+  "item:evolvedmekanism:refined_redstone_pickaxe",
+  "item:evolvedmekanism:refined_redstone_shield",
+  "item:evolvedmekanism:refined_redstone_shovel",
+  "item:evolvedmekanism:refined_redstone_sword"
+ ]
+}

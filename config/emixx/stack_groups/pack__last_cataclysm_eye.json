@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_cataclysm_eye",
+ "name": "Eye",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cataclysm:abyss_eye",
+  "item:cataclysm:cursed_eye",
+  "item:cataclysm:desert_eye",
+  "item:cataclysm:flame_eye",
+  "item:cataclysm:mech_eye",
+  "item:cataclysm:monstrous_eye",
+  "item:cataclysm:storm_eye"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_hbm_pile",
+ "name": "Pile",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:pile_block",
+  "item:hbm:pile_brick",
+  "item:hbm:pile_control",
+  "item:hbm:pile_loader",
+  "item:hbm:pile_rod_boron",
+  "item:hbm:pile_rod_detector",
+  "item:hbm:pile_rod_lithium",
+  "item:hbm:pile_rod_mk2_nu",
+  "item:hbm:pile_rod_mk2_po210be",
+  "item:hbm:pile_rod_mk2_pu239",
+  "item:hbm:pile_rod_mk2_ra226be",
+  "item:hbm:pile_rod_mk2_rgp",
+  "item:hbm:pile_rod_mk2_thorium",
+  "item:hbm:pile_rod_mk2_thorium_fuel",
+  "item:hbm:pile_rod_mk2_waste",
+  "item:hbm:pile_rod_mk2_zr",
+  "item:hbm:pile_rod_plutonium",
+  "item:hbm:pile_rod_pu239",
+  "item:hbm:pile_rod_source",
+  "item:hbm:pile_rod_uranium",
+  "item:hbm:pile_vent"
+ ]
+}

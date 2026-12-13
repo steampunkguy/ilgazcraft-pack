@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_nuclearcraft_target",
+ "name": "Target chamber",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:target_chamber_beam_port",
+  "item:nuclearcraft:target_chamber_camera",
+  "item:nuclearcraft:target_chamber_casing",
+  "item:nuclearcraft:target_chamber_casing_glass",
+  "item:nuclearcraft:target_chamber_controller",
+  "item:nuclearcraft:target_chamber_port"
+ ]
+}

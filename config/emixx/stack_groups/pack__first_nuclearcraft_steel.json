@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_nuclearcraft_steel",
+ "name": "Steel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:steel_block",
+  "item:nuclearcraft:steel_dust",
+  "item:nuclearcraft:steel_frame",
+  "item:nuclearcraft:steel_ingot",
+  "item:nuclearcraft:steel_nugget",
+  "item:nuclearcraft:steel_plate"
+ ]
+}

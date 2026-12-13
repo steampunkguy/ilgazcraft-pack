@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_hbm_can",
+ "name": "Can",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:can_bepis",
+  "item:hbm:can_breen",
+  "item:hbm:can_creature",
+  "item:hbm:can_empty",
+  "item:hbm:can_key",
+  "item:hbm:can_luna",
+  "item:hbm:can_mrsugar",
+  "item:hbm:can_mug",
+  "item:hbm:can_overcharge",
+  "item:hbm:can_redbomb",
+  "item:hbm:can_smart"
+ ]
+}

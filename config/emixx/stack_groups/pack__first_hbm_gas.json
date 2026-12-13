@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_hbm_gas",
+ "name": "Gas",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:gas_asbestos",
+  "item:hbm:gas_coal",
+  "item:hbm:gas_empty",
+  "item:hbm:gas_explosive",
+  "item:hbm:gas_flammable",
+  "item:hbm:gas_full",
+  "item:hbm:gas_mask",
+  "item:hbm:gas_mask_filter",
+  "item:hbm:gas_mask_filter_combo",
+  "item:hbm:gas_mask_filter_mono",
+  "item:hbm:gas_mask_filter_piss",
+  "item:hbm:gas_mask_filter_rag",
+  "item:hbm:gas_mask_m65",
+  "item:hbm:gas_mask_mono",
+  "item:hbm:gas_mask_olde",
+  "item:hbm:gas_meltdown",
+  "item:hbm:gas_monoxide",
+  "item:hbm:gas_radon",
+  "item:hbm:gas_radon_dense",
+  "item:hbm:gas_radon_tomb",
+  "item:hbm:gas_tester"
+ ]
+}

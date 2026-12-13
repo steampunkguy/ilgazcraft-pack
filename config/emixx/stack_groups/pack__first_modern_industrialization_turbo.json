@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_modern_industrialization_turbo",
+ "name": "Turbo",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:turbo_fluid_input_hatch",
+  "item:modern_industrialization:turbo_fluid_output_hatch",
+  "item:modern_industrialization:turbo_item_input_hatch",
+  "item:modern_industrialization:turbo_item_output_hatch",
+  "item:modern_industrialization:turbo_machine_casing",
+  "item:modern_industrialization:turbo_machine_hull",
+  "item:modern_industrialization:turbo_upgrade"
+ ]
+}

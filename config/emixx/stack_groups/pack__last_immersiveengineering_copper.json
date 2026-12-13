@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_immersiveengineering_copper",
+ "name": "Copper",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:chute_copper",
+  "item:immersiveengineering:dust_copper",
+  "item:immersiveengineering:nugget_copper",
+  "item:immersiveengineering:plate_copper",
+  "item:immersiveengineering:slab_sheetmetal_copper",
+  "item:immersiveengineering:wire_copper"
+ ]
+}

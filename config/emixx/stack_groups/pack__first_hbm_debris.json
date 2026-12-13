@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_hbm_debris",
+ "name": "Debris",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:debris_concrete",
+  "item:hbm:debris_element",
+  "item:hbm:debris_exchanger",
+  "item:hbm:debris_fuel",
+  "item:hbm:debris_graphite",
+  "item:hbm:debris_metal",
+  "item:hbm:debris_shrapnel"
+ ]
+}

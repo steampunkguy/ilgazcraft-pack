@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_hbm_mechanism",
+ "name": "Mechanism",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:mechanism_launcher_1",
+  "item:hbm:mechanism_launcher_2",
+  "item:hbm:mechanism_revolver_1",
+  "item:hbm:mechanism_revolver_2",
+  "item:hbm:mechanism_rifle_1",
+  "item:hbm:mechanism_rifle_2",
+  "item:hbm:mechanism_special"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_cataclysm_purpur",
+ "name": "Purpur",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cataclysm:purpur_tile_pillar",
+  "item:cataclysm:purpur_tile_slab",
+  "item:cataclysm:purpur_tile_stairs",
+  "item:cataclysm:purpur_tile_wall",
+  "item:cataclysm:purpur_tiles",
+  "item:cataclysm:purpur_void_rune_trap_block",
+  "item:cataclysm:purpur_wall"
+ ]
+}

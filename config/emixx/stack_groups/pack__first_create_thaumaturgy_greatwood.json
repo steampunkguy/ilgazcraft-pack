@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_create_thaumaturgy_greatwood",
+ "name": "Greatwood",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:create_thaumaturgy:greatwood_braced_plaster",
+  "item:create_thaumaturgy:greatwood_bracket",
+  "item:create_thaumaturgy:greatwood_cross_braced_plaster",
+  "item:create_thaumaturgy:greatwood_folding_door",
+  "item:create_thaumaturgy:greatwood_framed_plaster",
+  "item:create_thaumaturgy:greatwood_window",
+  "item:create_thaumaturgy:greatwood_window_pane"
+ ]
+}

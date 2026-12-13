@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_cataclysm_obsidian",
+ "name": "Obsidian",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cataclysm:obsidian_brick_slab",
+  "item:cataclysm:obsidian_brick_stairs",
+  "item:cataclysm:obsidian_brick_wall",
+  "item:cataclysm:obsidian_bricks",
+  "item:cataclysm:obsidian_explosion_trap_bricks",
+  "item:cataclysm:obsidian_fence",
+  "item:cataclysm:obsidian_pillar"
+ ]
+}

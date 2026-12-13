@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_neovitae_bow",
+ "name": "Bow",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:bow_power_anointment",
+  "item:neovitae:bow_power_anointment_2",
+  "item:neovitae:bow_power_anointment_3",
+  "item:neovitae:bow_power_anointment_l",
+  "item:neovitae:bow_power_anointment_strong",
+  "item:neovitae:bow_power_anointment_xl",
+  "item:neovitae:bow_velocity_anointment",
+  "item:neovitae:bow_velocity_anointment_2",
+  "item:neovitae:bow_velocity_anointment_3",
+  "item:neovitae:bow_velocity_anointment_l",
+  "item:neovitae:bow_velocity_anointment_xl"
+ ]
+}

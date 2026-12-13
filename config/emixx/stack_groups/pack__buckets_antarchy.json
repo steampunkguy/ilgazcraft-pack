@@ -1,0 +1,14 @@
+{
+ "id": "pack:buckets_antarchy",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:antarchy:antiwater_bucket",
+  "item:antarchy:bile_bucket",
+  "item:antarchy:cheep_bucket",
+  "item:antarchy:cloud_bucket",
+  "item:antarchy:ichor_bucket",
+  "item:antarchy:lumen_bucket"
+ ]
+}

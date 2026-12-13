@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_soulscraft_tarnished_legacy_tree",
+ "name": "Tree sentinel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:soulscraft_tarnished_legacy:tree_sentinel_boots",
+  "item:soulscraft_tarnished_legacy:tree_sentinel_chestplate",
+  "item:soulscraft_tarnished_legacy:tree_sentinel_halberd",
+  "item:soulscraft_tarnished_legacy:tree_sentinel_helmet",
+  "item:soulscraft_tarnished_legacy:tree_sentinel_leggings",
+  "item:soulscraft_tarnished_legacy:tree_sentinel_shield"
+ ]
+}

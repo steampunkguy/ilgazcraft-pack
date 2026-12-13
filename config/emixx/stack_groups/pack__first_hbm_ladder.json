@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_hbm_ladder",
+ "name": "Ladder",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:ladder_aluminium",
+  "item:hbm:ladder_cobalt",
+  "item:hbm:ladder_copper",
+  "item:hbm:ladder_gold",
+  "item:hbm:ladder_iron",
+  "item:hbm:ladder_lead",
+  "item:hbm:ladder_red",
+  "item:hbm:ladder_red_top",
+  "item:hbm:ladder_steel",
+  "item:hbm:ladder_sturdy",
+  "item:hbm:ladder_titanium",
+  "item:hbm:ladder_tungsten"
+ ]
+}

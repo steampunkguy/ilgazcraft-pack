@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_sophisticatedbackpacks_stack",
+ "name": "Stack",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:sophisticatedbackpacks:stack_downgrade_tier_1",
+  "item:sophisticatedbackpacks:stack_downgrade_tier_2",
+  "item:sophisticatedbackpacks:stack_downgrade_tier_3",
+  "item:sophisticatedbackpacks:stack_upgrade_omega_tier",
+  "item:sophisticatedbackpacks:stack_upgrade_starter_tier",
+  "item:sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion"
+ ]
+}

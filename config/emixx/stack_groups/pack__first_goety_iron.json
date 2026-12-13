@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_goety_iron",
+ "name": "Iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:iron_dungeon_chain",
+  "item:goety:iron_dungeon_torch",
+  "item:goety:iron_hide_focus",
+  "item:goety:iron_ice_axe",
+  "item:goety:iron_ravager_armor",
+  "item:goety:iron_trampler_armor"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_mekanism_enriched",
+ "name": "Enriched",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:enriched_carbon",
+  "item:mekanism:enriched_diamond",
+  "item:mekanism:enriched_gold",
+  "item:mekanism:enriched_iron",
+  "item:mekanism:enriched_redstone",
+  "item:mekanism:enriched_refined_obsidian",
+  "item:mekanism:enriched_tin"
+ ]
+}

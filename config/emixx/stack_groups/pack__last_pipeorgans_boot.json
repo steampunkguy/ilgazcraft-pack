@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_pipeorgans_boot",
+ "name": "Boot",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:pipeorgans:brass_boot",
+  "item:pipeorgans:brassbound_boot",
+  "item:pipeorgans:copper_boot",
+  "item:pipeorgans:dark_oak_boot",
+  "item:pipeorgans:iron_boot",
+  "item:pipeorgans:reinforced_copper_boot"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_ntmspace_log",
+ "name": "Log",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:bf_log",
+  "item:ntmspace:eu_log",
+  "item:ntmspace:lattice_log",
+  "item:ntmspace:primed_log",
+  "item:ntmspace:pvc_log",
+  "item:ntmspace:vinyl_log"
+ ]
+}

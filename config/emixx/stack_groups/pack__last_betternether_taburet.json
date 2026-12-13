@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_betternether_taburet",
+ "name": "Taburet",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betternether:acacia_taburet",
+  "item:betternether:bamboo_taburet",
+  "item:betternether:birch_taburet",
+  "item:betternether:cherry_taburet",
+  "item:betternether:dark_oak_taburet",
+  "item:betternether:mangrove_taburet",
+  "item:betternether:oak_taburet",
+  "item:betternether:spruce_taburet"
+ ]
+}

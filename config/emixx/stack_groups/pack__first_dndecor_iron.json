@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_dndecor_iron",
+ "name": "Iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:dndecor:iron_boiler",
+  "item:dndecor:iron_catwalk",
+  "item:dndecor:iron_cross_bolt",
+  "item:dndecor:iron_dash_bolt",
+  "item:dndecor:iron_dot_bolt",
+  "item:dndecor:iron_flat_bolt",
+  "item:dndecor:iron_floor",
+  "item:dndecor:iron_frontlight",
+  "item:dndecor:iron_lamp",
+  "item:dndecor:iron_sheet_metal"
+ ]
+}

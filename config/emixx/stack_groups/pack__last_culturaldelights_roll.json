@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_culturaldelights_roll",
+ "name": "Roll",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:culturaldelights:calamari_roll",
+  "item:culturaldelights:chicken_roll",
+  "item:culturaldelights:egg_roll",
+  "item:culturaldelights:midori_roll",
+  "item:culturaldelights:pufferfish_roll",
+  "item:culturaldelights:tropical_roll"
+ ]
+}

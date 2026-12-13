@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_aether_locked",
+ "name": "Locked",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aether:locked_angelic_stone",
+  "item:aether:locked_carved_stone",
+  "item:aether:locked_hellfire_stone",
+  "item:aether:locked_light_angelic_stone",
+  "item:aether:locked_light_hellfire_stone",
+  "item:aether:locked_sentry_stone"
+ ]
+}

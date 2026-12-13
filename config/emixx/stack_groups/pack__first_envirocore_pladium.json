@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_envirocore_pladium",
+ "name": "Pladium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:envirocore:pladium_boule",
+  "item:envirocore:pladium_brick",
+  "item:envirocore:pladium_crystal",
+  "item:envirocore:pladium_frame",
+  "item:envirocore:pladium_interconnect",
+  "item:envirocore:pladium_polished_slab",
+  "item:envirocore:pladium_polished_stairs",
+  "item:envirocore:pladium_powder",
+  "item:envirocore:pladium_tile",
+  "item:envirocore:pladium_wafer"
+ ]
+}

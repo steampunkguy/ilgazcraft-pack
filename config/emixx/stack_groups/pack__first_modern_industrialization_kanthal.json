@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_modern_industrialization_kanthal",
+ "name": "Kanthal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:kanthal_block",
+  "item:modern_industrialization:kanthal_cable",
+  "item:modern_industrialization:kanthal_coil",
+  "item:modern_industrialization:kanthal_double_ingot",
+  "item:modern_industrialization:kanthal_dust",
+  "item:modern_industrialization:kanthal_hot_ingot",
+  "item:modern_industrialization:kanthal_ingot",
+  "item:modern_industrialization:kanthal_nugget",
+  "item:modern_industrialization:kanthal_plate",
+  "item:modern_industrialization:kanthal_tiny_dust",
+  "item:modern_industrialization:kanthal_wire"
+ ]
+}

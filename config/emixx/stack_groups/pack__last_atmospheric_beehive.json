@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_atmospheric_beehive",
+ "name": "Beehive",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:atmospheric:aspen_beehive",
+  "item:atmospheric:grimwood_beehive",
+  "item:atmospheric:kousa_beehive",
+  "item:atmospheric:laurel_beehive",
+  "item:atmospheric:morado_beehive",
+  "item:atmospheric:rosewood_beehive"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_cyclic_copper",
+ "name": "Copper",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cyclic:copper_axe",
+  "item:cyclic:copper_bars",
+  "item:cyclic:copper_boots",
+  "item:cyclic:copper_chain",
+  "item:cyclic:copper_chestplate",
+  "item:cyclic:copper_helmet",
+  "item:cyclic:copper_hoe",
+  "item:cyclic:copper_lantern",
+  "item:cyclic:copper_leggings",
+  "item:cyclic:copper_nugget",
+  "item:cyclic:copper_pickaxe",
+  "item:cyclic:copper_pressure_plate",
+  "item:cyclic:copper_shovel",
+  "item:cyclic:copper_soul_lantern",
+  "item:cyclic:copper_sword"
+ ]
+}

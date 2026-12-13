@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_immersivetechnology_magnesium",
+ "name": "Magnesium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersivetechnology:deepslate_ore_magnesium",
+  "item:immersivetechnology:dust_magnesium",
+  "item:immersivetechnology:ingot_magnesium",
+  "item:immersivetechnology:ore_magnesium",
+  "item:immersivetechnology:raw_magnesium",
+  "item:immersivetechnology:storage_magnesium"
+ ]
+}

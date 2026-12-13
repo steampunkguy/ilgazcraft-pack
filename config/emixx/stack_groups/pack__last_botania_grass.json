@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_botania_grass",
+ "name": "Grass",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:dry_grass",
+  "item:botania:golden_grass",
+  "item:botania:horn_grass",
+  "item:botania:infused_grass",
+  "item:botania:mutated_grass",
+  "item:botania:scorched_grass",
+  "item:botania:vivid_grass"
+ ]
+}

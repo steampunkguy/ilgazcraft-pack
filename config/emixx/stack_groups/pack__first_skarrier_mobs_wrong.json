@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_skarrier_mobs_wrong",
+ "name": "Wrong",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:skarrier_mobs:wrong_deepslate",
+  "item:skarrier_mobs:wrong_deepslate_brick_slab",
+  "item:skarrier_mobs:wrong_deepslate_brick_stairs",
+  "item:skarrier_mobs:wrong_deepslate_brick_wall",
+  "item:skarrier_mobs:wrong_deepslate_bricks",
+  "item:skarrier_mobs:wrong_deepslate_bricks_cracked",
+  "item:skarrier_mobs:wrong_deepslate_chiseled",
+  "item:skarrier_mobs:wrong_deepslate_cobble_stairs",
+  "item:skarrier_mobs:wrong_deepslate_cobbled",
+  "item:skarrier_mobs:wrong_deepslate_cobbled_slab",
+  "item:skarrier_mobs:wrong_deepslate_cobbled_wall",
+  "item:skarrier_mobs:wrong_deepslate_ore_diamond",
+  "item:skarrier_mobs:wrong_deepslate_ore_emerald",
+  "item:skarrier_mobs:wrong_deepslate_ore_gold",
+  "item:skarrier_mobs:wrong_deepslate_ore_invulnerite",
+  "item:skarrier_mobs:wrong_deepslate_tangled",
+  "item:skarrier_mobs:wrong_deepslate_tile_slab",
+  "item:skarrier_mobs:wrong_deepslate_tile_stairs",
+  "item:skarrier_mobs:wrong_deepslate_tile_wall",
+  "item:skarrier_mobs:wrong_deepslate_tiles"
+ ]
+}

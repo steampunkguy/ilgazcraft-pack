@@ -1,0 +1,33 @@
+{
+ "id": "pack:first_tconstruct_seared",
+ "name": "Seared",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tconstruct:seared_basin",
+  "item:tconstruct:seared_brick",
+  "item:tconstruct:seared_channel",
+  "item:tconstruct:seared_chute",
+  "item:tconstruct:seared_cracked_bricks",
+  "item:tconstruct:seared_drain",
+  "item:tconstruct:seared_duct",
+  "item:tconstruct:seared_fancy_bricks",
+  "item:tconstruct:seared_faucet",
+  "item:tconstruct:seared_fluid_cannon",
+  "item:tconstruct:seared_fuel_gauge",
+  "item:tconstruct:seared_glass",
+  "item:tconstruct:seared_glass_pane",
+  "item:tconstruct:seared_heater",
+  "item:tconstruct:seared_ingot_gauge",
+  "item:tconstruct:seared_ladder",
+  "item:tconstruct:seared_lamp",
+  "item:tconstruct:seared_lantern",
+  "item:tconstruct:seared_melter",
+  "item:tconstruct:seared_reinforcement",
+  "item:tconstruct:seared_soul_glass",
+  "item:tconstruct:seared_soul_glass_pane",
+  "item:tconstruct:seared_table",
+  "item:tconstruct:seared_tinted_glass",
+  "item:tconstruct:seared_triangle_bricks"
+ ]
+}

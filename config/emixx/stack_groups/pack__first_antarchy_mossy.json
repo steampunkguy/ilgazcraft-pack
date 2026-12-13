@@ -1,0 +1,30 @@
+{
+ "id": "pack:first_antarchy_mossy",
+ "name": "Mossy",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:antarchy:mossy_broodstone_brick_slab",
+  "item:antarchy:mossy_broodstone_brick_stairs",
+  "item:antarchy:mossy_broodstone_brick_wall",
+  "item:antarchy:mossy_broodstone_bricks",
+  "item:antarchy:mossy_myrmite_brick_slab",
+  "item:antarchy:mossy_myrmite_brick_stairs",
+  "item:antarchy:mossy_myrmite_brick_wall",
+  "item:antarchy:mossy_myrmite_bricks",
+  "item:antarchy:mossy_nyxite_brick_slab",
+  "item:antarchy:mossy_nyxite_brick_stairs",
+  "item:antarchy:mossy_nyxite_brick_wall",
+  "item:antarchy:mossy_nyxite_bricks",
+  "item:antarchy:mossy_ouranwood_log",
+  "item:antarchy:mossy_ouranwood_wood",
+  "item:antarchy:mossy_rockite_brick_slab",
+  "item:antarchy:mossy_rockite_brick_stairs",
+  "item:antarchy:mossy_rockite_brick_wall",
+  "item:antarchy:mossy_rockite_bricks",
+  "item:antarchy:mossy_shellstone_brick_slab",
+  "item:antarchy:mossy_shellstone_brick_stairs",
+  "item:antarchy:mossy_shellstone_brick_wall",
+  "item:antarchy:mossy_shellstone_bricks"
+ ]
+}

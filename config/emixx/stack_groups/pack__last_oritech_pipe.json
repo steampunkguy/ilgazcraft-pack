@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_oritech_pipe",
+ "name": "Pipe",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:oritech:energy_pipe",
+  "item:oritech:fluid_pipe",
+  "item:oritech:framed_energy_pipe",
+  "item:oritech:framed_fluid_pipe",
+  "item:oritech:framed_item_pipe",
+  "item:oritech:item_pipe",
+  "item:oritech:transparent_item_pipe"
+ ]
+}

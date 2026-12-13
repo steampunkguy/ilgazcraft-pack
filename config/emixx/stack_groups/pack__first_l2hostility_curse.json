@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_l2hostility_curse",
+ "name": "Curse of",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:l2hostility:curse_of_envy",
+  "item:l2hostility:curse_of_gluttony",
+  "item:l2hostility:curse_of_greed",
+  "item:l2hostility:curse_of_lust",
+  "item:l2hostility:curse_of_pride",
+  "item:l2hostility:curse_of_sloth",
+  "item:l2hostility:curse_of_wrath"
+ ]
+}

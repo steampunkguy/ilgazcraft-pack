@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_excessive_utilities_sickle",
+ "name": "Sickle",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:excessive_utilities:diamond_sickle",
+  "item:excessive_utilities:golden_sickle",
+  "item:excessive_utilities:iron_sickle",
+  "item:excessive_utilities:netherite_sickle",
+  "item:excessive_utilities:stone_sickle",
+  "item:excessive_utilities:wooden_sickle"
+ ]
+}

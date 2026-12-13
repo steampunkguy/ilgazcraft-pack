@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_ntmspace_empty",
+ "name": "Empty",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:cmug_empty",
+  "item:ntmspace:glass_empty",
+  "item:ntmspace:ore_brine_empty",
+  "item:ntmspace:ore_gas_empty",
+  "item:ntmspace:ore_oil_empty",
+  "item:ntmspace:ore_tekto_empty",
+  "item:ntmspace:teacup_empty"
+ ]
+}

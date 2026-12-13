@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_createbigcannons_fuze",
+ "name": "Fuze",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createbigcannons:delayed_impact_fuze",
+  "item:createbigcannons:delayed_inertia_fuze",
+  "item:createbigcannons:impact_fuze",
+  "item:createbigcannons:inertia_fuze",
+  "item:createbigcannons:proximity_fuze",
+  "item:createbigcannons:timed_fuze",
+  "item:createbigcannons:wired_fuze"
+ ]
+}

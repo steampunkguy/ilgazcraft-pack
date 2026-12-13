@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_hbm_crate",
+ "name": "Crate",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:crate_ammo",
+  "item:hbm:crate_can",
+  "item:hbm:crate_desh",
+  "item:hbm:crate_iron",
+  "item:hbm:crate_jungle",
+  "item:hbm:crate_lead",
+  "item:hbm:crate_metal",
+  "item:hbm:crate_red",
+  "item:hbm:crate_steel",
+  "item:hbm:crate_supply",
+  "item:hbm:crate_template",
+  "item:hbm:crate_tungsten",
+  "item:hbm:crate_weapon"
+ ]
+}

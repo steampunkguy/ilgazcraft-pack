@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_thaumaturge_crystal",
+ "name": "Crystal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:crystal_aer",
+  "item:thaumaturge:crystal_aqua",
+  "item:thaumaturge:crystal_ignis",
+  "item:thaumaturge:crystal_ordo",
+  "item:thaumaturge:crystal_perditio",
+  "item:thaumaturge:crystal_terra",
+  "item:thaumaturge:crystal_vitium"
+ ]
+}

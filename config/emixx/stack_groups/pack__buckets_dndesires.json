@@ -1,0 +1,13 @@
+{
+ "id": "pack:buckets_dndesires",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:dndesires:chocolate_milkshake_bucket",
+  "item:dndesires:glowberry_milkshake_bucket",
+  "item:dndesires:pumpkin_milkshake_bucket",
+  "item:dndesires:strawberry_milkshake_bucket",
+  "item:dndesires:vanilla_milkshake_bucket"
+ ]
+}

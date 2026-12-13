@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_botania_bifrost",
+ "name": "Bifrost",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:bifrost_dirt",
+  "item:botania:bifrost_grass",
+  "item:botania:bifrost_pane",
+  "item:botania:bifrost_perm",
+  "item:botania:bifrost_seeds",
+  "item:botania:bifrost_tall_grass"
+ ]
+}

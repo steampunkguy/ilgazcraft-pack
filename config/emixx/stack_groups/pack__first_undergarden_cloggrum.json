@@ -1,0 +1,27 @@
+{
+ "id": "pack:first_undergarden_cloggrum",
+ "name": "Cloggrum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:undergarden:cloggrum_axe",
+  "item:undergarden:cloggrum_bars",
+  "item:undergarden:cloggrum_battleaxe",
+  "item:undergarden:cloggrum_block",
+  "item:undergarden:cloggrum_boots",
+  "item:undergarden:cloggrum_chestplate",
+  "item:undergarden:cloggrum_helmet",
+  "item:undergarden:cloggrum_hoe",
+  "item:undergarden:cloggrum_ingot",
+  "item:undergarden:cloggrum_lantern",
+  "item:undergarden:cloggrum_leggings",
+  "item:undergarden:cloggrum_nugget",
+  "item:undergarden:cloggrum_pickaxe",
+  "item:undergarden:cloggrum_shield",
+  "item:undergarden:cloggrum_shovel",
+  "item:undergarden:cloggrum_sword",
+  "item:undergarden:cloggrum_tile_slab",
+  "item:undergarden:cloggrum_tile_stairs",
+  "item:undergarden:cloggrum_tiles"
+ ]
+}

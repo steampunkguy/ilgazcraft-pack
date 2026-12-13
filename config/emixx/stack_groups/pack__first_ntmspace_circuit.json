@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_ntmspace_circuit",
+ "name": "Circuit",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:circuit_aero",
+  "item:ntmspace:circuit_avionics",
+  "item:ntmspace:circuit_capacitor_lanthanium",
+  "item:ntmspace:circuit_gaas",
+  "item:ntmspace:circuit_gaschip",
+  "item:ntmspace:circuit_hfchip",
+  "item:ntmspace:circuit_molychip",
+  "item:ntmspace:circuit_processt1",
+  "item:ntmspace:circuit_processt2",
+  "item:ntmspace:circuit_processt3"
+ ]
+}

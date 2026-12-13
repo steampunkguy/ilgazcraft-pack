@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_botania_terrasteel",
+ "name": "Terrasteel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:terrasteel_backpack",
+  "item:botania:terrasteel_barrel",
+  "item:botania:terrasteel_block",
+  "item:botania:terrasteel_boots",
+  "item:botania:terrasteel_chest",
+  "item:botania:terrasteel_chestplate",
+  "item:botania:terrasteel_helmet",
+  "item:botania:terrasteel_helmet_revealing",
+  "item:botania:terrasteel_ingot",
+  "item:botania:terrasteel_item_platform",
+  "item:botania:terrasteel_leggings",
+  "item:botania:terrasteel_nugget",
+  "item:botania:terrasteel_spreader",
+  "item:botania:terrasteel_stack_upgrade",
+  "item:botania:terrasteel_to_gaia_tier_upgrade"
+ ]
+}

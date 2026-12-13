@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_iceandfire_chared",
+ "name": "Chared",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:iceandfire:chared_cobblestone",
+  "item:iceandfire:chared_dirt",
+  "item:iceandfire:chared_dirt_path",
+  "item:iceandfire:chared_grass",
+  "item:iceandfire:chared_gravel",
+  "item:iceandfire:chared_stone"
+ ]
+}

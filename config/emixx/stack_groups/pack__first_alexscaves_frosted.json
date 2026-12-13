@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_alexscaves_frosted",
+ "name": "Frosted gingerbread",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:alexscaves:frosted_gingerbread_block",
+  "item:alexscaves:frosted_gingerbread_brick_slab",
+  "item:alexscaves:frosted_gingerbread_brick_stairs",
+  "item:alexscaves:frosted_gingerbread_brick_wall",
+  "item:alexscaves:frosted_gingerbread_bricks",
+  "item:alexscaves:frosted_gingerbread_door",
+  "item:alexscaves:frosted_gingerbread_slab",
+  "item:alexscaves:frosted_gingerbread_stairs",
+  "item:alexscaves:frosted_gingerbread_wall"
+ ]
+}

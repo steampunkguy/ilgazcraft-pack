@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_extendedcrafting_table",
+ "name": "Table",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:extendedcrafting:advanced_auto_table",
+  "item:extendedcrafting:advanced_table",
+  "item:extendedcrafting:basic_auto_table",
+  "item:extendedcrafting:basic_table",
+  "item:extendedcrafting:elite_auto_table",
+  "item:extendedcrafting:elite_table",
+  "item:extendedcrafting:handheld_table",
+  "item:extendedcrafting:ultimate_auto_table",
+  "item:extendedcrafting:ultimate_table"
+ ]
+}

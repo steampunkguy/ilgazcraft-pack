@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_immersiveengineering_fake",
+ "name": "Fake icon",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:fake_icon_achtung",
+  "item:immersiveengineering:fake_icon_birthday",
+  "item:immersiveengineering:fake_icon_bttf",
+  "item:immersiveengineering:fake_icon_drillbreak",
+  "item:immersiveengineering:fake_icon_fried",
+  "item:immersiveengineering:fake_icon_lucky",
+  "item:immersiveengineering:fake_icon_ravenholm",
+  "item:immersiveengineering:fake_icon_snake"
+ ]
+}

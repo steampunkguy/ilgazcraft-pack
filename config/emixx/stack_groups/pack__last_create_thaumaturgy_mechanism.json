@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_create_thaumaturgy_mechanism",
+ "name": "Mechanism",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:create_thaumaturgy:incomplete_infernal_mechanism",
+  "item:create_thaumaturgy:incomplete_stabilising_mechanism",
+  "item:create_thaumaturgy:incomplete_thaumic_mechanism",
+  "item:create_thaumaturgy:infernal_mechanism",
+  "item:create_thaumaturgy:stabilising_mechanism",
+  "item:create_thaumaturgy:thaumic_mechanism"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "pack:first_hbm_warhead",
+ "name": "Warhead",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:warhead_buster_large",
+  "item:hbm:warhead_buster_medium",
+  "item:hbm:warhead_buster_small",
+  "item:hbm:warhead_cluster_large",
+  "item:hbm:warhead_cluster_medium",
+  "item:hbm:warhead_cluster_small",
+  "item:hbm:warhead_generic_large",
+  "item:hbm:warhead_generic_medium",
+  "item:hbm:warhead_generic_small",
+  "item:hbm:warhead_incendiary_large",
+  "item:hbm:warhead_incendiary_medium",
+  "item:hbm:warhead_incendiary_small",
+  "item:hbm:warhead_mirv",
+  "item:hbm:warhead_mirvlet",
+  "item:hbm:warhead_n2",
+  "item:hbm:warhead_nuclear",
+  "item:hbm:warhead_thermo_endo",
+  "item:hbm:warhead_thermo_exo",
+  "item:hbm:warhead_volcano"
+ ]
+}

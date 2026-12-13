@@ -1,0 +1,19 @@
+{
+ "id": "pack:last_goety_brazier",
+ "name": "Brazier",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:blackstone_brazier",
+  "item:goety:blackstone_soul_brazier",
+  "item:goety:brick_brazier",
+  "item:goety:brick_soul_brazier",
+  "item:goety:deepslate_brazier",
+  "item:goety:deepslate_soul_brazier",
+  "item:goety:marble_brazier",
+  "item:goety:marble_soul_brazier",
+  "item:goety:necro_brazier",
+  "item:goety:stone_brazier",
+  "item:goety:stone_soul_brazier"
+ ]
+}

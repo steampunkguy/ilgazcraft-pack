@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_goety_crag",
+ "name": "Crag",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:crag_brick_slab",
+  "item:goety:crag_brick_stairs",
+  "item:goety:crag_brick_wall",
+  "item:goety:crag_bricks",
+  "item:goety:crag_pavement",
+  "item:goety:crag_pavement_slab",
+  "item:goety:crag_tile_slab",
+  "item:goety:crag_tile_stairs",
+  "item:goety:crag_tile_wall",
+  "item:goety:crag_tiles"
+ ]
+}

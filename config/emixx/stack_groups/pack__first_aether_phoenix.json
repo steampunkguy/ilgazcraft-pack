@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_aether_phoenix",
+ "name": "Phoenix",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aether:phoenix_boots",
+  "item:aether:phoenix_bow",
+  "item:aether:phoenix_chestplate",
+  "item:aether:phoenix_gloves",
+  "item:aether:phoenix_helmet",
+  "item:aether:phoenix_leggings"
+ ]
+}

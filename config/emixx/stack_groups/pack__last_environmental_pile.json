@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_environmental_pile",
+ "name": "Leaf pile",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:environmental:cheerful_plum_leaf_pile",
+  "item:environmental:hibiscus_leaf_pile",
+  "item:environmental:moody_plum_leaf_pile",
+  "item:environmental:pine_leaf_pile",
+  "item:environmental:plum_leaf_pile",
+  "item:environmental:willow_leaf_pile",
+  "item:environmental:wisteria_leaf_pile"
+ ]
+}

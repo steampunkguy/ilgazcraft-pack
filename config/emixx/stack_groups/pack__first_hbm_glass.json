@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_hbm_glass",
+ "name": "Glass",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:glass_ash",
+  "item:hbm:glass_boron",
+  "item:hbm:glass_lead",
+  "item:hbm:glass_polarized",
+  "item:hbm:glass_polonium",
+  "item:hbm:glass_quartz",
+  "item:hbm:glass_trinitite",
+  "item:hbm:glass_uranium"
+ ]
+}

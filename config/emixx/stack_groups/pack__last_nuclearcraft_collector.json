@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_nuclearcraft_collector",
+ "name": "Collector",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:compact_helium_collector",
+  "item:nuclearcraft:compact_nitrogen_collector",
+  "item:nuclearcraft:compact_water_collector",
+  "item:nuclearcraft:dense_helium_collector",
+  "item:nuclearcraft:dense_nitrogen_collector",
+  "item:nuclearcraft:dense_water_collector",
+  "item:nuclearcraft:helium_collector",
+  "item:nuclearcraft:lava_collector",
+  "item:nuclearcraft:nitrogen_collector",
+  "item:nuclearcraft:water_collector"
+ ]
+}

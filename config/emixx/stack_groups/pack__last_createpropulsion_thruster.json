@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_createpropulsion_thruster",
+ "name": "Thruster",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createpropulsion:creative_thruster",
+  "item:createpropulsion:creative_vector_thruster",
+  "item:createpropulsion:ion_thruster",
+  "item:createpropulsion:liquid_vector_thruster",
+  "item:createpropulsion:rcs_thruster",
+  "item:createpropulsion:single_rcs_thruster",
+  "item:createpropulsion:solid_fuel_thruster",
+  "item:createpropulsion:vector_thruster"
+ ]
+}

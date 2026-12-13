@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_deeperdarker_gloomsherd",
+ "name": "Gloomsherd",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:deeperdarker:brittle_gloomsherd",
+  "item:deeperdarker:dark_heart_gloomsherd",
+  "item:deeperdarker:listener_gloomsherd",
+  "item:deeperdarker:snapper_gloomsherd",
+  "item:deeperdarker:temple_gloomsherd",
+  "item:deeperdarker:transmission_gloomsherd",
+  "item:deeperdarker:ward_gloomsherd",
+  "item:deeperdarker:wayfinder_gloomsherd"
+ ]
+}

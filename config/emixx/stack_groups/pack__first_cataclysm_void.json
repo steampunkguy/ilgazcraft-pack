@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_cataclysm_void",
+ "name": "Void",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cataclysm:void_assault_shoulder_weapon",
+  "item:cataclysm:void_core",
+  "item:cataclysm:void_crystal",
+  "item:cataclysm:void_eye",
+  "item:cataclysm:void_forge",
+  "item:cataclysm:void_infused_end_stone_bricks",
+  "item:cataclysm:void_jaw",
+  "item:cataclysm:void_lantern_block",
+  "item:cataclysm:void_purpur_tiles",
+  "item:cataclysm:void_scatter_arrow",
+  "item:cataclysm:void_shard",
+  "item:cataclysm:void_stone"
+ ]
+}

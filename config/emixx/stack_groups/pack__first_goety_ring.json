@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_goety_ring",
+ "name": "Ring of",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:ring_of_force",
+  "item:goety:ring_of_the_dragon",
+  "item:goety:ring_of_the_forge",
+  "item:goety:ring_of_thirst",
+  "item:goety:ring_of_want",
+  "item:goety:ring_of_wrecking"
+ ]
+}

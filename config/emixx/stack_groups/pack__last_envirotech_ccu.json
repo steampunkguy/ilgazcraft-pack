@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_envirotech_ccu",
+ "name": "Void miner ccu",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:envirotech:aethium_void_miner_ccu",
+  "item:envirotech:erodium_void_miner_ccu",
+  "item:envirotech:ionite_void_miner_ccu",
+  "item:envirotech:kyronite_void_miner_ccu",
+  "item:envirotech:litherite_void_miner_ccu",
+  "item:envirotech:nanorite_void_miner_ccu",
+  "item:envirotech:pladium_void_miner_ccu",
+  "item:envirotech:xerothium_void_miner_ccu"
+ ]
+}

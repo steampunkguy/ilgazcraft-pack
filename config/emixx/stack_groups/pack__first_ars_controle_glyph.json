@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_ars_controle_glyph",
+ "name": "Glyph",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_controle:glyph_filter_above",
+  "item:ars_controle:glyph_filter_below",
+  "item:ars_controle:glyph_filter_level",
+  "item:ars_controle:glyph_filter_not",
+  "item:ars_controle:glyph_filter_or",
+  "item:ars_controle:glyph_filter_random",
+  "item:ars_controle:glyph_filter_xnor",
+  "item:ars_controle:glyph_filter_xor",
+  "item:ars_controle:glyph_precise_delay"
+ ]
+}

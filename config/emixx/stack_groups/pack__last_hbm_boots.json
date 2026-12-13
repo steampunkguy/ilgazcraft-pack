@@ -1,0 +1,27 @@
+{
+ "id": "pack:last_hbm_boots",
+ "name": "Boots",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:ajr_boots",
+  "item:hbm:ajro_boots",
+  "item:hbm:asbestos_boots",
+  "item:hbm:bj_boots",
+  "item:hbm:dieselsuit_boots",
+  "item:hbm:dns_boots",
+  "item:hbm:dnt_boots",
+  "item:hbm:envsuit_boots",
+  "item:hbm:fau_boots",
+  "item:hbm:liquidator_boots",
+  "item:hbm:ncrpa_boots",
+  "item:hbm:paa_boots",
+  "item:hbm:robes_boots",
+  "item:hbm:rpa_boots",
+  "item:hbm:security_boots",
+  "item:hbm:steamsuit_boots",
+  "item:hbm:t51_boots",
+  "item:hbm:taurun_boots",
+  "item:hbm:trenchmaster_boots"
+ ]
+}

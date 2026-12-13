@@ -1,0 +1,11 @@
+{
+ "id": "pack:buckets_ntmspace",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:ntmspace:bucket_bromine",
+  "item:ntmspace:bucket_ccl",
+  "item:ntmspace:bucket_mercury"
+ ]
+}

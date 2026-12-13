@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_botania_pendant",
+ "name": "Pendant",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:blood_pendant",
+  "item:botania:cloud_pendant",
+  "item:botania:ice_pendant",
+  "item:botania:lava_pendant",
+  "item:botania:super_cloud_pendant",
+  "item:botania:super_lava_pendant"
+ ]
+}

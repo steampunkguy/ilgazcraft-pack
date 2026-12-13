@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_macabre_gomoria",
+ "name": "Gomoria",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:gomoria_armor_boots",
+  "item:macabre:gomoria_armor_chestplate",
+  "item:macabre:gomoria_armor_helmet",
+  "item:macabre:gomoria_armor_leggings",
+  "item:macabre:gomoria_heart",
+  "item:macabre:gomoria_pack",
+  "item:macabre:gomoria_trophy"
+ ]
+}

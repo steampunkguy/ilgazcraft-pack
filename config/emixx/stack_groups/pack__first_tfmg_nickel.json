@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_tfmg_nickel",
+ "name": "Nickel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tfmg:nickel_bars",
+  "item:tfmg:nickel_block",
+  "item:tfmg:nickel_flywheel",
+  "item:tfmg:nickel_frame",
+  "item:tfmg:nickel_ingot",
+  "item:tfmg:nickel_ladder",
+  "item:tfmg:nickel_nugget",
+  "item:tfmg:nickel_ore",
+  "item:tfmg:nickel_sheet",
+  "item:tfmg:nickel_truss"
+ ]
+}

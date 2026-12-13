@@ -1,0 +1,27 @@
+{
+ "id": "pack:first_hbm_plant",
+ "name": "Plant",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:plant_dead_bigflower",
+  "item:hbm:plant_dead_fern",
+  "item:hbm:plant_dead_flower",
+  "item:hbm:plant_dead_generic",
+  "item:hbm:plant_dead_grass",
+  "item:hbm:plant_flower_cd0",
+  "item:hbm:plant_flower_cd1",
+  "item:hbm:plant_flower_foxglove",
+  "item:hbm:plant_flower_nightshade",
+  "item:hbm:plant_flower_tobacco",
+  "item:hbm:plant_flower_weed",
+  "item:hbm:plant_item_mustardwillow",
+  "item:hbm:plant_item_rope",
+  "item:hbm:plant_item_tobacco",
+  "item:hbm:plant_reeds",
+  "item:hbm:plant_tall_cd2",
+  "item:hbm:plant_tall_cd3",
+  "item:hbm:plant_tall_cd4",
+  "item:hbm:plant_tall_weed"
+ ]
+}

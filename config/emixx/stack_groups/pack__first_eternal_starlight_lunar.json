@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_eternal_starlight_lunar",
+ "name": "Lunar",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:eternal_starlight:lunar_berries",
+  "item:eternal_starlight:lunar_bush",
+  "item:eternal_starlight:lunar_grass",
+  "item:eternal_starlight:lunar_mat",
+  "item:eternal_starlight:lunar_monstrosity_spawner",
+  "item:eternal_starlight:lunar_reed",
+  "item:eternal_starlight:lunar_starfire_bird_aviary",
+  "item:eternal_starlight:lunar_vine"
+ ]
+}

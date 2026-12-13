@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_cataclysm_azure",
+ "name": "Azure",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cataclysm:azure_sea_shield",
+  "item:cataclysm:azure_seastone_mural_cindaria",
+  "item:cataclysm:azure_seastone_mural_clawdian",
+  "item:cataclysm:azure_seastone_mural_empty",
+  "item:cataclysm:azure_seastone_mural_harvest",
+  "item:cataclysm:azure_seastone_mural_hippocamtus",
+  "item:cataclysm:azure_seastone_mural_sea",
+  "item:cataclysm:azure_seastone_mural_smithing",
+  "item:cataclysm:azure_seastone_mural_thunder",
+  "item:cataclysm:azure_seastone_mural_underworld",
+  "item:cataclysm:azure_seastone_mural_urchinkin",
+  "item:cataclysm:azure_seastone_mural_wisdom",
+  "item:cataclysm:azure_seastone_pillar_wall"
+ ]
+}

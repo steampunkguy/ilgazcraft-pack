@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_ars_zero_effect",
+ "name": "Effect",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_zero:anchor_effect",
+  "item:ars_zero:conjure_arcane_shield_effect",
+  "item:ars_zero:conjure_voxel_effect",
+  "item:ars_zero:discard_effect",
+  "item:ars_zero:push_effect",
+  "item:ars_zero:select_effect",
+  "item:ars_zero:sustain_effect",
+  "item:ars_zero:zero_gravity_effect"
+ ]
+}

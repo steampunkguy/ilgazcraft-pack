@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_farmersdelight_cooked",
+ "name": "Cooked",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:farmersdelight:cooked_bacon",
+  "item:farmersdelight:cooked_chicken_cuts",
+  "item:farmersdelight:cooked_cod_slice",
+  "item:farmersdelight:cooked_mutton_chops",
+  "item:farmersdelight:cooked_rice",
+  "item:farmersdelight:cooked_salmon_slice"
+ ]
+}

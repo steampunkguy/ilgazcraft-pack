@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_thaumaturge_tinkerer_ichorium",
+ "name": "Ichorium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge_tinkerer:ichorium_axe",
+  "item:thaumaturge_tinkerer:ichorium_axe_adv",
+  "item:thaumaturge_tinkerer:ichorium_pick",
+  "item:thaumaturge_tinkerer:ichorium_pick_adv",
+  "item:thaumaturge_tinkerer:ichorium_shovel",
+  "item:thaumaturge_tinkerer:ichorium_shovel_adv",
+  "item:thaumaturge_tinkerer:ichorium_sword",
+  "item:thaumaturge_tinkerer:ichorium_sword_adv"
+ ]
+}

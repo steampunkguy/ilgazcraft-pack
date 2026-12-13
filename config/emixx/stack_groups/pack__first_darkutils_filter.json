@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_darkutils_filter",
+ "name": "Filter",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:darkutils:filter_animal",
+  "item:darkutils:filter_arthropod",
+  "item:darkutils:filter_child",
+  "item:darkutils:filter_equipment",
+  "item:darkutils:filter_fire_immune",
+  "item:darkutils:filter_freeze_immune",
+  "item:darkutils:filter_golem",
+  "item:darkutils:filter_hostile",
+  "item:darkutils:filter_illager",
+  "item:darkutils:filter_named",
+  "item:darkutils:filter_passenger",
+  "item:darkutils:filter_pet",
+  "item:darkutils:filter_player",
+  "item:darkutils:filter_raider",
+  "item:darkutils:filter_slime",
+  "item:darkutils:filter_undead",
+  "item:darkutils:filter_villager",
+  "item:darkutils:filter_water"
+ ]
+}

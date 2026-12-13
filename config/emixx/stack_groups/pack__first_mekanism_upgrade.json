@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_mekanism_upgrade",
+ "name": "Upgrade",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:upgrade_anchor",
+  "item:mekanism:upgrade_chemical",
+  "item:mekanism:upgrade_energy",
+  "item:mekanism:upgrade_filter",
+  "item:mekanism:upgrade_muffling",
+  "item:mekanism:upgrade_speed",
+  "item:mekanism:upgrade_stone_generator"
+ ]
+}

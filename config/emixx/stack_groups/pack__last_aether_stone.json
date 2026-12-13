@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_aether_stone",
+ "name": "Stone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aether:angelic_stone",
+  "item:aether:carved_stone",
+  "item:aether:healing_stone",
+  "item:aether:hellfire_stone",
+  "item:aether:light_angelic_stone",
+  "item:aether:light_hellfire_stone",
+  "item:aether:regeneration_stone",
+  "item:aether:sentry_stone"
+ ]
+}

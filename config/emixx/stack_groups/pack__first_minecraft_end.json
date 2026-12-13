@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_minecraft_end",
+ "name": "End",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:minecraft:end_crystal",
+  "item:minecraft:end_portal_frame",
+  "item:minecraft:end_rod",
+  "item:minecraft:end_stone",
+  "item:minecraft:end_stone_brick_slab",
+  "item:minecraft:end_stone_brick_stairs",
+  "item:minecraft:end_stone_brick_wall",
+  "item:minecraft:end_stone_bricks"
+ ]
+}

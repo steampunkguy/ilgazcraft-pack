@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_enigmaticlegacyplus_starlight",
+ "name": "Starlight",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:enigmaticlegacyplus:starlight_block",
+  "item:enigmaticlegacyplus:starlight_bucket",
+  "item:enigmaticlegacyplus:starlight_ingot",
+  "item:enigmaticlegacyplus:starlight_particle",
+  "item:enigmaticlegacyplus:starlight_pearl",
+  "item:enigmaticlegacyplus:starlight_ring"
+ ]
+}

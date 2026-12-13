@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_mekanism_shard",
+ "name": "Shard",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:shard_copper",
+  "item:mekanism:shard_gold",
+  "item:mekanism:shard_iron",
+  "item:mekanism:shard_lead",
+  "item:mekanism:shard_osmium",
+  "item:mekanism:shard_tin",
+  "item:mekanism:shard_uranium"
+ ]
+}

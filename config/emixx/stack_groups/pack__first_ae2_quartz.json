@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_ae2_quartz",
+ "name": "Quartz",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ae2:quartz_block",
+  "item:ae2:quartz_brick_slab",
+  "item:ae2:quartz_brick_stairs",
+  "item:ae2:quartz_brick_wall",
+  "item:ae2:quartz_bricks",
+  "item:ae2:quartz_cluster",
+  "item:ae2:quartz_fiber",
+  "item:ae2:quartz_fixture",
+  "item:ae2:quartz_glass",
+  "item:ae2:quartz_slab",
+  "item:ae2:quartz_stairs",
+  "item:ae2:quartz_vibrant_glass",
+  "item:ae2:quartz_wall"
+ ]
+}

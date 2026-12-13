@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_immersiveengineering_concrete",
+ "name": "Concrete",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:concrete_brick",
+  "item:immersiveengineering:concrete_brick_cracked",
+  "item:immersiveengineering:concrete_chiseled",
+  "item:immersiveengineering:concrete_leaded",
+  "item:immersiveengineering:concrete_pillar",
+  "item:immersiveengineering:concrete_quarter",
+  "item:immersiveengineering:concrete_reinforced",
+  "item:immersiveengineering:concrete_reinforced_tile",
+  "item:immersiveengineering:concrete_sheet",
+  "item:immersiveengineering:concrete_sprayed",
+  "item:immersiveengineering:concrete_three_quarter",
+  "item:immersiveengineering:concrete_tile"
+ ]
+}

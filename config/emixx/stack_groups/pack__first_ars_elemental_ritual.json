@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_ars_elemental_ritual",
+ "name": "Ritual",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_elemental:ritual_archwood_forest",
+  "item:ars_elemental:ritual_archwood_forestation",
+  "item:ars_elemental:ritual_attraction",
+  "item:ars_elemental:ritual_detection",
+  "item:ars_elemental:ritual_pollination",
+  "item:ars_elemental:ritual_repulsion",
+  "item:ars_elemental:ritual_squirrels",
+  "item:ars_elemental:ritual_tesla_coil"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_extended_industrialization_electric",
+ "name": "Electric",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:extended_industrialization:electric_alloy_smelter",
+  "item:extended_industrialization:electric_beacon",
+  "item:extended_industrialization:electric_bending_machine",
+  "item:extended_industrialization:electric_brewery",
+  "item:extended_industrialization:electric_canning_machine",
+  "item:extended_industrialization:electric_chainsaw",
+  "item:extended_industrialization:electric_composter",
+  "item:extended_industrialization:electric_farmer",
+  "item:extended_industrialization:electric_honey_extractor",
+  "item:extended_industrialization:electric_mining_drill",
+  "item:extended_industrialization:electric_waste_collector"
+ ]
+}

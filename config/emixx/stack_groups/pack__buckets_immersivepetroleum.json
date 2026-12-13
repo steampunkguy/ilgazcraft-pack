@@ -1,0 +1,18 @@
+{
+ "id": "pack:buckets_immersivepetroleum",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:immersivepetroleum:benzol_bucket",
+  "item:immersivepetroleum:crudeoil_bucket",
+  "item:immersivepetroleum:diesel_bucket",
+  "item:immersivepetroleum:diesel_sulfur_bucket",
+  "item:immersivepetroleum:gasoline_bucket",
+  "item:immersivepetroleum:kerosene_bucket",
+  "item:immersivepetroleum:lubricant_bucket",
+  "item:immersivepetroleum:napalm_bucket",
+  "item:immersivepetroleum:naphtha_bucket",
+  "item:immersivepetroleum:petroleum_gas_bucket"
+ ]
+}

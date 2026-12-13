@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_betternether_mushroom",
+ "name": "Mushroom",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betternether:mushroom_fir_bar_stool",
+  "item:betternether:mushroom_fir_bark",
+  "item:betternether:mushroom_fir_chair",
+  "item:betternether:mushroom_fir_chiseled_bookshelf",
+  "item:betternether:mushroom_fir_composter",
+  "item:betternether:mushroom_fir_crafting_table",
+  "item:betternether:mushroom_fir_gate",
+  "item:betternether:mushroom_fir_plate",
+  "item:betternether:mushroom_fir_stripped_bark",
+  "item:betternether:mushroom_fir_stripped_log",
+  "item:betternether:mushroom_fir_taburet",
+  "item:betternether:mushroom_fir_trimmed_chest",
+  "item:betternether:mushroom_fir_wall",
+  "item:betternether:mushroom_grass"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_hbm_hadron",
+ "name": "Hadron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:hadron_analysis_glass",
+  "item:hbm:hadron_coil_alloy",
+  "item:hbm:hadron_coil_chlorophyte",
+  "item:hbm:hadron_coil_gold",
+  "item:hbm:hadron_coil_magtung",
+  "item:hbm:hadron_coil_mese",
+  "item:hbm:hadron_coil_neodymium",
+  "item:hbm:hadron_coil_schrabidate",
+  "item:hbm:hadron_coil_schrabidium",
+  "item:hbm:hadron_coil_starmetal",
+  "item:hbm:hadron_plating_glass"
+ ]
+}

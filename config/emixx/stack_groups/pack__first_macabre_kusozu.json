@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_macabre_kusozu",
+ "name": "Kusozu",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:kusozu_altar",
+  "item:macabre:kusozu_choso",
+  "item:macabre:kusozu_hoso",
+  "item:macabre:kusozu_ketsuto",
+  "item:macabre:kusozu_koso",
+  "item:macabre:kusozu_koso_ash",
+  "item:macabre:kusozu_ranso",
+  "item:macabre:kusozu_sanso",
+  "item:macabre:kusozu_seio",
+  "item:macabre:kusozu_tanso"
+ ]
+}

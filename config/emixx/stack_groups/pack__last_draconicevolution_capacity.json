@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_draconicevolution_capacity",
+ "name": "Shield capacity",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:draconicevolution:item_chaotic_large_shield_capacity",
+  "item:draconicevolution:item_chaotic_shield_capacity",
+  "item:draconicevolution:item_draconic_large_shield_capacity",
+  "item:draconicevolution:item_draconic_shield_capacity",
+  "item:draconicevolution:item_wyvern_large_shield_capacity",
+  "item:draconicevolution:item_wyvern_shield_capacity"
+ ]
+}

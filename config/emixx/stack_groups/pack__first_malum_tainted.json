@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_malum_tainted",
+ "name": "Tainted",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:malum:tainted_ether_brazier",
+  "item:malum:tainted_iridescent_ether_brazier",
+  "item:malum:tainted_rock_column",
+  "item:malum:tainted_rock_column_cap",
+  "item:malum:tainted_rock_item_pedestal",
+  "item:malum:tainted_rock_item_stand"
+ ]
+}

@@ -79,11 +79,18 @@ levelingData:
     step: 200
 lootData:
     # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
+    # Pack (2026-12-08, pack_tools/relic_loot.py): only in chests of Tier 2+ dimensions.
     entries:
     -   biomes:
-        - '[\w]+:.*(fro[sz]|ic[ey]|glac|cold|snow)[\w_\/]*'
-        dimensions:
         - .*
+        dimensions:
+        - twilightforest:twilight_forest
+        - undergarden:undergarden
+        - deeperdarker:otherside
+        - macabre:the_pit
+        - nuclearcraft:wasteland
+        - eternal_starlight:starlight
+        - thaumaturge:outer_lands
         tables:
         - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
-        weight: 300
+        weight: 100

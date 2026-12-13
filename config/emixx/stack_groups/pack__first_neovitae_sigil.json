@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_neovitae_sigil",
+ "name": "Sigil",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:sigil_air",
+  "item:neovitae:sigil_blood_light",
+  "item:neovitae:sigil_bound_treasures",
+  "item:neovitae:sigil_damned",
+  "item:neovitae:sigil_divination",
+  "item:neovitae:sigil_fast_miner",
+  "item:neovitae:sigil_frost",
+  "item:neovitae:sigil_green_grove",
+  "item:neovitae:sigil_holding",
+  "item:neovitae:sigil_lava",
+  "item:neovitae:sigil_magnetism",
+  "item:neovitae:sigil_necromancy",
+  "item:neovitae:sigil_phantom_bridge",
+  "item:neovitae:sigil_seer",
+  "item:neovitae:sigil_suppression",
+  "item:neovitae:sigil_teleposition",
+  "item:neovitae:sigil_void",
+  "item:neovitae:sigil_water"
+ ]
+}

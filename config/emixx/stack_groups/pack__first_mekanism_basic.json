@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_mekanism_basic",
+ "name": "Basic",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:basic_bin",
+  "item:mekanism:basic_combining_factory",
+  "item:mekanism:basic_compressing_factory",
+  "item:mekanism:basic_control_circuit",
+  "item:mekanism:basic_crushing_factory",
+  "item:mekanism:basic_energy_cube",
+  "item:mekanism:basic_enriching_factory",
+  "item:mekanism:basic_induction_cell",
+  "item:mekanism:basic_induction_provider",
+  "item:mekanism:basic_infusing_factory",
+  "item:mekanism:basic_injecting_factory",
+  "item:mekanism:basic_logistical_transporter",
+  "item:mekanism:basic_mechanical_pipe",
+  "item:mekanism:basic_pressurized_tube",
+  "item:mekanism:basic_purifying_factory",
+  "item:mekanism:basic_sawing_factory",
+  "item:mekanism:basic_smelting_factory",
+  "item:mekanism:basic_thermodynamic_conductor",
+  "item:mekanism:basic_tier_installer",
+  "item:mekanism:basic_universal_cable"
+ ]
+}

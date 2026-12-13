@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_extendedae_assembler",
+ "name": "Assembler matrix",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:extendedae:assembler_matrix_crafter",
+  "item:extendedae:assembler_matrix_frame",
+  "item:extendedae:assembler_matrix_glass",
+  "item:extendedae:assembler_matrix_pattern",
+  "item:extendedae:assembler_matrix_speed",
+  "item:extendedae:assembler_matrix_wall"
+ ]
+}

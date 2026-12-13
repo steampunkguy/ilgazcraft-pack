@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_hbm_uranium",
+ "name": "Uranium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:block_uranium",
+  "item:hbm:ingot_uranium",
+  "item:hbm:nugget_uranium",
+  "item:hbm:ore_gneiss_uranium",
+  "item:hbm:ore_nether_uranium",
+  "item:hbm:ore_uranium",
+  "item:hbm:raw_uranium",
+  "item:hbm:rod_dual_uranium",
+  "item:hbm:rod_quad_uranium",
+  "item:hbm:rod_uranium"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "pack:first_embers_ember",
+ "name": "Ember",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:embers:ember_activator",
+  "item:embers:ember_amulet",
+  "item:embers:ember_belt",
+  "item:embers:ember_bore",
+  "item:embers:ember_bulb",
+  "item:embers:ember_cartridge",
+  "item:embers:ember_crystal",
+  "item:embers:ember_crystal_cluster",
+  "item:embers:ember_dial",
+  "item:embers:ember_ejector",
+  "item:embers:ember_emitter",
+  "item:embers:ember_energy_converter",
+  "item:embers:ember_funnel",
+  "item:embers:ember_grit",
+  "item:embers:ember_injector",
+  "item:embers:ember_jar",
+  "item:embers:ember_kinetic_generator",
+  "item:embers:ember_lantern",
+  "item:embers:ember_receiver",
+  "item:embers:ember_relay",
+  "item:embers:ember_ring",
+  "item:embers:ember_shard",
+  "item:embers:ember_sightstone",
+  "item:embers:ember_siphon"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_goety_wood",
+ "name": "Wood",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:blooming_chorus_wood",
+  "item:goety:blossoming_chorus_wood",
+  "item:goety:lined_steep_wood",
+  "item:goety:rimmed_steep_wood",
+  "item:goety:studded_chorus_wood",
+  "item:goety:studded_steep_wood"
+ ]
+}

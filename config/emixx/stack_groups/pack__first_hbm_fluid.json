@@ -1,0 +1,27 @@
+{
+ "id": "pack:first_hbm_fluid",
+ "name": "Fluid",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:fluid_barrel",
+  "item:hbm:fluid_barrel_infinite",
+  "item:hbm:fluid_counter_valve",
+  "item:hbm:fluid_duct",
+  "item:hbm:fluid_duct_gauge",
+  "item:hbm:fluid_duct_neo",
+  "item:hbm:fluid_duct_neo_colored",
+  "item:hbm:fluid_duct_neo_silver",
+  "item:hbm:fluid_duct_paintable",
+  "item:hbm:fluid_duct_paintable_block_exhaust",
+  "item:hbm:fluid_icon",
+  "item:hbm:fluid_identifier",
+  "item:hbm:fluid_identifier_multi",
+  "item:hbm:fluid_pack",
+  "item:hbm:fluid_pack_empty",
+  "item:hbm:fluid_pack_full",
+  "item:hbm:fluid_pump",
+  "item:hbm:fluid_switch",
+  "item:hbm:fluid_valve"
+ ]
+}

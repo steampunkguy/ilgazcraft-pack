@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_oritech_paint",
+ "name": "Paint",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:oritech:camo_paint",
+  "item:oritech:diamond_paint",
+  "item:oritech:fluxite_paint",
+  "item:oritech:industrial_paint",
+  "item:oritech:netherite_paint",
+  "item:oritech:orange_paint",
+  "item:oritech:redstone_paint",
+  "item:oritech:sculk_paint",
+  "item:oritech:white_paint"
+ ]
+}

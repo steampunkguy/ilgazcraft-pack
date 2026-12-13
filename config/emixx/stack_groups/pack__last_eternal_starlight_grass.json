@@ -1,0 +1,19 @@
+{
+ "id": "pack:last_eternal_starlight_grass",
+ "name": "Grass",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:eternal_starlight:amethysia_grass",
+  "item:eternal_starlight:blazebank_grass",
+  "item:eternal_starlight:crescent_grass",
+  "item:eternal_starlight:crystallized_lunar_grass",
+  "item:eternal_starlight:golden_grass",
+  "item:eternal_starlight:parasol_grass",
+  "item:eternal_starlight:scarlet_grass",
+  "item:eternal_starlight:tall_crescent_grass",
+  "item:eternal_starlight:tall_glowing_crescent_grass",
+  "item:eternal_starlight:tall_golden_grass",
+  "item:eternal_starlight:wick_grass"
+ ]
+}

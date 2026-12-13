@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_goety_gold",
+ "name": "Gold",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:gold_arch_marble",
+  "item:goety:gold_banded_marble",
+  "item:goety:gold_candelabra",
+  "item:goety:gold_candlestick",
+  "item:goety:gold_chandelier",
+  "item:goety:gold_chiseled_highrock_bricks",
+  "item:goety:gold_covered_marble",
+  "item:goety:gold_dungeon_chain",
+  "item:goety:gold_dungeon_torch",
+  "item:goety:gold_holder_marble",
+  "item:goety:gold_indented_highrock_bricks",
+  "item:goety:gold_plated_marble",
+  "item:goety:gold_ravager_armor",
+  "item:goety:gold_trampler_armor",
+  "item:goety:gold_trapdoor"
+ ]
+}

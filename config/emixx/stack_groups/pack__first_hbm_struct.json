@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_hbm_struct",
+ "name": "Struct",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:struct_icf_core",
+  "item:hbm:struct_launcher",
+  "item:hbm:struct_launcher_core",
+  "item:hbm:struct_launcher_core_large",
+  "item:hbm:struct_scaffold",
+  "item:hbm:struct_soyuz_core",
+  "item:hbm:struct_torus_core",
+  "item:hbm:struct_watz_core"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_natures_spirit_tall",
+ "name": "Tall",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:natures_spirit:tall_beach_grass",
+  "item:natures_spirit:tall_frigid_grass",
+  "item:natures_spirit:tall_melic_grass",
+  "item:natures_spirit:tall_oat_grass",
+  "item:natures_spirit:tall_scorched_grass",
+  "item:natures_spirit:tall_sedge_grass"
+ ]
+}

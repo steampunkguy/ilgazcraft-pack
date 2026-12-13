@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_goetydelight_boat",
+ "name": "Boat",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goetydelight:boat_plate",
+  "item:goetydelight:boat_stuffed_roasted_warden_block",
+  "item:goetydelight:boat_stuffed_roasted_warden_body",
+  "item:goetydelight:boat_stuffed_roasted_warden_hand",
+  "item:goetydelight:boat_stuffed_roasted_warden_head",
+  "item:goetydelight:boat_stuffed_roasted_warden_leg",
+  "item:goetydelight:boat_stuffed_roasted_warden_soup"
+ ]
+}

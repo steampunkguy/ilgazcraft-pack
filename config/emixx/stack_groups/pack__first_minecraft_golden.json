@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_minecraft_golden",
+ "name": "Golden",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:minecraft:golden_apple",
+  "item:minecraft:golden_axe",
+  "item:minecraft:golden_boots",
+  "item:minecraft:golden_carrot",
+  "item:minecraft:golden_chestplate",
+  "item:minecraft:golden_helmet",
+  "item:minecraft:golden_hoe",
+  "item:minecraft:golden_horse_armor",
+  "item:minecraft:golden_leggings",
+  "item:minecraft:golden_pickaxe",
+  "item:minecraft:golden_shovel",
+  "item:minecraft:golden_sword"
+ ]
+}

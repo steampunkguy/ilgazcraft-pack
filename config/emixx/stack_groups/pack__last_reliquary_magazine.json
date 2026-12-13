@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_reliquary_magazine",
+ "name": "Magazine",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:reliquary:magazines/blaze_magazine",
+  "item:reliquary:magazines/buster_magazine",
+  "item:reliquary:magazines/concussive_magazine",
+  "item:reliquary:magazines/empty_magazine",
+  "item:reliquary:magazines/ender_magazine",
+  "item:reliquary:magazines/exorcism_magazine",
+  "item:reliquary:magazines/neutral_magazine",
+  "item:reliquary:magazines/sand_magazine",
+  "item:reliquary:magazines/seeker_magazine",
+  "item:reliquary:magazines/storm_magazine"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_createbigcannons_chamber",
+ "name": "Cannon chamber",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createbigcannons:built_up_nethersteel_cannon_chamber",
+  "item:createbigcannons:built_up_steel_cannon_chamber",
+  "item:createbigcannons:log_cannon_chamber",
+  "item:createbigcannons:thick_nethersteel_cannon_chamber",
+  "item:createbigcannons:thick_steel_cannon_chamber",
+  "item:createbigcannons:wrought_iron_cannon_chamber"
+ ]
+}

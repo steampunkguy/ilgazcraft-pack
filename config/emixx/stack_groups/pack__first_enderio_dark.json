@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_enderio_dark",
+ "name": "Dark",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:enderio:dark_bimetal_gear",
+  "item:enderio:dark_steel_bars",
+  "item:enderio:dark_steel_block",
+  "item:enderio:dark_steel_door",
+  "item:enderio:dark_steel_grinding_ball",
+  "item:enderio:dark_steel_ingot",
+  "item:enderio:dark_steel_ladder",
+  "item:enderio:dark_steel_nugget",
+  "item:enderio:dark_steel_pressure_plate",
+  "item:enderio:dark_steel_sword",
+  "item:enderio:dark_steel_trapdoor"
+ ]
+}

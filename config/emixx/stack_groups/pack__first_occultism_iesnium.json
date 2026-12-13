@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_occultism_iesnium",
+ "name": "Iesnium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:occultism:iesnium_anvil",
+  "item:occultism:iesnium_block",
+  "item:occultism:iesnium_butcher_knife",
+  "item:occultism:iesnium_dust",
+  "item:occultism:iesnium_ingot",
+  "item:occultism:iesnium_nugget",
+  "item:occultism:iesnium_ore",
+  "item:occultism:iesnium_ore_natural",
+  "item:occultism:iesnium_pickaxe",
+  "item:occultism:iesnium_sacrificial_bowl",
+  "item:occultism:spawn_egg/iesnium_golem"
+ ]
+}

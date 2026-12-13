@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_arsdelight_frostaya",
+ "name": "Frostaya",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:arsdelight:frostaya_crate",
+  "item:arsdelight:frostaya_hornbeer",
+  "item:arsdelight:frostaya_jelly",
+  "item:arsdelight:frostaya_mutton",
+  "item:arsdelight:frostaya_pie",
+  "item:arsdelight:frostaya_pie_slice",
+  "item:arsdelight:frostaya_tea"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_thaumaturge_golem",
+ "name": "Golem",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:golem_bell",
+  "item:thaumaturge:golem_bowtie",
+  "item:thaumaturge:golem_builder",
+  "item:thaumaturge:golem_fetter",
+  "item:thaumaturge:golem_fez",
+  "item:thaumaturge:golem_glasses",
+  "item:thaumaturge:golem_top_hat",
+  "item:thaumaturge:golem_visor"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_modern_industrialization_silicon",
+ "name": "Silicon",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:silicon_battery",
+  "item:modern_industrialization:silicon_block",
+  "item:modern_industrialization:silicon_double_ingot",
+  "item:modern_industrialization:silicon_dust",
+  "item:modern_industrialization:silicon_ingot",
+  "item:modern_industrialization:silicon_n_doped_plate",
+  "item:modern_industrialization:silicon_nugget",
+  "item:modern_industrialization:silicon_p_doped_plate",
+  "item:modern_industrialization:silicon_plate",
+  "item:modern_industrialization:silicon_tiny_dust",
+  "item:modern_industrialization:silicon_wafer"
+ ]
+}

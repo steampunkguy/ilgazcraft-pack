@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_eternal_starlight_eternal",
+ "name": "Eternal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:eternal_starlight:eternal_ice",
+  "item:eternal_starlight:eternal_ice_brick_slab",
+  "item:eternal_starlight:eternal_ice_brick_stairs",
+  "item:eternal_starlight:eternal_ice_brick_wall",
+  "item:eternal_starlight:eternal_ice_bricks",
+  "item:eternal_starlight:eternal_ice_deepsilver_ore",
+  "item:eternal_starlight:eternal_ice_lantern",
+  "item:eternal_starlight:eternal_ice_redstone_ore",
+  "item:eternal_starlight:eternal_ice_saltpeter_ore",
+  "item:eternal_starlight:eternal_ice_starcore_ore",
+  "item:eternal_starlight:eternal_ice_starlit_diamond_ore"
+ ]
+}

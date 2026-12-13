@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_dndecor_floor",
+ "name": "Copper floor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:dndecor:exposed_copper_floor",
+  "item:dndecor:oxidized_copper_floor",
+  "item:dndecor:waxed_copper_floor",
+  "item:dndecor:waxed_exposed_copper_floor",
+  "item:dndecor:waxed_oxidized_copper_floor",
+  "item:dndecor:waxed_weathered_copper_floor",
+  "item:dndecor:weathered_copper_floor"
+ ]
+}

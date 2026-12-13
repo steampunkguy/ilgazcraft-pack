@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_industrialforegoing_conveyor",
+ "name": "Conveyor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:industrialforegoing:conveyor_blinking_upgrade",
+  "item:industrialforegoing:conveyor_bouncing_upgrade",
+  "item:industrialforegoing:conveyor_detection_upgrade",
+  "item:industrialforegoing:conveyor_dropping_upgrade",
+  "item:industrialforegoing:conveyor_extraction_upgrade",
+  "item:industrialforegoing:conveyor_insertion_upgrade",
+  "item:industrialforegoing:conveyor_splitting_upgrade"
+ ]
+}

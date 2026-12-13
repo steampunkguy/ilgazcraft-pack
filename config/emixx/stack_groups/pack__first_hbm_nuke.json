@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_hbm_nuke",
+ "name": "Nuke",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:nuke_advanced_kit",
+  "item:hbm:nuke_boy",
+  "item:hbm:nuke_commercially_kit",
+  "item:hbm:nuke_custom",
+  "item:hbm:nuke_electric_kit",
+  "item:hbm:nuke_fleija",
+  "item:hbm:nuke_fstbmb",
+  "item:hbm:nuke_gadget",
+  "item:hbm:nuke_man",
+  "item:hbm:nuke_mike",
+  "item:hbm:nuke_n2",
+  "item:hbm:nuke_prototype",
+  "item:hbm:nuke_solinium",
+  "item:hbm:nuke_starter_kit",
+  "item:hbm:nuke_tsar"
+ ]
+}

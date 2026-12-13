@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_chemlib_nickel",
+ "name": "Nickel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chemlib:nickel_carbonate",
+  "item:chemlib:nickel_carbonate_dust",
+  "item:chemlib:nickel_chloride",
+  "item:chemlib:nickel_chloride_dust",
+  "item:chemlib:nickel_dust",
+  "item:chemlib:nickel_ingot",
+  "item:chemlib:nickel_metal_block",
+  "item:chemlib:nickel_nitrate",
+  "item:chemlib:nickel_nitrate_dust",
+  "item:chemlib:nickel_nugget",
+  "item:chemlib:nickel_oxide",
+  "item:chemlib:nickel_oxide_dust",
+  "item:chemlib:nickel_plate",
+  "item:chemlib:nickel_sulfate",
+  "item:chemlib:nickel_sulfate_dust",
+  "item:chemlib:nickel_sulfide",
+  "item:chemlib:nickel_sulfide_dust"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_oritech_machine",
+ "name": "Machine",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:oritech:machine_acceptor_addon",
+  "item:oritech:machine_burst_addon",
+  "item:oritech:machine_capacitor_addon",
+  "item:oritech:machine_combi_addon",
+  "item:oritech:machine_efficiency_addon",
+  "item:oritech:machine_extender",
+  "item:oritech:machine_fluid_addon",
+  "item:oritech:machine_frame_block",
+  "item:oritech:machine_hunter_addon",
+  "item:oritech:machine_inventory_proxy_addon",
+  "item:oritech:machine_plating_block",
+  "item:oritech:machine_plating_pressure_plate",
+  "item:oritech:machine_plating_slab",
+  "item:oritech:machine_plating_stairs",
+  "item:oritech:machine_processing_addon",
+  "item:oritech:machine_redstone_addon",
+  "item:oritech:machine_silk_touch_addon",
+  "item:oritech:machine_speed_addon",
+  "item:oritech:machine_ultimate_addon",
+  "item:oritech:machine_yield_addon"
+ ]
+}

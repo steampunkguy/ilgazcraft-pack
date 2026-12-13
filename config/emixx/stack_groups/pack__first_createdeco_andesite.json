@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_createdeco_andesite",
+ "name": "Andesite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createdeco:andesite_bars",
+  "item:createdeco:andesite_bars_overlay",
+  "item:createdeco:andesite_catwalk",
+  "item:createdeco:andesite_catwalk_railing",
+  "item:createdeco:andesite_catwalk_stairs",
+  "item:createdeco:andesite_door",
+  "item:createdeco:andesite_hull",
+  "item:createdeco:andesite_mesh_fence",
+  "item:createdeco:andesite_sheet",
+  "item:createdeco:andesite_sheet_metal",
+  "item:createdeco:andesite_support",
+  "item:createdeco:andesite_support_wedge",
+  "item:createdeco:andesite_trapdoor",
+  "item:createdeco:andesite_window",
+  "item:createdeco:andesite_window_pane"
+ ]
+}

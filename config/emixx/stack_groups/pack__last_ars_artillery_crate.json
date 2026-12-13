@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_ars_artillery_crate",
+ "name": "Turret crate",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_artillery:abjuration_turret_crate",
+  "item:ars_artillery:air_turret_crate",
+  "item:ars_artillery:conjuration_turret_crate",
+  "item:ars_artillery:earth_turret_crate",
+  "item:ars_artillery:fire_turret_crate",
+  "item:ars_artillery:manipulation_turret_crate",
+  "item:ars_artillery:water_turret_crate"
+ ]
+}

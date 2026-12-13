@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_yungscavebiomes_sandstone",
+ "name": "Sandstone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:yungscavebiomes:brittle_ancient_sandstone",
+  "item:yungscavebiomes:brittle_red_sandstone",
+  "item:yungscavebiomes:brittle_sandstone",
+  "item:yungscavebiomes:layered_ancient_sandstone",
+  "item:yungscavebiomes:layered_red_sandstone",
+  "item:yungscavebiomes:layered_sandstone"
+ ]
+}

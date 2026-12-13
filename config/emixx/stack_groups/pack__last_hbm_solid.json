@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_hbm_solid",
+ "name": "Solid",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:mp_fuselage_10_15_solid",
+  "item:hbm:mp_fuselage_10_long_solid",
+  "item:hbm:mp_fuselage_10_solid",
+  "item:hbm:mp_fuselage_15_20_solid",
+  "item:hbm:mp_fuselage_15_solid",
+  "item:hbm:mp_thruster_10_solid",
+  "item:hbm:mp_thruster_15_solid",
+  "item:hbm:mp_thruster_20_solid"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_embers_dawnstone",
+ "name": "Dawnstone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:embers:dawnstone_anvil",
+  "item:embers:dawnstone_aspectus",
+  "item:embers:dawnstone_axe",
+  "item:embers:dawnstone_block",
+  "item:embers:dawnstone_crystal_seed",
+  "item:embers:dawnstone_hoe",
+  "item:embers:dawnstone_ingot",
+  "item:embers:dawnstone_mail",
+  "item:embers:dawnstone_nugget",
+  "item:embers:dawnstone_pickaxe",
+  "item:embers:dawnstone_plate",
+  "item:embers:dawnstone_shovel",
+  "item:embers:dawnstone_sword"
+ ]
+}

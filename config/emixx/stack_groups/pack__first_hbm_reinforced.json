@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_hbm_reinforced",
+ "name": "Reinforced",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:reinforced_ducrete",
+  "item:hbm:reinforced_glass",
+  "item:hbm:reinforced_glass_pane",
+  "item:hbm:reinforced_laminate",
+  "item:hbm:reinforced_laminate_pane",
+  "item:hbm:reinforced_lamp_off",
+  "item:hbm:reinforced_lamp_on",
+  "item:hbm:reinforced_light"
+ ]
+}

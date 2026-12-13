@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_hbm_concrete",
+ "name": "Concrete",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:concrete_colored_ext_stairs_bronze",
+  "item:hbm:concrete_colored_ext_stairs_hazard",
+  "item:hbm:concrete_colored_ext_stairs_indigo",
+  "item:hbm:concrete_colored_ext_stairs_machine",
+  "item:hbm:concrete_colored_ext_stairs_machine_stripe",
+  "item:hbm:concrete_colored_ext_stairs_pink",
+  "item:hbm:concrete_colored_ext_stairs_purple",
+  "item:hbm:concrete_colored_ext_stairs_sand",
+  "item:hbm:concrete_ext_bronze",
+  "item:hbm:concrete_ext_hazard",
+  "item:hbm:concrete_ext_indigo",
+  "item:hbm:concrete_ext_machine",
+  "item:hbm:concrete_ext_machine_stripe",
+  "item:hbm:concrete_ext_pink",
+  "item:hbm:concrete_ext_purple",
+  "item:hbm:concrete_ext_sand",
+  "item:hbm:concrete_rebar",
+  "item:hbm:concrete_smooth_slab",
+  "item:hbm:concrete_smooth_stairs",
+  "item:hbm:concrete_super",
+  "item:hbm:concrete_super_broken"
+ ]
+}

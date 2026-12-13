@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_immersiveengineering_alu",
+ "name": "Alu",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:alu_catwalk",
+  "item:immersiveengineering:alu_catwalk_stairs",
+  "item:immersiveengineering:alu_fence",
+  "item:immersiveengineering:alu_fence_gate",
+  "item:immersiveengineering:alu_post",
+  "item:immersiveengineering:alu_scaffolding_grate_top",
+  "item:immersiveengineering:alu_scaffolding_standard",
+  "item:immersiveengineering:alu_scaffolding_wooden_top",
+  "item:immersiveengineering:alu_slope",
+  "item:immersiveengineering:alu_wallmount",
+  "item:immersiveengineering:alu_window"
+ ]
+}

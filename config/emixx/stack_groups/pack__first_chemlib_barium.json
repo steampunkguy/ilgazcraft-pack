@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_chemlib_barium",
+ "name": "Barium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chemlib:barium_carbonate",
+  "item:chemlib:barium_carbonate_dust",
+  "item:chemlib:barium_chloride",
+  "item:chemlib:barium_chloride_dust",
+  "item:chemlib:barium_dust",
+  "item:chemlib:barium_hydroxide",
+  "item:chemlib:barium_hydroxide_dust",
+  "item:chemlib:barium_ingot",
+  "item:chemlib:barium_metal_block",
+  "item:chemlib:barium_nitrate",
+  "item:chemlib:barium_nitrate_dust",
+  "item:chemlib:barium_nugget",
+  "item:chemlib:barium_oxide",
+  "item:chemlib:barium_oxide_dust",
+  "item:chemlib:barium_plate",
+  "item:chemlib:barium_sulfate",
+  "item:chemlib:barium_sulfide",
+  "item:chemlib:barium_sulfide_dust"
+ ]
+}

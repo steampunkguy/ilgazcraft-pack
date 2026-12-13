@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_enderio_basic",
+ "name": "Basic",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:enderio:basic_capacitor",
+  "item:enderio:basic_capacitor_bank",
+  "item:enderio:basic_chemical_filter",
+  "item:enderio:basic_fluid_filter",
+  "item:enderio:basic_item_filter",
+  "item:enderio:basic_soul_filter"
+ ]
+}

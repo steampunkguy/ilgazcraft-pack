@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_modern_industrialization_diamond",
+ "name": "Diamond",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:diamond_crushed_dust",
+  "item:modern_industrialization:diamond_dust",
+  "item:modern_industrialization:diamond_hammer",
+  "item:modern_industrialization:diamond_large_plate",
+  "item:modern_industrialization:diamond_plate",
+  "item:modern_industrialization:diamond_tiny_dust"
+ ]
+}

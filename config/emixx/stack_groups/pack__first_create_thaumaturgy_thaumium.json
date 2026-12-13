@@ -1,0 +1,33 @@
+{
+ "id": "pack:first_create_thaumaturgy_thaumium",
+ "name": "Thaumium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:create_thaumaturgy:thaumium_bars",
+  "item:create_thaumaturgy:thaumium_bracket",
+  "item:create_thaumaturgy:thaumium_catwalk",
+  "item:create_thaumaturgy:thaumium_chain",
+  "item:create_thaumaturgy:thaumium_door",
+  "item:create_thaumaturgy:thaumium_drill",
+  "item:create_thaumaturgy:thaumium_girder",
+  "item:create_thaumaturgy:thaumium_grate",
+  "item:create_thaumaturgy:thaumium_ladder",
+  "item:create_thaumaturgy:thaumium_mainspring",
+  "item:create_thaumaturgy:thaumium_plating",
+  "item:create_thaumaturgy:thaumium_scaffolding",
+  "item:create_thaumaturgy:thaumium_sconce",
+  "item:create_thaumaturgy:thaumium_shingle_slab",
+  "item:create_thaumaturgy:thaumium_shingle_stairs",
+  "item:create_thaumaturgy:thaumium_shingles",
+  "item:create_thaumaturgy:thaumium_siphon_plate",
+  "item:create_thaumaturgy:thaumium_support",
+  "item:create_thaumaturgy:thaumium_tile_slab",
+  "item:create_thaumaturgy:thaumium_tile_stairs",
+  "item:create_thaumaturgy:thaumium_tiles",
+  "item:create_thaumaturgy:thaumium_trapdoor",
+  "item:create_thaumaturgy:thaumium_vis_lamp",
+  "item:create_thaumaturgy:thaumium_window",
+  "item:create_thaumaturgy:thaumium_window_pane"
+ ]
+}

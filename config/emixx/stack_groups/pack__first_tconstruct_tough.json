@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_tconstruct_tough",
+ "name": "Tough",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tconstruct:tough_binding",
+  "item:tconstruct:tough_binding_cast",
+  "item:tconstruct:tough_binding_red_sand_cast",
+  "item:tconstruct:tough_binding_sand_cast",
+  "item:tconstruct:tough_handle",
+  "item:tconstruct:tough_handle_cast",
+  "item:tconstruct:tough_handle_red_sand_cast",
+  "item:tconstruct:tough_handle_sand_cast"
+ ]
+}

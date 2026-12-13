@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_createpropulsion_platinum",
+ "name": "Platinum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createpropulsion:platinum_block",
+  "item:createpropulsion:platinum_casing",
+  "item:createpropulsion:platinum_fluid_vessel",
+  "item:createpropulsion:platinum_ingot",
+  "item:createpropulsion:platinum_nugget",
+  "item:createpropulsion:platinum_ore",
+  "item:createpropulsion:platinum_pipe",
+  "item:createpropulsion:platinum_sheet"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_goety_music",
+ "name": "Music disc",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:music_disc_apostle",
+  "item:goety:music_disc_crone",
+  "item:goety:music_disc_enderman",
+  "item:goety:music_disc_heresiarch",
+  "item:goety:music_disc_keeper",
+  "item:goety:music_disc_rm",
+  "item:goety:music_disc_skull_lord",
+  "item:goety:music_disc_vizier",
+  "item:goety:music_disc_wither_necromancer"
+ ]
+}

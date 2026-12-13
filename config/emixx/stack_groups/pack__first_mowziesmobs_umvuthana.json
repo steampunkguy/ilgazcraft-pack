@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_mowziesmobs_umvuthana",
+ "name": "Umvuthana mask",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mowziesmobs:umvuthana_mask_bliss",
+  "item:mowziesmobs:umvuthana_mask_faith",
+  "item:mowziesmobs:umvuthana_mask_fear",
+  "item:mowziesmobs:umvuthana_mask_fury",
+  "item:mowziesmobs:umvuthana_mask_misery",
+  "item:mowziesmobs:umvuthana_mask_rage"
+ ]
+}

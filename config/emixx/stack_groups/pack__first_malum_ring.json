@@ -1,0 +1,22 @@
+{
+ "id": "pack:first_malum_ring",
+ "name": "Ring of",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:malum:ring_of_alchemical_mastery",
+  "item:malum:ring_of_arcane_prowess",
+  "item:malum:ring_of_curative_talent",
+  "item:malum:ring_of_desperate_voracity",
+  "item:malum:ring_of_echoing_arcana",
+  "item:malum:ring_of_esoteric_spoils",
+  "item:malum:ring_of_growing_flesh",
+  "item:malum:ring_of_gruesome_concentration",
+  "item:malum:ring_of_manaweaving",
+  "item:malum:ring_of_the_demolitionist",
+  "item:malum:ring_of_the_endless_well",
+  "item:malum:ring_of_the_hoarder",
+  "item:malum:ring_of_the_howling_maelstrom",
+  "item:malum:ring_of_the_rising_edge"
+ ]
+}

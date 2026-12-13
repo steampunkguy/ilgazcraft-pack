@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_mob_grinding_utils_saw",
+ "name": "Saw upgrade",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mob_grinding_utils:saw_upgrade_arthropod",
+  "item:mob_grinding_utils:saw_upgrade_beheading",
+  "item:mob_grinding_utils:saw_upgrade_fire",
+  "item:mob_grinding_utils:saw_upgrade_looting",
+  "item:mob_grinding_utils:saw_upgrade_sharpness",
+  "item:mob_grinding_utils:saw_upgrade_smite"
+ ]
+}

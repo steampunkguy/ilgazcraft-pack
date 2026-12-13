@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_twilightforest_trophy",
+ "name": "Trophy",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightforest:alpha_yeti_trophy",
+  "item:twilightforest:hydra_trophy",
+  "item:twilightforest:knight_phantom_trophy",
+  "item:twilightforest:lich_trophy",
+  "item:twilightforest:minoshroom_trophy",
+  "item:twilightforest:quest_ram_trophy",
+  "item:twilightforest:snow_queen_trophy",
+  "item:twilightforest:ur_ghast_trophy"
+ ]
+}

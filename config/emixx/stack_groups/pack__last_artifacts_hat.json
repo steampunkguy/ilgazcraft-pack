@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_artifacts_hat",
+ "name": "Hat",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:artifacts:anglers_hat",
+  "item:artifacts:cowboy_hat",
+  "item:artifacts:novelty_drinking_hat",
+  "item:artifacts:plastic_drinking_hat",
+  "item:artifacts:superstitious_hat",
+  "item:artifacts:villager_hat"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_wariumce_receiver",
+ "name": "Receiver",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:wariumce:automatic_rifle_receiver",
+  "item:wariumce:basic_receiver",
+  "item:wariumce:bolt_action_receiver",
+  "item:wariumce:mg_receiver",
+  "item:wariumce:pistol_receiver",
+  "item:wariumce:revolver_receiver",
+  "item:wariumce:smg_receiver"
+ ]
+}

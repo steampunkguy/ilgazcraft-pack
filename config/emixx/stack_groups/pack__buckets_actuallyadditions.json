@@ -1,0 +1,12 @@
+{
+ "id": "pack:buckets_actuallyadditions",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:actuallyadditions:canola_oil_bucket",
+  "item:actuallyadditions:crystallized_oil_bucket",
+  "item:actuallyadditions:empowered_oil_bucket",
+  "item:actuallyadditions:refined_canola_oil_bucket"
+ ]
+}

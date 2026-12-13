@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_createbigcannons_very",
+ "name": "Very",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createbigcannons:very_large_cast_mould",
+  "item:createbigcannons:very_large_nethersteel_cannon_layer",
+  "item:createbigcannons:very_large_steel_cannon_layer",
+  "item:createbigcannons:very_small_cast_mould",
+  "item:createbigcannons:very_small_nethersteel_cannon_layer",
+  "item:createbigcannons:very_small_steel_cannon_layer"
+ ]
+}

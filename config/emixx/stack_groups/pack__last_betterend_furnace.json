@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_betterend_furnace",
+ "name": "Furnace",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:azure_jadestone_furnace",
+  "item:betterend:sandy_jadestone_furnace",
+  "item:betterend:sulphuric_rock_furnace",
+  "item:betterend:umbralith_furnace",
+  "item:betterend:violecite_furnace",
+  "item:betterend:virid_jadestone_furnace"
+ ]
+}

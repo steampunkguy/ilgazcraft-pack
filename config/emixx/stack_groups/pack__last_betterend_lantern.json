@@ -1,0 +1,23 @@
+{
+ "id": "pack:last_betterend_lantern",
+ "name": "Lantern",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:andesite_lantern",
+  "item:betterend:azure_jadestone_lantern",
+  "item:betterend:blackstone_lantern",
+  "item:betterend:blue_vine_lantern",
+  "item:betterend:diorite_lantern",
+  "item:betterend:filalux_lantern",
+  "item:betterend:granite_lantern",
+  "item:betterend:iron_bulb_lantern",
+  "item:betterend:purpur_lantern",
+  "item:betterend:quartz_lantern",
+  "item:betterend:sandy_jadestone_lantern",
+  "item:betterend:sulphuric_rock_lantern",
+  "item:betterend:umbralith_lantern",
+  "item:betterend:violecite_lantern",
+  "item:betterend:virid_jadestone_lantern"
+ ]
+}

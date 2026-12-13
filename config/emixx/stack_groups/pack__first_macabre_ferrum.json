@@ -1,0 +1,24 @@
+{
+ "id": "pack:first_macabre_ferrum",
+ "name": "Ferrum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:ferrum_armor_boots",
+  "item:macabre:ferrum_armor_chestplate",
+  "item:macabre:ferrum_armor_helmet",
+  "item:macabre:ferrum_armor_leggings",
+  "item:macabre:ferrum_axe",
+  "item:macabre:ferrum_block",
+  "item:macabre:ferrum_boomerang",
+  "item:macabre:ferrum_dagger",
+  "item:macabre:ferrum_hoe",
+  "item:macabre:ferrum_ingot",
+  "item:macabre:ferrum_mace",
+  "item:macabre:ferrum_ore",
+  "item:macabre:ferrum_pickaxe",
+  "item:macabre:ferrum_shovel",
+  "item:macabre:ferrum_spear",
+  "item:macabre:ferrum_sword"
+ ]
+}

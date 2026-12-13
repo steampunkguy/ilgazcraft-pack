@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_alexsmobs_stink",
+ "name": "Stink",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:alexsmobs:stink_bottle",
+  "item:alexsmobs:stink_ray",
+  "item:alexsmobs:stink_ray_empty_hand",
+  "item:alexsmobs:stink_ray_empty_inventory",
+  "item:alexsmobs:stink_ray_hand",
+  "item:alexsmobs:stink_ray_inventory"
+ ]
+}

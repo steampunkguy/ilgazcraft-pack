@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_dndecor_copper",
+ "name": "Copper",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:dndecor:copper_boiler",
+  "item:dndecor:copper_catwalk",
+  "item:dndecor:copper_cross_bolt",
+  "item:dndecor:copper_dash_bolt",
+  "item:dndecor:copper_dot_bolt",
+  "item:dndecor:copper_flat_bolt",
+  "item:dndecor:copper_floor",
+  "item:dndecor:copper_frontlight",
+  "item:dndecor:copper_lamp",
+  "item:dndecor:copper_sheet_metal"
+ ]
+}

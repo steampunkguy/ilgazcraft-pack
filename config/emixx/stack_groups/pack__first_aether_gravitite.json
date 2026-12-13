@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_aether_gravitite",
+ "name": "Gravitite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aether:gravitite_axe",
+  "item:aether:gravitite_boots",
+  "item:aether:gravitite_chestplate",
+  "item:aether:gravitite_gloves",
+  "item:aether:gravitite_helmet",
+  "item:aether:gravitite_hoe",
+  "item:aether:gravitite_leggings",
+  "item:aether:gravitite_ore",
+  "item:aether:gravitite_pickaxe",
+  "item:aether:gravitite_shovel",
+  "item:aether:gravitite_sword"
+ ]
+}

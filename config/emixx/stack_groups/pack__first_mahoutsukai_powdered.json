@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_mahoutsukai_powdered",
+ "name": "Powdered",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mahoutsukai:powdered_diamond",
+  "item:mahoutsukai:powdered_emerald",
+  "item:mahoutsukai:powdered_ender",
+  "item:mahoutsukai:powdered_eye",
+  "item:mahoutsukai:powdered_gold",
+  "item:mahoutsukai:powdered_iron",
+  "item:mahoutsukai:powdered_quartz"
+ ]
+}

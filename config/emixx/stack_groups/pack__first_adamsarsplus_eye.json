@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_adamsarsplus_eye",
+ "name": "Eye of",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:adamsarsplus:eye_of_earth",
+  "item:adamsarsplus:eye_of_flame",
+  "item:adamsarsplus:eye_of_frost",
+  "item:adamsarsplus:eye_of_holy",
+  "item:adamsarsplus:eye_of_lightning",
+  "item:adamsarsplus:eye_of_void"
+ ]
+}

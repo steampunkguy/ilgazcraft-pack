@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_immersiveengineering_electrum",
+ "name": "Electrum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:dust_electrum",
+  "item:immersiveengineering:ingot_electrum",
+  "item:immersiveengineering:nugget_electrum",
+  "item:immersiveengineering:plate_electrum",
+  "item:immersiveengineering:slab_sheetmetal_electrum",
+  "item:immersiveengineering:slab_storage_electrum",
+  "item:immersiveengineering:wire_electrum"
+ ]
+}

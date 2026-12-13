@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_occultengineering_ritual",
+ "name": "Ritual dummy craft",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:occultengineering:ritual_dummy_craft_mechanical_chamber",
+  "item:occultengineering:ritual_dummy_craft_mechanical_upgrade_afrit",
+  "item:occultengineering:ritual_dummy_craft_mechanical_upgrade_djinni",
+  "item:occultengineering:ritual_dummy_craft_mechanical_upgrade_marid",
+  "item:occultengineering:ritual_dummy_craft_otherworld_detector",
+  "item:occultengineering:ritual_dummy_craft_phlogiport"
+ ]
+}

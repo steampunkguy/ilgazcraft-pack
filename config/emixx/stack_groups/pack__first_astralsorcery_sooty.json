@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_astralsorcery_sooty",
+ "name": "Sooty marble",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:astralsorcery:sooty_marble_arch",
+  "item:astralsorcery:sooty_marble_bricks",
+  "item:astralsorcery:sooty_marble_chiseled",
+  "item:astralsorcery:sooty_marble_engraved",
+  "item:astralsorcery:sooty_marble_pillar",
+  "item:astralsorcery:sooty_marble_raw",
+  "item:astralsorcery:sooty_marble_runed",
+  "item:astralsorcery:sooty_marble_slab",
+  "item:astralsorcery:sooty_marble_stairs"
+ ]
+}

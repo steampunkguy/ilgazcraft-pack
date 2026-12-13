@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_goety_wind",
+ "name": "Wind",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:wind_blast_focus",
+  "item:goety:wind_blower",
+  "item:goety:wind_core",
+  "item:goety:wind_crown",
+  "item:goety:wind_robe",
+  "item:goety:wind_staff"
+ ]
+}

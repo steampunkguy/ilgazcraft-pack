@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_modern_industrialization_advanced",
+ "name": "Advanced",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:advanced_fluid_input_hatch",
+  "item:modern_industrialization:advanced_fluid_output_hatch",
+  "item:modern_industrialization:advanced_item_input_hatch",
+  "item:modern_industrialization:advanced_item_output_hatch",
+  "item:modern_industrialization:advanced_large_steam_boiler",
+  "item:modern_industrialization:advanced_machine_casing",
+  "item:modern_industrialization:advanced_machine_hull",
+  "item:modern_industrialization:advanced_motor",
+  "item:modern_industrialization:advanced_pump",
+  "item:modern_industrialization:advanced_upgrade"
+ ]
+}

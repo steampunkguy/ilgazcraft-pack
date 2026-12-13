@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_evolvedmekanism_advanced",
+ "name": "Advanced",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:evolvedmekanism:advanced_alloying_factory",
+  "item:evolvedmekanism:advanced_lunar_generator",
+  "item:evolvedmekanism:advanced_personal_barrel",
+  "item:evolvedmekanism:advanced_personal_chest",
+  "item:evolvedmekanism:advanced_solar_generator",
+  "item:evolvedmekanism:advanced_wind_generator"
+ ]
+}

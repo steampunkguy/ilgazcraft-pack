@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_cataclysm_cursium",
+ "name": "Cursium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cataclysm:cursium_block",
+  "item:cataclysm:cursium_boots",
+  "item:cataclysm:cursium_chestplate",
+  "item:cataclysm:cursium_helmet",
+  "item:cataclysm:cursium_ingot",
+  "item:cataclysm:cursium_leggings",
+  "item:cataclysm:cursium_upgrade_smithing_template"
+ ]
+}

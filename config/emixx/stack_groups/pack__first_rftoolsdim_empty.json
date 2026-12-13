@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_rftoolsdim_empty",
+ "name": "Empty",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:rftoolsdim:empty_attribute_dimlet",
+  "item:rftoolsdim:empty_biome_category_dimlet",
+  "item:rftoolsdim:empty_biome_controller_dimlet",
+  "item:rftoolsdim:empty_biome_dimlet",
+  "item:rftoolsdim:empty_block_dimlet",
+  "item:rftoolsdim:empty_dimension_tab",
+  "item:rftoolsdim:empty_dimlet",
+  "item:rftoolsdim:empty_effect_dimlet",
+  "item:rftoolsdim:empty_feature_dimlet",
+  "item:rftoolsdim:empty_fluid_dimlet",
+  "item:rftoolsdim:empty_mob_dimlet",
+  "item:rftoolsdim:empty_sky_dimlet",
+  "item:rftoolsdim:empty_structure_dimlet",
+  "item:rftoolsdim:empty_tag_dimlet",
+  "item:rftoolsdim:empty_terrain_dimlet",
+  "item:rftoolsdim:empty_time_dimlet",
+  "item:rftoolsdim:empty_weather_dimlet"
+ ]
+}

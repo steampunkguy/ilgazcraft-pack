@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_naturesaura_finder",
+ "name": "Finder",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:naturesaura:cave_finder",
+  "item:naturesaura:end_city_finder",
+  "item:naturesaura:fortress_finder",
+  "item:naturesaura:loot_finder",
+  "item:naturesaura:netherite_finder",
+  "item:naturesaura:outpost_finder"
+ ]
+}

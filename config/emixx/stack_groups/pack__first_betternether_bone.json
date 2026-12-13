@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_betternether_bone",
+ "name": "Bone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betternether:bone_block",
+  "item:betternether:bone_button",
+  "item:betternether:bone_cincinnasite_door",
+  "item:betternether:bone_grass",
+  "item:betternether:bone_mushroom",
+  "item:betternether:bone_plate",
+  "item:betternether:bone_reed_door",
+  "item:betternether:bone_slab",
+  "item:betternether:bone_stairs",
+  "item:betternether:bone_stalactite",
+  "item:betternether:bone_tile",
+  "item:betternether:bone_wall"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_astralsorcery_marble",
+ "name": "Marble",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:astralsorcery:marble_arch",
+  "item:astralsorcery:marble_bricks",
+  "item:astralsorcery:marble_chiseled",
+  "item:astralsorcery:marble_engraved",
+  "item:astralsorcery:marble_pillar",
+  "item:astralsorcery:marble_raw",
+  "item:astralsorcery:marble_runed",
+  "item:astralsorcery:marble_slab",
+  "item:astralsorcery:marble_stairs"
+ ]
+}

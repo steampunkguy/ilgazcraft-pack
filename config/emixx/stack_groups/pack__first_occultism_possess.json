@@ -1,0 +1,33 @@
+{
+ "id": "pack:first_occultism_possess",
+ "name": "Possess",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:occultism:ritual_dummy/possess_bee",
+  "item:occultism:ritual_dummy/possess_blaze",
+  "item:occultism:ritual_dummy/possess_elder_guardian",
+  "item:occultism:ritual_dummy/possess_enderman",
+  "item:occultism:ritual_dummy/possess_endermite",
+  "item:occultism:ritual_dummy/possess_ghast",
+  "item:occultism:ritual_dummy/possess_goat",
+  "item:occultism:ritual_dummy/possess_guardian",
+  "item:occultism:ritual_dummy/possess_hoglin",
+  "item:occultism:ritual_dummy/possess_iesnium_golem",
+  "item:occultism:ritual_dummy/possess_phantom",
+  "item:occultism:ritual_dummy/possess_random_animal_common",
+  "item:occultism:ritual_dummy/possess_random_animal_rideable",
+  "item:occultism:ritual_dummy/possess_random_animal_small",
+  "item:occultism:ritual_dummy/possess_random_animal_special",
+  "item:occultism:ritual_dummy/possess_random_animal_water",
+  "item:occultism:ritual_dummy/possess_shulker",
+  "item:occultism:ritual_dummy/possess_skeleton",
+  "item:occultism:ritual_dummy/possess_unbound_otherworld_bird",
+  "item:occultism:ritual_dummy/possess_unbound_parrot",
+  "item:occultism:ritual_dummy/possess_villager",
+  "item:occultism:ritual_dummy/possess_warden",
+  "item:occultism:ritual_dummy/possess_weak_shulker",
+  "item:occultism:ritual_dummy/possess_witch",
+  "item:occultism:ritual_dummy/possess_zombie_piglin"
+ ]
+}

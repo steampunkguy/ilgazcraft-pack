@@ -1,0 +1,22 @@
+{
+ "id": "pack:last_irons_spellbooks_ring",
+ "name": "Ring",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:irons_spellbooks:affinity_ring",
+  "item:irons_spellbooks:cast_time_ring",
+  "item:irons_spellbooks:cooldown_ring",
+  "item:irons_spellbooks:emerald_stoneplate_ring",
+  "item:irons_spellbooks:expulsion_ring",
+  "item:irons_spellbooks:fireward_ring",
+  "item:irons_spellbooks:frostward_ring",
+  "item:irons_spellbooks:invisibility_ring",
+  "item:irons_spellbooks:lurker_ring",
+  "item:irons_spellbooks:mana_ring",
+  "item:irons_spellbooks:poisonward_ring",
+  "item:irons_spellbooks:silver_ring",
+  "item:irons_spellbooks:visibility_ring",
+  "item:irons_spellbooks:wicked_bone_ring"
+ ]
+}

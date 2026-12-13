@@ -1,0 +1,32 @@
+{
+ "id": "pack:first_cbc_at_bronze",
+ "name": "Bronze",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cbc_at:bronze_autocannon_muzzle_brake",
+  "item:cbc_at:bronze_autocannon_silencer",
+  "item:cbc_at:bronze_fume_extractor",
+  "item:cbc_at:bronze_heavy_autocannon_barrel",
+  "item:cbc_at:bronze_heavy_autocannon_breech",
+  "item:cbc_at:bronze_heavy_autocannon_muzzle_brake",
+  "item:cbc_at:bronze_heavy_autocannon_qfbreech",
+  "item:cbc_at:bronze_heavy_autocannon_recoil_spring",
+  "item:cbc_at:bronze_heavy_autocannon_silencer",
+  "item:cbc_at:bronze_muzzle_brake",
+  "item:cbc_at:bronze_rifled_barrel",
+  "item:cbc_at:bronze_rocket_pod_breech",
+  "item:cbc_at:bronze_rocket_pod_rail",
+  "item:cbc_at:bronze_silencer",
+  "item:cbc_at:bronze_twin_autocannon_barrel",
+  "item:cbc_at:bronze_twin_autocannon_breech",
+  "item:cbc_at:bronze_twin_autocannon_muzzle_brake",
+  "item:cbc_at:bronze_twin_autocannon_recoil_spring",
+  "item:cbc_at:bronze_twin_autocannon_silencer",
+  "item:cbc_at:bronze_vert_twin_autocannon_barrel",
+  "item:cbc_at:bronze_vert_twin_autocannon_breech",
+  "item:cbc_at:bronze_vert_twin_autocannon_muzzle_brake",
+  "item:cbc_at:bronze_vert_twin_autocannon_recoil_spring",
+  "item:cbc_at:bronze_vert_twin_autocannon_silencer"
+ ]
+}

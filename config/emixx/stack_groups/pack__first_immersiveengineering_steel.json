@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_immersiveengineering_steel",
+ "name": "Steel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:steel_catwalk",
+  "item:immersiveengineering:steel_catwalk_stairs",
+  "item:immersiveengineering:steel_door",
+  "item:immersiveengineering:steel_fence",
+  "item:immersiveengineering:steel_fence_gate",
+  "item:immersiveengineering:steel_post",
+  "item:immersiveengineering:steel_scaffolding_grate_top",
+  "item:immersiveengineering:steel_scaffolding_standard",
+  "item:immersiveengineering:steel_scaffolding_wooden_top",
+  "item:immersiveengineering:steel_slope",
+  "item:immersiveengineering:steel_trapdoor",
+  "item:immersiveengineering:steel_wallmount",
+  "item:immersiveengineering:steel_window"
+ ]
+}

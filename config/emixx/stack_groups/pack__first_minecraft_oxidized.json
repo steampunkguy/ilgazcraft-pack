@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_minecraft_oxidized",
+ "name": "Oxidized",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:minecraft:oxidized_chiseled_copper",
+  "item:minecraft:oxidized_copper",
+  "item:minecraft:oxidized_copper_bulb",
+  "item:minecraft:oxidized_copper_door",
+  "item:minecraft:oxidized_copper_grate",
+  "item:minecraft:oxidized_copper_trapdoor"
+ ]
+}

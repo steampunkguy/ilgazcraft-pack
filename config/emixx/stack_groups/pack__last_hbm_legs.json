@@ -1,0 +1,28 @@
+{
+ "id": "pack:last_hbm_legs",
+ "name": "Legs",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:ajr_legs",
+  "item:hbm:ajro_legs",
+  "item:hbm:asbestos_legs",
+  "item:hbm:bj_legs",
+  "item:hbm:dieselsuit_legs",
+  "item:hbm:dns_legs",
+  "item:hbm:dnt_legs",
+  "item:hbm:envsuit_legs",
+  "item:hbm:fau_legs",
+  "item:hbm:liquidator_legs",
+  "item:hbm:ncrpa_legs",
+  "item:hbm:paa_legs",
+  "item:hbm:robes_legs",
+  "item:hbm:rpa_legs",
+  "item:hbm:security_legs",
+  "item:hbm:steamsuit_legs",
+  "item:hbm:t51_legs",
+  "item:hbm:taurun_legs",
+  "item:hbm:trenchmaster_legs",
+  "item:hbm:zirconium_legs"
+ ]
+}

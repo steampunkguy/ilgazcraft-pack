@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_eternal_starlight_aethersent",
+ "name": "Aethersent",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:eternal_starlight:aethersent_arrow",
+  "item:eternal_starlight:aethersent_block",
+  "item:eternal_starlight:aethersent_boots",
+  "item:eternal_starlight:aethersent_bottoms",
+  "item:eternal_starlight:aethersent_cape",
+  "item:eternal_starlight:aethersent_hood",
+  "item:eternal_starlight:aethersent_ingot",
+  "item:eternal_starlight:aethersent_nugget"
+ ]
+}

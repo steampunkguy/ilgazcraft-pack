@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_ntmspace_mineral",
+ "name": "Mineral",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:mineral_dust",
+  "item:ntmspace:mineral_fragment_hydrochloric",
+  "item:ntmspace:mineral_fragment_nitric",
+  "item:ntmspace:mineral_fragment_peroxide",
+  "item:ntmspace:mineral_fragment_schrabidic",
+  "item:ntmspace:mineral_fragment_solvent",
+  "item:ntmspace:mineral_fragment_sulfuric"
+ ]
+}

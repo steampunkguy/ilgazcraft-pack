@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_goety_robe",
+ "name": "Robe",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:abyss_robe",
+  "item:goety:geo_robe",
+  "item:goety:grand_robe",
+  "item:goety:illusion_robe",
+  "item:goety:storm_robe",
+  "item:goety:unholy_robe",
+  "item:goety:warlock_robe",
+  "item:goety:wild_robe"
+ ]
+}

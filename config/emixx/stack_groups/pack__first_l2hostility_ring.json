@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_l2hostility_ring",
+ "name": "Ring of",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:l2hostility:ring_of_corrosion",
+  "item:l2hostility:ring_of_divinity",
+  "item:l2hostility:ring_of_healing",
+  "item:l2hostility:ring_of_incarceration",
+  "item:l2hostility:ring_of_life",
+  "item:l2hostility:ring_of_ocean",
+  "item:l2hostility:ring_of_reflection"
+ ]
+}

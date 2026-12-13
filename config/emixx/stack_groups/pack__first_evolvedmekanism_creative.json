@@ -1,0 +1,32 @@
+{
+ "id": "pack:first_evolvedmekanism_creative",
+ "name": "Creative",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:evolvedmekanism:creative_alloying_factory",
+  "item:evolvedmekanism:creative_combining_factory",
+  "item:evolvedmekanism:creative_compressing_factory",
+  "item:evolvedmekanism:creative_control_circuit",
+  "item:evolvedmekanism:creative_crushing_factory",
+  "item:evolvedmekanism:creative_enriching_factory",
+  "item:evolvedmekanism:creative_induction_cell",
+  "item:evolvedmekanism:creative_induction_provider",
+  "item:evolvedmekanism:creative_infusing_factory",
+  "item:evolvedmekanism:creative_injecting_factory",
+  "item:evolvedmekanism:creative_logistical_transporter",
+  "item:evolvedmekanism:creative_lunar_generator",
+  "item:evolvedmekanism:creative_mechanical_pipe",
+  "item:evolvedmekanism:creative_personal_barrel",
+  "item:evolvedmekanism:creative_personal_chest",
+  "item:evolvedmekanism:creative_pressurized_tube",
+  "item:evolvedmekanism:creative_purifying_factory",
+  "item:evolvedmekanism:creative_sawing_factory",
+  "item:evolvedmekanism:creative_smelting_factory",
+  "item:evolvedmekanism:creative_solar_generator",
+  "item:evolvedmekanism:creative_thermodynamic_conductor",
+  "item:evolvedmekanism:creative_tier_installer",
+  "item:evolvedmekanism:creative_universal_cable",
+  "item:evolvedmekanism:creative_wind_generator"
+ ]
+}

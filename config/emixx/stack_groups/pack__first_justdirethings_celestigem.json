@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_justdirethings_celestigem",
+ "name": "Celestigem",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:justdirethings:celestigem_axe",
+  "item:justdirethings:celestigem_block",
+  "item:justdirethings:celestigem_boots",
+  "item:justdirethings:celestigem_chestplate",
+  "item:justdirethings:celestigem_helmet",
+  "item:justdirethings:celestigem_hoe",
+  "item:justdirethings:celestigem_leggings",
+  "item:justdirethings:celestigem_paxel",
+  "item:justdirethings:celestigem_pickaxe",
+  "item:justdirethings:celestigem_shovel",
+  "item:justdirethings:celestigem_sword"
+ ]
+}

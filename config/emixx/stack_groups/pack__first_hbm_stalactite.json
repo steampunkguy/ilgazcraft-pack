@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_hbm_stalactite",
+ "name": "Stalactite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:stalactite_asbestos",
+  "item:hbm:stalactite_glyphid1",
+  "item:hbm:stalactite_glyphid2",
+  "item:hbm:stalactite_glyphid3",
+  "item:hbm:stalactite_ice",
+  "item:hbm:stalactite_snow",
+  "item:hbm:stalactite_sulfur"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_neovitae_anointment",
+ "name": "Anointment",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:fortune_anointment",
+  "item:neovitae:hidden_knowledge_anointment",
+  "item:neovitae:holy_water_anointment",
+  "item:neovitae:looting_anointment",
+  "item:neovitae:melee_anointment",
+  "item:neovitae:quick_draw_anointment",
+  "item:neovitae:silk_touch_anointment",
+  "item:neovitae:smelting_anointment",
+  "item:neovitae:voiding_anointment",
+  "item:neovitae:weapon_repair_anointment"
+ ]
+}

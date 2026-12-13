@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_elementalcraft_springaline",
+ "name": "Springaline",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:elementalcraft:springaline_block",
+  "item:elementalcraft:springaline_cluster",
+  "item:elementalcraft:springaline_glass",
+  "item:elementalcraft:springaline_glass_pane",
+  "item:elementalcraft:springaline_lantern",
+  "item:elementalcraft:springaline_shard"
+ ]
+}

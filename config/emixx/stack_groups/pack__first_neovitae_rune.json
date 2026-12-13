@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_neovitae_rune",
+ "name": "Rune",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:rune_2_acceleration",
+  "item:neovitae:rune_2_capacity",
+  "item:neovitae:rune_2_capacity_augmented",
+  "item:neovitae:rune_2_charging",
+  "item:neovitae:rune_2_dislocation",
+  "item:neovitae:rune_2_efficiency",
+  "item:neovitae:rune_2_orb",
+  "item:neovitae:rune_2_sacrifice",
+  "item:neovitae:rune_2_sacrifice_self",
+  "item:neovitae:rune_2_speed",
+  "item:neovitae:rune_acceleration",
+  "item:neovitae:rune_blank",
+  "item:neovitae:rune_capacity",
+  "item:neovitae:rune_capacity_augmented",
+  "item:neovitae:rune_charging",
+  "item:neovitae:rune_dislocation",
+  "item:neovitae:rune_efficiency",
+  "item:neovitae:rune_orb",
+  "item:neovitae:rune_sacrifice",
+  "item:neovitae:rune_sacrifice_self",
+  "item:neovitae:rune_speed"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_modern_industrialization_electric",
+ "name": "Electric",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:electric_blast_furnace",
+  "item:modern_industrialization:electric_compressor",
+  "item:modern_industrialization:electric_cutting_machine",
+  "item:modern_industrialization:electric_furnace",
+  "item:modern_industrialization:electric_macerator",
+  "item:modern_industrialization:electric_mixer",
+  "item:modern_industrialization:electric_packer",
+  "item:modern_industrialization:electric_quarry",
+  "item:modern_industrialization:electric_unpacker",
+  "item:modern_industrialization:electric_water_pump",
+  "item:modern_industrialization:electric_wiremill"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "pack:last_irons_spellbooks_helmet",
+ "name": "Helmet",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:irons_spellbooks:cryomancer_helmet",
+  "item:irons_spellbooks:cultist_helmet",
+  "item:irons_spellbooks:electromancer_helmet",
+  "item:irons_spellbooks:netherite_mage_helmet",
+  "item:irons_spellbooks:plagued_helmet",
+  "item:irons_spellbooks:priest_helmet",
+  "item:irons_spellbooks:pumpkin_helmet",
+  "item:irons_spellbooks:pyromancer_helmet",
+  "item:irons_spellbooks:shadowwalker_helmet",
+  "item:irons_spellbooks:tarnished_helmet",
+  "item:irons_spellbooks:wandering_magician_helmet",
+  "item:irons_spellbooks:wizard_helmet"
+ ]
+}

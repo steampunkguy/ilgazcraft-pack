@@ -1,0 +1,26 @@
+{
+ "id": "pack:last_cbc_at_mould",
+ "name": "Mould",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cbc_at:autocannon_muzzle_brake_mould",
+  "item:cbc_at:autocannon_silencer_mould",
+  "item:cbc_at:fume_extractor_cast_mould",
+  "item:cbc_at:muzzle_brake_cast_mould",
+  "item:cbc_at:rifled_barrel_cast_mould",
+  "item:cbc_at:rocket_pod_breech_mould",
+  "item:cbc_at:rocket_pod_rail_mould",
+  "item:cbc_at:silencer_cast_mould",
+  "item:cbc_at:twin_autocannon_barrel_mould",
+  "item:cbc_at:twin_autocannon_breech_mould",
+  "item:cbc_at:twin_autocannon_muzzle_brake_mould",
+  "item:cbc_at:twin_autocannon_recoil_spring_mould",
+  "item:cbc_at:twin_autocannon_silencer_mould",
+  "item:cbc_at:vert_twin_autocannon_barrel_mould",
+  "item:cbc_at:vert_twin_autocannon_breech_mould",
+  "item:cbc_at:vert_twin_autocannon_muzzle_brake_mould",
+  "item:cbc_at:vert_twin_autocannon_recoil_spring_mould",
+  "item:cbc_at:vert_twin_autocannon_silencer_mould"
+ ]
+}

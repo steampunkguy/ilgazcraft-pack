@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_goety_lamp",
+ "name": "Lamp",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:freezing_lamp",
+  "item:goety:half_jade_crystal_lamp",
+  "item:goety:jade_crystal_lamp",
+  "item:goety:purpur_lamp",
+  "item:goety:steep_lamp",
+  "item:goety:windswept_lamp"
+ ]
+}

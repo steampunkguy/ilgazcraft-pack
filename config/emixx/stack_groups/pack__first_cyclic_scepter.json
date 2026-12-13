@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_cyclic_scepter",
+ "name": "Scepter",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cyclic:scepter_antimatter",
+  "item:cyclic:scepter_build",
+  "item:cyclic:scepter_elevation",
+  "item:cyclic:scepter_fire",
+  "item:cyclic:scepter_hypno",
+  "item:cyclic:scepter_ice",
+  "item:cyclic:scepter_lightning",
+  "item:cyclic:scepter_missile",
+  "item:cyclic:scepter_offset",
+  "item:cyclic:scepter_randomize",
+  "item:cyclic:scepter_replace",
+  "item:cyclic:scepter_rotation",
+  "item:cyclic:scepter_snow",
+  "item:cyclic:scepter_teleport",
+  "item:cyclic:scepter_water"
+ ]
+}

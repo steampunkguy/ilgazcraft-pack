@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_irons_spellbooks_archevoker",
+ "name": "Archevoker",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:irons_spellbooks:archevoker_boots",
+  "item:irons_spellbooks:archevoker_chestplate",
+  "item:irons_spellbooks:archevoker_helmet",
+  "item:irons_spellbooks:archevoker_leggings",
+  "item:irons_spellbooks:archevoker_logbook_translated",
+  "item:irons_spellbooks:archevoker_logbook_untranslated"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_immersiveengineering_storage",
+ "name": "Storage",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:immersiveengineering:storage_aluminum",
+  "item:immersiveengineering:storage_constantan",
+  "item:immersiveengineering:storage_electrum",
+  "item:immersiveengineering:storage_lead",
+  "item:immersiveengineering:storage_nickel",
+  "item:immersiveengineering:storage_silver",
+  "item:immersiveengineering:storage_steel",
+  "item:immersiveengineering:storage_uranium"
+ ]
+}

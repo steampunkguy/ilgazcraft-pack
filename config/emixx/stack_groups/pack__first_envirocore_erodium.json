@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_envirocore_erodium",
+ "name": "Erodium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:envirocore:erodium_boule",
+  "item:envirocore:erodium_brick",
+  "item:envirocore:erodium_crystal",
+  "item:envirocore:erodium_frame",
+  "item:envirocore:erodium_interconnect",
+  "item:envirocore:erodium_polished_slab",
+  "item:envirocore:erodium_polished_stairs",
+  "item:envirocore:erodium_powder",
+  "item:envirocore:erodium_tile",
+  "item:envirocore:erodium_wafer"
+ ]
+}

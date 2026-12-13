@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_minecraft_nether",
+ "name": "Nether",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:minecraft:nether_bricks",
+  "item:minecraft:nether_gold_ore",
+  "item:minecraft:nether_quartz_ore",
+  "item:minecraft:nether_sprouts",
+  "item:minecraft:nether_star",
+  "item:minecraft:nether_wart",
+  "item:minecraft:nether_wart_block"
+ ]
+}

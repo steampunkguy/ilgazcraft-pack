@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_goety_void",
+ "name": "Void",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:void_barrel",
+  "item:goety:void_block",
+  "item:goety:void_bottle",
+  "item:goety:void_crown",
+  "item:goety:void_echo",
+  "item:goety:void_eye",
+  "item:goety:void_flash_focus",
+  "item:goety:void_frame",
+  "item:goety:void_key",
+  "item:goety:void_major_spread",
+  "item:goety:void_minor_spread",
+  "item:goety:void_robe",
+  "item:goety:void_shard",
+  "item:goety:void_shrine",
+  "item:goety:void_spawner",
+  "item:goety:void_staff",
+  "item:goety:void_vault"
+ ]
+}

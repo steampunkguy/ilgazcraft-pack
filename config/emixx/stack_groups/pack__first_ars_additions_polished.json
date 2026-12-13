@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_ars_additions_polished",
+ "name": "Polished sourcestone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_additions:polished_sourcestone_button",
+  "item:ars_additions:polished_sourcestone_chain",
+  "item:ars_additions:polished_sourcestone_door",
+  "item:ars_additions:polished_sourcestone_lantern",
+  "item:ars_additions:polished_sourcestone_magelight_lantern",
+  "item:ars_additions:polished_sourcestone_trapdoor",
+  "item:ars_additions:polished_sourcestone_wall"
+ ]
+}

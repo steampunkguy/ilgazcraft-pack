@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_chipped_polished",
+ "name": "Polished",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chipped:polished_andesite",
+  "item:chipped:polished_basalt",
+  "item:chipped:polished_blackstone",
+  "item:chipped:polished_deepslate",
+  "item:chipped:polished_diorite",
+  "item:chipped:polished_granite",
+  "item:chipped:polished_tuff"
+ ]
+}

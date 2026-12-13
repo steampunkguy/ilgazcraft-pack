@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_modern_industrialization_annealed",
+ "name": "Annealed copper",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:annealed_copper_block",
+  "item:modern_industrialization:annealed_copper_cable",
+  "item:modern_industrialization:annealed_copper_double_ingot",
+  "item:modern_industrialization:annealed_copper_dust",
+  "item:modern_industrialization:annealed_copper_hot_ingot",
+  "item:modern_industrialization:annealed_copper_ingot",
+  "item:modern_industrialization:annealed_copper_nugget",
+  "item:modern_industrialization:annealed_copper_plate",
+  "item:modern_industrialization:annealed_copper_tiny_dust",
+  "item:modern_industrialization:annealed_copper_wire"
+ ]
+}

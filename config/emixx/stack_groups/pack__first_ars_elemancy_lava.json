@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_ars_elemancy_lava",
+ "name": "Lava",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_elemancy:lava_bangle",
+  "item:ars_elemancy:lava_boots",
+  "item:ars_elemancy:lava_boots_heavy",
+  "item:ars_elemancy:lava_chestplate",
+  "item:ars_elemancy:lava_essence",
+  "item:ars_elemancy:lava_focus",
+  "item:ars_elemancy:lava_hat",
+  "item:ars_elemancy:lava_helmet",
+  "item:ars_elemancy:lava_hood",
+  "item:ars_elemancy:lava_leggings",
+  "item:ars_elemancy:lava_leggings_heavy",
+  "item:ars_elemancy:lava_pants",
+  "item:ars_elemancy:lava_robes",
+  "item:ars_elemancy:lava_shoes",
+  "item:ars_elemancy:lava_tunic"
+ ]
+}

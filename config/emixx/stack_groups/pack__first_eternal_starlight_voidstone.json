@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_eternal_starlight_voidstone",
+ "name": "Voidstone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:eternal_starlight:voidstone_deepsilver_ore",
+  "item:eternal_starlight:voidstone_malarite_ore",
+  "item:eternal_starlight:voidstone_redstone_ore",
+  "item:eternal_starlight:voidstone_saltpeter_ore",
+  "item:eternal_starlight:voidstone_starcore_ore",
+  "item:eternal_starlight:voidstone_starlit_diamond_ore"
+ ]
+}

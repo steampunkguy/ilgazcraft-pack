@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_modern_industrialization_chromium",
+ "name": "Chromium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:chromium_block",
+  "item:modern_industrialization:chromium_crushed_dust",
+  "item:modern_industrialization:chromium_double_ingot",
+  "item:modern_industrialization:chromium_dust",
+  "item:modern_industrialization:chromium_hot_ingot",
+  "item:modern_industrialization:chromium_ingot",
+  "item:modern_industrialization:chromium_nugget",
+  "item:modern_industrialization:chromium_plate",
+  "item:modern_industrialization:chromium_tiny_dust"
+ ]
+}

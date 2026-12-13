@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_natures_spirit_chert",
+ "name": "Chert",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:natures_spirit:chert_coal_ore",
+  "item:natures_spirit:chert_copper_ore",
+  "item:natures_spirit:chert_diamond_ore",
+  "item:natures_spirit:chert_emerald_ore",
+  "item:natures_spirit:chert_gold_ore",
+  "item:natures_spirit:chert_iron_ore",
+  "item:natures_spirit:chert_lapis_ore",
+  "item:natures_spirit:chert_redstone_ore"
+ ]
+}

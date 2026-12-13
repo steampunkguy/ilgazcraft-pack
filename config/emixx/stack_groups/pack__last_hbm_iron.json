@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_hbm_iron",
+ "name": "Iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:furnace_iron",
+  "item:hbm:mass_storage_iron",
+  "item:hbm:ore_gneiss_iron",
+  "item:hbm:ore_meteor_iron",
+  "item:hbm:plate_cast_iron",
+  "item:hbm:plate_iron",
+  "item:hbm:plate_welded_iron"
+ ]
+}

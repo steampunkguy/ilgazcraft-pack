@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_embers_caminite",
+ "name": "Caminite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:embers:caminite_blend",
+  "item:embers:caminite_brick",
+  "item:embers:caminite_button",
+  "item:embers:caminite_gauge",
+  "item:embers:caminite_lever",
+  "item:embers:caminite_plate",
+  "item:embers:caminite_ring",
+  "item:embers:caminite_turngear",
+  "item:embers:caminite_valve"
+ ]
+}

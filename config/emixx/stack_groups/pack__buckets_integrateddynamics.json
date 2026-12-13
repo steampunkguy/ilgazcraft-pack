@@ -1,0 +1,10 @@
+{
+ "id": "pack:buckets_integrateddynamics",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:integrateddynamics:bucket_liquid_chorus",
+  "item:integrateddynamics:bucket_menril_resin"
+ ]
+}

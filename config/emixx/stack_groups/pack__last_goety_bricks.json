@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_goety_bricks",
+ "name": "Bricks",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:big_end_stone_bricks",
+  "item:goety:chiseled_end_stone_bricks",
+  "item:goety:chiseled_ominous_stone_bricks",
+  "item:goety:chiseled_siltstone_bricks",
+  "item:goety:cracked_ominous_stone_bricks",
+  "item:goety:highrock_indented_bricks",
+  "item:goety:messy_end_stone_bricks",
+  "item:goety:smooth_end_basalt_bricks",
+  "item:goety:snow_bricks"
+ ]
+}

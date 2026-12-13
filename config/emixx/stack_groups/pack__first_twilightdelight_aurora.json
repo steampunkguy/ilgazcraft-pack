@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_twilightdelight_aurora",
+ "name": "Aurora",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightdelight:aurora_pie",
+  "item:twilightdelight:aurora_pie_slice",
+  "item:twilightdelight:aurora_snowflake_cheese_sandwich",
+  "item:twilightdelight:aurora_snowflake_crystal_dumplings",
+  "item:twilightdelight:aurora_snowflake_ricecake",
+  "item:twilightdelight:aurora_snowflake_yogurt"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_enigmaticlegacyplus_charm",
+ "name": "Charm",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:enigmaticlegacyplus:dimness_charm",
+  "item:enigmaticlegacyplus:ethereal_forging_charm",
+  "item:enigmaticlegacyplus:hell_blade_charm",
+  "item:enigmaticlegacyplus:ichor_charm",
+  "item:enigmaticlegacyplus:mining_charm",
+  "item:enigmaticlegacyplus:monster_charm",
+  "item:enigmaticlegacyplus:scorched_charm"
+ ]
+}

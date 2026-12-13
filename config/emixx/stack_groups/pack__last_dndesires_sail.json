@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_dndesires_sail",
+ "name": "Sail",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:dndesires:blasting_sail",
+  "item:dndesires:dragon_breathing_sail",
+  "item:dndesires:freezing_sail",
+  "item:dndesires:haunting_sail",
+  "item:dndesires:sanding_sail",
+  "item:dndesires:seething_sail",
+  "item:dndesires:smoking_sail",
+  "item:dndesires:splashing_sail"
+ ]
+}

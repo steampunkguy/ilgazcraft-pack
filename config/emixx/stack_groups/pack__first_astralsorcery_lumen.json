@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_astralsorcery_lumen",
+ "name": "Lumen",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:astralsorcery:lumen_alchemy_array",
+  "item:astralsorcery:lumen_array",
+  "item:astralsorcery:lumen_crystal",
+  "item:astralsorcery:lumen_crystal_cluster",
+  "item:astralsorcery:lumen_crystallizer",
+  "item:astralsorcery:lumen_filament"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_createdeco_industrial",
+ "name": "Industrial iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createdeco:industrial_iron_bars",
+  "item:createdeco:industrial_iron_bars_overlay",
+  "item:createdeco:industrial_iron_catwalk",
+  "item:createdeco:industrial_iron_catwalk_railing",
+  "item:createdeco:industrial_iron_catwalk_stairs",
+  "item:createdeco:industrial_iron_coin",
+  "item:createdeco:industrial_iron_coinstack",
+  "item:createdeco:industrial_iron_door",
+  "item:createdeco:industrial_iron_hull",
+  "item:createdeco:industrial_iron_ingot",
+  "item:createdeco:industrial_iron_ladder",
+  "item:createdeco:industrial_iron_mesh_fence",
+  "item:createdeco:industrial_iron_nugget",
+  "item:createdeco:industrial_iron_sheet",
+  "item:createdeco:industrial_iron_sheet_metal",
+  "item:createdeco:industrial_iron_support",
+  "item:createdeco:industrial_iron_support_wedge",
+  "item:createdeco:industrial_iron_trapdoor",
+  "item:createdeco:industrial_iron_window",
+  "item:createdeco:industrial_iron_window_pane"
+ ]
+}

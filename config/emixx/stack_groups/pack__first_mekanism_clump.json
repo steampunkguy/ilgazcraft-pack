@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_mekanism_clump",
+ "name": "Clump",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:clump_copper",
+  "item:mekanism:clump_gold",
+  "item:mekanism:clump_iron",
+  "item:mekanism:clump_lead",
+  "item:mekanism:clump_osmium",
+  "item:mekanism:clump_tin",
+  "item:mekanism:clump_uranium"
+ ]
+}

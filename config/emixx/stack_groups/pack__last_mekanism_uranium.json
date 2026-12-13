@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_mekanism_uranium",
+ "name": "Uranium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:block_raw_uranium",
+  "item:mekanism:block_uranium",
+  "item:mekanism:dust_uranium",
+  "item:mekanism:ingot_uranium",
+  "item:mekanism:nugget_uranium",
+  "item:mekanism:raw_uranium",
+  "item:mekanism:yellow_cake_uranium"
+ ]
+}

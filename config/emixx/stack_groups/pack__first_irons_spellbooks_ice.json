@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_irons_spellbooks_ice",
+ "name": "Ice",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:irons_spellbooks:ice_rune",
+  "item:irons_spellbooks:ice_spell_book",
+  "item:irons_spellbooks:ice_spider_egg",
+  "item:irons_spellbooks:ice_staff",
+  "item:irons_spellbooks:ice_upgrade_orb",
+  "item:irons_spellbooks:ice_venom_vial"
+ ]
+}

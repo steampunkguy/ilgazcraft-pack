@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_modern_industrialization_stainless",
+ "name": "Stainless steel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:stainless_steel_barrel",
+  "item:modern_industrialization:stainless_steel_blade",
+  "item:modern_industrialization:stainless_steel_block",
+  "item:modern_industrialization:stainless_steel_bolt",
+  "item:modern_industrialization:stainless_steel_curved_plate",
+  "item:modern_industrialization:stainless_steel_double_ingot",
+  "item:modern_industrialization:stainless_steel_drill",
+  "item:modern_industrialization:stainless_steel_drill_head",
+  "item:modern_industrialization:stainless_steel_dust",
+  "item:modern_industrialization:stainless_steel_gear",
+  "item:modern_industrialization:stainless_steel_hot_ingot",
+  "item:modern_industrialization:stainless_steel_ingot",
+  "item:modern_industrialization:stainless_steel_large_plate",
+  "item:modern_industrialization:stainless_steel_machine_casing_pipe",
+  "item:modern_industrialization:stainless_steel_nugget",
+  "item:modern_industrialization:stainless_steel_plate",
+  "item:modern_industrialization:stainless_steel_ring",
+  "item:modern_industrialization:stainless_steel_rod",
+  "item:modern_industrialization:stainless_steel_rod_magnetic",
+  "item:modern_industrialization:stainless_steel_rotor",
+  "item:modern_industrialization:stainless_steel_tiny_dust"
+ ]
+}

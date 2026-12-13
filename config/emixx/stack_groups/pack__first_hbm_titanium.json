@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_hbm_titanium",
+ "name": "Titanium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:titanium_axe",
+  "item:hbm:titanium_boots",
+  "item:hbm:titanium_helmet",
+  "item:hbm:titanium_hoe",
+  "item:hbm:titanium_legs",
+  "item:hbm:titanium_pickaxe",
+  "item:hbm:titanium_plate",
+  "item:hbm:titanium_shovel",
+  "item:hbm:titanium_sword"
+ ]
+}

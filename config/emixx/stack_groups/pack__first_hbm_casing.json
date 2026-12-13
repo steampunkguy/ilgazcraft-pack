@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_hbm_casing",
+ "name": "Casing",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:casing_bag",
+  "item:hbm:casing_buckshot",
+  "item:hbm:casing_buckshot_advanced",
+  "item:hbm:casing_large",
+  "item:hbm:casing_large_steel",
+  "item:hbm:casing_shotshell",
+  "item:hbm:casing_small",
+  "item:hbm:casing_small_steel"
+ ]
+}

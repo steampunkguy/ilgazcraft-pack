@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_hbm_meteor",
+ "name": "Meteor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:meteor_battery",
+  "item:hbm:meteor_brick",
+  "item:hbm:meteor_brick_chiseled",
+  "item:hbm:meteor_brick_cracked",
+  "item:hbm:meteor_brick_mossy",
+  "item:hbm:meteor_charm",
+  "item:hbm:meteor_pillar",
+  "item:hbm:meteor_polished",
+  "item:hbm:meteor_remote",
+  "item:hbm:meteor_spawner"
+ ]
+}

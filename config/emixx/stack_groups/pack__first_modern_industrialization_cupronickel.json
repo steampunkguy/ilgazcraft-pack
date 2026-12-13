@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_modern_industrialization_cupronickel",
+ "name": "Cupronickel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:cupronickel_block",
+  "item:modern_industrialization:cupronickel_cable",
+  "item:modern_industrialization:cupronickel_coil",
+  "item:modern_industrialization:cupronickel_double_ingot",
+  "item:modern_industrialization:cupronickel_dust",
+  "item:modern_industrialization:cupronickel_ingot",
+  "item:modern_industrialization:cupronickel_nugget",
+  "item:modern_industrialization:cupronickel_plate",
+  "item:modern_industrialization:cupronickel_tiny_dust",
+  "item:modern_industrialization:cupronickel_wire",
+  "item:modern_industrialization:cupronickel_wire_magnetic"
+ ]
+}

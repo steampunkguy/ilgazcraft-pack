@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_ars_elemental_water",
+ "name": "Water",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_elemental:water_bangle",
+  "item:ars_elemental:water_caster_tome",
+  "item:ars_elemental:water_focus",
+  "item:ars_elemental:water_relay",
+  "item:ars_elemental:water_turret",
+  "item:ars_elemental:water_upstream"
+ ]
+}

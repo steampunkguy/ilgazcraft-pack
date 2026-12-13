@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_goetytwilight_giant",
+ "name": "Giant",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goetytwilight:giant_copper_ore",
+  "item:goetytwilight:giant_focus",
+  "item:goetytwilight:giant_gold_ore",
+  "item:goetytwilight:giant_iron_ore",
+  "item:goetytwilight:giant_raw_copper",
+  "item:goetytwilight:giant_raw_gold",
+  "item:goetytwilight:giant_raw_iron"
+ ]
+}

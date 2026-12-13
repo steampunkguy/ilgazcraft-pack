@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_chemlib_calcium",
+ "name": "Calcium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chemlib:calcium_carbonate",
+  "item:chemlib:calcium_carbonate_dust",
+  "item:chemlib:calcium_chloride",
+  "item:chemlib:calcium_chloride_dust",
+  "item:chemlib:calcium_dust",
+  "item:chemlib:calcium_hydroxide",
+  "item:chemlib:calcium_hydroxide_dust",
+  "item:chemlib:calcium_ingot",
+  "item:chemlib:calcium_metal_block",
+  "item:chemlib:calcium_nitrate",
+  "item:chemlib:calcium_nitrate_dust",
+  "item:chemlib:calcium_nugget",
+  "item:chemlib:calcium_oxide",
+  "item:chemlib:calcium_oxide_dust",
+  "item:chemlib:calcium_plate",
+  "item:chemlib:calcium_sulfate",
+  "item:chemlib:calcium_sulfate_dust",
+  "item:chemlib:calcium_sulfide"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_peyroscythe_captain",
+ "name": "Captain",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:peyroscythe:captain_greg",
+  "item:peyroscythe:captain_greg_donut",
+  "item:peyroscythe:captain_greg_lance",
+  "item:peyroscythe:captain_greg_lance_pa",
+  "item:peyroscythe:captain_greg_pa",
+  "item:peyroscythe:captain_greg_transformable"
+ ]
+}

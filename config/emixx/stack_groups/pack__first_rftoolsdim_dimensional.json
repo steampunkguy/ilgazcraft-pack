@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_rftoolsdim_dimensional",
+ "name": "Dimensional",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:rftoolsdim:dimensional_blank_block",
+  "item:rftoolsdim:dimensional_block",
+  "item:rftoolsdim:dimensional_cross2_block",
+  "item:rftoolsdim:dimensional_cross_block",
+  "item:rftoolsdim:dimensional_pattern1_block",
+  "item:rftoolsdim:dimensional_pattern2_block",
+  "item:rftoolsdim:dimensional_small_blocks"
+ ]
+}

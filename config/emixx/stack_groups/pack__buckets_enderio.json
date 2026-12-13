@@ -1,0 +1,19 @@
+{
+ "id": "pack:buckets_enderio",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:enderio:cloud_seed_bucket",
+  "item:enderio:cloud_seed_concentrated_bucket",
+  "item:enderio:dew_of_the_void_bucket",
+  "item:enderio:fire_water_bucket",
+  "item:enderio:hootch_bucket",
+  "item:enderio:liquid_darkness_bucket",
+  "item:enderio:liquid_sunshine_bucket",
+  "item:enderio:nutrient_distillation_bucket",
+  "item:enderio:rocket_fuel_bucket",
+  "item:enderio:vapor_of_levity_bucket",
+  "item:enderio:xp_juice_bucket"
+ ]
+}

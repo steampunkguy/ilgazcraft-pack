@@ -1,0 +1,32 @@
+{
+ "id": "pack:first_hbm_wire",
+ "name": "Wire",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:wire_dense_bscco",
+  "item:hbm:wire_dense_copper",
+  "item:hbm:wire_dense_dineutronium",
+  "item:hbm:wire_dense_gold",
+  "item:hbm:wire_dense_magnetized_tungsten",
+  "item:hbm:wire_dense_neodymium",
+  "item:hbm:wire_dense_niobium",
+  "item:hbm:wire_dense_red_copper",
+  "item:hbm:wire_dense_schrabidate",
+  "item:hbm:wire_dense_schrabidium",
+  "item:hbm:wire_dense_starmetal",
+  "item:hbm:wire_dense_titanium",
+  "item:hbm:wire_dense_tungsten",
+  "item:hbm:wire_fine_aluminium",
+  "item:hbm:wire_fine_carbon",
+  "item:hbm:wire_fine_copper",
+  "item:hbm:wire_fine_gold",
+  "item:hbm:wire_fine_lead",
+  "item:hbm:wire_fine_magnetized_tungsten",
+  "item:hbm:wire_fine_red_copper",
+  "item:hbm:wire_fine_schrabidium",
+  "item:hbm:wire_fine_steel",
+  "item:hbm:wire_fine_tungsten",
+  "item:hbm:wire_fine_zirconium"
+ ]
+}

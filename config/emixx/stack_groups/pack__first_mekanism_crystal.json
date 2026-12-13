@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_mekanism_crystal",
+ "name": "Crystal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:crystal_copper",
+  "item:mekanism:crystal_gold",
+  "item:mekanism:crystal_iron",
+  "item:mekanism:crystal_lead",
+  "item:mekanism:crystal_osmium",
+  "item:mekanism:crystal_tin",
+  "item:mekanism:crystal_uranium"
+ ]
+}

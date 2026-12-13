@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_atmospheric_passion",
+ "name": "Passion",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:atmospheric:passion_fruit",
+  "item:atmospheric:passion_fruit_crate",
+  "item:atmospheric:passion_fruit_sorbet",
+  "item:atmospheric:passion_fruit_tart",
+  "item:atmospheric:passion_vine",
+  "item:atmospheric:passion_vine_bundle",
+  "item:atmospheric:passion_vine_coil"
+ ]
+}

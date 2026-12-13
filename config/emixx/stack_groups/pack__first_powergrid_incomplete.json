@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_powergrid_incomplete",
+ "name": "Incomplete",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:powergrid:incomplete_battery",
+  "item:powergrid:incomplete_bjt_npn",
+  "item:powergrid:incomplete_bjt_pnp",
+  "item:powergrid:incomplete_circuit",
+  "item:powergrid:incomplete_electrical_gizmo",
+  "item:powergrid:incomplete_punch_card",
+  "item:powergrid:incomplete_solar_panel",
+  "item:powergrid:incomplete_transformer_core",
+  "item:powergrid:incomplete_unetched_circuit"
+ ]
+}

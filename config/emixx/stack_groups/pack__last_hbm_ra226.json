@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_hbm_ra226",
+ "name": "Ra226",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:block_ra226",
+  "item:hbm:ingot_ra226",
+  "item:hbm:nugget_ra226",
+  "item:hbm:rod_dual_ra226",
+  "item:hbm:rod_quad_ra226",
+  "item:hbm:rod_ra226"
+ ]
+}

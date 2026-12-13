@@ -1,0 +1,20 @@
+{
+ "id": "pack:last_malum_node",
+ "name": "Node",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:malum:aluminum_node",
+  "item:malum:cobalt_node",
+  "item:malum:copper_node",
+  "item:malum:gold_node",
+  "item:malum:iron_node",
+  "item:malum:lead_node",
+  "item:malum:nickel_node",
+  "item:malum:osmium_node",
+  "item:malum:silver_node",
+  "item:malum:tin_node",
+  "item:malum:uranium_node",
+  "item:malum:zinc_node"
+ ]
+}

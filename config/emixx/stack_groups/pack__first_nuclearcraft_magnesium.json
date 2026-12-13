@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_nuclearcraft_magnesium",
+ "name": "Magnesium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:magnesium_24",
+  "item:nuclearcraft:magnesium_26",
+  "item:nuclearcraft:magnesium_block",
+  "item:nuclearcraft:magnesium_cooler",
+  "item:nuclearcraft:magnesium_deepslate_ore",
+  "item:nuclearcraft:magnesium_diboride_electromagnet",
+  "item:nuclearcraft:magnesium_diboride_electromagnet_slope",
+  "item:nuclearcraft:magnesium_diboride_ingot",
+  "item:nuclearcraft:magnesium_diboride_rf_amplifier",
+  "item:nuclearcraft:magnesium_dust",
+  "item:nuclearcraft:magnesium_heat_sink",
+  "item:nuclearcraft:magnesium_ingot",
+  "item:nuclearcraft:magnesium_nugget",
+  "item:nuclearcraft:magnesium_ore",
+  "item:nuclearcraft:magnesium_plate"
+ ]
+}

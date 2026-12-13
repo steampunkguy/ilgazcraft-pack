@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_createdeco_bricks",
+ "name": "Bricks",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:createdeco:blue_bricks",
+  "item:createdeco:dean_bricks",
+  "item:createdeco:dusk_bricks",
+  "item:createdeco:pearl_bricks",
+  "item:createdeco:scarlet_bricks",
+  "item:createdeco:umber_bricks",
+  "item:createdeco:verdant_bricks"
+ ]
+}

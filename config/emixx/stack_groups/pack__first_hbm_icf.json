@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_hbm_icf",
+ "name": "Icf",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:icf_component",
+  "item:hbm:icf_component_structure",
+  "item:hbm:icf_component_structure_bolted",
+  "item:hbm:icf_component_vessel",
+  "item:hbm:icf_component_vessel_welded",
+  "item:hbm:icf_controller",
+  "item:hbm:icf_laser_component_capacitor",
+  "item:hbm:icf_laser_component_casing",
+  "item:hbm:icf_laser_component_cell",
+  "item:hbm:icf_laser_component_emitter",
+  "item:hbm:icf_laser_component_port",
+  "item:hbm:icf_laser_component_turbo",
+  "item:hbm:icf_pellet",
+  "item:hbm:icf_pellet_depleted",
+  "item:hbm:icf_pellet_empty"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_neovitae_stone",
+ "name": "Ritual stone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:air_ritual_stone",
+  "item:neovitae:earth_ritual_stone",
+  "item:neovitae:fire_ritual_stone",
+  "item:neovitae:imperfect_ritual_stone",
+  "item:neovitae:inverted_master_ritual_stone",
+  "item:neovitae:master_ritual_stone",
+  "item:neovitae:tenebrae_ritual_stone",
+  "item:neovitae:water_ritual_stone"
+ ]
+}

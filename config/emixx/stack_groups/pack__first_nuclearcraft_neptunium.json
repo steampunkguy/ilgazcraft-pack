@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_nuclearcraft_neptunium",
+ "name": "Neptunium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:neptunium_236",
+  "item:nuclearcraft:neptunium_236_ni",
+  "item:nuclearcraft:neptunium_236_ox",
+  "item:nuclearcraft:neptunium_236_za",
+  "item:nuclearcraft:neptunium_237",
+  "item:nuclearcraft:neptunium_237_ni",
+  "item:nuclearcraft:neptunium_237_ox",
+  "item:nuclearcraft:neptunium_237_za",
+  "item:nuclearcraft:neptunium_spallation_waste"
+ ]
+}

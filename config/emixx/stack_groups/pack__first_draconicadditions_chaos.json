@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_draconicadditions_chaos",
+ "name": "Chaos",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:draconicadditions:chaos_container",
+  "item:draconicadditions:chaos_crystalizer",
+  "item:draconicadditions:chaos_extractor",
+  "item:draconicadditions:chaos_heart",
+  "item:draconicadditions:chaos_infuser",
+  "item:draconicadditions:chaos_liquifier"
+ ]
+}

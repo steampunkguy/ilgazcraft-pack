@@ -1,0 +1,18 @@
+{
+ "id": "pack:last_dndecor_bricks",
+ "name": "Bricks",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:dndecor:dark_metal_bricks",
+  "item:dndecor:small_amethyst_bricks",
+  "item:dndecor:small_basalt_bricks",
+  "item:dndecor:small_blackstone_bricks",
+  "item:dndecor:small_dolomite_bricks",
+  "item:dndecor:small_gabbro_bricks",
+  "item:dndecor:small_netherrack_bricks",
+  "item:dndecor:small_packed_mud_bricks",
+  "item:dndecor:small_stone_bricks",
+  "item:dndecor:small_weathered_limestone_bricks"
+ ]
+}

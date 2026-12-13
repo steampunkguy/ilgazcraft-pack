@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_goety_cursed",
+ "name": "Cursed",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:cursed_bars",
+  "item:goety:cursed_cage",
+  "item:goety:cursed_infuser",
+  "item:goety:cursed_ingot",
+  "item:goety:cursed_knight_boots",
+  "item:goety:cursed_knight_chestplate",
+  "item:goety:cursed_knight_helmet",
+  "item:goety:cursed_knight_leggings",
+  "item:goety:cursed_metal_block",
+  "item:goety:cursed_metal_grate",
+  "item:goety:cursed_metal_wolf_armor",
+  "item:goety:cursed_paladin_boots",
+  "item:goety:cursed_paladin_chestplate",
+  "item:goety:cursed_paladin_helmet",
+  "item:goety:cursed_paladin_leggings"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_cyclic_carrot",
+ "name": "Carrot",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cyclic:carrot_copper",
+  "item:cyclic:carrot_diamond",
+  "item:cyclic:carrot_emerald",
+  "item:cyclic:carrot_ender",
+  "item:cyclic:carrot_lapis",
+  "item:cyclic:carrot_netherite",
+  "item:cyclic:carrot_prismarine",
+  "item:cyclic:carrot_quartz",
+  "item:cyclic:carrot_redstone",
+  "item:cyclic:carrot_toxic"
+ ]
+}

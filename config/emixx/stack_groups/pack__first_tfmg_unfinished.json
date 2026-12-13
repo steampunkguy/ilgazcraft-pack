@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_tfmg_unfinished",
+ "name": "Unfinished",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tfmg:unfinished_capacitor",
+  "item:tfmg:unfinished_circuit_board",
+  "item:tfmg:unfinished_electric_motor",
+  "item:tfmg:unfinished_electromagnetic_coil",
+  "item:tfmg:unfinished_generator",
+  "item:tfmg:unfinished_heavy_electric_motor",
+  "item:tfmg:unfinished_insulator",
+  "item:tfmg:unfinished_potentiometer",
+  "item:tfmg:unfinished_resistor",
+  "item:tfmg:unfinished_steel_mechanism",
+  "item:tfmg:unfinished_transistor"
+ ]
+}

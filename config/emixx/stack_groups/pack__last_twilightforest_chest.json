@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_twilightforest_chest",
+ "name": "Chest",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightforest:canopy_trapped_chest",
+  "item:twilightforest:mangrove_trapped_chest",
+  "item:twilightforest:mining_trapped_chest",
+  "item:twilightforest:skull_chest",
+  "item:twilightforest:sorting_trapped_chest",
+  "item:twilightforest:time_trapped_chest",
+  "item:twilightforest:transformation_trapped_chest",
+  "item:twilightforest:twilight_oak_trapped_chest"
+ ]
+}

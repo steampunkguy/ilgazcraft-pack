@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_mutantmonsters_mutant",
+ "name": "Mutant skeleton",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mutantmonsters:mutant_skeleton_arms",
+  "item:mutantmonsters:mutant_skeleton_boots",
+  "item:mutantmonsters:mutant_skeleton_chestplate",
+  "item:mutantmonsters:mutant_skeleton_leggings",
+  "item:mutantmonsters:mutant_skeleton_limb",
+  "item:mutantmonsters:mutant_skeleton_pelvis",
+  "item:mutantmonsters:mutant_skeleton_rib",
+  "item:mutantmonsters:mutant_skeleton_rib_cage",
+  "item:mutantmonsters:mutant_skeleton_shoulder_pad",
+  "item:mutantmonsters:mutant_skeleton_skull"
+ ]
+}

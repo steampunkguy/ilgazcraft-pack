@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_thaumaturge_seal",
+ "name": "Seal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge:seal_blank",
+  "item:thaumaturge:seal_breaker",
+  "item:thaumaturge:seal_breaker_advanced",
+  "item:thaumaturge:seal_butcher",
+  "item:thaumaturge:seal_empty",
+  "item:thaumaturge:seal_empty_advanced",
+  "item:thaumaturge:seal_fill",
+  "item:thaumaturge:seal_fill_advanced",
+  "item:thaumaturge:seal_guard",
+  "item:thaumaturge:seal_guard_advanced",
+  "item:thaumaturge:seal_harvest",
+  "item:thaumaturge:seal_lumber",
+  "item:thaumaturge:seal_pickup",
+  "item:thaumaturge:seal_pickup_advanced",
+  "item:thaumaturge:seal_provider",
+  "item:thaumaturge:seal_stock",
+  "item:thaumaturge:seal_use"
+ ]
+}

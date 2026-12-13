@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_mekanism_qio",
+ "name": "Qio",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:qio_dashboard",
+  "item:mekanism:qio_drive_array",
+  "item:mekanism:qio_drive_base",
+  "item:mekanism:qio_drive_hyper_dense",
+  "item:mekanism:qio_drive_supermassive",
+  "item:mekanism:qio_drive_time_dilating",
+  "item:mekanism:qio_exporter",
+  "item:mekanism:qio_importer",
+  "item:mekanism:qio_redstone_adapter"
+ ]
+}

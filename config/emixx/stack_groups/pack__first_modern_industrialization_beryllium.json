@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_modern_industrialization_beryllium",
+ "name": "Beryllium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:beryllium_block",
+  "item:modern_industrialization:beryllium_double_ingot",
+  "item:modern_industrialization:beryllium_dust",
+  "item:modern_industrialization:beryllium_ingot",
+  "item:modern_industrialization:beryllium_nugget",
+  "item:modern_industrialization:beryllium_plate",
+  "item:modern_industrialization:beryllium_tiny_dust"
+ ]
+}

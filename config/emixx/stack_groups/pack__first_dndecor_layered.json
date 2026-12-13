@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_dndecor_layered",
+ "name": "Layered",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:dndecor:layered_amethyst",
+  "item:dndecor:layered_basalt",
+  "item:dndecor:layered_blackstone",
+  "item:dndecor:layered_dolomite",
+  "item:dndecor:layered_gabbro",
+  "item:dndecor:layered_netherrack",
+  "item:dndecor:layered_packed_mud",
+  "item:dndecor:layered_stone",
+  "item:dndecor:layered_weathered_limestone"
+ ]
+}

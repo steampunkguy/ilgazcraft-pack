@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_wariumce_helmet",
+ "name": "Helmet",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:wariumce:bullet_resistant_helmet_2_helmet",
+  "item:wariumce:bullet_resistant_helmet_3_helmet",
+  "item:wariumce:bullet_resistant_helmet_4_helmet",
+  "item:wariumce:bullet_resistant_helmet_helmet",
+  "item:wariumce:gas_mask_helmet",
+  "item:wariumce:gas_mask_helmet_helmet",
+  "item:wariumce:nvd_helmet_helmet"
+ ]
+}

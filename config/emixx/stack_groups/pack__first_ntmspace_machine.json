@@ -1,0 +1,24 @@
+{
+ "id": "pack:first_ntmspace_machine",
+ "name": "Machine",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:machine_alkylation",
+  "item:ntmspace:machine_atmo_emitter",
+  "item:ntmspace:machine_atmo_tower",
+  "item:ntmspace:machine_atmo_vent",
+  "item:ntmspace:machine_cryo_distill",
+  "item:ntmspace:machine_drive_processor",
+  "item:ntmspace:machine_htr3",
+  "item:ntmspace:machine_htrf4neo",
+  "item:ntmspace:machine_magma",
+  "item:ntmspace:machine_milk_reformer",
+  "item:ntmspace:machine_radiator",
+  "item:ntmspace:machine_rocket_assembly",
+  "item:ntmspace:machine_solar",
+  "item:ntmspace:machine_stardar",
+  "item:ntmspace:machine_vacuum_circuit",
+  "item:ntmspace:machine_xenon_thruster"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pack:first_integratedtunnels_part",
+ "name": "Part",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:integratedtunnels:part_exporter_energy",
+  "item:integratedtunnels:part_exporter_fluid",
+  "item:integratedtunnels:part_exporter_item",
+  "item:integratedtunnels:part_exporter_world_block",
+  "item:integratedtunnels:part_exporter_world_energy",
+  "item:integratedtunnels:part_exporter_world_fluid",
+  "item:integratedtunnels:part_exporter_world_item",
+  "item:integratedtunnels:part_importer_energy",
+  "item:integratedtunnels:part_importer_fluid",
+  "item:integratedtunnels:part_importer_item",
+  "item:integratedtunnels:part_importer_world_block",
+  "item:integratedtunnels:part_importer_world_energy",
+  "item:integratedtunnels:part_importer_world_fluid",
+  "item:integratedtunnels:part_importer_world_item",
+  "item:integratedtunnels:part_interface_energy",
+  "item:integratedtunnels:part_interface_filter_energy",
+  "item:integratedtunnels:part_interface_filter_fluid",
+  "item:integratedtunnels:part_interface_filter_item",
+  "item:integratedtunnels:part_interface_fluid",
+  "item:integratedtunnels:part_interface_item",
+  "item:integratedtunnels:part_player_simulator"
+ ]
+}

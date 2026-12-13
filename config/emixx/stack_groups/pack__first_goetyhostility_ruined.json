@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_goetyhostility_ruined",
+ "name": "Ruined",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goetyhostility:ruined_basalt_tile_slab",
+  "item:goetyhostility:ruined_basalt_tile_stairs",
+  "item:goetyhostility:ruined_basalt_tile_wall",
+  "item:goetyhostility:ruined_basalt_tiles",
+  "item:goetyhostility:ruined_gilded_basalt_tile_slab",
+  "item:goetyhostility:ruined_gilded_basalt_tile_stairs",
+  "item:goetyhostility:ruined_gilded_basalt_tile_wall",
+  "item:goetyhostility:ruined_gilded_basalt_tiles"
+ ]
+}

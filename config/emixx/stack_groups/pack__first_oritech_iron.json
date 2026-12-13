@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_oritech_iron",
+ "name": "Iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:oritech:iron_clump",
+  "item:oritech:iron_dust",
+  "item:oritech:iron_gem",
+  "item:oritech:iron_plating_block",
+  "item:oritech:iron_plating_pressure_plate",
+  "item:oritech:iron_plating_slab",
+  "item:oritech:iron_plating_stairs"
+ ]
+}

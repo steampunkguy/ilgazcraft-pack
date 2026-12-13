@@ -1,0 +1,32 @@
+{
+ "id": "pack:first_cbc_at_cast",
+ "name": "Cast iron",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cbc_at:cast_iron_autocannon_muzzle_brake",
+  "item:cbc_at:cast_iron_autocannon_silencer",
+  "item:cbc_at:cast_iron_fume_extractor",
+  "item:cbc_at:cast_iron_heavy_autocannon_barrel",
+  "item:cbc_at:cast_iron_heavy_autocannon_breech",
+  "item:cbc_at:cast_iron_heavy_autocannon_muzzle_brake",
+  "item:cbc_at:cast_iron_heavy_autocannon_qfbreech",
+  "item:cbc_at:cast_iron_heavy_autocannon_recoil_spring",
+  "item:cbc_at:cast_iron_heavy_autocannon_silencer",
+  "item:cbc_at:cast_iron_muzzle_brake",
+  "item:cbc_at:cast_iron_rifled_barrel",
+  "item:cbc_at:cast_iron_rocket_pod_breech",
+  "item:cbc_at:cast_iron_rocket_pod_rail",
+  "item:cbc_at:cast_iron_silencer",
+  "item:cbc_at:cast_iron_twin_autocannon_barrel",
+  "item:cbc_at:cast_iron_twin_autocannon_breech",
+  "item:cbc_at:cast_iron_twin_autocannon_muzzle_brake",
+  "item:cbc_at:cast_iron_twin_autocannon_recoil_spring",
+  "item:cbc_at:cast_iron_twin_autocannon_silencer",
+  "item:cbc_at:cast_iron_vert_twin_autocannon_barrel",
+  "item:cbc_at:cast_iron_vert_twin_autocannon_breech",
+  "item:cbc_at:cast_iron_vert_twin_autocannon_muzzle_brake",
+  "item:cbc_at:cast_iron_vert_twin_autocannon_recoil_spring",
+  "item:cbc_at:cast_iron_vert_twin_autocannon_silencer"
+ ]
+}

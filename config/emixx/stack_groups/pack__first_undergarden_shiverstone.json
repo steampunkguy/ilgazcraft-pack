@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_undergarden_shiverstone",
+ "name": "Shiverstone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:undergarden:shiverstone_cloggrum_ore",
+  "item:undergarden:shiverstone_coal_ore",
+  "item:undergarden:shiverstone_diamond_ore",
+  "item:undergarden:shiverstone_froststeel_ore",
+  "item:undergarden:shiverstone_iron_ore",
+  "item:undergarden:shiverstone_regalium_ore",
+  "item:undergarden:shiverstone_utherium_ore"
+ ]
+}

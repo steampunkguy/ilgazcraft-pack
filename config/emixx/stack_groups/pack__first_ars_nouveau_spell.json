@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_ars_nouveau_spell",
+ "name": "Spell",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_nouveau:spell_bow",
+  "item:ars_nouveau:spell_crossbow",
+  "item:ars_nouveau:spell_parchment",
+  "item:ars_nouveau:spell_prism",
+  "item:ars_nouveau:spell_sensor",
+  "item:ars_nouveau:spell_turret"
+ ]
+}

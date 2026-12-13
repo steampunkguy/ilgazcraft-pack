@@ -1,0 +1,19 @@
+{
+ "id": "pack:last_goety_scroll",
+ "name": "Scroll",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:buried_scroll",
+  "item:goety:bygone_scroll",
+  "item:goety:floral_scroll",
+  "item:goety:forbidden_scroll",
+  "item:goety:front_scroll",
+  "item:goety:haunting_scroll",
+  "item:goety:mistral_scroll",
+  "item:goety:ravaging_scroll",
+  "item:goety:terminus_scroll",
+  "item:goety:transfer_scroll",
+  "item:goety:warred_scroll"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_goety_grassy",
+ "name": "Grassy",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:grassy_cobbled_end_stone",
+  "item:goety:grassy_end_basalt",
+  "item:goety:grassy_end_limestone",
+  "item:goety:grassy_end_rock",
+  "item:goety:grassy_end_rock_bricks",
+  "item:goety:grassy_end_stone_bricks",
+  "item:goety:grassy_end_stone_bricks_heavy",
+  "item:goety:grassy_end_stone_tiles",
+  "item:goety:grassy_purpur_block",
+  "item:goety:grassy_smooth_end_stone",
+  "item:goety:grassy_smooth_end_stone_heavy"
+ ]
+}

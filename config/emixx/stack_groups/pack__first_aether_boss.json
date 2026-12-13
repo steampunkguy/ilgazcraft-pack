@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_aether_boss",
+ "name": "Boss doorway",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:aether:boss_doorway_angelic_stone",
+  "item:aether:boss_doorway_carved_stone",
+  "item:aether:boss_doorway_hellfire_stone",
+  "item:aether:boss_doorway_light_angelic_stone",
+  "item:aether:boss_doorway_light_hellfire_stone",
+  "item:aether:boss_doorway_sentry_stone"
+ ]
+}

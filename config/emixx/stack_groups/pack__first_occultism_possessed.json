@@ -1,0 +1,24 @@
+{
+ "id": "pack:first_occultism_possessed",
+ "name": "Possessed",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:occultism:spawn_egg/possessed_bee",
+  "item:occultism:spawn_egg/possessed_blaze",
+  "item:occultism:spawn_egg/possessed_elder_guardian",
+  "item:occultism:spawn_egg/possessed_enderman",
+  "item:occultism:spawn_egg/possessed_endermite",
+  "item:occultism:spawn_egg/possessed_ghast",
+  "item:occultism:spawn_egg/possessed_goat",
+  "item:occultism:spawn_egg/possessed_guardian",
+  "item:occultism:spawn_egg/possessed_hoglin",
+  "item:occultism:spawn_egg/possessed_phantom",
+  "item:occultism:spawn_egg/possessed_shulker",
+  "item:occultism:spawn_egg/possessed_skeleton",
+  "item:occultism:spawn_egg/possessed_warden",
+  "item:occultism:spawn_egg/possessed_weak_shulker",
+  "item:occultism:spawn_egg/possessed_witch",
+  "item:occultism:spawn_egg/possessed_zombie_piglin"
+ ]
+}

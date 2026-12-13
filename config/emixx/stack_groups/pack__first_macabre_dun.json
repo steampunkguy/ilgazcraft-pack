@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_macabre_dun",
+ "name": "Dun",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:dun_eye",
+  "item:macabre:dun_eyes",
+  "item:macabre:dun_loot",
+  "item:macabre:dun_teeth",
+  "item:macabre:dun_tooth",
+  "item:macabre:dun_vein"
+ ]
+}

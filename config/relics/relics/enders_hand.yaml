@@ -44,18 +44,14 @@ levelingData:
     step: 100
 lootData:
     # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
+    # Pack (2026-12-08, pack_tools/relic_loot.py): only in chests of Tier 5+ dimensions.
     entries:
     -   biomes:
         - .*
         dimensions:
-        - minecraft:the_end
+        - nuclearcraft:wasteland
+        - eternal_starlight:starlight
+        - thaumaturge:outer_lands
         tables:
         - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
-        weight: 100
-    -   biomes:
-        - .*
-        dimensions:
-        - .*
-        tables:
-        - '[\w]+:chests\/[\w_\/]*(end|stronghold)[\w_\/]*'
-        weight: 500
+        weight: 150

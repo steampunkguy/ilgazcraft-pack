@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_hbm_starmetal",
+ "name": "Starmetal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:starmetal_axe",
+  "item:hbm:starmetal_boots",
+  "item:hbm:starmetal_helmet",
+  "item:hbm:starmetal_hoe",
+  "item:hbm:starmetal_legs",
+  "item:hbm:starmetal_pickaxe",
+  "item:hbm:starmetal_plate",
+  "item:hbm:starmetal_shovel",
+  "item:hbm:starmetal_sword"
+ ]
+}

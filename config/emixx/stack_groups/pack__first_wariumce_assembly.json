@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_wariumce_assembly",
+ "name": "Assembly",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:wariumce:assembly_centrifuge_bottom",
+  "item:wariumce:assembly_centrifuge_middle",
+  "item:wariumce:assembly_centrifuge_top",
+  "item:wariumce:assembly_circuit_fabricator",
+  "item:wariumce:assembly_crusher",
+  "item:wariumce:assembly_depot",
+  "item:wariumce:assembly_furnace",
+  "item:wariumce:assembly_machine",
+  "item:wariumce:assembly_mechanical_fabricator"
+ ]
+}

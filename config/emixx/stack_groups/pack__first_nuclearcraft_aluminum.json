@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_nuclearcraft_aluminum",
+ "name": "Aluminum",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:nuclearcraft:aluminum_block",
+  "item:nuclearcraft:aluminum_cooler",
+  "item:nuclearcraft:aluminum_dust",
+  "item:nuclearcraft:aluminum_heat_sink",
+  "item:nuclearcraft:aluminum_ingot",
+  "item:nuclearcraft:aluminum_nugget",
+  "item:nuclearcraft:aluminum_plate"
+ ]
+}

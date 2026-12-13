@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_ars_elemancy_tempest",
+ "name": "Tempest",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_elemancy:tempest_bangle",
+  "item:ars_elemancy:tempest_boots",
+  "item:ars_elemancy:tempest_boots_heavy",
+  "item:ars_elemancy:tempest_chestplate",
+  "item:ars_elemancy:tempest_essence",
+  "item:ars_elemancy:tempest_focus",
+  "item:ars_elemancy:tempest_hat",
+  "item:ars_elemancy:tempest_helmet",
+  "item:ars_elemancy:tempest_hood",
+  "item:ars_elemancy:tempest_leggings",
+  "item:ars_elemancy:tempest_leggings_heavy",
+  "item:ars_elemancy:tempest_pants",
+  "item:ars_elemancy:tempest_robes",
+  "item:ars_elemancy:tempest_shoes",
+  "item:ars_elemancy:tempest_tunic"
+ ]
+}

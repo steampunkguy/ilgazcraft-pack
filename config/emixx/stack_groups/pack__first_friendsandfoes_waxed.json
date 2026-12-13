@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_friendsandfoes_waxed",
+ "name": "Waxed",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:friendsandfoes:waxed_copper_button",
+  "item:friendsandfoes:waxed_exposed_copper_button",
+  "item:friendsandfoes:waxed_exposed_lightning_rod",
+  "item:friendsandfoes:waxed_lightning_rod",
+  "item:friendsandfoes:waxed_oxidized_copper_button",
+  "item:friendsandfoes:waxed_oxidized_lightning_rod",
+  "item:friendsandfoes:waxed_weathered_copper_button",
+  "item:friendsandfoes:waxed_weathered_lightning_rod"
+ ]
+}

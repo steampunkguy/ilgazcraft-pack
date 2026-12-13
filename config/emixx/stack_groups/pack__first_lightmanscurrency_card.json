@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_lightmanscurrency_card",
+ "name": "Card display",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:lightmanscurrency:card_display_acacia",
+  "item:lightmanscurrency:card_display_bamboo",
+  "item:lightmanscurrency:card_display_birch",
+  "item:lightmanscurrency:card_display_cherry",
+  "item:lightmanscurrency:card_display_crimson",
+  "item:lightmanscurrency:card_display_dark_oak",
+  "item:lightmanscurrency:card_display_jungle",
+  "item:lightmanscurrency:card_display_mangrove",
+  "item:lightmanscurrency:card_display_oak",
+  "item:lightmanscurrency:card_display_spruce",
+  "item:lightmanscurrency:card_display_warped"
+ ]
+}

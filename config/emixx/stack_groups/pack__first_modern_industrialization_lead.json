@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_modern_industrialization_lead",
+ "name": "Lead",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:lead_block",
+  "item:modern_industrialization:lead_double_ingot",
+  "item:modern_industrialization:lead_dust",
+  "item:modern_industrialization:lead_ingot",
+  "item:modern_industrialization:lead_nugget",
+  "item:modern_industrialization:lead_ore",
+  "item:modern_industrialization:lead_plate",
+  "item:modern_industrialization:lead_tiny_dust"
+ ]
+}

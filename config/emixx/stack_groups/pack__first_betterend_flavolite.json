@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_betterend_flavolite",
+ "name": "Flavolite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:flavolite_flower_pot",
+  "item:betterend:flavolite_furnace",
+  "item:betterend:flavolite_lantern",
+  "item:betterend:flavolite_pedestal",
+  "item:betterend:flavolite_plate",
+  "item:betterend:flavolite_runed",
+  "item:betterend:flavolite_runed_eternal"
+ ]
+}

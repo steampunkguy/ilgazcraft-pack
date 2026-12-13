@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_occultism_bowl",
+ "name": "Bowl",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:occultism:copper_sacrificial_bowl",
+  "item:occultism:dark_copper_sacrificial_bowl",
+  "item:occultism:dark_golden_sacrificial_bowl",
+  "item:occultism:dark_iesnium_sacrificial_bowl",
+  "item:occultism:dark_sacrificial_bowl",
+  "item:occultism:dark_silver_sacrificial_bowl",
+  "item:occultism:golden_sacrificial_bowl",
+  "item:occultism:sacrificial_bowl",
+  "item:occultism:silver_sacrificial_bowl"
+ ]
+}

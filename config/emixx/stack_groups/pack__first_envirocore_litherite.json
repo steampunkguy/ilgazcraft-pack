@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_envirocore_litherite",
+ "name": "Litherite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:envirocore:litherite_boule",
+  "item:envirocore:litherite_brick",
+  "item:envirocore:litherite_crystal",
+  "item:envirocore:litherite_frame",
+  "item:envirocore:litherite_interconnect",
+  "item:envirocore:litherite_polished_slab",
+  "item:envirocore:litherite_polished_stairs",
+  "item:envirocore:litherite_powder",
+  "item:envirocore:litherite_tile",
+  "item:envirocore:litherite_wafer"
+ ]
+}

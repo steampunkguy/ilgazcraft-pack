@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_ars_zero_staff",
+ "name": "Staff",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_zero:staff_aetherwalk",
+  "item:ars_zero:staff_convergence",
+  "item:ars_zero:staff_demonbane",
+  "item:ars_zero:staff_display",
+  "item:ars_zero:staff_geometrize",
+  "item:ars_zero:staff_lakes",
+  "item:ars_zero:staff_switcheroo",
+  "item:ars_zero:staff_telekinesis"
+ ]
+}

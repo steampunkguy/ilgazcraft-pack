@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_twilightforest_brick",
+ "name": "Brick",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:twilightforest:blue_castle_rune_brick",
+  "item:twilightforest:castle_brick",
+  "item:twilightforest:mazestone_brick",
+  "item:twilightforest:pink_castle_rune_brick",
+  "item:twilightforest:thick_castle_brick",
+  "item:twilightforest:violet_castle_rune_brick",
+  "item:twilightforest:worn_castle_brick",
+  "item:twilightforest:yellow_castle_rune_brick"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_modern_industrialization_hatch",
+ "name": "Hatch",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:ev_energy_input_hatch",
+  "item:modern_industrialization:ev_energy_output_hatch",
+  "item:modern_industrialization:hv_energy_input_hatch",
+  "item:modern_industrialization:hv_energy_output_hatch",
+  "item:modern_industrialization:lv_energy_input_hatch",
+  "item:modern_industrialization:lv_energy_output_hatch",
+  "item:modern_industrialization:mv_energy_input_hatch",
+  "item:modern_industrialization:mv_energy_output_hatch"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_macabre_baal",
+ "name": "Baal",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:baal_armor_boots",
+  "item:macabre:baal_armor_chestplate",
+  "item:macabre:baal_armor_helmet",
+  "item:macabre:baal_armor_leggings",
+  "item:macabre:baal_heart",
+  "item:macabre:baal_pack",
+  "item:macabre:baal_proj_itm",
+  "item:macabre:baal_trophy"
+ ]
+}

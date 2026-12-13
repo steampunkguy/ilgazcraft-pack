@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_thaumaturge_tinkerer_ichor",
+ "name": "Ichor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:thaumaturge_tinkerer:ichor_block",
+  "item:thaumaturge_tinkerer:ichor_boots",
+  "item:thaumaturge_tinkerer:ichor_cap",
+  "item:thaumaturge_tinkerer:ichor_chest",
+  "item:thaumaturge_tinkerer:ichor_cloth",
+  "item:thaumaturge_tinkerer:ichor_crusher",
+  "item:thaumaturge_tinkerer:ichor_helm",
+  "item:thaumaturge_tinkerer:ichor_ingot",
+  "item:thaumaturge_tinkerer:ichor_legs",
+  "item:thaumaturge_tinkerer:ichor_nugget"
+ ]
+}

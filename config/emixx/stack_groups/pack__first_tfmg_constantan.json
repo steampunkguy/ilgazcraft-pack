@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_tfmg_constantan",
+ "name": "Constantan",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tfmg:constantan_block",
+  "item:tfmg:constantan_frame",
+  "item:tfmg:constantan_ingot",
+  "item:tfmg:constantan_ladder",
+  "item:tfmg:constantan_nugget",
+  "item:tfmg:constantan_spool",
+  "item:tfmg:constantan_truss",
+  "item:tfmg:constantan_wire"
+ ]
+}

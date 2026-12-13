@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_witchery_death",
+ "name": "Death",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:witchery:death_footwear",
+  "item:witchery:death_hand",
+  "item:witchery:death_hood",
+  "item:witchery:death_protection_poppet",
+  "item:witchery:death_robe",
+  "item:witchery:death_sickle"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_antarchy_myrmite",
+ "name": "Myrmite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:antarchy:myrmite_coal_ore",
+  "item:antarchy:myrmite_copper_ore",
+  "item:antarchy:myrmite_diamond_ore",
+  "item:antarchy:myrmite_emerald_ore",
+  "item:antarchy:myrmite_fossil",
+  "item:antarchy:myrmite_gold_ore",
+  "item:antarchy:myrmite_iron_ore",
+  "item:antarchy:myrmite_lapis_ore",
+  "item:antarchy:myrmite_redstone_ore"
+ ]
+}

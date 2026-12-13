@@ -1,0 +1,18 @@
+{
+ "id": "pack:first_starbunclemania_star",
+ "name": "Star",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:starbunclemania:star_balloon",
+  "item:starbunclemania:star_battery",
+  "item:starbunclemania:star_bin",
+  "item:starbunclemania:star_bucket",
+  "item:starbunclemania:star_build",
+  "item:starbunclemania:star_hat",
+  "item:starbunclemania:star_miner",
+  "item:starbunclemania:star_saddle",
+  "item:starbunclemania:star_sword",
+  "item:starbunclemania:star_wand"
+ ]
+}

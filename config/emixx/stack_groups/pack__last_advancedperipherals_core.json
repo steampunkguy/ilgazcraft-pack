@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_advancedperipherals_core",
+ "name": "Automata core",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:advancedperipherals:end_automata_core",
+  "item:advancedperipherals:husbandry_automata_core",
+  "item:advancedperipherals:overpowered_end_automata_core",
+  "item:advancedperipherals:overpowered_husbandry_automata_core",
+  "item:advancedperipherals:overpowered_weak_automata_core",
+  "item:advancedperipherals:weak_automata_core"
+ ]
+}

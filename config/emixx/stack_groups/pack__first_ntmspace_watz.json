@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_ntmspace_watz",
+ "name": "Watz pellet",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ntmspace:watz_pellet_amf",
+  "item:ntmspace:watz_pellet_amrg",
+  "item:ntmspace:watz_pellet_bk247",
+  "item:ntmspace:watz_pellet_cf251",
+  "item:ntmspace:watz_pellet_cf252",
+  "item:ntmspace:watz_pellet_cmf",
+  "item:ntmspace:watz_pellet_cmrg",
+  "item:ntmspace:watz_pellet_depleted_amf",
+  "item:ntmspace:watz_pellet_depleted_amrg",
+  "item:ntmspace:watz_pellet_depleted_bk247",
+  "item:ntmspace:watz_pellet_depleted_cf251",
+  "item:ntmspace:watz_pellet_depleted_cf252",
+  "item:ntmspace:watz_pellet_depleted_cmf",
+  "item:ntmspace:watz_pellet_depleted_cmrg",
+  "item:ntmspace:watz_pellet_depleted_es253",
+  "item:ntmspace:watz_pellet_depleted_pu241",
+  "item:ntmspace:watz_pellet_es253",
+  "item:ntmspace:watz_pellet_pu241"
+ ]
+}

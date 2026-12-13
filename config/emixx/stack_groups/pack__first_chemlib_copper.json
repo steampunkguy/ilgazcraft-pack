@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_chemlib_copper",
+ "name": "Copper",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chemlib:copper_carbonate",
+  "item:chemlib:copper_carbonate_dust",
+  "item:chemlib:copper_chloride",
+  "item:chemlib:copper_dust",
+  "item:chemlib:copper_i_oxide",
+  "item:chemlib:copper_i_oxide_dust",
+  "item:chemlib:copper_i_sulfide",
+  "item:chemlib:copper_i_sulfide_dust",
+  "item:chemlib:copper_ii_hydroxide",
+  "item:chemlib:copper_ii_hydroxide_dust",
+  "item:chemlib:copper_ii_sulfate",
+  "item:chemlib:copper_ii_sulfate_dust",
+  "item:chemlib:copper_nitrate",
+  "item:chemlib:copper_nitrate_dust",
+  "item:chemlib:copper_plate"
+ ]
+}

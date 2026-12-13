@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_modern_industrialization_tin",
+ "name": "Tin",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:tin_blade",
+  "item:modern_industrialization:tin_block",
+  "item:modern_industrialization:tin_bolt",
+  "item:modern_industrialization:tin_cable",
+  "item:modern_industrialization:tin_curved_plate",
+  "item:modern_industrialization:tin_double_ingot",
+  "item:modern_industrialization:tin_dust",
+  "item:modern_industrialization:tin_gear",
+  "item:modern_industrialization:tin_ingot",
+  "item:modern_industrialization:tin_nugget",
+  "item:modern_industrialization:tin_ore",
+  "item:modern_industrialization:tin_plate",
+  "item:modern_industrialization:tin_ring",
+  "item:modern_industrialization:tin_rod",
+  "item:modern_industrialization:tin_rotor",
+  "item:modern_industrialization:tin_tiny_dust",
+  "item:modern_industrialization:tin_wire"
+ ]
+}

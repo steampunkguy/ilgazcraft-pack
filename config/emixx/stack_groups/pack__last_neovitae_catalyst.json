@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_neovitae_catalyst",
+ "name": "Catalyst",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:average_lengthening_catalyst",
+  "item:neovitae:average_power_catalyst",
+  "item:neovitae:combinational_catalyst",
+  "item:neovitae:cycling_catalyst",
+  "item:neovitae:mundane_lengthening_catalyst",
+  "item:neovitae:mundane_power_catalyst",
+  "item:neovitae:raw_spiritus_catalyst",
+  "item:neovitae:simple_catalyst",
+  "item:neovitae:strengthened_catalyst"
+ ]
+}

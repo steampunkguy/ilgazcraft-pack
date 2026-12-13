@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_advanced_ae_adv",
+ "name": "Adv",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:advanced_ae:adv_pattern_encoder",
+  "item:advanced_ae:adv_pattern_provider",
+  "item:advanced_ae:adv_pattern_provider_capacity_upgrade",
+  "item:advanced_ae:adv_pattern_provider_part",
+  "item:advanced_ae:adv_pattern_provider_upgrade",
+  "item:advanced_ae:adv_processing_pattern"
+ ]
+}

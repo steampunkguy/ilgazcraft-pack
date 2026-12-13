@@ -1,0 +1,28 @@
+{
+ "id": "pack:first_mekanism_ultimate",
+ "name": "Ultimate",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:mekanism:ultimate_bin",
+  "item:mekanism:ultimate_combining_factory",
+  "item:mekanism:ultimate_compressing_factory",
+  "item:mekanism:ultimate_control_circuit",
+  "item:mekanism:ultimate_crushing_factory",
+  "item:mekanism:ultimate_energy_cube",
+  "item:mekanism:ultimate_enriching_factory",
+  "item:mekanism:ultimate_induction_cell",
+  "item:mekanism:ultimate_induction_provider",
+  "item:mekanism:ultimate_infusing_factory",
+  "item:mekanism:ultimate_injecting_factory",
+  "item:mekanism:ultimate_logistical_transporter",
+  "item:mekanism:ultimate_mechanical_pipe",
+  "item:mekanism:ultimate_pressurized_tube",
+  "item:mekanism:ultimate_purifying_factory",
+  "item:mekanism:ultimate_sawing_factory",
+  "item:mekanism:ultimate_smelting_factory",
+  "item:mekanism:ultimate_thermodynamic_conductor",
+  "item:mekanism:ultimate_tier_installer",
+  "item:mekanism:ultimate_universal_cable"
+ ]
+}

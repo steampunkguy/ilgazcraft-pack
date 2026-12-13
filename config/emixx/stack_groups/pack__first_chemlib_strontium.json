@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_chemlib_strontium",
+ "name": "Strontium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:chemlib:strontium_carbonate",
+  "item:chemlib:strontium_carbonate_dust",
+  "item:chemlib:strontium_chloride",
+  "item:chemlib:strontium_chloride_dust",
+  "item:chemlib:strontium_dust",
+  "item:chemlib:strontium_hydroxide",
+  "item:chemlib:strontium_hydroxide_dust",
+  "item:chemlib:strontium_ingot",
+  "item:chemlib:strontium_metal_block",
+  "item:chemlib:strontium_nitrate",
+  "item:chemlib:strontium_nitrate_dust",
+  "item:chemlib:strontium_nugget",
+  "item:chemlib:strontium_oxide",
+  "item:chemlib:strontium_oxide_dust",
+  "item:chemlib:strontium_plate",
+  "item:chemlib:strontium_sulfate",
+  "item:chemlib:strontium_sulfate_dust"
+ ]
+}

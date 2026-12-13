@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_hbm_cell",
+ "name": "Cell",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:cell_anti_schrabidium",
+  "item:hbm:cell_antimatter",
+  "item:hbm:cell_balefire",
+  "item:hbm:cell_deuterium",
+  "item:hbm:cell_empty",
+  "item:hbm:cell_puf6",
+  "item:hbm:cell_sas3",
+  "item:hbm:cell_tritium",
+  "item:hbm:cell_uf6"
+ ]
+}

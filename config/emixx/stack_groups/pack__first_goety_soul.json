@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_goety_soul",
+ "name": "Soul",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:soul_absorber",
+  "item:goety:soul_bolt_focus",
+  "item:goety:soul_candlestick",
+  "item:goety:soul_emerald",
+  "item:goety:soul_heal_focus",
+  "item:goety:soul_healer",
+  "item:goety:soul_jar",
+  "item:goety:soul_light_focus",
+  "item:goety:soul_mender",
+  "item:goety:soul_pottery_sherd",
+  "item:goety:soul_ruby",
+  "item:goety:soul_transfer"
+ ]
+}

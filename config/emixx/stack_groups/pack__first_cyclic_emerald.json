@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_cyclic_emerald",
+ "name": "Emerald",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cyclic:emerald_axe",
+  "item:cyclic:emerald_boots",
+  "item:cyclic:emerald_chestplate",
+  "item:cyclic:emerald_helmet",
+  "item:cyclic:emerald_hoe",
+  "item:cyclic:emerald_leggings",
+  "item:cyclic:emerald_pickaxe",
+  "item:cyclic:emerald_shovel",
+  "item:cyclic:emerald_sword"
+ ]
+}

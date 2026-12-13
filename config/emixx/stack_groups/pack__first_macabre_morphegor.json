@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_macabre_morphegor",
+ "name": "Morphegor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:macabre:morphegor_armor_boots",
+  "item:macabre:morphegor_armor_chestplate",
+  "item:macabre:morphegor_armor_helmet",
+  "item:macabre:morphegor_armor_leggings",
+  "item:macabre:morphegor_heart",
+  "item:macabre:morphegor_pack",
+  "item:macabre:morphegor_trophy"
+ ]
+}

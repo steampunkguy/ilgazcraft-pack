@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_antarchy_tigers",
+ "name": "Tigers",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:antarchy:tigers_eye",
+  "item:antarchy:tigers_eye_block",
+  "item:antarchy:tigers_eye_boots",
+  "item:antarchy:tigers_eye_chestplate",
+  "item:antarchy:tigers_eye_helmet",
+  "item:antarchy:tigers_eye_leggings"
+ ]
+}

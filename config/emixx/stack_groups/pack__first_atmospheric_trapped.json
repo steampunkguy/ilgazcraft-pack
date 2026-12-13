@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_atmospheric_trapped",
+ "name": "Trapped",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:atmospheric:trapped_aspen_chest",
+  "item:atmospheric:trapped_grimwood_chest",
+  "item:atmospheric:trapped_kousa_chest",
+  "item:atmospheric:trapped_laurel_chest",
+  "item:atmospheric:trapped_morado_chest",
+  "item:atmospheric:trapped_rosewood_chest",
+  "item:atmospheric:trapped_yucca_chest"
+ ]
+}

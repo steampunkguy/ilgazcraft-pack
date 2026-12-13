@@ -1,0 +1,25 @@
+{
+ "id": "pack:first_born_in_chaos_v1_dark",
+ "name": "Dark",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:born_in_chaos_v1:dark_atrium",
+  "item:born_in_chaos_v1:dark_charge",
+  "item:born_in_chaos_v1:dark_grid",
+  "item:born_in_chaos_v1:dark_ice",
+  "item:born_in_chaos_v1:dark_metal_armor_boots",
+  "item:born_in_chaos_v1:dark_metal_armor_chestplate",
+  "item:born_in_chaos_v1:dark_metal_armor_helmet",
+  "item:born_in_chaos_v1:dark_metal_armor_leggings",
+  "item:born_in_chaos_v1:dark_metal_block",
+  "item:born_in_chaos_v1:dark_metal_deposit",
+  "item:born_in_chaos_v1:dark_metal_ingot",
+  "item:born_in_chaos_v1:dark_metal_nugget",
+  "item:born_in_chaos_v1:dark_ritual_dagger",
+  "item:born_in_chaos_v1:dark_rod",
+  "item:born_in_chaos_v1:dark_stained_glass",
+  "item:born_in_chaos_v1:dark_stained_glass_panel",
+  "item:born_in_chaos_v1:dark_upgrade"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_evilcraft_promise",
+ "name": "Promise",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:evilcraft:promise_acceptor_diamond",
+  "item:evilcraft:promise_acceptor_gold",
+  "item:evilcraft:promise_acceptor_iron",
+  "item:evilcraft:promise_efficiency_0",
+  "item:evilcraft:promise_speed_0",
+  "item:evilcraft:promise_tier_1",
+  "item:evilcraft:promise_tier_2",
+  "item:evilcraft:promise_tier_3"
+ ]
+}

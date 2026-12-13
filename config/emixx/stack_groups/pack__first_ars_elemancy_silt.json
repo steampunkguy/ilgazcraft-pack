@@ -1,0 +1,23 @@
+{
+ "id": "pack:first_ars_elemancy_silt",
+ "name": "Silt",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:ars_elemancy:silt_bangle",
+  "item:ars_elemancy:silt_boots",
+  "item:ars_elemancy:silt_boots_heavy",
+  "item:ars_elemancy:silt_chestplate",
+  "item:ars_elemancy:silt_essence",
+  "item:ars_elemancy:silt_focus",
+  "item:ars_elemancy:silt_hat",
+  "item:ars_elemancy:silt_helmet",
+  "item:ars_elemancy:silt_hood",
+  "item:ars_elemancy:silt_leggings",
+  "item:ars_elemancy:silt_leggings_heavy",
+  "item:ars_elemancy:silt_pants",
+  "item:ars_elemancy:silt_robes",
+  "item:ars_elemancy:silt_shoes",
+  "item:ars_elemancy:silt_tunic"
+ ]
+}

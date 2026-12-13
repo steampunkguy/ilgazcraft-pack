@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_goety_armor",
+ "name": "Armor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:goety:black_beast_cursed_armor",
+  "item:goety:black_beast_dark_armor",
+  "item:goety:diamond_ravager_armor",
+  "item:goety:diamond_trampler_armor",
+  "item:goety:netherite_ravager_armor",
+  "item:goety:netherite_trampler_armor",
+  "item:goety:warg_cursed_armor",
+  "item:goety:warg_dark_armor"
+ ]
+}

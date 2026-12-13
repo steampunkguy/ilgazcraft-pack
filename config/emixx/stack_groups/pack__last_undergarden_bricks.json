@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_undergarden_bricks",
+ "name": "Bricks",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:undergarden:chiseled_depthrock_bricks",
+  "item:undergarden:chiseled_shiverstone_bricks",
+  "item:undergarden:chiseled_tremblecrust_bricks",
+  "item:undergarden:cracked_depthrock_bricks",
+  "item:undergarden:cracked_shiverstone_bricks",
+  "item:undergarden:cracked_tremblecrust_bricks"
+ ]
+}

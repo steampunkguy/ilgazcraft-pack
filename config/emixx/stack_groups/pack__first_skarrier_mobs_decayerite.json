@@ -1,0 +1,15 @@
+{
+ "id": "pack:first_skarrier_mobs_decayerite",
+ "name": "Decayerite",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:skarrier_mobs:decayerite_axe",
+  "item:skarrier_mobs:decayerite_hoe",
+  "item:skarrier_mobs:decayerite_ingot",
+  "item:skarrier_mobs:decayerite_pickaxe",
+  "item:skarrier_mobs:decayerite_shovel",
+  "item:skarrier_mobs:decayerite_sword",
+  "item:skarrier_mobs:decayerite_upgrade_template"
+ ]
+}

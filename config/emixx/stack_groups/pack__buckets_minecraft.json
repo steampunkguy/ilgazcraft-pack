@@ -1,0 +1,18 @@
+{
+ "id": "pack:buckets_minecraft",
+ "name": "Buckets",
+ "description": "Fluid buckets",
+ "color": "#5080D0",
+ "includes": [
+  "item:minecraft:axolotl_bucket",
+  "item:minecraft:cod_bucket",
+  "item:minecraft:lava_bucket",
+  "item:minecraft:milk_bucket",
+  "item:minecraft:powder_snow_bucket",
+  "item:minecraft:pufferfish_bucket",
+  "item:minecraft:salmon_bucket",
+  "item:minecraft:tadpole_bucket",
+  "item:minecraft:tropical_fish_bucket",
+  "item:minecraft:water_bucket"
+ ]
+}

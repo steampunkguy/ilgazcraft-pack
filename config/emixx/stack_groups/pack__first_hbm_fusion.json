@@ -1,0 +1,26 @@
+{
+ "id": "pack:first_hbm_fusion",
+ "name": "Fusion",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:fusion_boiler",
+  "item:hbm:fusion_breeder",
+  "item:hbm:fusion_collector",
+  "item:hbm:fusion_component",
+  "item:hbm:fusion_component_blanket",
+  "item:hbm:fusion_component_bscco_welded",
+  "item:hbm:fusion_component_motor",
+  "item:hbm:fusion_core",
+  "item:hbm:fusion_core_block",
+  "item:hbm:fusion_core_infinite",
+  "item:hbm:fusion_coupler",
+  "item:hbm:fusion_hatch",
+  "item:hbm:fusion_heater",
+  "item:hbm:fusion_klystron",
+  "item:hbm:fusion_klystron_creative",
+  "item:hbm:fusion_mhdt",
+  "item:hbm:fusion_plasma_forge",
+  "item:hbm:fusion_torus"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:last_botania_seeds",
+ "name": "Seeds",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:dry_seeds",
+  "item:botania:golden_seeds",
+  "item:botania:grass_seeds",
+  "item:botania:infused_seeds",
+  "item:botania:mutated_seeds",
+  "item:botania:mycelium_seeds",
+  "item:botania:podzol_seeds",
+  "item:botania:scorched_seeds",
+  "item:botania:vivid_seeds"
+ ]
+}

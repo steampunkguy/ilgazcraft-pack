@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_oritech_reactor",
+ "name": "Reactor",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:oritech:reactor_absorber_port",
+  "item:oritech:reactor_condenser",
+  "item:oritech:reactor_controller",
+  "item:oritech:reactor_double_rod",
+  "item:oritech:reactor_energy_port",
+  "item:oritech:reactor_fuel_port",
+  "item:oritech:reactor_heat_pipe",
+  "item:oritech:reactor_quad_rod",
+  "item:oritech:reactor_redstone_port",
+  "item:oritech:reactor_reflector",
+  "item:oritech:reactor_rod",
+  "item:oritech:reactor_vent",
+  "item:oritech:reactor_wall"
+ ]
+}

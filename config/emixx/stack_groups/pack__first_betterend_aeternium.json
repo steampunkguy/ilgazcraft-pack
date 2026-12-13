@@ -1,0 +1,30 @@
+{
+ "id": "pack:first_betterend_aeternium",
+ "name": "Aeternium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:betterend:aeternium_anvil",
+  "item:betterend:aeternium_axe",
+  "item:betterend:aeternium_axe_head",
+  "item:betterend:aeternium_block",
+  "item:betterend:aeternium_boots",
+  "item:betterend:aeternium_chestplate",
+  "item:betterend:aeternium_forged_plate",
+  "item:betterend:aeternium_hammer",
+  "item:betterend:aeternium_hammer_head",
+  "item:betterend:aeternium_helmet",
+  "item:betterend:aeternium_hoe",
+  "item:betterend:aeternium_hoe_head",
+  "item:betterend:aeternium_ingot",
+  "item:betterend:aeternium_leggings",
+  "item:betterend:aeternium_pickaxe",
+  "item:betterend:aeternium_pickaxe_head",
+  "item:betterend:aeternium_shovel",
+  "item:betterend:aeternium_shovel_head",
+  "item:betterend:aeternium_sword",
+  "item:betterend:aeternium_sword_blade",
+  "item:betterend:aeternium_sword_handle",
+  "item:betterend:aeternium_upgrade_smithing_template"
+ ]
+}

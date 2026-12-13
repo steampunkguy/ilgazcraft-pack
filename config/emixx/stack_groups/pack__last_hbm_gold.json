@@ -1,0 +1,14 @@
+{
+ "id": "pack:last_hbm_gold",
+ "name": "Gold",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:cm_circuit_gold",
+  "item:hbm:defuser_gold",
+  "item:hbm:ore_gneiss_gold",
+  "item:hbm:pa_coil_gold",
+  "item:hbm:plate_cast_gold",
+  "item:hbm:plate_gold"
+ ]
+}

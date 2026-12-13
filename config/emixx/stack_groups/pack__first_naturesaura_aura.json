@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_naturesaura_aura",
+ "name": "Aura",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:naturesaura:aura_bloom",
+  "item:naturesaura:aura_bottle",
+  "item:naturesaura:aura_cache",
+  "item:naturesaura:aura_cactus",
+  "item:naturesaura:aura_detector",
+  "item:naturesaura:aura_mushroom",
+  "item:naturesaura:aura_timer",
+  "item:naturesaura:aura_trove"
+ ]
+}

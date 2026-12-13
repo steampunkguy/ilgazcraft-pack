@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_expandeddelight_cranberry",
+ "name": "Cranberry",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:expandeddelight:cranberry_bag",
+  "item:expandeddelight:cranberry_chicken",
+  "item:expandeddelight:cranberry_cobbler",
+  "item:expandeddelight:cranberry_cobbler_slice",
+  "item:expandeddelight:cranberry_goat_cheese_toast",
+  "item:expandeddelight:cranberry_jelly",
+  "item:expandeddelight:cranberry_jelly_sandwich",
+  "item:expandeddelight:cranberry_juice",
+  "item:expandeddelight:cranberry_plant"
+ ]
+}

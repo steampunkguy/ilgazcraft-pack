@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_draconicevolution_draconium",
+ "name": "Draconium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:draconicevolution:draconium_block",
+  "item:draconicevolution:draconium_chest",
+  "item:draconicevolution:draconium_core",
+  "item:draconicevolution:draconium_dust",
+  "item:draconicevolution:draconium_ingot",
+  "item:draconicevolution:draconium_nugget"
+ ]
+}

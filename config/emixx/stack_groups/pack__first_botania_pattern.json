@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_botania_pattern",
+ "name": "Pattern",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:botania:pattern_1_1",
+  "item:botania:pattern_1_2",
+  "item:botania:pattern_1_3",
+  "item:botania:pattern_2_1",
+  "item:botania:pattern_2_2",
+  "item:botania:pattern_2_3",
+  "item:botania:pattern_3_1",
+  "item:botania:pattern_3_2",
+  "item:botania:pattern_donut",
+  "item:botania:pattern_framed_dreamwood",
+  "item:botania:pattern_framed_livingwood"
+ ]
+}

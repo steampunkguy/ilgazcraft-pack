@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_hbm_coin",
+ "name": "Coin",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:coin_creeper",
+  "item:hbm:coin_maskman",
+  "item:hbm:coin_radiation",
+  "item:hbm:coin_token",
+  "item:hbm:coin_ufo",
+  "item:hbm:coin_worm"
+ ]
+}

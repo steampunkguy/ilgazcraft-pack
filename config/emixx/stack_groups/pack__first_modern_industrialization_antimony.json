@@ -1,0 +1,14 @@
+{
+ "id": "pack:first_modern_industrialization_antimony",
+ "name": "Antimony",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:antimony_block",
+  "item:modern_industrialization:antimony_dust",
+  "item:modern_industrialization:antimony_ingot",
+  "item:modern_industrialization:antimony_nugget",
+  "item:modern_industrialization:antimony_ore",
+  "item:modern_industrialization:antimony_tiny_dust"
+ ]
+}

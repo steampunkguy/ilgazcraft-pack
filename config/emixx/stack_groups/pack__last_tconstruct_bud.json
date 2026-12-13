@@ -1,0 +1,20 @@
+{
+ "id": "pack:last_tconstruct_bud",
+ "name": "Slime crystal bud",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:tconstruct:large_earth_slime_crystal_bud",
+  "item:tconstruct:large_ender_slime_crystal_bud",
+  "item:tconstruct:large_ichor_slime_crystal_bud",
+  "item:tconstruct:large_sky_slime_crystal_bud",
+  "item:tconstruct:medium_earth_slime_crystal_bud",
+  "item:tconstruct:medium_ender_slime_crystal_bud",
+  "item:tconstruct:medium_ichor_slime_crystal_bud",
+  "item:tconstruct:medium_sky_slime_crystal_bud",
+  "item:tconstruct:small_earth_slime_crystal_bud",
+  "item:tconstruct:small_ender_slime_crystal_bud",
+  "item:tconstruct:small_ichor_slime_crystal_bud",
+  "item:tconstruct:small_sky_slime_crystal_bud"
+ ]
+}

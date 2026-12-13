@@ -1,0 +1,25 @@
+{
+ "id": "pack:last_wariumce_barrel",
+ "name": "Barrel",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:wariumce:artillery_barrel",
+  "item:wariumce:autocannon_barrel",
+  "item:wariumce:battle_cannon_barrel",
+  "item:wariumce:covered_flame_thrower_barrel",
+  "item:wariumce:covered_machine_gun_barrel",
+  "item:wariumce:explosive_barrel",
+  "item:wariumce:flame_thrower_barrel",
+  "item:wariumce:large_bored_barrel",
+  "item:wariumce:large_unbored_barrel",
+  "item:wariumce:large_unbored_cannon_barrel",
+  "item:wariumce:machine_gun_barrel",
+  "item:wariumce:mini_gun_barrel",
+  "item:wariumce:rac_barrel",
+  "item:wariumce:small_bored_barrel",
+  "item:wariumce:small_unbored_barrel",
+  "item:wariumce:small_unbored_cannon_barrel",
+  "item:wariumce:thick_battle_cannon_barrel"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "pack:last_excessive_utilities_glass",
+ "name": "Glass",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:excessive_utilities:carved_glass",
+  "item:excessive_utilities:dark_ineffable_glass",
+  "item:excessive_utilities:edged_glass",
+  "item:excessive_utilities:ethereal_glass",
+  "item:excessive_utilities:glowing_glass",
+  "item:excessive_utilities:golden_edged_glass",
+  "item:excessive_utilities:heart_glass",
+  "item:excessive_utilities:ineffable_glass",
+  "item:excessive_utilities:inverted_ethereal_glass",
+  "item:excessive_utilities:inverted_ineffable_glass",
+  "item:excessive_utilities:obsidian_glass",
+  "item:excessive_utilities:patterned_glass",
+  "item:excessive_utilities:redstone_glass",
+  "item:excessive_utilities:reinforced_dark_glass",
+  "item:excessive_utilities:sandy_glass",
+  "item:excessive_utilities:square_glass",
+  "item:excessive_utilities:swirling_glass",
+  "item:excessive_utilities:thickened_glass"
+ ]
+}

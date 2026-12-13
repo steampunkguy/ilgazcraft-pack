@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_neovitae_tabula",
+ "name": "Tabula",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:neovitae:tabula_aetherea",
+  "item:neovitae:tabula_ampoule",
+  "item:neovitae:tabula_animata",
+  "item:neovitae:tabula_rasa",
+  "item:neovitae:tabula_robur",
+  "item:neovitae:tabula_spiritus",
+  "item:neovitae:tabula_vial",
+  "item:neovitae:tabula_vitae"
+ ]
+}

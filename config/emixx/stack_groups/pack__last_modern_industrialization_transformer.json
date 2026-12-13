@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_modern_industrialization_transformer",
+ "name": "Transformer",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:ev_hv_transformer",
+  "item:modern_industrialization:ev_superconductor_transformer",
+  "item:modern_industrialization:hv_ev_transformer",
+  "item:modern_industrialization:hv_mv_transformer",
+  "item:modern_industrialization:lv_mv_transformer",
+  "item:modern_industrialization:mv_hv_transformer",
+  "item:modern_industrialization:mv_lv_transformer"
+ ]
+}

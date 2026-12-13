@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_modern_industrialization_tungsten",
+ "name": "Tungsten",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:modern_industrialization:tungsten_block",
+  "item:modern_industrialization:tungsten_double_ingot",
+  "item:modern_industrialization:tungsten_dust",
+  "item:modern_industrialization:tungsten_ingot",
+  "item:modern_industrialization:tungsten_large_plate",
+  "item:modern_industrialization:tungsten_nugget",
+  "item:modern_industrialization:tungsten_ore",
+  "item:modern_industrialization:tungsten_plate",
+  "item:modern_industrialization:tungsten_tiny_dust"
+ ]
+}

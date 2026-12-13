@@ -1,0 +1,16 @@
+{
+ "id": "pack:first_iceandfire_sea",
+ "name": "Sea serpent",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:iceandfire:sea_serpent_arrow",
+  "item:iceandfire:sea_serpent_fang",
+  "item:iceandfire:sea_serpent_scale_block_bronze",
+  "item:iceandfire:sea_serpent_scale_block_deepblue",
+  "item:iceandfire:sea_serpent_scale_block_teal",
+  "item:iceandfire:sea_serpent_scales_bronze",
+  "item:iceandfire:sea_serpent_scales_deepblue",
+  "item:iceandfire:sea_serpent_scales_teal"
+ ]
+}

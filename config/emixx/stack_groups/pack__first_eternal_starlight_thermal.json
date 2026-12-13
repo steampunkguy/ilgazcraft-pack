@@ -1,0 +1,20 @@
+{
+ "id": "pack:first_eternal_starlight_thermal",
+ "name": "Thermal springstone",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:eternal_starlight:thermal_springstone_axe",
+  "item:eternal_starlight:thermal_springstone_boots",
+  "item:eternal_starlight:thermal_springstone_chestplate",
+  "item:eternal_starlight:thermal_springstone_hammer",
+  "item:eternal_starlight:thermal_springstone_helmet",
+  "item:eternal_starlight:thermal_springstone_hoe",
+  "item:eternal_starlight:thermal_springstone_ingot",
+  "item:eternal_starlight:thermal_springstone_leggings",
+  "item:eternal_starlight:thermal_springstone_pickaxe",
+  "item:eternal_starlight:thermal_springstone_scythe",
+  "item:eternal_starlight:thermal_springstone_shovel",
+  "item:eternal_starlight:thermal_springstone_sword"
+ ]
+}

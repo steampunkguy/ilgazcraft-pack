@@ -1,0 +1,21 @@
+{
+ "id": "pack:first_not_enough_glyphs_thread",
+ "name": "Thread",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:not_enough_glyphs:thread_air_focus",
+  "item:not_enough_glyphs:thread_cheap_damage",
+  "item:not_enough_glyphs:thread_earth_focus",
+  "item:not_enough_glyphs:thread_fire_focus",
+  "item:not_enough_glyphs:thread_knockback",
+  "item:not_enough_glyphs:thread_scritchance",
+  "item:not_enough_glyphs:thread_scritdamage",
+  "item:not_enough_glyphs:thread_shaper_focus",
+  "item:not_enough_glyphs:thread_sharp_paper",
+  "item:not_enough_glyphs:thread_slow_power",
+  "item:not_enough_glyphs:thread_summon_focus",
+  "item:not_enough_glyphs:thread_water_focus",
+  "item:not_enough_glyphs:thread_wild_magic"
+ ]
+}

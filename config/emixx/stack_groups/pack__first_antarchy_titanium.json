@@ -1,0 +1,17 @@
+{
+ "id": "pack:first_antarchy_titanium",
+ "name": "Titanium",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:antarchy:titanium_bars",
+  "item:antarchy:titanium_block",
+  "item:antarchy:titanium_bulb",
+  "item:antarchy:titanium_door",
+  "item:antarchy:titanium_grate",
+  "item:antarchy:titanium_ingot",
+  "item:antarchy:titanium_nugget",
+  "item:antarchy:titanium_ore",
+  "item:antarchy:titanium_trapdoor"
+ ]
+}

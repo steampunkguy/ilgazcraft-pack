@@ -1,0 +1,19 @@
+{
+ "id": "pack:first_cyclic_ender",
+ "name": "Ender",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:cyclic:ender_bag",
+  "item:cyclic:ender_book",
+  "item:cyclic:ender_controller",
+  "item:cyclic:ender_eye_block",
+  "item:cyclic:ender_eye_reuse",
+  "item:cyclic:ender_fishing",
+  "item:cyclic:ender_pearl_block",
+  "item:cyclic:ender_pearl_mounted",
+  "item:cyclic:ender_pearl_reuse",
+  "item:cyclic:ender_shelf",
+  "item:cyclic:ender_torch"
+ ]
+}

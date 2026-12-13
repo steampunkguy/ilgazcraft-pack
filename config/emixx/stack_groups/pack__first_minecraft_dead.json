@@ -1,0 +1,24 @@
+{
+ "id": "pack:first_minecraft_dead",
+ "name": "Dead",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:minecraft:dead_brain_coral",
+  "item:minecraft:dead_brain_coral_block",
+  "item:minecraft:dead_brain_coral_fan",
+  "item:minecraft:dead_bubble_coral",
+  "item:minecraft:dead_bubble_coral_block",
+  "item:minecraft:dead_bubble_coral_fan",
+  "item:minecraft:dead_bush",
+  "item:minecraft:dead_fire_coral",
+  "item:minecraft:dead_fire_coral_block",
+  "item:minecraft:dead_fire_coral_fan",
+  "item:minecraft:dead_horn_coral",
+  "item:minecraft:dead_horn_coral_block",
+  "item:minecraft:dead_horn_coral_fan",
+  "item:minecraft:dead_tube_coral",
+  "item:minecraft:dead_tube_coral_block",
+  "item:minecraft:dead_tube_coral_fan"
+ ]
+}

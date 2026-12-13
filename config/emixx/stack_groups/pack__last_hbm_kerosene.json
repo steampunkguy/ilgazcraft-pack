@@ -1,0 +1,16 @@
+{
+ "id": "pack:last_hbm_kerosene",
+ "name": "Kerosene",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:hbm:mp_fuselage_10_15_kerosene",
+  "item:hbm:mp_fuselage_10_kerosene",
+  "item:hbm:mp_fuselage_10_long_kerosene",
+  "item:hbm:mp_fuselage_15_20_kerosene",
+  "item:hbm:mp_fuselage_15_kerosene",
+  "item:hbm:mp_thruster_10_kerosene",
+  "item:hbm:mp_thruster_15_kerosene",
+  "item:hbm:mp_thruster_20_kerosene"
+ ]
+}

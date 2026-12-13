@@ -1,0 +1,15 @@
+{
+ "id": "pack:last_natures_spirit_succulent",
+ "name": "Succulent",
+ "description": "Same family",
+ "color": "#B0B0B0",
+ "includes": [
+  "item:natures_spirit:aureate_succulent",
+  "item:natures_spirit:drowsy_succulent",
+  "item:natures_spirit:foamy_succulent",
+  "item:natures_spirit:imperial_succulent",
+  "item:natures_spirit:ornate_succulent",
+  "item:natures_spirit:regal_succulent",
+  "item:natures_spirit:sage_succulent"
+ ]
+}
