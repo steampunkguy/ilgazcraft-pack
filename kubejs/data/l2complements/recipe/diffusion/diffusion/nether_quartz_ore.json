@@ -1,0 +1,11 @@
+{
+  "type": "l2complements:diffusion",
+  "base": "minecraft:netherrack",
+  "ingredient": "minecraft:quartz_block",
+  "result": "minecraft:nether_quartz_ore",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

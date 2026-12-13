@@ -10682,7 +10682,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "439b8ba2c61b507137dc260497cbd93734247eeea13fe9340dd53dbc472575dd"
+hash = "51389c2d5c9273a0a482a2c91ba3471ada345620645e7c1d5b4c7ca187500887"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -10694,7 +10694,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "111680ae26aabebccbcb412b552851984439941e6844f7caf3309dbcfe016639"
+hash = "06e36bb4d043f1ba504cf3063b3f28306ae034aa22857acc4f6821d6473614bb"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -23185,12 +23185,52 @@ file = "kubejs/data/justdirethings/recipe/upgrade_walkspeed.json"
 hash = "42b982da4e9c025b355cdeeec333bef50e74dea435f1800f8d51de294c099771"
 
 [[files]]
+file = "kubejs/data/l2complements/recipe/craft/diffusion_wand.json"
+hash = "462311c3ff54efbf3b6880b35649ea30adaa9f0315f13fd0e1444ee4c04d455b"
+
+[[files]]
 file = "kubejs/data/l2complements/recipe/craft/eternal_totem_of_dream.json"
 hash = "2ab0d8e24554ba03dc2b986a5184b8c4da6aa673b6faf47b3ea762316deb0b82"
 
 [[files]]
 file = "kubejs/data/l2complements/recipe/craft/reinforced_warp_stone.json"
 hash = "c6b7fecd0d11062ab96b48484a65a96437519bbb3bcee3edfca4b47936555aa5"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/deepslate_diamond_ore.json"
+hash = "c0c78ef6e3e5fdb2d0da53bede14db36f4fd136d6667ee7708884a165c1e3266"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/deepslate_emerald_ore.json"
+hash = "84df6d242c8c79cf7258fb00f4d2774e2265bbe1ba8aaa3c18f32843d3c14e9b"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/deepslate_lapis_ore.json"
+hash = "deded5fe4852c6decc020512cc52d50e31628e2d7f48c71b6535336646d80048"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/deepslate_redstone_ore.json"
+hash = "c7782f9cfe288787d1f0a7e24eef841bd2a70bf12689f94c646d847433a0adba"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/diamond_ore.json"
+hash = "d197715d2ca7a8b7bc73ba09704e44aa766aeaed5267318eb06ae2a6eb2f3c57"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/emerald_ore.json"
+hash = "2063b058a431b35b6e4411177fd7a0ffd910aaa432c5470347c12a1378707c31"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/lapis_ore.json"
+hash = "deb853f4ea2c9e9cf2f13c288b8809a5afc31f45fd71167fd56726999db34059"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/nether_quartz_ore.json"
+hash = "5bc2703e9ad9c056007ab4e9776e7e2770e97abac3bdd937d8bda580976c18d3"
+
+[[files]]
+file = "kubejs/data/l2complements/recipe/diffusion/diffusion/redstone_ore.json"
+hash = "a99f9452665ca41b961b7fa6db652fb2c59169ec1fcc91c776e49d5ef957796f"
 
 [[files]]
 file = "kubejs/data/l2complements/recipe/vanilla/renew/elytra.json"

@@ -1,0 +1,11 @@
+{
+  "type": "l2complements:diffusion",
+  "base": "minecraft:stone",
+  "ingredient": "minecraft:emerald_block",
+  "result": "minecraft:emerald_ore",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}
