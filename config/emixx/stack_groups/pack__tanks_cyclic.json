@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_cyclic",
+ "name": "Tanks (cyclic)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:cyclic:tank"
+ ]
+}

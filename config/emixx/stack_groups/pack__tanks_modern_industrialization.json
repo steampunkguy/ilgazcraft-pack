@@ -1,0 +1,19 @@
+{
+ "id": "pack:tanks_modern_industrialization",
+ "name": "Tanks (modern_industrialization)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:modern_industrialization:aluminum_tank",
+  "item:modern_industrialization:bronze_tank",
+  "item:modern_industrialization:configurable_tank",
+  "item:modern_industrialization:creative_tank",
+  "item:modern_industrialization:iron_tank",
+  "item:modern_industrialization:large_tank",
+  "item:modern_industrialization:large_tank_hatch",
+  "item:modern_industrialization:quantum_tank",
+  "item:modern_industrialization:stainless_steel_tank",
+  "item:modern_industrialization:steel_tank",
+  "item:modern_industrialization:titanium_tank"
+ ]
+}

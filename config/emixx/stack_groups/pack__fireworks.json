@@ -1,0 +1,10 @@
+{
+ "id": "pack:fireworks",
+ "name": "Fireworks",
+ "description": "Variants",
+ "color": "#B090E0",
+ "includes": [
+  "item:minecraft:firework_rocket",
+  "item:minecraft:firework_star"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:tanks_bhc",
+ "name": "Tanks (bhc)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:bhc:blue_heart_canister",
+  "item:bhc:canister",
+  "item:bhc:green_heart_canister",
+  "item:bhc:red_heart_canister",
+  "item:bhc:soul_heart_canister",
+  "item:bhc:yellow_heart_canister"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:tanks_botania",
+ "name": "Tanks (botania)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:botania:elementium_tank",
+  "item:botania:gaia_tank",
+  "item:botania:manasteel_tank",
+  "item:botania:terrasteel_tank"
+ ]
+}

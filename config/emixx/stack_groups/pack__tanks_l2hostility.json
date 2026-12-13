@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_l2hostility",
+ "name": "Tanks (l2hostility)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:l2hostility:tank"
+ ]
+}

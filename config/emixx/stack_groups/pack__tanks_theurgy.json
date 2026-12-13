@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_theurgy",
+ "name": "Tanks (theurgy)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:theurgy:sal_ammoniac_tank"
+ ]
+}

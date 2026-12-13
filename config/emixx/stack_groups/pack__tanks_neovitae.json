@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_neovitae",
+ "name": "Tanks (neovitae)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:neovitae:blood_tank"
+ ]
+}

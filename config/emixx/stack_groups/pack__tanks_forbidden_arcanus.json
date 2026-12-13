@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_forbidden_arcanus",
+ "name": "Tanks (forbidden_arcanus)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:forbidden_arcanus:aureal_tank"
+ ]
+}

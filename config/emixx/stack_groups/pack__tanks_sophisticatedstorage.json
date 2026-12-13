@@ -1,0 +1,14 @@
+{
+ "id": "pack:tanks_sophisticatedstorage",
+ "name": "Tanks (sophisticatedstorage)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:sophisticatedstorage:copper_tank",
+  "item:sophisticatedstorage:diamond_tank",
+  "item:sophisticatedstorage:gold_tank",
+  "item:sophisticatedstorage:iron_tank",
+  "item:sophisticatedstorage:netherite_tank",
+  "item:sophisticatedstorage:tank"
+ ]
+}

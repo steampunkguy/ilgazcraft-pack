@@ -1,0 +1,20 @@
+{
+ "id": "pack:tanks_mekanism",
+ "name": "Tanks (mekanism)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:mekanism:advanced_chemical_tank",
+  "item:mekanism:advanced_fluid_tank",
+  "item:mekanism:basic_chemical_tank",
+  "item:mekanism:basic_fluid_tank",
+  "item:mekanism:creative_chemical_tank",
+  "item:mekanism:creative_fluid_tank",
+  "item:mekanism:dynamic_tank",
+  "item:mekanism:elite_chemical_tank",
+  "item:mekanism:elite_fluid_tank",
+  "item:mekanism:scuba_tank",
+  "item:mekanism:ultimate_chemical_tank",
+  "item:mekanism:ultimate_fluid_tank"
+ ]
+}

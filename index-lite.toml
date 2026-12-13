@@ -3929,6 +3929,18 @@ file = "config/emi.css"
 hash = "f1f5c56085f2e1e26da327aac47cf518342f54f2be9d0a262e48a3c2e3a3d5db"
 
 [[files]]
+file = "config/emixx/stack_groups/pack__apotheosis_gems.json"
+hash = "2fd12b3467cbcb7b39311e2da57462f0eda398746881ce812a18a2f929580165"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__bamboo_spikes.json"
+hash = "6d8c3b7c7802c2aa3d349f1e01f1d3106a65ecbc6aab81fa37d81d5f2c67764d"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__boats.json"
+hash = "b8d576d889fff3520deee61bac9a8c920d226ce315ee3bdc848391f8920187c4"
+
+[[files]]
 file = "config/emixx/stack_groups/pack__chipped_acacia_door.json"
 hash = "cd4ed5a1ea710fd195b929e728cf531795b09f43e9f75db3770cb4109a2ef16e"
 
@@ -5289,10 +5301,6 @@ file = "config/emixx/stack_groups/pack__dye_bhc_x_heart.json"
 hash = "45f5e1dd4c63735d95637b8ad43cdded4dd8d249c5addd51f83eb9f2e881500b"
 
 [[files]]
-file = "config/emixx/stack_groups/pack__dye_bhc_x_heart_canister.json"
-hash = "b7327a5185237ca01e3d90391947f3416b37101516ce9e5f0391f1c3728eebb3"
-
-[[files]]
 file = "config/emixx/stack_groups/pack__dye_bhc_x_heart_melted.json"
 hash = "cb5b6c738d565addf80680501a57ddc853b02747aeff9d1d5ede993851b1e1d8"
 
@@ -5767,14 +5775,6 @@ hash = "03cdfba5a8cd7f813e1ef6fbbb80405cc6e4c7f695f9fccec61a003ba7ac7970"
 [[files]]
 file = "config/emixx/stack_groups/pack__dye_excessive_utilities_lapis_caelestis_x.json"
 hash = "f48f7e05a2d0556a3ca22d94746779b5d3d7ca7e743bc3691a00d97f270a9fc5"
-
-[[files]]
-file = "config/emixx/stack_groups/pack__dye_farmersdelight_x_canvas_sign.json"
-hash = "a7a7c680fc956a7e02d93978567f54addb890ff6376fa2d789d40851a16b5927"
-
-[[files]]
-file = "config/emixx/stack_groups/pack__dye_farmersdelight_x_hanging_canvas_sign.json"
-hash = "e13152abff777951cdab046e742606e0213505211c150cb8a69d83ca862fc0f9"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__dye_forbidden_arcanus_x_quantum_catcher.json"
@@ -6483,6 +6483,34 @@ hash = "6f07b3a861d09f0fdb8ddfcb2790d7d5f613b5b7acc25428fc89471548856e5c"
 [[files]]
 file = "config/emixx/stack_groups/pack__eggs_yungscavebiomes.json"
 hash = "d8a24301181d97ce1ab66009e6fcaa9b0f170da795b9a27f4e61c01d37199d20"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__enchanted_books.json"
+hash = "792a3d092d5d2ac922ad70a28f244824d0c6fe79503aade556356c2129fa1a71"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__fireworks.json"
+hash = "e9288e5c1714b3a890a4407144da8f2d047d1569731d571cfe1601761352a4c8"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__goat_horns.json"
+hash = "6dcf3fda225436920463d4ee14e8e13e36177a63b0b15f368f27f5c5b47de916"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__hanging_signs.json"
+hash = "c5b43f807a7a19285879f5a45795d0ee4964d98fa4743295076b09e2c7fdc8d8"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__ominous_bottles.json"
+hash = "5dd0f7cfc6a6524d8a04ce71c9d8d0753563098bbb5f7d247a1531b926879f32"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__paintings.json"
+hash = "fd7e67c137bddf95586911896df974e931140853ab705cf5ab6c12c4242043b1"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__potions.json"
+hash = "56d48f10215d154ae63062e7450b0f6743f9e31cbd8d17deb5438ff40db68040"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__rechiseled_acacia_planks.json"
@@ -8721,6 +8749,18 @@ file = "config/emixx/stack_groups/pack__set_yungscavebiomes_ancient_sandstone.js
 hash = "1263a18b515d10a03ed1639d41e553d9523ebcd53b80f5b6f3d6054b149ee235"
 
 [[files]]
+file = "config/emixx/stack_groups/pack__signs.json"
+hash = "26978d86b717aa641e41b262b9f13fd2e0ed8793c0d4b77d27edcf1687d70c1a"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__spikes.json"
+hash = "385a140c210f56ad0b894dee930cf3012440311797a00fea7b2c978c10185a50"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__stews.json"
+hash = "6821ca04de2eb772c8eb49fbca5814a536794d0be371416746c305957d2fdf82"
+
+[[files]]
 file = "config/emixx/stack_groups/pack__tag_dusts.json"
 hash = "e51eade6cf77a129194981fc02ca9d269d0bd7e6f97455e0dc91402277eea5da"
 
@@ -8763,6 +8803,146 @@ hash = "6cefea97d5018bcf5a3db3dc8cb104983df87ecc35b09e31a07fa099c2a5b881"
 [[files]]
 file = "config/emixx/stack_groups/pack__tag_storage_blocks.json"
 hash = "7d6f69c0fd85709d4e02fbbc53e59010eabed5e9a29cc4363036c6b8dda26085"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tag_tinkers_parts.json"
+hash = "795320e20b96428b547ffde5c0f6b2afc5fdf11ac7b6eb202d77104e34c45dd6"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tag_tinkers_tools.json"
+hash = "6967c683d3f3c81e74c7d10b631c3386005bcd461ec52c20c49478898be62aa5"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_ae2.json"
+hash = "ceb29dade64076ecc301a79c87760ffbf60f04f00d571e7d825e1aa4c7c78653"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_bhc.json"
+hash = "486f6845964347d6163eb8f32f917daa7b768b66eeb6a8fe9860d02cc07d6561"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_botania.json"
+hash = "125e47f69f49e7dc43b368d2842462d88aa4d57c57946e00697ca9506781955a"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_create.json"
+hash = "45223834c9a3b917e82e97bb3825a713b777946ea6634a8955d28ffec0a31361"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_create_dragons_plus.json"
+hash = "1a92930a92739a0225b1ad962553dc9c21a84f86dcefd45f207d1acdbde480e0"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_create_submarine.json"
+hash = "6bf51f8a89d8acbddd3e445eb740c0064fcefe69260b8e9000d1c926bef05325"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_create_thaumaturgy.json"
+hash = "e29bd41dac806bf80fd8348981eceb9466c54e123dce91b3678098cf55c82223"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_createpropulsion.json"
+hash = "6412fdb6600aeb71676170dd5c1962a0f968ad66060fbde8e0f94cda96571957"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_cyclic.json"
+hash = "e4f8c24bcc674ca74614e5745dddcd0e54d98b385943f18263dfc1ed8ba9c614"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_enderio.json"
+hash = "5e0009d0cdd3442185c3096bbc4b5a99b1c02ea37081b421672b5dc456329ed9"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_evilcraft.json"
+hash = "6fd2af878794f2ffac9b8de5cfdcffc1f6495befab53b03720c067c38cd6de80"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_evolvedmekanism.json"
+hash = "aec0e4d5a22f16d775f8e1315802ada912a266485b899c147a60904cd8bf0d01"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_forbidden_arcanus.json"
+hash = "e3b8e2d66a2c7041f51a04d4c2cf86f52ee09ebd3e59b58296dc095d61259c6d"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_hbm.json"
+hash = "ec2ac7f6dec13706d222545bc210b0925dc026c4a9d56f63ec64e226821a66fe"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_icys-better-horses.json"
+hash = "cfbd2bb48e7220335ba25678a5350408233856a32512c6b1d6d5ff9936f0f1ae"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_immersiveengineering.json"
+hash = "48f45e60980361656f977bd43625fcb9d1568e4ef86d35462aebabeeb52cef79"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_immersivepetroleum.json"
+hash = "622ac04897a6355c441f1ea7b446102db694720a8f3a2df7f99330eeb5c06ef9"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_immersivetechnology.json"
+hash = "f5257c48394060c77f6d44b02bd39ad5f08a11141ec7230feb572d29ce97571e"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_justdirethings.json"
+hash = "0edf05b8a60a52d9a936c0e7b70c16a8b69deee1c3aceb0c9ff3a0b9800250a2"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_l2hostility.json"
+hash = "8d994fa7a2c57ea9488f802fd6c331ddb984dfd817f771c6d1183e0b123c1fe1"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_mekanism.json"
+hash = "60c43b1a59b3be17a885c51bbf7ba944a67dd2408827a001721586efbc4a6046"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_mob_grinding_utils.json"
+hash = "270c926cf8166a48e95b6f7782ed59508c538b82ee7f6b53b2f9a0fb30e2d122"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_modern_industrialization.json"
+hash = "949daba232752a7abc6f8bdf7ca74339e314e49d268cde921cbc8bddaecc759d"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_neovitae.json"
+hash = "314a254e53bb6318d69a23287603f6bbbc7c31f9db95c27f746dfc469ff3fcfd"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_ntmspace.json"
+hash = "55eec81f75449ba70bb866fec29860b973aee8a6b1fb3f22e78b2886a06122ad"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_oritech.json"
+hash = "cc195b1f8967e048f6090f0b1185e46b479a01997be6e8d9ec409bfaff7bab6a"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_rftoolsutility.json"
+hash = "31fc3f64865904b877a7be8c091817de3832419c7fc764c45e2393ba3418602b"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_sophisticatedbackpacks.json"
+hash = "4369ffcb9d2906fc1dde8eb6fb4b63e51d8b169cfd5e2b4cb241edfc96c94302"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_sophisticatedstorage.json"
+hash = "8e9befd5b5da4a8fba8ee18c16b64f1cc72b9068a59ed45c880fa5635b494f99"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_tconstruct.json"
+hash = "10a0da0f77690c85718866219d0884c0a305a0054291b36aff8847ac391bc837"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_tfmg.json"
+hash = "4b04ac80916cd86d6a8446ed2dc5b4aa41eab32c21facf2a6fd6e00b76446772"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_theurgy.json"
+hash = "dd8689b0eff4969e2bab2c346160efa22a473dcb467b3743568fae2b7f970a9d"
+
+[[files]]
+file = "config/emixx/stack_groups/pack__tanks_wariumce.json"
+hash = "8f6d9e6d4c21dd67789b3cbe207b5d151f63c9b797e9d42b4bb4c8eaea130805"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__tier_alexscaves_cave_painting_mystery.json"
@@ -9633,16 +9813,20 @@ file = "config/emixx/stack_groups/pack__tier_wariumce_offset_era.json"
 hash = "4433c7137b51b19363dde7f8f4642f8478398507eb30eef0e276e07e5df49e99"
 
 [[files]]
+file = "config/emixx/stack_groups/pack__tipped_arrows.json"
+hash = "0f9a49b47c9a041a7bf6e54cff7982a7c66acdb12de566e59c9c6ce4a89ab8d6"
+
+[[files]]
 file = "config/emixx/stack_groups/pack__wood_aether_skyroot.json"
-hash = "b45fb4fc1fe62ffd64113e8d009b4bcb7224a725132d91bb9a70d7ad69cc7318"
+hash = "8807819f4d3f34daa2324410b6535d8469d96f8eff9fd70a0374022b101ac88d"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_alexscaves_pewen.json"
-hash = "c861931a01b7ac484e55a23e3787acfc5b84f61d7229c6251a0896bc16b4600e"
+hash = "0ae93063451b2e9e4bb1eda1a50d42e74abf7aced1111560b66b61d5e21bdee0"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_alexscaves_thornwood.json"
-hash = "5b03c704d56ec245e0d066ca5c7d529671e9489164995a2de3363d21505de508"
+hash = "f83226468afc5603574a63c7b9b70c6ed47ce3898e41e5608261222c072d74f3"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_antarchy_cranberry.json"
@@ -9650,31 +9834,31 @@ hash = "2aa1e6c1f0eeeb2e2b6d521ec465804197fe3e0a8ee299241d2e70b6268af5fa"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_antarchy_nadir.json"
-hash = "15a3f1115bcc8b8da6ec2a26e9e2ffc51e63ca61d720bbd49c4537fa3b1af337"
+hash = "9808efbe35b00e33567ced07d93550d6feb39b4fb3c3fe1f1638898eec0a6514"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_antarchy_ouranwood.json"
-hash = "c2f1f1be297ab3619bdc8058987f851747077c4508e214a3f332424164ec0053"
+hash = "e4491be1f493342e8603809016e626ea4a9e9b42667b10a54f836cdcda2c8d86"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_antarchy_peach.json"
-hash = "a0782de5c70f43ae3d322cf942fd2e57f7a9eff2b5d0518ee346fc5e5c61e4bf"
+hash = "a32db213718328db45302b6ad4b5c1e075e72f7d5f88264893fc7dbf9501fa7f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_antarchy_royal.json"
-hash = "ad64fadb9c81838ce13eadd82dbaea6a91e847bdef0405252f929101a8cb0249"
+hash = "14cc1d066bc3a96eb39860edc452d034048a5a973d2c71343666de7c20a850a8"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_antarchy_truffalo.json"
-hash = "2167ead758c060ce608b4f71f70e99ed52f0e3b44f0707004527a81a09ee57e1"
+hash = "ed0bcfd7b7a2b340688a3f3a7ab50503ac2a3c8b5248e379d916e8250d087749"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_ars_nouveau_archwood.json"
-hash = "3d006a6ab1640080bd20a7ce314c276110d3b8bc0a08112e8f59a56874bb60b4"
+hash = "4896b51fade06d68474043129e5523e1371b7252ecf79c1211ea5c0de4419d02"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_ars_zero_blight_archwood.json"
-hash = "f44972d85ec30a0b1909f802ed76c17f3ce469533e18042a0008feea4b7cbb5e"
+hash = "15dfe85c1f54bed4273ef05c936c2870b14847c21ae2b622eaa04b737e72eb35"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_astralsorcery_infused_wood.json"
@@ -9682,115 +9866,115 @@ hash = "e6f0f62817eb96411ff2c28d08a0afc8044bd06a4b31d1828265fbd882485284"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_atmospheric_aspen.json"
-hash = "fc88384ff0022ad213dfe0bb13e2d1b16e4d5fde6a732c0fad10aa5d8aa43896"
+hash = "835ee812909b8421fc850d6e58d6389f1591ea4682518674a3d85510aa85ab33"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_atmospheric_grimwood.json"
-hash = "cfb083e0fdb2369a8ebfd1719f1f379076be66f6438da4a4289cc60da181f090"
+hash = "5ee16f7c21aca60239f91ad99958c124f66355086c743acee896ec25d3b54d09"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_atmospheric_kousa.json"
-hash = "4b00c13d5c85cf8bfa3bb463c27ff9608d072b27e8b7e67d9d1da214b0170cd8"
+hash = "fe10c0e76a5519745846941f35fa5ebf4fddbde339142d22f02f2550c0f92334"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_atmospheric_laurel.json"
-hash = "641be7ce8ac4c066a2935d2afd59916a5f3daf8e57d2a2bc1c3c3e1bb23ddcc8"
+hash = "39d31f8ade32dede99f24a608f6a643431f91cdcb37e4faeba94cced71d6e2e2"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_atmospheric_morado.json"
-hash = "0dd9a7e37f7ef861d0267e9f6062720beb8bb2ec71f2eb4d3d51dbc51c368c04"
+hash = "cf387432622b2ff831fc917504224fa39561d23ba9964e1515aeca8b9fc3cbc3"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_atmospheric_rosewood.json"
-hash = "77d544253b1dc9a25e65b9468db0d7a0908ff8e3848c307420bed675dc12fc1f"
+hash = "f68e5d2912fe17b92715d98acae481e12622aecd142d728b1ee3800064eb2d22"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_atmospheric_yucca.json"
-hash = "1d710c5e0908cd19e7f4fe826245d0095e5fa6a8c4b2fc2aa84d03db359aaa49"
+hash = "5283b1fce2c4e33f06e8d58952faa32e0ac6a53e7b48e40f3b05503f077a4976"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_dragon_tree.json"
-hash = "1595a1e8eea02e53ae71e8ab4c6ab32569a8e3cae58bfd427a2b14f2dab51d5c"
+hash = "5f1e4f2e10d1e41854dc4766ac3e85f310c25ef138f5379003cc99aa88a36f03"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_end_lotus.json"
-hash = "7d1006dafe84974d3feede3b7a367cd4b997db28dbbd59530c3e2ecc47942937"
+hash = "7c63323e123a2974eb9e64d4e459bae8e18f784ae6ab939b8680f384f62011b1"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_helix_tree.json"
-hash = "9385683687b80600b4f74bbacb7815d9ee6626092d0e3ee09ae65f79fc243a36"
+hash = "ec768e08d215c5360d1fd2661713413f5ef9a74d87b598e76d8f194c23667b29"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_jellyshroom.json"
-hash = "59b1d50a92eec898664ad15d8b71361b3ade88950c42051bcad86c5baa6249ac"
+hash = "654ad8549a89c8c7a0b0d61ad84cb4fe172ea5fef6ae91bde4bd09a40a0538c4"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_lacugrove.json"
-hash = "b77a66e316135399414994429dd401a4bc6bb0e20826dde434acdabbdc057711"
+hash = "a293144e74ddcf8d36009cb9fa65e0f2dd9b8887027e3674a66eb0fe3c909a5c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_lucernia.json"
-hash = "2b110ddc9f2d589a75d4a93a1eee3a713f9f25fc7010acee79ccdcb8dd02a977"
+hash = "4a3fb2469573dd085c7f37da97449941112e903bed679e1c731f2af0d664a55c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_mossy_glowshroom.json"
-hash = "1acc29866ae7bc76262e1b447c1533f1eb2db88e942e2051f748eb1ed1dbd864"
+hash = "23b4a01d9afc5ec97118305c046436bd7cf7f2d20ba9928a76db80426412c785"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_pythadendron.json"
-hash = "6c0ddec8fdc5b710f5a8b264b755947fdef15c0bbdf3af3e73ad99918a6ab7cc"
+hash = "1cb842ab5b7a8a43e4c003dfacff93d331cae13d11727664c9c60c1b1b398f75"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_tenanea.json"
-hash = "89299bfce4e1632ae066332d1d5a791023a27ecfd4d30e93105b6c9551b2e82d"
+hash = "9ea45e73cfcb18136301b253b715fd876a0d178115a950d153517625b248109d"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betterend_umbrella_tree.json"
-hash = "7c7d52dfc372bc2e05a9e162f31fd91a577b79d086a30bd136d96055259fa5fe"
+hash = "bd06e73f7a8a318eedc468abe93e57b5edbf5b5156b0f570a7fd01f516e7190f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_anchor_tree.json"
-hash = "18d0c0445bc0cabb3fefd7eb46ab4cfc3aeb6d86994807ae1fe959b72c88bab3"
+hash = "5411e0f8fa7e9038fdfd782b4f96c9b8c9ef7f94de7edc993d5ece76f458811c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_gloomwood.json"
-hash = "b038bc868afee87ab3bf3dc14b88fc062d2e34ec45f7b7d2bfd08a22aaa81804"
+hash = "800e316e1894263e8b35d28a0419fc92d184dc23ffca4b6499338ca01b1ffa80"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_gloomwood_dark.json"
-hash = "4ccd6e182ec19bb29e21330f6b75f238526028b4ad660bb3add9e4fdde382756"
+hash = "ea98127c8092bc2cb23c8e2c443664d5169eea59c26509f862decce550c16ec3"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_mushroom_fir.json"
-hash = "32a9de1c71de80ec5a34581d643b27f185b8f1b9ea40f471bc3d04ad7b000d89"
+hash = "955f861269ce63274debc73d48377d0b85518d7cf07f75b5b6a832844605e9de"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_nether_mushroom.json"
-hash = "0584a4a746755d495b398381d0f06c84f6d47e80973aaf94326541aa41abb31e"
+hash = "bb46dce1b27bad19816ed0dda1e11369b852aeb8119ee040ce15ce1e7739df34"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_nether_reed.json"
-hash = "e9e6c2f1d590ed157d37762d782ae26f3e4044bcb128ab81e7821784873bce8e"
+hash = "447b7f4f0239d9e30a450a89026087e110518fd61047836ffc2f33f738fe1208"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_nether_sakura.json"
-hash = "98411ff24e693236c519ec5204e97051b5d81baf5a9f0302fa32ed540ab5f8cd"
+hash = "f49870d09e69dbc392d04a2f126e98b1d60279652828168729f9fcf4546f18a6"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_rubeus.json"
-hash = "03508887c1673279ddbc7de28f88a38499d7945e6dc1937a9a176b59e733be46"
+hash = "c0c2a8cdae72faa038430679da05ab2547db0c6a7430e00908558cdad124ad6b"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_stalagnate.json"
-hash = "4d795fca25c5c5d58eeb823dc0e4282cd3d2379b0e0044b0381ce46a8226320d"
+hash = "35b49e3963ba748ed5392ce574e5a4d000cc875716b6f17cf67c6d803e93eddf"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_wart.json"
-hash = "0a033a8b23a253cd7916959488b647e2080a39b6dec38a131571f6d139cf9f37"
+hash = "34a65a8220e27bdac63adf2d9c2bad74f63878d166515185baa3acbaba11950a"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_betternether_willow.json"
-hash = "8ef20f690ed4b65167d6dc3a6b24135475e3b7c5bec840fac833aebe9f88db6f"
+hash = "5ae627ed73a2cb5120bdb5c46836a96949b35ba494134ddd9dae6f6ef2cc0ee7"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_born_in_chaos_v1_scorched.json"
@@ -9818,7 +10002,7 @@ hash = "8a18ef715ee466fa3a3bda4a1628d5e5eca6e5634b83296fe959a2bfb767aaea"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_botania_dreamwood.json"
-hash = "3035f2e32ad321a03bcaff863c06f1b22436af426260c15fd8194b8a3dfe126f"
+hash = "b5c30171cc685a36c3085f6ee34f8c6be428a1b4c526e6b1cdeed8749e160d9f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_botania_dry.json"
@@ -9858,7 +10042,7 @@ hash = "e0557804601b6b3443d4619f7cd017c7bf612610f2e54deb22d8943d132d41b1"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_botania_livingwood.json"
-hash = "f08b03cea6a2054ed9e5f301311b96fdc00931fbed6350585d436afba3135245"
+hash = "a6ee24a44c1cf42e39f7e470fe62bac0321eb3b39e1bbd89b768b1d6e8ab8875"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_botania_magenta_iridescent.json"
@@ -9914,27 +10098,27 @@ hash = "ef32e13e80efbcd3ac9d4dadc8a4b36f18dae30cc81be4cf71ac428ccb76b98c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_crabbersdelight_palm.json"
-hash = "e39db9dd76c261444557b377178338cf64ec53a8f61999715786cd10a8f092da"
+hash = "35c4dfb5922ca5ed2600de391f7121967c412ec58a6b2b99fc00f4be2f913576"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_culturaldelights_beanstalk.json"
-hash = "ba94608c7b6621cc6fb88b04b1b14e581a92a18c9375e1ef256cb740dd190c31"
+hash = "7934111ce3aae10a96185bfd9228d21d93813b4092f3db523da16743bc5b34ea"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_deeperdarker_bloom.json"
-hash = "b330da898c473126160f9f21ff852357ad1ff024f4127fcd2a2d096281ea3304"
+hash = "8566c8f85e83f0723968b07619cd5cf8a640b82fe0b7f7ea637f344b64507930"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_deeperdarker_echo.json"
-hash = "e05db5e0b46c7a2d0657e2ce1075e30449efe4e83785de56f05437b3390160c8"
+hash = "a4f6a9e7159068532662d00aca525dfd5b58fcfbf2551d6d944120e878c068f8"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eidolon_repraised_illwood.json"
-hash = "c30a0d3508fa32a420c5f4b3407434cb781ce89b02d565ef3c7eb25bd74e102e"
+hash = "9fa1b81a6945d867dc4b6d75082a75e00dad22d9cf0abc6981b4a8a63234694b"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eidolon_repraised_polished.json"
-hash = "2c906135f9a2998db3e6f398455c6dfcd90903bc614965fffcc2e0c3c4cce285"
+hash = "61ddf5fd52be055f0c8fc6212fe57f81cb4f931c3c6c127e575fd73a90057cdb"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_enigmaticdelicacy_astral.json"
@@ -9942,47 +10126,47 @@ hash = "0f7cf7448f6f91a9b8a5d4d4b7b49a2a3e4512fed8d28ea4aa860806a51916ae"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_environmental_pine.json"
-hash = "b9d5be2d717a93ceb13bd0079216176635017a682153e7bc870459fc5208536a"
+hash = "76224bc947d69163fe595d2d0104fb1b634976bfe43173dd0b591f46a0ee84d3"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_environmental_plum.json"
-hash = "cf8799489ffaec56f5c38aebd1fd62f4d36909d42b0a073d58000838bd59593c"
+hash = "29203683f5aa4bac462592e1a985eaf4d0e3d2ceb9ae6c4efcc2e107850c7e8a"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_environmental_willow.json"
-hash = "0df231796a12bf77eb02f4c210c917205ecdb3c234c9b7f4b67706f2d41c4365"
+hash = "2f954a2a45dce3b7d94fdf3da4a0a65ad04bd34d91c47d2f13e7f8fe2d1ffb1c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_environmental_wisteria.json"
-hash = "42fb1ebbfe02d990c98e69a22dea9deb3eb63e314e078190cde401eb7527bda6"
+hash = "a63e1a15f751b10c71297a3cb043ff78d9ed542bd7bad51654861c89a3c16792"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eternal_starlight_banyin.json"
-hash = "5c1659af518f177fff1307b4cc89765385f00df07a7be28bf59b7d94c304561b"
+hash = "0109974a5be888eaec56c9e58fa19f106e768a51b5029e8e76e1854000b2022c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eternal_starlight_cradlewood.json"
-hash = "705bcb5135ea12c34837e69930fd6f1467606ff6bf28da449467c1726e2114b6"
+hash = "06327772a8a70a1aab3ef179fa45e6554a4741d50473d645b9ba62cf17f0fb0c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eternal_starlight_jinglestem.json"
-hash = "6f8be6a912be3a41d802e1c28a94fab35be1dd692a86777802054ed0e2a180f1"
+hash = "8a9c24a6ee296b772785924ad0d9731063d87bea0184fb44dcbf8e7f7c45cc89"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eternal_starlight_lunar.json"
-hash = "a26b56ae72d77690056164f3a4f86783c2cf2eebbc1be3f30a9e3d5699d240a2"
+hash = "8f68987ca8a39fa5abea9c53558ec4ad8285e87e95c34b994ad6a5220ee54cfe"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eternal_starlight_northland.json"
-hash = "9143037185d35bb46953f2614aae7096eff76fad2e7b4242e58678d92a4b123d"
+hash = "8b914b7733750e3fa362452e026f6d433d1fcc936b555b5bf9f9a62bda8b5e7f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eternal_starlight_scarlet.json"
-hash = "5c5f79b8e36e4690fd159dafbe9dcd6b29e49fb657b5223edf78d94396788b74"
+hash = "be0424316b83fec2ac92f2686fd05667936723286f6f09e8a6db0d31af36f5ad"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_eternal_starlight_torreya.json"
-hash = "0c8d0b7be09049ba86379118988aebb6a2bc471e09c6c57bc17c51acae06f383"
+hash = "035ef2f1b87a53b969a83d9c0484dd4ed21f44ac9d142d693ce16a06fa86c89b"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_evilcraft_undead.json"
@@ -9990,7 +10174,7 @@ hash = "4204bacea52a97575daf8b84b4d762a12cff482016f7f91aaee9c4d4b2ac88d0"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_expandeddelight_cinnamon.json"
-hash = "75fae207127be515981a8b60caf99f3a7d3c8978058453671a7389fc1660d35e"
+hash = "148eea12a3079b51626575c476b4a18012c3fba87b826d713380424f9cc5823e"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_forbidden_arcanus_arcane_edelwood.json"
@@ -9998,11 +10182,11 @@ hash = "e81dfe3a4580112ecdb5cdc87004dafe619ce16ad041c875d577851ce98dc06e"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_forbidden_arcanus_aurum.json"
-hash = "ba137e0f7fa0bc6529d47b72d0d3b2bc1db86477a08837ff187c00fe5b858f81"
+hash = "f6b8678f2da7f21fd2de268b947eef9af46ef45cfc000be22364ebbf6d261462"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_forbidden_arcanus_edelwood.json"
-hash = "270413aa57a41419be4848cb058d1f4597b0193a5ead7331e49b1521be7898e2"
+hash = "16f6a9d46a4b8aa3f84166834824dabf76e28635b37f3461ddff968323cb9721"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_forbidden_arcanus_fungyss.json"
@@ -10010,27 +10194,27 @@ hash = "70e7180435c8e52b86250cda95137f5d6de801342534c9e5167960dba518ac6a"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_chorus.json"
-hash = "637cc4353a654b0d5824d2f35d167f9941d8537de4af5d2f271217651120e489"
+hash = "4ff65d2bf5b50686c0b9205a5729378d1bf696cc2ea453a999a0d343b5bcdef8"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_corrupt_chorus.json"
-hash = "364493fca918ba1ac23e040ff4dc996675e6ed88ccb202f30507e183caee1d7d"
+hash = "6125d93fd900607b01e24b842e282bc3e3588fed8e06adb16da0afda12d1db25"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_haunted.json"
-hash = "9b073db61e26cf79e29b56858a59d9cd02432da20f4e496838b6eef40016802e"
+hash = "9092ddccc121e459294756d6846832aeb4860076397e5b6b32c95603b9789bb7"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_marsh.json"
-hash = "c899610e1f1808a85463f245193479481a2b3077cb9a8e89f3080c079f6c70e7"
+hash = "3223e9b0fb6d3cd11f242c074ddf09bc1d30f51276374be2aac67d3093291a1b"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_pine.json"
-hash = "cc2d2f45469a16c2bbf183dd13f27a450837c2b12a26a2f0e78b5b585f0d8f2e"
+hash = "167d3989d9ebfa5a884a65da49c934597df52fc6a6636186116a9f2218a10759"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_rotten.json"
-hash = "59922a9fd0d9790775a300fcbc898fcb8751728011020b19f7aab68f55acebcd"
+hash = "ea100fce7eedf2d4a03071e187d4be392cd4d5611f6798d1eca2f6090041bc0e"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_sky_wood.json"
@@ -10050,7 +10234,7 @@ hash = "a0f23b81f4cc388bc0047384e9cb6f87adb87446a9d9f4707106cbf7fba60e1f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_goety_windswept.json"
-hash = "82188eec77b7da781099dd1ab46b27ab67e020779ca3cd3a41a362cf1cc77b14"
+hash = "982d78e116bdf006113b62c61376fdf80550920f288f8a51c3da57bc25851daf"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_hbm_pink.json"
@@ -10090,127 +10274,127 @@ hash = "19b146e5e285159f8a89a0e29acaa650033f0370e1625b6bc5a4403bc1b08460"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_malum_runewood.json"
-hash = "82e9c72b88516bddc3f63f3021446fd4796cdaa1c7568204727c0f82d6a8e1f7"
+hash = "fb3811c2ff7c3afa1c3af20e707adc8cea6941e93fa568e39b6e6c9f6eb2cae9"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_malum_soulwood.json"
-hash = "cfd9dba7838153c2d891907784bf3f9245846a2ae71ec3bb642cd84e233196b4"
+hash = "7365e7b68fd52b9c3dab6e8acdc34e99c79bf7fd073fb6915181f465ee3a6e55"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_acacia.json"
-hash = "16d0a289b33720bb8b0ff538c34b479631e45235339bedde0ae8ce949f3a507a"
+hash = "01aa6472b4118d6e281d7508327466f6f75288eeaf05485b4e89e8fd0ae73aac"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_bamboo.json"
-hash = "16234e1207e070aec5af27f7b05f04b955bddff412f885e2610e8a593d86a636"
+hash = "9642ce51581cc808d798e90d9813f78eeb79f4d0729d52534341dd8fb02b503b"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_birch.json"
-hash = "fd567b3ec1a3cdd0356810c0943720bc809c1d95fe57f67c6a37da45cf848841"
+hash = "95e4de67723330547e9bf0902e44f6a4a6dc35dfbfa53771707b46c5f06819c4"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_cherry.json"
-hash = "526737c18dc1861c2f9271ab3fca37e67950ef1458fe73619d95b8668c2c9255"
+hash = "13cd87c93fcec50f2e47783d9b22e5a60bb75248726b80229fe1de6c6ae6ed30"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_crimson.json"
-hash = "970770dcba67bcb82f352f3f185f345baabcd41165e592fdfc4f4a771959cea6"
+hash = "f760b51841532bdb1498b8ac8f6b0b44ca3eece35128b88e61899288eca4df79"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_dark_oak.json"
-hash = "d2899a8cd1f08a584917022ea0c605509b7e29d5e1b70eaf8a63802c298a06f2"
+hash = "77494deb2984156ae5f80db64ce69a9cb86df4525286c7323b8e1abe776ede0f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_jungle.json"
-hash = "dd1d51420511873e7410d50321597ee80d602b340c6d89d8f96362109fa305ee"
+hash = "d23d2dd7f15a296bdd9991f2e95988ca65cd095f450cc181e216888544b943c7"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_mangrove.json"
-hash = "1769ac78e6fc7f8f62ac7b267ec8ca9bbfe274e946006ac419a2ddbc75523ef3"
+hash = "e01c997899090b66c1ea94894840024ee45041d59a41803e686387136ff18b9c"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_oak.json"
-hash = "13754862ba398ca0905c048699657e50b37f512849e5e1f45267d1554997d913"
+hash = "a7ed39b84e46e65c6e165819569ea3f31add6a1160d6d75dffe0329f0b78f512"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_spruce.json"
-hash = "a730a718d1098be38ebd75f3fb67e4a28c34c30cc0d1a999c37876fe641b6e5e"
+hash = "e1d525e97ed3dc3a0c36825f4d85cb323054926593d5a47dd0ecc76bf568ab34"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_minecraft_warped.json"
-hash = "c399c9f843c0bcd8f9d182df9a5647a2f217c645822503befa09fee319986488"
+hash = "71e15f8435f6104902ef3c062f1f825f6ecd8dcf5b29d063e577b3d64990900a"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_mynethersdelight_powdery.json"
-hash = "ba5d8dd4dec695cfe1ea858f12e2c7da4d4e1a8d7bb4e48913b0d8a5471964fa"
+hash = "84bbc0c9aa90241ab20bc85bbb74db62e3961d67f075f4146b49bee8418ff0d5"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_aspen.json"
-hash = "8beb9adfd7e280c1820c30578a34dfd9103157ea6b85f41608e457cde9cc9314"
+hash = "70ecbaea215fa001e09326937c091070e3828114df3385b1695e96fe4fd89712"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_cedar.json"
-hash = "63fa3d4067d5aca4ef8d03b82e4c3beb07c7c3df4e05edc95d14b4b9720c2e38"
+hash = "535eb5a6c9a87e70ef39aad53beca977347210274a4015bcbfbb784ccb1b359b"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_coconut.json"
-hash = "09fabd72d668064dd702603b8f0e44bdb40ad65d7e27deb5e054f5f8a29af613"
+hash = "687e6a5fed8797f8358bd9907f5a6371db51cc771abd923f499405891b887894"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_cypress.json"
-hash = "370158b6695b7f7a0447bfdf4c35b7e9f254c55295749ac81da1064692527206"
+hash = "5e8a2655fd065e31418aaf372b884605f54e75544e8066b0937eeb2fb414d338"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_fir.json"
-hash = "415208c72d14f11bac8b3f6b0422f9fe3983052d2c04903f91f1c5bc22d0efeb"
+hash = "ea798138fa884cbca92ab32c72bf18a4174337b7b49688f2513d0e4ce734363d"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_ghaf.json"
-hash = "42e2024aa410f71b7a2686c1ccf9e558bd531417f282d4c26285140682b1b85b"
+hash = "c41c467a4f818eba91bc9df735939685e35306c5aa7f9e4e7f71d69447ec90d9"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_joshua.json"
-hash = "7b9e61013951ba2b7a13d7b670827b10d9a7fa61f0be61285b60bff3ada6de2d"
+hash = "5f28229b0bc5f57668fe9e5cd2ae72a4ff9a36938dda75c8a02441e1236e9d65"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_larch.json"
-hash = "d3b7686f0aaf83cf228028c1c4d3487cc45e82723770d2d1967cfd5ff6ad12df"
+hash = "68b79961b30fcfbf5ee1c2b8373b7f47548c71f526ebf47163bbb7e4cceb0773"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_mahogany.json"
-hash = "4147d7bec47c69e796a3044bb3b5edf158fb91b0ea20a91f0afdb7ea784fa252"
+hash = "c43516f25f02de49fcf71a62610af8d18513d6fdc0e2d24ba3f22474556b30cb"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_maple.json"
-hash = "b5beafdca0d108954342f719aa4398e6a2ba1c6b1202f545c0761d08a19def0f"
+hash = "c279f1bda944e14b73d25f9e27a47d341a47910ccecce44709f294fb4f476719"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_olive.json"
-hash = "6ed66264b008d6a88111b64e7b4f812fd30b726c3e66cae6ff1de0b7509df9f7"
+hash = "acbfba1890f800f686e1668e94d96f1fd5bbac1292f5e1ca6c31d6087853fdc3"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_palo_verde.json"
-hash = "09f00c40e5660448608be411a93a478adcfe469f284077e6b95934544135f9a4"
+hash = "a7b9e1d1301eb29b9ecad52fc849b671bf7545b040ab3d53ffafb73974d18fa1"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_redwood.json"
-hash = "07d6969619c5fcceebc2130b254cb9b826f9549f54a6de4559456e8ed0a0340e"
+hash = "c510d754f09d46ff37a4cefe59b1fed23717006a64d8ec8b776dde04a7d2f0c9"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_saxaul.json"
-hash = "2d51a9fb171f2fd2d4b43e86d3720403d91d20fdf9004fbafb975e5c1eb24af5"
+hash = "24262f294c5f1d1ae01a19fe93c42e4f91cdc22c761efa24a3c9b368aa6bc311"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_sugi.json"
-hash = "5987c999dbb5cca42a0cfe19f962e107c3c4b1c89e087bd9eb0a786d5d2285d2"
+hash = "ab8fedc08542b848943dfdcf82ec6a7ae3cb855b1a3831f3be8973dfc9b75810"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_willow.json"
-hash = "b85f190221c51ea1b293ab7440062a4ff5ddc98a6cc91625e49114cc978c3603"
+hash = "4ba2bf02a9ad1a1dd9c329deb6dabdfd257c4dc5f2609458b43be2205f9133d1"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_natures_spirit_wisteria.json"
-hash = "cfa19ba8077d907bc95fab868f407cefb172461ae2aff866c3329abcd29b7a4c"
+hash = "92a2566725b0589de11670489572a5372862964c880a9eabe6eef5fbca846dfd"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_naturesaura_ancient.json"
@@ -10218,83 +10402,83 @@ hash = "775905d3901e787136e0392d67cfadb73211d5cd22d171bf3df2f319c3252bc7"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_tconstruct_bloodshroom.json"
-hash = "6604d1368e22be83892a8448d37917267ec6259264d2b67344deb5f1318cd93e"
+hash = "275f88e7ca3691d43b5b3bed296a8e63a20e2fd5b047c27b8c70253fd535d2a5"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_tconstruct_enderbark.json"
-hash = "80bdf6f30cae185b774019355e99a1dbdae1900a21153a884cd602d207445345"
+hash = "46c98f45386896f9c4897ba68a5e60a9662f8aa68a1efb9dfdba0ab35f1572eb"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_tconstruct_greenheart.json"
-hash = "e0c98512e0cc97063d3fce5dcbad9b94a9c2fba156c8ee6feeea25e2f3365297"
+hash = "96e2484202d1a7fb97d8f8d8025a181597354ad69ca026e7db91a9730ac99feb"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_tconstruct_skyroot.json"
-hash = "cec66e039f9b833712ce5f0a1b2e63b51ee256a86ecbddd015be0dbe03b50de4"
+hash = "dd02e155ed239f660586ab48d00f088c5ddd67bb2c94654b4f56c51f02a01b2b"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_totemic_cedar.json"
-hash = "517bd816bf7f2f55144003d977075d63e58010dd38fb4e5702c75197efc68ef0"
+hash = "7cbbd2e71df8494c56df098941bbf5882e572ce7270c33172188ac6e2573cc03"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_canopy.json"
-hash = "7c43fa123b67ffbe6af9666408405d6732b4ceb8b95258bb5434a8b2fd0da71d"
+hash = "7f43f6ea0d257ffe9e5b60bd346918eb54aa8c22bbdd9cfe44474548885d77c3"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_dark.json"
-hash = "50503128f128ee4e72f5c2cd95ce57fff1c1c7044be3bb60ff8b657a41f68927"
+hash = "e91353421370cd1bd3a9ee6be328e3ab180281eaee89e31b891eec576fb8e632"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_mangrove.json"
-hash = "fd81edc2c6d51bb05d0b314dd4472bc82c5bf0e6a577d18afb500724f2e26353"
+hash = "a0c39287474aa2ba52f50f5e13b9951ccb49df7712645a7c6d9eaf1b30e1a0c1"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_mining.json"
-hash = "a107061b17206889e73b7a3f4b4c77774c37c6a003c7725cf4460eef91a2a659"
+hash = "db5bb70d146df0682117f38eb5febe9e64d25721f0c4eb8d57c73bafe0f0a259"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_sorting.json"
-hash = "c40b39d142d9fc211bc896652e7545f33627f35d4a77eeb13e95ae39b144f6a4"
+hash = "f1b7c969a0e2232e6ca8bdbb7eedcdc11507aa27a89cb372e49498500d9c8318"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_time.json"
-hash = "85ff932813d38962eeccf2e53364ee4b07b5f58e08dadd3a80435a2251fe95f0"
+hash = "37dc8300fa3488405618621c531e403456d475cba676114120daf383a875db6f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_transformation.json"
-hash = "2e605370a9869c2e96e3cb969eeea41d80f94e4460adf4340b637e0a19295e9e"
+hash = "7b53043d07cb5d5e7ed4e5fe42918d42e4ccf9050d59e454fc1d0a2c74b71e4e"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_twilightforest_twilight_oak.json"
-hash = "b58123690462801919a44c835013267f0b493e07a013fcf58c061acba6fe47fd"
+hash = "76c13aaaa58423e1c766226e7a0bd22605a9e3b6d2b5a53d9129cd81b6645935"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_undergarden_ancient_root.json"
-hash = "800a0c49fd4deba305e5e5bbfeb0d12d07ab8e8ba8e54ca785cf332981b3ab68"
+hash = "715cdeb2c393126dbc56a000bcf428aff393709400e359d557a9e4a9e444bb43"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_undergarden_grongle.json"
-hash = "e740430379a909173345bc46eead40a034a910f0cf2b5c645b8d95ab2643c31e"
+hash = "9613dbad2914cda9de6604d020cb9f959b48dbaa15c7bed89b6a36439573141f"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_undergarden_smogstem.json"
-hash = "7aadd8694a759dd3e88bafa52d946a5feb85fac7b3a24d77c944b6daed834567"
+hash = "6720b0ea29807b10dc8d5e733319b335754946b7c9d981e5a14c792e38114c8a"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_undergarden_wigglewood.json"
-hash = "5c6193a6a668a5c991b4e34447bcb665ba70c3e4a8aa35bcb52cf4ee1842a93c"
+hash = "15c2fa20a5ae00b940ec85d49ab3fb542e845d13ecbbd973c48a63c7fdaf78c5"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_witchery_alder.json"
-hash = "56835ed2ede151056d8a0bf17e56ae31607f686bbc2995469e59d9275bb7663e"
+hash = "e00ad4cdacb21a1ade9710568f856e0758f0636b99fc0bf0ca018bcc23736813"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_witchery_hawthorn.json"
-hash = "594c7d504da3272ca146f66f3ada75b55b024af733b9f5a8d0e89f9b34935e8e"
+hash = "3e8dea216e696568bd2274f622fce5ee24dc8a66973e5051e59dde8f908e8257"
 
 [[files]]
 file = "config/emixx/stack_groups/pack__wood_witchery_rowan.json"
-hash = "e930bec3d111444060c236cd574e3e9986a68bc680614f54e1fb0d51076279d0"
+hash = "6fa3b922ab3799df33debe0fee2318442134b8944a56ebb255861243edc61668"
 
 [[files]]
 file = "config/enderio/base-client.toml"
@@ -10682,7 +10866,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "51389c2d5c9273a0a482a2c91ba3471ada345620645e7c1d5b4c7ca187500887"
+hash = "58c3990bbcd21b4f34d903713f48473652002c022c272546e56635633d1ea139"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -10694,7 +10878,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "06e36bb4d043f1ba504cf3063b3f28306ae034aa22857acc4f6821d6473614bb"
+hash = "7c0ad8251af42598143bc806570c1ebe2c2c997f2c0062ad68bab2a8b03588c2"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"

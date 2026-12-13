@@ -1,0 +1,10 @@
+{
+ "id": "pack:tanks_enderio",
+ "name": "Tanks (enderio)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:enderio:fluid_tank",
+  "item:enderio:pressurized_fluid_tank"
+ ]
+}

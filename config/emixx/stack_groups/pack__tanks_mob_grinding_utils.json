@@ -1,0 +1,11 @@
+{
+ "id": "pack:tanks_mob_grinding_utils",
+ "name": "Tanks (mob_grinding_utils)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:mob_grinding_utils:jumbo_tank",
+  "item:mob_grinding_utils:tank",
+  "item:mob_grinding_utils:tank_sink"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:tanks_justdirethings",
+ "name": "Tanks (justdirethings)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:justdirethings:fluid_canister",
+  "item:justdirethings:fuel_canister",
+  "item:justdirethings:potion_canister"
+ ]
+}

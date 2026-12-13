@@ -1,0 +1,10 @@
+{
+ "id": "pack:tanks_create_dragons_plus",
+ "name": "Tanks (create_dragons_plus)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:create_dragons_plus:fragile_fluid_tank",
+  "item:create_dragons_plus:levitite_fragile_fluid_tank"
+ ]
+}

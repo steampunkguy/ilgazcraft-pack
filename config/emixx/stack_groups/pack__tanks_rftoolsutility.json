@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_rftoolsutility",
+ "name": "Tanks (rftoolsutility)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:rftoolsutility:tank"
+ ]
+}

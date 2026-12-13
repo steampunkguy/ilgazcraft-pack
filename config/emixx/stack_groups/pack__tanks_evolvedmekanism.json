@@ -1,0 +1,16 @@
+{
+ "id": "pack:tanks_evolvedmekanism",
+ "name": "Tanks (evolvedmekanism)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:evolvedmekanism:dense_chemical_tank",
+  "item:evolvedmekanism:dense_fluid_tank",
+  "item:evolvedmekanism:multiversal_chemical_tank",
+  "item:evolvedmekanism:multiversal_fluid_tank",
+  "item:evolvedmekanism:overclocked_chemical_tank",
+  "item:evolvedmekanism:overclocked_fluid_tank",
+  "item:evolvedmekanism:quantum_chemical_tank",
+  "item:evolvedmekanism:quantum_fluid_tank"
+ ]
+}

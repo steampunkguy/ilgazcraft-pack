@@ -1,0 +1,10 @@
+{
+ "id": "pack:tanks_create",
+ "name": "Tanks (create)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:create:creative_fluid_tank",
+  "item:create:fluid_tank"
+ ]
+}

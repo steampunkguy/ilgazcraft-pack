@@ -1,0 +1,14 @@
+{
+ "id": "pack:tanks_tconstruct",
+ "name": "Tanks (tconstruct)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:tconstruct:scorched_fuel_tank",
+  "item:tconstruct:scorched_ingot_tank",
+  "item:tconstruct:scorched_proxy_tank",
+  "item:tconstruct:seared_casting_tank",
+  "item:tconstruct:seared_fuel_tank",
+  "item:tconstruct:seared_ingot_tank"
+ ]
+}

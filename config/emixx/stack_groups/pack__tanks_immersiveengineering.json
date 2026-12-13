@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_immersiveengineering",
+ "name": "Tanks (immersiveengineering)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:immersiveengineering:tank"
+ ]
+}

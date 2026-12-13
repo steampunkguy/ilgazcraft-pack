@@ -1,0 +1,10 @@
+{
+ "id": "pack:tanks_create_thaumaturgy",
+ "name": "Tanks (create_thaumaturgy)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:create_thaumaturgy:incomplete_warded_tank",
+  "item:create_thaumaturgy:warded_tank"
+ ]
+}

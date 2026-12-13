@@ -1,0 +1,9 @@
+{
+ "id": "pack:tanks_createpropulsion",
+ "name": "Tanks (createpropulsion)",
+ "description": "Tanks with every fluid",
+ "color": "#60A0E0",
+ "includes": [
+  "item:createpropulsion:platinum_fluid_tank"
+ ]
+}
