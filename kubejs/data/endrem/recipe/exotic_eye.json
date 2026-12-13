@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCF",
+    "TET",
+    "HCU"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:bubble_coral"
+    },
+    "F": {
+      "item": "minecraft:fire_coral"
+    },
+    "H": {
+      "item": "minecraft:horn_coral"
+    },
+    "U": {
+      "item": "minecraft:tube_coral"
+    },
+    "C": {
+      "item": "minecraft:conduit"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "T": [
+      {
+        "item": "botania:manasteel_ingot"
+      },
+      {
+        "item": "botania:rune_mana"
+      },
+      {
+        "item": "botania:terrasteel_ingot"
+      },
+      {
+        "item": "forbidden_arcanus:deorum_ingot"
+      },
+      {
+        "item": "modern_industrialization:analog_circuit"
+      },
+      {
+        "item": "modern_industrialization:electronic_circuit"
+      },
+      {
+        "item": "modern_industrialization:motor"
+      },
+      {
+        "item": "occultism:afrit_essence"
+      },
+      {
+        "item": "tfmg:capacitor"
+      },
+      {
+        "item": "tfmg:transistor"
+      },
+      {
+        "item": "thaumaturge:mechanism_simple"
+      },
+      {
+        "item": "twilightforest:ironwood_ingot"
+      },
+      {
+        "item": "twilightforest:naga_scale"
+      }
+    ]
+  },
+  "result": {
+    "id": "endrem:exotic_eye"
+  }
+}

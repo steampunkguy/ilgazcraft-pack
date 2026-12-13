@@ -10682,7 +10682,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "344ffdc78cba56ed1e2dab6fca94dddad7636f615c11a2d336c286db58e48af3"
+hash = "1e8322be6d763c648e7a1c9193301efdf1425fb3cdb36bf056f09be24d516298"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -10694,7 +10694,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "9931b80b8726c2995ebdecfbc81a5242784e757ef61ef5716d504e8ff58e76fe"
+hash = "0c64e2df2805b34ce917ca152ac6f9acd5f499f0ffe30cb65e3c795b63499422"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -14606,7 +14606,7 @@ hash = "2ac6801d8bb2fd1e24c7f21d025b7ff91598bfc861e9655687ed53e65ff4adf5"
 
 [[files]]
 file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/gore.json"
-hash = "2d09129f017aff75488d36d05c0255ce922728b6ed53edd78af061f939a1d515"
+hash = "8d42fe60a52d4d50a77309cee6e482d54c1a987dd1bb05e089075589e045fde5"
 
 [[files]]
 file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/combat/parry.json"
@@ -18599,6 +18599,18 @@ hash = "98a52eb79b836b4c04bbbb58998e9638e2f64fccbfce1568522d4146fc7bb944"
 [[files]]
 file = "kubejs/data/endersdelight/worldgen/structure/end_house.json"
 hash = "8dc15ce43b7c43958f99840dd04bd394a019664efd60868212bf2c2a79191fde"
+
+[[files]]
+file = "kubejs/data/endrem/recipe/exotic_eye.json"
+hash = "9826978df4bc0c23d1805684034d46241e3de20b50e3211e73f4f08a9d8e39c7"
+
+[[files]]
+file = "kubejs/data/endrem/recipe/undead_eye.json"
+hash = "bf78aa5ebf3bae6baabf86a7a30128fd25b8e20c4d24fc01db473fee337771ab"
+
+[[files]]
+file = "kubejs/data/endrem/recipe/witch_eye.json"
+hash = "eb2535bd20a88002fd444b1d44e2100e80c0f8766517ebd3ac7e36acad599497"
 
 [[files]]
 file = "kubejs/data/enigmaticdelicacy/loot_table/gameplay/infernal_fishing/treasure.json"
@@ -29491,6 +29503,14 @@ hash = "ecb14d5579740566c9ae17a2e7942ff461457586b70034c31b1b5a7c57f9935f"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/wariumce/steel_ingot.json"
 hash = "45b95cff8d6cc09c37a491bc86726514e4f30af5502a4544d807f42dbd73142a"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/endrem/cryptic_eye.json"
+hash = "21c3775239f2692fbc5b64634d13570483bf5b65ad8c0d332f23eb65c79f7269"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/endrem/evil_eye.json"
+hash = "33d38f4cf53d78faa7efbb91bbd0122dc559be37d648e2814727554ed21f6f6b"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/mining_reinforcement/level_4_magic.json"
@@ -40613,7 +40633,7 @@ metafile = true
 
 [[files]]
 file = "mods/emixx.pw.toml"
-hash = "90e77212ef7aa76bc7af8a4e6a3e48118baddfb18b5fbf7dcfc070b2494ecb9a"
+hash = "5c7bb284f0603d4238397da5dcb66a52899dc26b854cfc610b4b9cff69f59c26"
 metafile = true
 
 [[files]]
@@ -40634,6 +40654,11 @@ metafile = true
 [[files]]
 file = "mods/enders-delight.pw.toml"
 hash = "7d8b44403d14c760dd9752ea22b124487529f1ee6cac913abfeb4763e6f4d212"
+metafile = true
+
+[[files]]
+file = "mods/endremastered.pw.toml"
+hash = "708590ed54397398bf2d101072b093f4792fedd355c70f963336e795a1917fc1"
 metafile = true
 
 [[files]]
