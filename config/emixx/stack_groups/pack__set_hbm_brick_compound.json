@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:brick_compound",
-  "hbm:brick_compound_slab",
-  "hbm:brick_compound_stairs"
+  "item:hbm:brick_compound",
+  "item:hbm:brick_compound_slab",
+  "item:hbm:brick_compound_stairs"
  ]
 }

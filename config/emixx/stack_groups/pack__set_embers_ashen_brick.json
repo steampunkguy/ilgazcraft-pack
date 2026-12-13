@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "embers:ashen_brick",
-  "embers:ashen_brick_slab",
-  "embers:ashen_brick_stairs",
-  "embers:ashen_brick_wall"
+  "item:embers:ashen_brick",
+  "item:embers:ashen_brick_slab",
+  "item:embers:ashen_brick_stairs",
+  "item:embers:ashen_brick_wall"
  ]
 }

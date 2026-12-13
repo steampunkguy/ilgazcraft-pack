@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "createdeco:blue_iron_lamp",
-  "createdeco:green_iron_lamp",
-  "createdeco:red_iron_lamp",
-  "createdeco:yellow_iron_lamp"
+  "item:createdeco:blue_iron_lamp",
+  "item:createdeco:green_iron_lamp",
+  "item:createdeco:red_iron_lamp",
+  "item:createdeco:yellow_iron_lamp"
  ]
 }

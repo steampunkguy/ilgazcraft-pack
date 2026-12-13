@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "supplementaries:stone_tile",
-  "supplementaries:stone_tile_slab",
-  "supplementaries:stone_tile_stairs",
-  "supplementaries:stone_tile_wall"
+  "item:supplementaries:stone_tile",
+  "item:supplementaries:stone_tile_slab",
+  "item:supplementaries:stone_tile_stairs",
+  "item:supplementaries:stone_tile_wall"
  ]
 }

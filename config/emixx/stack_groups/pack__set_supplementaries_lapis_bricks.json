@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "supplementaries:lapis_bricks",
-  "supplementaries:lapis_bricks_slab",
-  "supplementaries:lapis_bricks_stairs",
-  "supplementaries:lapis_bricks_wall"
+  "item:supplementaries:lapis_bricks",
+  "item:supplementaries:lapis_bricks_slab",
+  "item:supplementaries:lapis_bricks_stairs",
+  "item:supplementaries:lapis_bricks_wall"
  ]
 }

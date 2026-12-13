@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:flavolite_bricks_slab",
-  "betterend:flavolite_bricks_stairs",
-  "betterend:flavolite_bricks_wall"
+  "item:betterend:flavolite_bricks_slab",
+  "item:betterend:flavolite_bricks_stairs",
+  "item:betterend:flavolite_bricks_wall"
  ]
 }

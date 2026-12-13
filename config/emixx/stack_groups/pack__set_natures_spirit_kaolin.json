@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "natures_spirit:kaolin",
-  "natures_spirit:kaolin_brick_slab",
-  "natures_spirit:kaolin_brick_stairs",
-  "natures_spirit:kaolin_bricks",
-  "natures_spirit:kaolin_slab",
-  "natures_spirit:kaolin_stairs"
+  "item:natures_spirit:kaolin",
+  "item:natures_spirit:kaolin_brick_slab",
+  "item:natures_spirit:kaolin_brick_stairs",
+  "item:natures_spirit:kaolin_bricks",
+  "item:natures_spirit:kaolin_slab",
+  "item:natures_spirit:kaolin_stairs"
  ]
 }

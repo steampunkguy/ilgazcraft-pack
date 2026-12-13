@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:chiseled_polished_ominous_stone",
-  "goety:cracked_polished_ominous_stone",
-  "goety:polished_ominous_stone_slab",
-  "goety:polished_ominous_stone_stairs",
-  "goety:polished_ominous_stone_wall"
+  "item:goety:chiseled_polished_ominous_stone",
+  "item:goety:cracked_polished_ominous_stone",
+  "item:goety:polished_ominous_stone_slab",
+  "item:goety:polished_ominous_stone_stairs",
+  "item:goety:polished_ominous_stone_wall"
  ]
 }

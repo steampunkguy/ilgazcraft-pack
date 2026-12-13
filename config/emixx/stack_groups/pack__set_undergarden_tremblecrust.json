@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "undergarden:tremblecrust",
-  "undergarden:tremblecrust_brick_slab",
-  "undergarden:tremblecrust_brick_stairs",
-  "undergarden:tremblecrust_brick_wall",
-  "undergarden:tremblecrust_bricks",
-  "undergarden:tremblecrust_button",
-  "undergarden:tremblecrust_pressure_plate",
-  "undergarden:tremblecrust_slab",
-  "undergarden:tremblecrust_stairs",
-  "undergarden:tremblecrust_wall"
+  "item:undergarden:tremblecrust",
+  "item:undergarden:tremblecrust_brick_slab",
+  "item:undergarden:tremblecrust_brick_stairs",
+  "item:undergarden:tremblecrust_brick_wall",
+  "item:undergarden:tremblecrust_bricks",
+  "item:undergarden:tremblecrust_button",
+  "item:undergarden:tremblecrust_pressure_plate",
+  "item:undergarden:tremblecrust_slab",
+  "item:undergarden:tremblecrust_stairs",
+  "item:undergarden:tremblecrust_wall"
  ]
 }

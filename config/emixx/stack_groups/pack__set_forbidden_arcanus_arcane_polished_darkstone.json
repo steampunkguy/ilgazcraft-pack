@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "forbidden_arcanus:arcane_polished_darkstone",
-  "forbidden_arcanus:arcane_polished_darkstone_pillar",
-  "forbidden_arcanus:arcane_polished_darkstone_slab",
-  "forbidden_arcanus:arcane_polished_darkstone_stairs",
-  "forbidden_arcanus:arcane_polished_darkstone_wall",
-  "forbidden_arcanus:chiseled_arcane_polished_darkstone"
+  "item:forbidden_arcanus:arcane_polished_darkstone",
+  "item:forbidden_arcanus:arcane_polished_darkstone_pillar",
+  "item:forbidden_arcanus:arcane_polished_darkstone_slab",
+  "item:forbidden_arcanus:arcane_polished_darkstone_stairs",
+  "item:forbidden_arcanus:arcane_polished_darkstone_wall",
+  "item:forbidden_arcanus:chiseled_arcane_polished_darkstone"
  ]
 }

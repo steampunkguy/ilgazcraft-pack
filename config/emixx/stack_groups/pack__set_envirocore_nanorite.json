@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:nanorite",
-  "envirocore:nanorite_brick_slab",
-  "envirocore:nanorite_brick_stairs",
-  "envirocore:nanorite_brick_wall",
-  "envirocore:nanorite_polished",
-  "envirocore:nanorite_slab",
-  "envirocore:nanorite_stairs",
-  "envirocore:nanorite_tile_slab",
-  "envirocore:nanorite_tile_stairs",
-  "envirocore:nanorite_wall"
+  "item:envirocore:nanorite",
+  "item:envirocore:nanorite_brick_slab",
+  "item:envirocore:nanorite_brick_stairs",
+  "item:envirocore:nanorite_brick_wall",
+  "item:envirocore:nanorite_polished",
+  "item:envirocore:nanorite_slab",
+  "item:envirocore:nanorite_stairs",
+  "item:envirocore:nanorite_tile_slab",
+  "item:envirocore:nanorite_tile_stairs",
+  "item:envirocore:nanorite_wall"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:large_mud_bricks_sigil",
-  "chipped:large_mud_sigil",
-  "chipped:large_packed_mud_sigil"
+  "item:chipped:large_mud_bricks_sigil",
+  "item:chipped:large_mud_sigil",
+  "item:chipped:large_packed_mud_sigil"
  ]
 }

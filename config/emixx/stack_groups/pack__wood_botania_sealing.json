@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:sealing_leaves",
-  "botania:sealing_log",
-  "botania:sealing_planks",
-  "botania:sealing_slab",
-  "botania:sealing_stairs"
+  "item:botania:sealing_leaves",
+  "item:botania:sealing_log",
+  "item:botania:sealing_planks",
+  "item:botania:sealing_slab",
+  "item:botania:sealing_stairs"
  ]
 }

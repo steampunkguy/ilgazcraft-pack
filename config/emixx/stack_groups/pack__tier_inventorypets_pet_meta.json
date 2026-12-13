@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "inventorypets:pet_meta_100",
-  "inventorypets:pet_meta_25",
-  "inventorypets:pet_meta_50",
-  "inventorypets:pet_meta_75"
+  "item:inventorypets:pet_meta_100",
+  "item:inventorypets:pet_meta_25",
+  "item:inventorypets:pet_meta_50",
+  "item:inventorypets:pet_meta_75"
  ]
 }

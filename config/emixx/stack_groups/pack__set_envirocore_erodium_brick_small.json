@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:erodium_brick_small",
-  "envirocore:erodium_brick_small_slab",
-  "envirocore:erodium_brick_small_stairs",
-  "envirocore:erodium_brick_small_wall"
+  "item:envirocore:erodium_brick_small",
+  "item:envirocore:erodium_brick_small_slab",
+  "item:envirocore:erodium_brick_small_stairs",
+  "item:envirocore:erodium_brick_small_wall"
  ]
 }

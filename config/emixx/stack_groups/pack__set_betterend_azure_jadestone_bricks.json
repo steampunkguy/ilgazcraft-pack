@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:azure_jadestone_bricks_slab",
-  "betterend:azure_jadestone_bricks_stairs",
-  "betterend:azure_jadestone_bricks_wall"
+  "item:betterend:azure_jadestone_bricks_slab",
+  "item:betterend:azure_jadestone_bricks_stairs",
+  "item:betterend:azure_jadestone_bricks_wall"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:cmb_brick_reinforced",
-  "hbm:cmb_brick_reinforced_slab",
-  "hbm:cmb_brick_reinforced_stairs"
+  "item:hbm:cmb_brick_reinforced",
+  "item:hbm:cmb_brick_reinforced_slab",
+  "item:hbm:cmb_brick_reinforced_stairs"
  ]
 }

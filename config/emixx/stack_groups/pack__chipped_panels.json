@@ -4,10 +4,10 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:diamond_block_panels",
-  "chipped:emerald_block_panels",
-  "chipped:gold_block_panels",
-  "chipped:iron_block_panels",
-  "chipped:netherite_block_panels"
+  "item:chipped:diamond_block_panels",
+  "item:chipped:emerald_block_panels",
+  "item:chipped:gold_block_panels",
+  "item:chipped:iron_block_panels",
+  "item:chipped:netherite_block_panels"
  ]
 }

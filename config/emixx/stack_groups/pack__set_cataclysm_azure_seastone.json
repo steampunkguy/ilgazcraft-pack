@@ -4,18 +4,18 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "cataclysm:azure_seastone",
-  "cataclysm:azure_seastone_brick_slab",
-  "cataclysm:azure_seastone_brick_stairs",
-  "cataclysm:azure_seastone_brick_wall",
-  "cataclysm:azure_seastone_bricks",
-  "cataclysm:azure_seastone_fence",
-  "cataclysm:azure_seastone_pillar",
-  "cataclysm:azure_seastone_slab",
-  "cataclysm:azure_seastone_stairs",
-  "cataclysm:azure_seastone_tiles",
-  "cataclysm:azure_seastone_wall",
-  "cataclysm:chiseled_azure_seastone",
-  "cataclysm:polished_azure_seastone"
+  "item:cataclysm:azure_seastone",
+  "item:cataclysm:azure_seastone_brick_slab",
+  "item:cataclysm:azure_seastone_brick_stairs",
+  "item:cataclysm:azure_seastone_brick_wall",
+  "item:cataclysm:azure_seastone_bricks",
+  "item:cataclysm:azure_seastone_fence",
+  "item:cataclysm:azure_seastone_pillar",
+  "item:cataclysm:azure_seastone_slab",
+  "item:cataclysm:azure_seastone_stairs",
+  "item:cataclysm:azure_seastone_tiles",
+  "item:cataclysm:azure_seastone_wall",
+  "item:cataclysm:chiseled_azure_seastone",
+  "item:cataclysm:polished_azure_seastone"
  ]
 }

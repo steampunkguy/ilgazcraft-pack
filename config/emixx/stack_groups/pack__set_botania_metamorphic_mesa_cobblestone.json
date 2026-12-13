@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:metamorphic_mesa_cobblestone",
-  "botania:metamorphic_mesa_cobblestone_slab",
-  "botania:metamorphic_mesa_cobblestone_stairs",
-  "botania:metamorphic_mesa_cobblestone_wall"
+  "item:botania:metamorphic_mesa_cobblestone",
+  "item:botania:metamorphic_mesa_cobblestone_slab",
+  "item:botania:metamorphic_mesa_cobblestone_stairs",
+  "item:botania:metamorphic_mesa_cobblestone_wall"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:polished_tainted_rock",
-  "malum:polished_tainted_rock_slab",
-  "malum:polished_tainted_rock_stairs",
-  "malum:polished_tainted_rock_wall"
+  "item:malum:polished_tainted_rock",
+  "item:malum:polished_tainted_rock_slab",
+  "item:malum:polished_tainted_rock_stairs",
+  "item:malum:polished_tainted_rock_wall"
  ]
 }

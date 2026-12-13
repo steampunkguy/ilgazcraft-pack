@@ -4,15 +4,15 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bright_melon",
-  "chipped:dark_melon",
-  "chipped:golden_melon",
-  "chipped:ripe_melon",
-  "chipped:rustic_melon",
-  "chipped:sticky_melon",
-  "chipped:sunny_melon",
-  "chipped:swampy_melon",
-  "chipped:sweet_melon",
-  "chipped:tropics_melon"
+  "item:chipped:bright_melon",
+  "item:chipped:dark_melon",
+  "item:chipped:golden_melon",
+  "item:chipped:ripe_melon",
+  "item:chipped:rustic_melon",
+  "item:chipped:sticky_melon",
+  "item:chipped:sunny_melon",
+  "item:chipped:swampy_melon",
+  "item:chipped:sweet_melon",
+  "item:chipped:tropics_melon"
  ]
 }

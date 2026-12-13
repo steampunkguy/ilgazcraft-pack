@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "natures_spirit:cobbled_travertine",
-  "natures_spirit:cobbled_travertine_slab",
-  "natures_spirit:cobbled_travertine_stairs",
-  "natures_spirit:cobbled_travertine_wall",
-  "natures_spirit:mossy_cobbled_travertine"
+  "item:natures_spirit:cobbled_travertine",
+  "item:natures_spirit:cobbled_travertine_slab",
+  "item:natures_spirit:cobbled_travertine_stairs",
+  "item:natures_spirit:cobbled_travertine_wall",
+  "item:natures_spirit:mossy_cobbled_travertine"
  ]
 }

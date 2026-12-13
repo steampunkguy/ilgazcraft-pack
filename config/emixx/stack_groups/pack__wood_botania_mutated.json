@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:mutated_leaves",
-  "botania:mutated_log",
-  "botania:mutated_planks",
-  "botania:mutated_slab",
-  "botania:mutated_stairs"
+  "item:botania:mutated_leaves",
+  "item:botania:mutated_log",
+  "item:botania:mutated_planks",
+  "item:botania:mutated_slab",
+  "item:botania:mutated_stairs"
  ]
 }

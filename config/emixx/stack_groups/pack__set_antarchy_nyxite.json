@@ -4,16 +4,16 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:chiseled_nyxite",
-  "antarchy:nyxite",
-  "antarchy:nyxite_brick_slab",
-  "antarchy:nyxite_brick_stairs",
-  "antarchy:nyxite_brick_wall",
-  "antarchy:nyxite_bricks",
-  "antarchy:nyxite_pillar",
-  "antarchy:nyxite_slab",
-  "antarchy:nyxite_stairs",
-  "antarchy:nyxite_wall",
-  "antarchy:polished_nyxite"
+  "item:antarchy:chiseled_nyxite",
+  "item:antarchy:nyxite",
+  "item:antarchy:nyxite_brick_slab",
+  "item:antarchy:nyxite_brick_stairs",
+  "item:antarchy:nyxite_brick_wall",
+  "item:antarchy:nyxite_bricks",
+  "item:antarchy:nyxite_pillar",
+  "item:antarchy:nyxite_slab",
+  "item:antarchy:nyxite_stairs",
+  "item:antarchy:nyxite_wall",
+  "item:antarchy:polished_nyxite"
  ]
 }

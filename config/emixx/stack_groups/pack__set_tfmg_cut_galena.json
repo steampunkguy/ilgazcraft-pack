@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "tfmg:cut_galena",
-  "tfmg:cut_galena_brick_slab",
-  "tfmg:cut_galena_brick_stairs",
-  "tfmg:cut_galena_brick_wall",
-  "tfmg:cut_galena_bricks",
-  "tfmg:cut_galena_slab",
-  "tfmg:cut_galena_stairs",
-  "tfmg:cut_galena_wall",
-  "tfmg:polished_cut_galena"
+  "item:tfmg:cut_galena",
+  "item:tfmg:cut_galena_brick_slab",
+  "item:tfmg:cut_galena_brick_stairs",
+  "item:tfmg:cut_galena_brick_wall",
+  "item:tfmg:cut_galena_bricks",
+  "item:tfmg:cut_galena_slab",
+  "item:tfmg:cut_galena_stairs",
+  "item:tfmg:cut_galena_wall",
+  "item:tfmg:polished_cut_galena"
  ]
 }

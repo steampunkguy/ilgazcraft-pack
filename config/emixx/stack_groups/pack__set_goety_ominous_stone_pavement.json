@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:ominous_stone_pavement",
-  "goety:ominous_stone_pavement_slab",
-  "goety:ominous_stone_pavement_stairs"
+  "item:goety:ominous_stone_pavement",
+  "item:goety:ominous_stone_pavement_slab",
+  "item:goety:ominous_stone_pavement_stairs"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "atmospheric:carmine_pavement",
-  "atmospheric:carmine_pavement_slab",
-  "atmospheric:carmine_pavement_stairs",
-  "atmospheric:carmine_pavement_wall"
+  "item:atmospheric:carmine_pavement",
+  "item:atmospheric:carmine_pavement_slab",
+  "item:atmospheric:carmine_pavement_stairs",
+  "item:atmospheric:carmine_pavement_wall"
  ]
 }

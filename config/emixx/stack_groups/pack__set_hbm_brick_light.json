@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:brick_light",
-  "hbm:brick_light_slab",
-  "hbm:brick_light_stairs"
+  "item:hbm:brick_light",
+  "item:hbm:brick_light_slab",
+  "item:hbm:brick_light_stairs"
  ]
 }

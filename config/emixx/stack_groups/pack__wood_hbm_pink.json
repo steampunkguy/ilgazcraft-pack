@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "hbm:pink_barrel",
-  "hbm:pink_log",
-  "hbm:pink_planks",
-  "hbm:pink_slab",
-  "hbm:pink_stairs"
+  "item:hbm:pink_barrel",
+  "item:hbm:pink_log",
+  "item:hbm:pink_planks",
+  "item:hbm:pink_slab",
+  "item:hbm:pink_stairs"
  ]
 }

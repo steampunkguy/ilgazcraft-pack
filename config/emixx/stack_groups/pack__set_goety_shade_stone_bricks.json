@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:shade_stone_bricks_slab",
-  "goety:shade_stone_bricks_stairs",
-  "goety:shade_stone_bricks_wall"
+  "item:goety:shade_stone_bricks_slab",
+  "item:goety:shade_stone_bricks_stairs",
+  "item:goety:shade_stone_bricks_wall"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:runic_small_twisted_rock_bricks",
-  "malum:runic_small_twisted_rock_bricks_slab",
-  "malum:runic_small_twisted_rock_bricks_stairs",
-  "malum:runic_small_twisted_rock_bricks_wall"
+  "item:malum:runic_small_twisted_rock_bricks",
+  "item:malum:runic_small_twisted_rock_bricks_slab",
+  "item:malum:runic_small_twisted_rock_bricks_stairs",
+  "item:malum:runic_small_twisted_rock_bricks_wall"
  ]
 }

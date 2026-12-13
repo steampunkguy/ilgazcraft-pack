@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:aethium_cobble",
-  "envirocore:aethium_cobble_slab",
-  "envirocore:aethium_cobble_stairs",
-  "envirocore:aethium_cobble_wall"
+  "item:envirocore:aethium_cobble",
+  "item:envirocore:aethium_cobble_slab",
+  "item:envirocore:aethium_cobble_stairs",
+  "item:envirocore:aethium_cobble_wall"
  ]
 }

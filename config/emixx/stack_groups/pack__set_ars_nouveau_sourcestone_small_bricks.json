@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "ars_nouveau:sourcestone_small_bricks",
-  "ars_nouveau:sourcestone_small_bricks_slab",
-  "ars_nouveau:sourcestone_small_bricks_stairs"
+  "item:ars_nouveau:sourcestone_small_bricks",
+  "item:ars_nouveau:sourcestone_small_bricks_slab",
+  "item:ars_nouveau:sourcestone_small_bricks_stairs"
  ]
 }

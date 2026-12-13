@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "ars_zero:corrupted_sourcestone",
-  "ars_zero:corrupted_sourcestone_slab",
-  "ars_zero:corrupted_sourcestone_stairs",
-  "ars_zero:smooth_corrupted_sourcestone"
+  "item:ars_zero:corrupted_sourcestone",
+  "item:ars_zero:corrupted_sourcestone_slab",
+  "item:ars_zero:corrupted_sourcestone_stairs",
+  "item:ars_zero:smooth_corrupted_sourcestone"
  ]
 }

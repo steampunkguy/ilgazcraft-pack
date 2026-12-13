@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:xerothium_cobble",
-  "envirocore:xerothium_cobble_slab",
-  "envirocore:xerothium_cobble_stairs",
-  "envirocore:xerothium_cobble_wall"
+  "item:envirocore:xerothium_cobble",
+  "item:envirocore:xerothium_cobble_slab",
+  "item:envirocore:xerothium_cobble_stairs",
+  "item:envirocore:xerothium_cobble_wall"
  ]
 }

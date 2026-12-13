@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "occultism:otherplanks",
-  "occultism:otherplanks_button",
-  "occultism:otherplanks_fence",
-  "occultism:otherplanks_fence_gate",
-  "occultism:otherplanks_pressure_plate",
-  "occultism:otherplanks_slab",
-  "occultism:otherplanks_stairs"
+  "item:occultism:otherplanks",
+  "item:occultism:otherplanks_button",
+  "item:occultism:otherplanks_fence",
+  "item:occultism:otherplanks_fence_gate",
+  "item:occultism:otherplanks_pressure_plate",
+  "item:occultism:otherplanks_slab",
+  "item:occultism:otherplanks_stairs"
  ]
 }

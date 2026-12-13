@@ -4,10 +4,10 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "aces_spell_utils:example_impact_frame_blue",
-  "aces_spell_utils:example_impact_frame_green",
-  "aces_spell_utils:example_impact_frame_purple",
-  "aces_spell_utils:example_impact_frame_red",
-  "aces_spell_utils:example_impact_frame_white"
+  "item:aces_spell_utils:example_impact_frame_blue",
+  "item:aces_spell_utils:example_impact_frame_green",
+  "item:aces_spell_utils:example_impact_frame_purple",
+  "item:aces_spell_utils:example_impact_frame_red",
+  "item:aces_spell_utils:example_impact_frame_white"
  ]
 }

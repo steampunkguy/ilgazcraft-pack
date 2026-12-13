@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:cut_diorite",
-  "create:cut_diorite_brick_slab",
-  "create:cut_diorite_brick_stairs",
-  "create:cut_diorite_brick_wall",
-  "create:cut_diorite_bricks",
-  "create:cut_diorite_slab",
-  "create:cut_diorite_stairs",
-  "create:cut_diorite_wall",
-  "create:polished_cut_diorite"
+  "item:create:cut_diorite",
+  "item:create:cut_diorite_brick_slab",
+  "item:create:cut_diorite_brick_stairs",
+  "item:create:cut_diorite_brick_wall",
+  "item:create:cut_diorite_bricks",
+  "item:create:cut_diorite_slab",
+  "item:create:cut_diorite_stairs",
+  "item:create:cut_diorite_wall",
+  "item:create:polished_cut_diorite"
  ]
 }

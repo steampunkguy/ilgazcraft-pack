@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:litherite_brick_small",
-  "envirocore:litherite_brick_small_slab",
-  "envirocore:litherite_brick_small_stairs",
-  "envirocore:litherite_brick_small_wall"
+  "item:envirocore:litherite_brick_small",
+  "item:envirocore:litherite_brick_small_slab",
+  "item:envirocore:litherite_brick_small_stairs",
+  "item:envirocore:litherite_brick_small_wall"
  ]
 }

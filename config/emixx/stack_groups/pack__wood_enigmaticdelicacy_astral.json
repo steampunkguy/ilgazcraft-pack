@@ -4,18 +4,18 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "enigmaticdelicacy:astral_button",
-  "enigmaticdelicacy:astral_door",
-  "enigmaticdelicacy:astral_leaves",
-  "enigmaticdelicacy:astral_log",
-  "enigmaticdelicacy:astral_planks",
-  "enigmaticdelicacy:astral_pressure_plate",
-  "enigmaticdelicacy:astral_sapling",
-  "enigmaticdelicacy:astral_slab",
-  "enigmaticdelicacy:astral_stairs",
-  "enigmaticdelicacy:astral_trapdoor",
-  "enigmaticdelicacy:astral_wood",
-  "enigmaticdelicacy:stripped_astral_log",
-  "enigmaticdelicacy:stripped_astral_wood"
+  "item:enigmaticdelicacy:astral_button",
+  "item:enigmaticdelicacy:astral_door",
+  "item:enigmaticdelicacy:astral_leaves",
+  "item:enigmaticdelicacy:astral_log",
+  "item:enigmaticdelicacy:astral_planks",
+  "item:enigmaticdelicacy:astral_pressure_plate",
+  "item:enigmaticdelicacy:astral_sapling",
+  "item:enigmaticdelicacy:astral_slab",
+  "item:enigmaticdelicacy:astral_stairs",
+  "item:enigmaticdelicacy:astral_trapdoor",
+  "item:enigmaticdelicacy:astral_wood",
+  "item:enigmaticdelicacy:stripped_astral_log",
+  "item:enigmaticdelicacy:stripped_astral_wood"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "environmental:blue_delphinium",
-  "environmental:pink_delphinium",
-  "environmental:purple_delphinium",
-  "environmental:white_delphinium"
+  "item:environmental:blue_delphinium",
+  "item:environmental:pink_delphinium",
+  "item:environmental:purple_delphinium",
+  "item:environmental:white_delphinium"
  ]
 }

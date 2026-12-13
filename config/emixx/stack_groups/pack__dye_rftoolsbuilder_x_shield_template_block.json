@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "rftoolsbuilder:blue_shield_template_block",
-  "rftoolsbuilder:green_shield_template_block",
-  "rftoolsbuilder:red_shield_template_block",
-  "rftoolsbuilder:yellow_shield_template_block"
+  "item:rftoolsbuilder:blue_shield_template_block",
+  "item:rftoolsbuilder:green_shield_template_block",
+  "item:rftoolsbuilder:red_shield_template_block",
+  "item:rftoolsbuilder:yellow_shield_template_block"
  ]
 }

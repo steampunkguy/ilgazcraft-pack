@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "rftoolsbuilder:shield_block1",
-  "rftoolsbuilder:shield_block2",
-  "rftoolsbuilder:shield_block3",
-  "rftoolsbuilder:shield_block4"
+  "item:rftoolsbuilder:shield_block1",
+  "item:rftoolsbuilder:shield_block2",
+  "item:rftoolsbuilder:shield_block3",
+  "item:rftoolsbuilder:shield_block4"
  ]
 }

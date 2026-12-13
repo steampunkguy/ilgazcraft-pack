@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:chipped_netherite_block",
-  "chipped:embossed_netherite_block",
-  "chipped:engraved_netherite_block",
-  "chipped:layered_netherite_block",
-  "chipped:plated_netherite_block",
-  "chipped:polished_netherite_block",
-  "chipped:pressed_netherite_block",
-  "chipped:reinforced_netherite_block",
-  "chipped:sheet_netherite_block",
-  "chipped:shuttered_netherite_block",
-  "chipped:stacked_netherite_block"
+  "item:chipped:chipped_netherite_block",
+  "item:chipped:embossed_netherite_block",
+  "item:chipped:engraved_netherite_block",
+  "item:chipped:layered_netherite_block",
+  "item:chipped:plated_netherite_block",
+  "item:chipped:polished_netherite_block",
+  "item:chipped:pressed_netherite_block",
+  "item:chipped:reinforced_netherite_block",
+  "item:chipped:sheet_netherite_block",
+  "item:chipped:shuttered_netherite_block",
+  "item:chipped:stacked_netherite_block"
  ]
 }

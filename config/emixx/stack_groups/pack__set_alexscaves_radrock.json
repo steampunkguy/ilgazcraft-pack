@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "alexscaves:radrock",
-  "alexscaves:radrock_brick_slab",
-  "alexscaves:radrock_brick_stairs",
-  "alexscaves:radrock_brick_wall",
-  "alexscaves:radrock_bricks",
-  "alexscaves:radrock_chiseled",
-  "alexscaves:radrock_slab",
-  "alexscaves:radrock_stairs",
-  "alexscaves:radrock_wall"
+  "item:alexscaves:radrock",
+  "item:alexscaves:radrock_brick_slab",
+  "item:alexscaves:radrock_brick_stairs",
+  "item:alexscaves:radrock_brick_wall",
+  "item:alexscaves:radrock_bricks",
+  "item:alexscaves:radrock_chiseled",
+  "item:alexscaves:radrock_slab",
+  "item:alexscaves:radrock_stairs",
+  "item:alexscaves:radrock_wall"
  ]
 }

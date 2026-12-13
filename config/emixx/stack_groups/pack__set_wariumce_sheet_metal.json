@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "wariumce:sheet_metal",
-  "wariumce:sheet_metal_slab",
-  "wariumce:sheet_metal_stairs"
+  "item:wariumce:sheet_metal",
+  "item:wariumce:sheet_metal_slab",
+  "item:wariumce:sheet_metal_stairs"
  ]
 }

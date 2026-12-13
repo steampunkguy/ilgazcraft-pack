@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:thunderous_leaves",
-  "botania:thunderous_log",
-  "botania:thunderous_planks",
-  "botania:thunderous_slab",
-  "botania:thunderous_stairs"
+  "item:botania:thunderous_leaves",
+  "item:botania:thunderous_log",
+  "item:botania:thunderous_planks",
+  "item:botania:thunderous_slab",
+  "item:botania:thunderous_stairs"
  ]
 }

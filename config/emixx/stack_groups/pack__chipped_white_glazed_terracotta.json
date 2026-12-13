@@ -4,12 +4,12 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:decorated_white_glazed_terracotta",
-  "chipped:hexagonical_white_glazed_terracotta",
-  "chipped:minimized_white_glazed_terracotta",
-  "chipped:paved_white_glazed_terracotta",
-  "chipped:shrunken_white_glazed_terracotta",
-  "chipped:starry_white_glazed_terracotta",
-  "chipped:waved_white_glazed_terracotta"
+  "item:chipped:decorated_white_glazed_terracotta",
+  "item:chipped:hexagonical_white_glazed_terracotta",
+  "item:chipped:minimized_white_glazed_terracotta",
+  "item:chipped:paved_white_glazed_terracotta",
+  "item:chipped:shrunken_white_glazed_terracotta",
+  "item:chipped:starry_white_glazed_terracotta",
+  "item:chipped:waved_white_glazed_terracotta"
  ]
 }

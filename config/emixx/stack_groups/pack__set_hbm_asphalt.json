@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:asphalt",
-  "hbm:asphalt_slab",
-  "hbm:asphalt_stairs"
+  "item:hbm:asphalt",
+  "item:hbm:asphalt_slab",
+  "item:hbm:asphalt_stairs"
  ]
 }

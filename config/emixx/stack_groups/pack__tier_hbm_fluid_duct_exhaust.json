@@ -4,10 +4,10 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "hbm:fluid_duct_exhaust_0",
-  "hbm:fluid_duct_exhaust_1",
-  "hbm:fluid_duct_exhaust_2",
-  "hbm:fluid_duct_exhaust_3",
-  "hbm:fluid_duct_exhaust_4"
+  "item:hbm:fluid_duct_exhaust_0",
+  "item:hbm:fluid_duct_exhaust_1",
+  "item:hbm:fluid_duct_exhaust_2",
+  "item:hbm:fluid_duct_exhaust_3",
+  "item:hbm:fluid_duct_exhaust_4"
  ]
 }

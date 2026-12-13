@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:jade",
-  "goety:jade_pillar",
-  "goety:jade_slab",
-  "goety:jade_stairs",
-  "goety:jade_tiles"
+  "item:goety:jade",
+  "item:goety:jade_pillar",
+  "item:goety:jade_slab",
+  "item:goety:jade_stairs",
+  "item:goety:jade_tiles"
  ]
 }

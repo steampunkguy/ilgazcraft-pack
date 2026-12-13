@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "undergarden:dreadrock",
-  "undergarden:dreadrock_brick_slab",
-  "undergarden:dreadrock_brick_stairs",
-  "undergarden:dreadrock_brick_wall",
-  "undergarden:dreadrock_bricks",
-  "undergarden:dreadrock_button",
-  "undergarden:dreadrock_pressure_plate",
-  "undergarden:dreadrock_slab",
-  "undergarden:dreadrock_stairs",
-  "undergarden:dreadrock_wall"
+  "item:undergarden:dreadrock",
+  "item:undergarden:dreadrock_brick_slab",
+  "item:undergarden:dreadrock_brick_stairs",
+  "item:undergarden:dreadrock_brick_wall",
+  "item:undergarden:dreadrock_bricks",
+  "item:undergarden:dreadrock_button",
+  "item:undergarden:dreadrock_pressure_plate",
+  "item:undergarden:dreadrock_slab",
+  "item:undergarden:dreadrock_stairs",
+  "item:undergarden:dreadrock_wall"
  ]
 }

@@ -4,10 +4,10 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "sophisticatedstorage:stack_upgrade_tier_1",
-  "sophisticatedstorage:stack_upgrade_tier_2",
-  "sophisticatedstorage:stack_upgrade_tier_3",
-  "sophisticatedstorage:stack_upgrade_tier_4",
-  "sophisticatedstorage:stack_upgrade_tier_5"
+  "item:sophisticatedstorage:stack_upgrade_tier_1",
+  "item:sophisticatedstorage:stack_upgrade_tier_2",
+  "item:sophisticatedstorage:stack_upgrade_tier_3",
+  "item:sophisticatedstorage:stack_upgrade_tier_4",
+  "item:sophisticatedstorage:stack_upgrade_tier_5"
  ]
 }

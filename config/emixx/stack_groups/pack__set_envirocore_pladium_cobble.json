@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:pladium_cobble",
-  "envirocore:pladium_cobble_slab",
-  "envirocore:pladium_cobble_stairs",
-  "envirocore:pladium_cobble_wall"
+  "item:envirocore:pladium_cobble",
+  "item:envirocore:pladium_cobble_slab",
+  "item:envirocore:pladium_cobble_stairs",
+  "item:envirocore:pladium_cobble_wall"
  ]
 }

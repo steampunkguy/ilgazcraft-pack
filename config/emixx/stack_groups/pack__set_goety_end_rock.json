@@ -4,13 +4,13 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:end_rock",
-  "goety:end_rock_brick_slab",
-  "goety:end_rock_brick_stairs",
-  "goety:end_rock_brick_wall",
-  "goety:end_rock_bricks",
-  "goety:end_rock_chiseled",
-  "goety:end_rock_slab",
-  "goety:end_rock_stairs"
+  "item:goety:end_rock",
+  "item:goety:end_rock_brick_slab",
+  "item:goety:end_rock_brick_stairs",
+  "item:goety:end_rock_brick_wall",
+  "item:goety:end_rock_bricks",
+  "item:goety:end_rock_chiseled",
+  "item:goety:end_rock_slab",
+  "item:goety:end_rock_stairs"
  ]
 }

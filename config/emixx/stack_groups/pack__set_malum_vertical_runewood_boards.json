@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:vertical_runewood_boards",
-  "malum:vertical_runewood_boards_slab",
-  "malum:vertical_runewood_boards_stairs"
+  "item:malum:vertical_runewood_boards",
+  "item:malum:vertical_runewood_boards_slab",
+  "item:malum:vertical_runewood_boards_stairs"
  ]
 }

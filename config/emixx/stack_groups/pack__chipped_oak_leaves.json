@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:apple_oak_leaves",
-  "chipped:cherry_oak_leaves",
-  "chipped:dead_oak_leaves",
-  "chipped:frosted_oak_leaves",
-  "chipped:golden_apple_oak_leaves",
-  "chipped:golden_cherry_oak_leaves",
-  "chipped:golden_oak_leaves",
-  "chipped:magenta_flower_oak_leaves",
-  "chipped:orange_oak_leaves",
-  "chipped:red_oak_leaves",
-  "chipped:white_flower_oak_leaves"
+  "item:chipped:apple_oak_leaves",
+  "item:chipped:cherry_oak_leaves",
+  "item:chipped:dead_oak_leaves",
+  "item:chipped:frosted_oak_leaves",
+  "item:chipped:golden_apple_oak_leaves",
+  "item:chipped:golden_cherry_oak_leaves",
+  "item:chipped:golden_oak_leaves",
+  "item:chipped:magenta_flower_oak_leaves",
+  "item:chipped:orange_oak_leaves",
+  "item:chipped:red_oak_leaves",
+  "item:chipped:white_flower_oak_leaves"
  ]
 }

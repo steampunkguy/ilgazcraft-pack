@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "iceandfire:dread_stone",
-  "iceandfire:dread_stone_bricks",
-  "iceandfire:dread_stone_slab",
-  "iceandfire:dread_stone_stairs"
+  "item:iceandfire:dread_stone",
+  "item:iceandfire:dread_stone_bricks",
+  "item:iceandfire:dread_stone_slab",
+  "item:iceandfire:dread_stone_stairs"
  ]
 }

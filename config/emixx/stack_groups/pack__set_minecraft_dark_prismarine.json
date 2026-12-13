@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:dark_prismarine",
-  "minecraft:dark_prismarine_slab",
-  "minecraft:dark_prismarine_stairs"
+  "item:minecraft:dark_prismarine",
+  "item:minecraft:dark_prismarine_slab",
+  "item:minecraft:dark_prismarine_stairs"
  ]
 }

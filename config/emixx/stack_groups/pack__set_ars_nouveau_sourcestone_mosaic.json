@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "ars_nouveau:sourcestone_mosaic",
-  "ars_nouveau:sourcestone_mosaic_slab",
-  "ars_nouveau:sourcestone_mosaic_stairs"
+  "item:ars_nouveau:sourcestone_mosaic",
+  "item:ars_nouveau:sourcestone_mosaic_slab",
+  "item:ars_nouveau:sourcestone_mosaic_stairs"
  ]
 }

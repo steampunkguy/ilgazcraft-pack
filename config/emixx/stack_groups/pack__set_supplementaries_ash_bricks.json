@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "supplementaries:ash_bricks",
-  "supplementaries:ash_bricks_slab",
-  "supplementaries:ash_bricks_stairs",
-  "supplementaries:ash_bricks_wall"
+  "item:supplementaries:ash_bricks",
+  "item:supplementaries:ash_bricks_slab",
+  "item:supplementaries:ash_bricks_stairs",
+  "item:supplementaries:ash_bricks_wall"
  ]
 }

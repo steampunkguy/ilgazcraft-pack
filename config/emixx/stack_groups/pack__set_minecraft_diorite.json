@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:diorite",
-  "minecraft:diorite_slab",
-  "minecraft:diorite_stairs",
-  "minecraft:diorite_wall",
-  "minecraft:polished_diorite"
+  "item:minecraft:diorite",
+  "item:minecraft:diorite_slab",
+  "item:minecraft:diorite_stairs",
+  "item:minecraft:diorite_wall",
+  "item:minecraft:polished_diorite"
  ]
 }

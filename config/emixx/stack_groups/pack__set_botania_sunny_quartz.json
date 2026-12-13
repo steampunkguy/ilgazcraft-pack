@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:chiseled_sunny_quartz",
-  "botania:sunny_quartz",
-  "botania:sunny_quartz_pillar",
-  "botania:sunny_quartz_slab",
-  "botania:sunny_quartz_stairs"
+  "item:botania:chiseled_sunny_quartz",
+  "item:botania:sunny_quartz",
+  "item:botania:sunny_quartz_pillar",
+  "item:botania:sunny_quartz_slab",
+  "item:botania:sunny_quartz_stairs"
  ]
 }

@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:concrete",
-  "hbm:concrete_pillar",
-  "hbm:concrete_slab",
-  "hbm:concrete_smooth",
-  "hbm:concrete_stairs"
+  "item:hbm:concrete",
+  "item:hbm:concrete_pillar",
+  "item:hbm:concrete_slab",
+  "item:hbm:concrete_smooth",
+  "item:hbm:concrete_stairs"
  ]
 }

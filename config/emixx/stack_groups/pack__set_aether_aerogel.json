@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "aether:aerogel",
-  "aether:aerogel_slab",
-  "aether:aerogel_stairs",
-  "aether:aerogel_wall"
+  "item:aether:aerogel",
+  "item:aether:aerogel_slab",
+  "item:aether:aerogel_stairs",
+  "item:aether:aerogel_wall"
  ]
 }

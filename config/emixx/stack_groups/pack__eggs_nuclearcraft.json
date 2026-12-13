@@ -4,7 +4,7 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "nuclearcraft:feral_ghoul_boss_spawn_egg",
-  "nuclearcraft:feral_ghoul_spawn_egg"
+  "item:nuclearcraft:feral_ghoul_boss_spawn_egg",
+  "item:nuclearcraft:feral_ghoul_spawn_egg"
  ]
 }

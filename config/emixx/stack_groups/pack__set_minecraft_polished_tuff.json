@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:polished_tuff",
-  "minecraft:polished_tuff_slab",
-  "minecraft:polished_tuff_stairs",
-  "minecraft:polished_tuff_wall"
+  "item:minecraft:polished_tuff",
+  "item:minecraft:polished_tuff_slab",
+  "item:minecraft:polished_tuff_stairs",
+  "item:minecraft:polished_tuff_wall"
  ]
 }

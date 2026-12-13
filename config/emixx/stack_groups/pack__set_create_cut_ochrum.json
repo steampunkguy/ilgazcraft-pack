@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:cut_ochrum",
-  "create:cut_ochrum_brick_slab",
-  "create:cut_ochrum_brick_stairs",
-  "create:cut_ochrum_brick_wall",
-  "create:cut_ochrum_bricks",
-  "create:cut_ochrum_slab",
-  "create:cut_ochrum_stairs",
-  "create:cut_ochrum_wall",
-  "create:polished_cut_ochrum"
+  "item:create:cut_ochrum",
+  "item:create:cut_ochrum_brick_slab",
+  "item:create:cut_ochrum_brick_stairs",
+  "item:create:cut_ochrum_brick_wall",
+  "item:create:cut_ochrum_bricks",
+  "item:create:cut_ochrum_slab",
+  "item:create:cut_ochrum_stairs",
+  "item:create:cut_ochrum_wall",
+  "item:create:polished_cut_ochrum"
  ]
 }

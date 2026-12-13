@@ -4,11 +4,11 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "hbm:sellafield_0",
-  "hbm:sellafield_1",
-  "hbm:sellafield_2",
-  "hbm:sellafield_3",
-  "hbm:sellafield_4",
-  "hbm:sellafield_5"
+  "item:hbm:sellafield_0",
+  "item:hbm:sellafield_1",
+  "item:hbm:sellafield_2",
+  "item:hbm:sellafield_3",
+  "item:hbm:sellafield_4",
+  "item:hbm:sellafield_5"
  ]
 }

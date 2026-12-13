@@ -4,16 +4,16 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:arkrose",
-  "antarchy:arkrose_brick_slab",
-  "antarchy:arkrose_brick_stairs",
-  "antarchy:arkrose_brick_wall",
-  "antarchy:arkrose_bricks",
-  "antarchy:arkrose_pillar",
-  "antarchy:arkrose_slab",
-  "antarchy:arkrose_stairs",
-  "antarchy:arkrose_wall",
-  "antarchy:chiseled_arkrose",
-  "antarchy:polished_arkrose"
+  "item:antarchy:arkrose",
+  "item:antarchy:arkrose_brick_slab",
+  "item:antarchy:arkrose_brick_stairs",
+  "item:antarchy:arkrose_brick_wall",
+  "item:antarchy:arkrose_bricks",
+  "item:antarchy:arkrose_pillar",
+  "item:antarchy:arkrose_slab",
+  "item:antarchy:arkrose_stairs",
+  "item:antarchy:arkrose_wall",
+  "item:antarchy:chiseled_arkrose",
+  "item:antarchy:polished_arkrose"
  ]
 }

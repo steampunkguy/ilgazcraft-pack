@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "lightmanscurrency:item_capacity_upgrade_1",
-  "lightmanscurrency:item_capacity_upgrade_2",
-  "lightmanscurrency:item_capacity_upgrade_3",
-  "lightmanscurrency:item_capacity_upgrade_4"
+  "item:lightmanscurrency:item_capacity_upgrade_1",
+  "item:lightmanscurrency:item_capacity_upgrade_2",
+  "item:lightmanscurrency:item_capacity_upgrade_3",
+  "item:lightmanscurrency:item_capacity_upgrade_4"
  ]
 }

@@ -4,18 +4,18 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:chiseled_voidstone",
-  "eternal_starlight:voidstone",
-  "eternal_starlight:voidstone_brick_slab",
-  "eternal_starlight:voidstone_brick_stairs",
-  "eternal_starlight:voidstone_brick_wall",
-  "eternal_starlight:voidstone_bricks",
-  "eternal_starlight:voidstone_slab",
-  "eternal_starlight:voidstone_stairs",
-  "eternal_starlight:voidstone_tile_slab",
-  "eternal_starlight:voidstone_tile_stairs",
-  "eternal_starlight:voidstone_tile_wall",
-  "eternal_starlight:voidstone_tiles",
-  "eternal_starlight:voidstone_wall"
+  "item:eternal_starlight:chiseled_voidstone",
+  "item:eternal_starlight:voidstone",
+  "item:eternal_starlight:voidstone_brick_slab",
+  "item:eternal_starlight:voidstone_brick_stairs",
+  "item:eternal_starlight:voidstone_brick_wall",
+  "item:eternal_starlight:voidstone_bricks",
+  "item:eternal_starlight:voidstone_slab",
+  "item:eternal_starlight:voidstone_stairs",
+  "item:eternal_starlight:voidstone_tile_slab",
+  "item:eternal_starlight:voidstone_tile_stairs",
+  "item:eternal_starlight:voidstone_tile_wall",
+  "item:eternal_starlight:voidstone_tiles",
+  "item:eternal_starlight:voidstone_wall"
  ]
 }

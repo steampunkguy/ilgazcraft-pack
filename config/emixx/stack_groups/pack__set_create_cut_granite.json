@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:cut_granite",
-  "create:cut_granite_brick_slab",
-  "create:cut_granite_brick_stairs",
-  "create:cut_granite_brick_wall",
-  "create:cut_granite_bricks",
-  "create:cut_granite_slab",
-  "create:cut_granite_stairs",
-  "create:cut_granite_wall",
-  "create:polished_cut_granite"
+  "item:create:cut_granite",
+  "item:create:cut_granite_brick_slab",
+  "item:create:cut_granite_brick_stairs",
+  "item:create:cut_granite_brick_wall",
+  "item:create:cut_granite_bricks",
+  "item:create:cut_granite_slab",
+  "item:create:cut_granite_stairs",
+  "item:create:cut_granite_wall",
+  "item:create:polished_cut_granite"
  ]
 }

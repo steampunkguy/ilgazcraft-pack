@@ -4,10 +4,10 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "cbc_enhanced_shells:disintegration_shell_mk1",
-  "cbc_enhanced_shells:disintegration_shell_mk2",
-  "cbc_enhanced_shells:disintegration_shell_mk3",
-  "cbc_enhanced_shells:disintegration_shell_mk4",
-  "cbc_enhanced_shells:disintegration_shell_mk5"
+  "item:cbc_enhanced_shells:disintegration_shell_mk1",
+  "item:cbc_enhanced_shells:disintegration_shell_mk2",
+  "item:cbc_enhanced_shells:disintegration_shell_mk3",
+  "item:cbc_enhanced_shells:disintegration_shell_mk4",
+  "item:cbc_enhanced_shells:disintegration_shell_mk5"
  ]
 }

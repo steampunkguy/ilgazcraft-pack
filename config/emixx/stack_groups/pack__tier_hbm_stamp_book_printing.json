@@ -4,13 +4,13 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "hbm:stamp_book_printing1",
-  "hbm:stamp_book_printing2",
-  "hbm:stamp_book_printing3",
-  "hbm:stamp_book_printing4",
-  "hbm:stamp_book_printing5",
-  "hbm:stamp_book_printing6",
-  "hbm:stamp_book_printing7",
-  "hbm:stamp_book_printing8"
+  "item:hbm:stamp_book_printing1",
+  "item:hbm:stamp_book_printing2",
+  "item:hbm:stamp_book_printing3",
+  "item:hbm:stamp_book_printing4",
+  "item:hbm:stamp_book_printing5",
+  "item:hbm:stamp_book_printing6",
+  "item:hbm:stamp_book_printing7",
+  "item:hbm:stamp_book_printing8"
  ]
 }

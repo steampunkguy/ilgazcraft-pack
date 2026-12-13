@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:vertical_soulwood_planks",
-  "malum:vertical_soulwood_planks_slab",
-  "malum:vertical_soulwood_planks_stairs"
+  "item:malum:vertical_soulwood_planks",
+  "item:malum:vertical_soulwood_planks_slab",
+  "item:malum:vertical_soulwood_planks_stairs"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "totemic:bald_eagle_spawn_egg",
-  "totemic:baykok_spawn_egg",
-  "totemic:buffalo_spawn_egg"
+  "item:totemic:bald_eagle_spawn_egg",
+  "item:totemic:baykok_spawn_egg",
+  "item:totemic:buffalo_spawn_egg"
  ]
 }

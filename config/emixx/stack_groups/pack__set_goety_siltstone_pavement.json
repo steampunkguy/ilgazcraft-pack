@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:siltstone_pavement",
-  "goety:siltstone_pavement_slab",
-  "goety:siltstone_pavement_stairs",
-  "goety:siltstone_pavement_wall"
+  "item:goety:siltstone_pavement",
+  "item:goety:siltstone_pavement_slab",
+  "item:goety:siltstone_pavement_stairs",
+  "item:goety:siltstone_pavement_wall"
  ]
 }

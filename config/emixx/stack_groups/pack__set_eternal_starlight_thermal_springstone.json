@@ -4,13 +4,13 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:thermal_springstone",
-  "eternal_starlight:thermal_springstone_brick_slab",
-  "eternal_starlight:thermal_springstone_brick_stairs",
-  "eternal_starlight:thermal_springstone_brick_wall",
-  "eternal_starlight:thermal_springstone_bricks",
-  "eternal_starlight:thermal_springstone_slab",
-  "eternal_starlight:thermal_springstone_stairs",
-  "eternal_starlight:thermal_springstone_wall"
+  "item:eternal_starlight:thermal_springstone",
+  "item:eternal_starlight:thermal_springstone_brick_slab",
+  "item:eternal_starlight:thermal_springstone_brick_stairs",
+  "item:eternal_starlight:thermal_springstone_brick_wall",
+  "item:eternal_starlight:thermal_springstone_bricks",
+  "item:eternal_starlight:thermal_springstone_slab",
+  "item:eternal_starlight:thermal_springstone_stairs",
+  "item:eternal_starlight:thermal_springstone_wall"
  ]
 }

@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "dndesires:cut_breccia",
-  "dndesires:cut_breccia_brick_slab",
-  "dndesires:cut_breccia_brick_stairs",
-  "dndesires:cut_breccia_brick_wall",
-  "dndesires:cut_breccia_bricks",
-  "dndesires:cut_breccia_slab",
-  "dndesires:cut_breccia_stairs",
-  "dndesires:cut_breccia_wall",
-  "dndesires:polished_cut_breccia"
+  "item:dndesires:cut_breccia",
+  "item:dndesires:cut_breccia_brick_slab",
+  "item:dndesires:cut_breccia_brick_stairs",
+  "item:dndesires:cut_breccia_brick_wall",
+  "item:dndesires:cut_breccia_bricks",
+  "item:dndesires:cut_breccia_slab",
+  "item:dndesires:cut_breccia_stairs",
+  "item:dndesires:cut_breccia_wall",
+  "item:dndesires:polished_cut_breccia"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goetyhostility:broken_nether_brick_tiles",
-  "goetyhostility:broken_nether_brick_tiles_slab",
-  "goetyhostility:broken_nether_brick_tiles_stairs",
-  "goetyhostility:broken_nether_brick_tiles_wall"
+  "item:goetyhostility:broken_nether_brick_tiles",
+  "item:goetyhostility:broken_nether_brick_tiles_slab",
+  "item:goetyhostility:broken_nether_brick_tiles_stairs",
+  "item:goetyhostility:broken_nether_brick_tiles_wall"
  ]
 }

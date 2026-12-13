@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:mossy_livingrock_bricks_slab",
-  "botania:mossy_livingrock_bricks_stairs",
-  "botania:mossy_livingrock_bricks_wall"
+  "item:botania:mossy_livingrock_bricks_slab",
+  "item:botania:mossy_livingrock_bricks_stairs",
+  "item:botania:mossy_livingrock_bricks_wall"
  ]
 }

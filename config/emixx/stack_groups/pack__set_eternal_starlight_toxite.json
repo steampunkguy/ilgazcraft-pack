@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:chiseled_toxite",
-  "eternal_starlight:toxite",
-  "eternal_starlight:toxite_brick_slab",
-  "eternal_starlight:toxite_brick_stairs",
-  "eternal_starlight:toxite_brick_wall",
-  "eternal_starlight:toxite_bricks",
-  "eternal_starlight:toxite_slab",
-  "eternal_starlight:toxite_stairs",
-  "eternal_starlight:toxite_wall"
+  "item:eternal_starlight:chiseled_toxite",
+  "item:eternal_starlight:toxite",
+  "item:eternal_starlight:toxite_brick_slab",
+  "item:eternal_starlight:toxite_brick_stairs",
+  "item:eternal_starlight:toxite_brick_wall",
+  "item:eternal_starlight:toxite_bricks",
+  "item:eternal_starlight:toxite_slab",
+  "item:eternal_starlight:toxite_stairs",
+  "item:eternal_starlight:toxite_wall"
  ]
 }

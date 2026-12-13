@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:virid_jadestone_bricks_slab",
-  "betterend:virid_jadestone_bricks_stairs",
-  "betterend:virid_jadestone_bricks_wall"
+  "item:betterend:virid_jadestone_bricks_slab",
+  "item:betterend:virid_jadestone_bricks_stairs",
+  "item:betterend:virid_jadestone_bricks_wall"
  ]
 }

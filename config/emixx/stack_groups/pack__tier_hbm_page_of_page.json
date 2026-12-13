@@ -4,13 +4,13 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "hbm:page_of_page1",
-  "hbm:page_of_page2",
-  "hbm:page_of_page3",
-  "hbm:page_of_page4",
-  "hbm:page_of_page5",
-  "hbm:page_of_page6",
-  "hbm:page_of_page7",
-  "hbm:page_of_page8"
+  "item:hbm:page_of_page1",
+  "item:hbm:page_of_page2",
+  "item:hbm:page_of_page3",
+  "item:hbm:page_of_page4",
+  "item:hbm:page_of_page5",
+  "item:hbm:page_of_page6",
+  "item:hbm:page_of_page7",
+  "item:hbm:page_of_page8"
  ]
 }

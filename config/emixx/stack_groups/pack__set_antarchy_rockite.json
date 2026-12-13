@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:rockite",
-  "antarchy:rockite_brick_slab",
-  "antarchy:rockite_brick_stairs",
-  "antarchy:rockite_brick_wall",
-  "antarchy:rockite_bricks",
-  "antarchy:rockite_pillar",
-  "antarchy:rockite_slab",
-  "antarchy:rockite_stairs",
-  "antarchy:rockite_wall"
+  "item:antarchy:rockite",
+  "item:antarchy:rockite_brick_slab",
+  "item:antarchy:rockite_brick_stairs",
+  "item:antarchy:rockite_brick_wall",
+  "item:antarchy:rockite_bricks",
+  "item:antarchy:rockite_pillar",
+  "item:antarchy:rockite_slab",
+  "item:antarchy:rockite_stairs",
+  "item:antarchy:rockite_wall"
  ]
 }

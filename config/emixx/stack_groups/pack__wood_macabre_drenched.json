@@ -4,12 +4,12 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "macabre:drenched_button",
-  "macabre:drenched_door",
-  "macabre:drenched_fence",
-  "macabre:drenched_planks",
-  "macabre:drenched_pressure_plate",
-  "macabre:drenched_stairs",
-  "macabre:drenched_trapdoor"
+  "item:macabre:drenched_button",
+  "item:macabre:drenched_door",
+  "item:macabre:drenched_fence",
+  "item:macabre:drenched_planks",
+  "item:macabre:drenched_pressure_plate",
+  "item:macabre:drenched_stairs",
+  "item:macabre:drenched_trapdoor"
  ]
 }

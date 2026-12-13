@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "ars_nouveau:gilded_sourcestone_mosaic",
-  "ars_nouveau:gilded_sourcestone_mosaic_slab",
-  "ars_nouveau:gilded_sourcestone_mosaic_stairs",
-  "ars_nouveau:smooth_gilded_sourcestone_mosaic"
+  "item:ars_nouveau:gilded_sourcestone_mosaic",
+  "item:ars_nouveau:gilded_sourcestone_mosaic_slab",
+  "item:ars_nouveau:gilded_sourcestone_mosaic_stairs",
+  "item:ars_nouveau:smooth_gilded_sourcestone_mosaic"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:lightstone_bricks",
-  "hbm:lightstone_bricks_chiseled",
-  "hbm:lightstone_bricks_slab",
-  "hbm:lightstone_bricks_stairs"
+  "item:hbm:lightstone_bricks",
+  "item:hbm:lightstone_bricks_chiseled",
+  "item:hbm:lightstone_bricks_slab",
+  "item:hbm:lightstone_bricks_stairs"
  ]
 }

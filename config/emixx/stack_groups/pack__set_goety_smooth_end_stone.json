@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:smooth_end_stone",
-  "goety:smooth_end_stone_fence",
-  "goety:smooth_end_stone_slab",
-  "goety:smooth_end_stone_stairs",
-  "goety:smooth_end_stone_wall"
+  "item:goety:smooth_end_stone",
+  "item:goety:smooth_end_stone_fence",
+  "item:goety:smooth_end_stone_slab",
+  "item:goety:smooth_end_stone_stairs",
+  "item:goety:smooth_end_stone_wall"
  ]
 }

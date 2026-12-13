@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "ae2:quartz_pillar",
-  "ae2:quartz_pillar_slab",
-  "ae2:quartz_pillar_stairs",
-  "ae2:quartz_pillar_wall"
+  "item:ae2:quartz_pillar",
+  "item:ae2:quartz_pillar_slab",
+  "item:ae2:quartz_pillar_stairs",
+  "item:ae2:quartz_pillar_wall"
  ]
 }

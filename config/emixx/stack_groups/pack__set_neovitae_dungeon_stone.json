@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "neovitae:dungeon_stone",
-  "neovitae:dungeon_stone_slab",
-  "neovitae:dungeon_stone_stairs",
-  "neovitae:dungeon_stone_wall"
+  "item:neovitae:dungeon_stone",
+  "item:neovitae:dungeon_stone_slab",
+  "item:neovitae:dungeon_stone_stairs",
+  "item:neovitae:dungeon_stone_wall"
  ]
 }

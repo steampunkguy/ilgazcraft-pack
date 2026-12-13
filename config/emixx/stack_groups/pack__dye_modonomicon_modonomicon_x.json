@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "modonomicon:modonomicon_blue",
-  "modonomicon:modonomicon_green",
-  "modonomicon:modonomicon_purple",
-  "modonomicon:modonomicon_red"
+  "item:modonomicon:modonomicon_blue",
+  "item:modonomicon:modonomicon_green",
+  "item:modonomicon:modonomicon_purple",
+  "item:modonomicon:modonomicon_red"
  ]
 }

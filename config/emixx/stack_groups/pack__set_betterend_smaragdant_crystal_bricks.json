@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:smaragdant_crystal_bricks_slab",
-  "betterend:smaragdant_crystal_bricks_stairs",
-  "betterend:smaragdant_crystal_bricks_wall"
+  "item:betterend:smaragdant_crystal_bricks_slab",
+  "item:betterend:smaragdant_crystal_bricks_stairs",
+  "item:betterend:smaragdant_crystal_bricks_wall"
  ]
 }

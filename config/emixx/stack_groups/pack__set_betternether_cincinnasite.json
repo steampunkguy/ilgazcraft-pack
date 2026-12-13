@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betternether:cincinnasite",
-  "betternether:cincinnasite_bricks",
-  "betternether:cincinnasite_button",
-  "betternether:cincinnasite_pillar",
-  "betternether:cincinnasite_slab",
-  "betternether:cincinnasite_stairs",
-  "betternether:cincinnasite_wall"
+  "item:betternether:cincinnasite",
+  "item:betternether:cincinnasite_bricks",
+  "item:betternether:cincinnasite_button",
+  "item:betternether:cincinnasite_pillar",
+  "item:betternether:cincinnasite_slab",
+  "item:betternether:cincinnasite_stairs",
+  "item:betternether:cincinnasite_wall"
  ]
 }

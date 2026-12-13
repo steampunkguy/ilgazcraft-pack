@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:cut_uranium",
-  "antarchy:cut_uranium_slab",
-  "antarchy:cut_uranium_stairs"
+  "item:antarchy:cut_uranium",
+  "item:antarchy:cut_uranium_slab",
+  "item:antarchy:cut_uranium_stairs"
  ]
 }

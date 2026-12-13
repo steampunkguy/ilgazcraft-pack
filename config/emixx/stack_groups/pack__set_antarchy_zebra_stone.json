@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:chiseled_zebra_stone",
-  "antarchy:zebra_stone",
-  "antarchy:zebra_stone_brick_slab",
-  "antarchy:zebra_stone_brick_stairs",
-  "antarchy:zebra_stone_brick_wall",
-  "antarchy:zebra_stone_bricks",
-  "antarchy:zebra_stone_pillar",
-  "antarchy:zebra_stone_slab",
-  "antarchy:zebra_stone_stairs",
-  "antarchy:zebra_stone_wall"
+  "item:antarchy:chiseled_zebra_stone",
+  "item:antarchy:zebra_stone",
+  "item:antarchy:zebra_stone_brick_slab",
+  "item:antarchy:zebra_stone_brick_stairs",
+  "item:antarchy:zebra_stone_brick_wall",
+  "item:antarchy:zebra_stone_bricks",
+  "item:antarchy:zebra_stone_pillar",
+  "item:antarchy:zebra_stone_slab",
+  "item:antarchy:zebra_stone_stairs",
+  "item:antarchy:zebra_stone_wall"
  ]
 }

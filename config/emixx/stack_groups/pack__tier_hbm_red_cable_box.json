@@ -4,10 +4,10 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "hbm:red_cable_box_0",
-  "hbm:red_cable_box_1",
-  "hbm:red_cable_box_2",
-  "hbm:red_cable_box_3",
-  "hbm:red_cable_box_4"
+  "item:hbm:red_cable_box_0",
+  "item:hbm:red_cable_box_1",
+  "item:hbm:red_cable_box_2",
+  "item:hbm:red_cable_box_3",
+  "item:hbm:red_cable_box_4"
  ]
 }

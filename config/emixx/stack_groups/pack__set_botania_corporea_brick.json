@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:corporea_brick",
-  "botania:corporea_brick_slab",
-  "botania:corporea_brick_stairs",
-  "botania:corporea_brick_wall"
+  "item:botania:corporea_brick",
+  "item:botania:corporea_brick_slab",
+  "item:botania:corporea_brick_stairs",
+  "item:botania:corporea_brick_wall"
  ]
 }

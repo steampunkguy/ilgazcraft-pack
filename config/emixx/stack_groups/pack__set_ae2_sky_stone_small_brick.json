@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "ae2:sky_stone_small_brick",
-  "ae2:sky_stone_small_brick_slab",
-  "ae2:sky_stone_small_brick_stairs",
-  "ae2:sky_stone_small_brick_wall"
+  "item:ae2:sky_stone_small_brick",
+  "item:ae2:sky_stone_small_brick_slab",
+  "item:ae2:sky_stone_small_brick_stairs",
+  "item:ae2:sky_stone_small_brick_wall"
  ]
 }

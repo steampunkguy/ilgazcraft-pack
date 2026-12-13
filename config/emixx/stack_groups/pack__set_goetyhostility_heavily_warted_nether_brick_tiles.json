@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goetyhostility:heavily_warted_nether_brick_tiles",
-  "goetyhostility:heavily_warted_nether_brick_tiles_slab",
-  "goetyhostility:heavily_warted_nether_brick_tiles_stairs",
-  "goetyhostility:heavily_warted_nether_brick_tiles_wall"
+  "item:goetyhostility:heavily_warted_nether_brick_tiles",
+  "item:goetyhostility:heavily_warted_nether_brick_tiles_slab",
+  "item:goetyhostility:heavily_warted_nether_brick_tiles_stairs",
+  "item:goetyhostility:heavily_warted_nether_brick_tiles_wall"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "cataclysm:polished_obsidian",
-  "cataclysm:polished_obsidian_slab",
-  "cataclysm:polished_obsidian_stairs",
-  "cataclysm:polished_obsidian_wall"
+  "item:cataclysm:polished_obsidian",
+  "item:cataclysm:polished_obsidian_slab",
+  "item:cataclysm:polished_obsidian_stairs",
+  "item:cataclysm:polished_obsidian_wall"
  ]
 }

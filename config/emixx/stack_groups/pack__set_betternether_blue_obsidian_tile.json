@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betternether:blue_obsidian_tile",
-  "betternether:blue_obsidian_tile_slab",
-  "betternether:blue_obsidian_tile_stairs"
+  "item:betternether:blue_obsidian_tile",
+  "item:betternether:blue_obsidian_tile_slab",
+  "item:betternether:blue_obsidian_tile_stairs"
  ]
 }

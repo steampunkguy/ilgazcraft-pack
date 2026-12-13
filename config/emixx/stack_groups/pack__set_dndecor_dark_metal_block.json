@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "dndecor:dark_metal_block",
-  "dndecor:dark_metal_block_slab",
-  "dndecor:dark_metal_block_stairs"
+  "item:dndecor:dark_metal_block",
+  "item:dndecor:dark_metal_block_slab",
+  "item:dndecor:dark_metal_block_stairs"
  ]
 }

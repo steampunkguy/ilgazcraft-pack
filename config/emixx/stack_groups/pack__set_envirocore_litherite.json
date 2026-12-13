@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:litherite",
-  "envirocore:litherite_brick_slab",
-  "envirocore:litherite_brick_stairs",
-  "envirocore:litherite_brick_wall",
-  "envirocore:litherite_polished",
-  "envirocore:litherite_slab",
-  "envirocore:litherite_stairs",
-  "envirocore:litherite_tile_slab",
-  "envirocore:litherite_tile_stairs",
-  "envirocore:litherite_wall"
+  "item:envirocore:litherite",
+  "item:envirocore:litherite_brick_slab",
+  "item:envirocore:litherite_brick_stairs",
+  "item:envirocore:litherite_brick_wall",
+  "item:envirocore:litherite_polished",
+  "item:envirocore:litherite_slab",
+  "item:envirocore:litherite_stairs",
+  "item:envirocore:litherite_tile_slab",
+  "item:envirocore:litherite_tile_stairs",
+  "item:envirocore:litherite_wall"
  ]
 }

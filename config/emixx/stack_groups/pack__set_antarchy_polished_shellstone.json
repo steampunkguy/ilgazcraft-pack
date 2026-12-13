@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:polished_shellstone",
-  "antarchy:polished_shellstone_slab",
-  "antarchy:polished_shellstone_stairs",
-  "antarchy:polished_shellstone_wall"
+  "item:antarchy:polished_shellstone",
+  "item:antarchy:polished_shellstone_slab",
+  "item:antarchy:polished_shellstone_stairs",
+  "item:antarchy:polished_shellstone_wall"
  ]
 }

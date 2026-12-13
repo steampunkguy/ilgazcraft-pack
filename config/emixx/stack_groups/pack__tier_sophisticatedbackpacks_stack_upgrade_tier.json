@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "sophisticatedbackpacks:stack_upgrade_tier_1",
-  "sophisticatedbackpacks:stack_upgrade_tier_2",
-  "sophisticatedbackpacks:stack_upgrade_tier_3",
-  "sophisticatedbackpacks:stack_upgrade_tier_4"
+  "item:sophisticatedbackpacks:stack_upgrade_tier_1",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_2",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_3",
+  "item:sophisticatedbackpacks:stack_upgrade_tier_4"
  ]
 }

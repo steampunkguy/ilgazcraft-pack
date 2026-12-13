@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:chiseled_sandstone",
-  "minecraft:cut_sandstone",
-  "minecraft:sandstone",
-  "minecraft:sandstone_slab",
-  "minecraft:sandstone_stairs",
-  "minecraft:sandstone_wall",
-  "minecraft:smooth_sandstone"
+  "item:minecraft:chiseled_sandstone",
+  "item:minecraft:cut_sandstone",
+  "item:minecraft:sandstone",
+  "item:minecraft:sandstone_slab",
+  "item:minecraft:sandstone_stairs",
+  "item:minecraft:sandstone_wall",
+  "item:minecraft:smooth_sandstone"
  ]
 }

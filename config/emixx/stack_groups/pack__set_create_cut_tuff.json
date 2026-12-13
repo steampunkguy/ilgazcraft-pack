@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:cut_tuff",
-  "create:cut_tuff_brick_slab",
-  "create:cut_tuff_brick_stairs",
-  "create:cut_tuff_brick_wall",
-  "create:cut_tuff_bricks",
-  "create:cut_tuff_slab",
-  "create:cut_tuff_stairs",
-  "create:cut_tuff_wall",
-  "create:polished_cut_tuff"
+  "item:create:cut_tuff",
+  "item:create:cut_tuff_brick_slab",
+  "item:create:cut_tuff_brick_stairs",
+  "item:create:cut_tuff_brick_wall",
+  "item:create:cut_tuff_bricks",
+  "item:create:cut_tuff_slab",
+  "item:create:cut_tuff_stairs",
+  "item:create:cut_tuff_wall",
+  "item:create:polished_cut_tuff"
  ]
 }

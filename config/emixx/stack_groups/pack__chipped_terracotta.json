@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:chiseled_terracotta",
-  "chipped:circular_terracotta",
-  "chipped:crossed_terracotta",
-  "chipped:curled_terracotta",
-  "chipped:cut_terracotta",
-  "chipped:decorated_terracotta",
-  "chipped:hexagonical_terracotta",
-  "chipped:inscribed_terracotta",
-  "chipped:layered_terracotta",
-  "chipped:starry_terracotta",
-  "chipped:triangular_terracotta"
+  "item:chipped:chiseled_terracotta",
+  "item:chipped:circular_terracotta",
+  "item:chipped:crossed_terracotta",
+  "item:chipped:curled_terracotta",
+  "item:chipped:cut_terracotta",
+  "item:chipped:decorated_terracotta",
+  "item:chipped:hexagonical_terracotta",
+  "item:chipped:inscribed_terracotta",
+  "item:chipped:layered_terracotta",
+  "item:chipped:starry_terracotta",
+  "item:chipped:triangular_terracotta"
  ]
 }

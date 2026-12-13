@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:aethium_brick_small",
-  "envirocore:aethium_brick_small_slab",
-  "envirocore:aethium_brick_small_stairs",
-  "envirocore:aethium_brick_small_wall"
+  "item:envirocore:aethium_brick_small",
+  "item:envirocore:aethium_brick_small_slab",
+  "item:envirocore:aethium_brick_small_stairs",
+  "item:envirocore:aethium_brick_small_wall"
  ]
 }

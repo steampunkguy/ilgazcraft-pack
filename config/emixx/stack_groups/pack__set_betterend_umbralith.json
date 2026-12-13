@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:umbralith",
-  "betterend:umbralith_bricks",
-  "betterend:umbralith_button",
-  "betterend:umbralith_pillar",
-  "betterend:umbralith_polished",
-  "betterend:umbralith_slab",
-  "betterend:umbralith_stairs",
-  "betterend:umbralith_tiles",
-  "betterend:umbralith_wall"
+  "item:betterend:umbralith",
+  "item:betterend:umbralith_bricks",
+  "item:betterend:umbralith_button",
+  "item:betterend:umbralith_pillar",
+  "item:betterend:umbralith_polished",
+  "item:betterend:umbralith_slab",
+  "item:betterend:umbralith_stairs",
+  "item:betterend:umbralith_tiles",
+  "item:betterend:umbralith_wall"
  ]
 }

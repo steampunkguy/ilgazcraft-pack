@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "hbm:ingot_pu238",
-  "hbm:ingot_pu239",
-  "hbm:ingot_pu240",
-  "hbm:ingot_pu241"
+  "item:hbm:ingot_pu238",
+  "item:hbm:ingot_pu239",
+  "item:hbm:ingot_pu240",
+  "item:hbm:ingot_pu241"
  ]
 }

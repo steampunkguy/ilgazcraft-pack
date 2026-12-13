@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:snowy_cobbled_siltstone",
-  "goety:snowy_cobbled_siltstone_slab",
-  "goety:snowy_cobbled_siltstone_stairs",
-  "goety:snowy_cobbled_siltstone_wall"
+  "item:goety:snowy_cobbled_siltstone",
+  "item:goety:snowy_cobbled_siltstone_slab",
+  "item:goety:snowy_cobbled_siltstone_stairs",
+  "item:goety:snowy_cobbled_siltstone_wall"
  ]
 }

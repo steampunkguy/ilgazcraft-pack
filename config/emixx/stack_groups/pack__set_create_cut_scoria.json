@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:cut_scoria",
-  "create:cut_scoria_brick_slab",
-  "create:cut_scoria_brick_stairs",
-  "create:cut_scoria_brick_wall",
-  "create:cut_scoria_bricks",
-  "create:cut_scoria_slab",
-  "create:cut_scoria_stairs",
-  "create:cut_scoria_wall",
-  "create:polished_cut_scoria"
+  "item:create:cut_scoria",
+  "item:create:cut_scoria_brick_slab",
+  "item:create:cut_scoria_brick_stairs",
+  "item:create:cut_scoria_brick_wall",
+  "item:create:cut_scoria_bricks",
+  "item:create:cut_scoria_slab",
+  "item:create:cut_scoria_stairs",
+  "item:create:cut_scoria_wall",
+  "item:create:polished_cut_scoria"
  ]
 }

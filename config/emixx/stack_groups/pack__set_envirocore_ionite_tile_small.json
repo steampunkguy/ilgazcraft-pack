@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:ionite_tile_small",
-  "envirocore:ionite_tile_small_slab",
-  "envirocore:ionite_tile_small_stairs"
+  "item:envirocore:ionite_tile_small",
+  "item:envirocore:ionite_tile_small_slab",
+  "item:envirocore:ionite_tile_small_stairs"
  ]
 }

@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:cobbled_siltstone",
-  "goety:cobbled_siltstone_slab",
-  "goety:cobbled_siltstone_stairs",
-  "goety:cobbled_siltstone_wall",
-  "goety:mossy_cobbled_siltstone"
+  "item:goety:cobbled_siltstone",
+  "item:goety:cobbled_siltstone_slab",
+  "item:goety:cobbled_siltstone_stairs",
+  "item:goety:cobbled_siltstone_wall",
+  "item:goety:mossy_cobbled_siltstone"
  ]
 }

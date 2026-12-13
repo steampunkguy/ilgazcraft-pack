@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:chiseled_polished_blackstone",
-  "minecraft:polished_blackstone_brick_slab",
-  "minecraft:polished_blackstone_brick_stairs",
-  "minecraft:polished_blackstone_brick_wall",
-  "minecraft:polished_blackstone_bricks",
-  "minecraft:polished_blackstone_button",
-  "minecraft:polished_blackstone_pressure_plate",
-  "minecraft:polished_blackstone_slab",
-  "minecraft:polished_blackstone_stairs",
-  "minecraft:polished_blackstone_wall"
+  "item:minecraft:chiseled_polished_blackstone",
+  "item:minecraft:polished_blackstone_brick_slab",
+  "item:minecraft:polished_blackstone_brick_stairs",
+  "item:minecraft:polished_blackstone_brick_wall",
+  "item:minecraft:polished_blackstone_bricks",
+  "item:minecraft:polished_blackstone_button",
+  "item:minecraft:polished_blackstone_pressure_plate",
+  "item:minecraft:polished_blackstone_slab",
+  "item:minecraft:polished_blackstone_stairs",
+  "item:minecraft:polished_blackstone_wall"
  ]
 }

@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:erodium",
-  "envirocore:erodium_brick_slab",
-  "envirocore:erodium_brick_stairs",
-  "envirocore:erodium_brick_wall",
-  "envirocore:erodium_polished",
-  "envirocore:erodium_slab",
-  "envirocore:erodium_stairs",
-  "envirocore:erodium_tile_slab",
-  "envirocore:erodium_tile_stairs",
-  "envirocore:erodium_wall"
+  "item:envirocore:erodium",
+  "item:envirocore:erodium_brick_slab",
+  "item:envirocore:erodium_brick_stairs",
+  "item:envirocore:erodium_brick_wall",
+  "item:envirocore:erodium_polished",
+  "item:envirocore:erodium_slab",
+  "item:envirocore:erodium_stairs",
+  "item:envirocore:erodium_tile_slab",
+  "item:envirocore:erodium_tile_stairs",
+  "item:envirocore:erodium_wall"
  ]
 }

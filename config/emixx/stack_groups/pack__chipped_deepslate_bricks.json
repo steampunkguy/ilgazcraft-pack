@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:cracked_disordered_deepslate_bricks",
-  "chipped:edged_deepslate_bricks",
-  "chipped:etched_deepslate_bricks",
-  "chipped:massive_deepslate_bricks",
-  "chipped:pillar_deepslate_bricks",
-  "chipped:rounded_deepslate_bricks",
-  "chipped:small_deepslate_bricks",
-  "chipped:stacked_deepslate_bricks",
-  "chipped:tiny_deepslate_bricks",
-  "chipped:tiny_layered_deepslate_bricks",
-  "chipped:vertical_disordered_deepslate_bricks"
+  "item:chipped:cracked_disordered_deepslate_bricks",
+  "item:chipped:edged_deepslate_bricks",
+  "item:chipped:etched_deepslate_bricks",
+  "item:chipped:massive_deepslate_bricks",
+  "item:chipped:pillar_deepslate_bricks",
+  "item:chipped:rounded_deepslate_bricks",
+  "item:chipped:small_deepslate_bricks",
+  "item:chipped:stacked_deepslate_bricks",
+  "item:chipped:tiny_deepslate_bricks",
+  "item:chipped:tiny_layered_deepslate_bricks",
+  "item:chipped:vertical_disordered_deepslate_bricks"
  ]
 }

@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:chiseled_radianite",
-  "eternal_starlight:radianite",
-  "eternal_starlight:radianite_brick_slab",
-  "eternal_starlight:radianite_brick_stairs",
-  "eternal_starlight:radianite_brick_wall",
-  "eternal_starlight:radianite_bricks",
-  "eternal_starlight:radianite_pillar",
-  "eternal_starlight:radianite_slab",
-  "eternal_starlight:radianite_stairs",
-  "eternal_starlight:radianite_wall"
+  "item:eternal_starlight:chiseled_radianite",
+  "item:eternal_starlight:radianite",
+  "item:eternal_starlight:radianite_brick_slab",
+  "item:eternal_starlight:radianite_brick_stairs",
+  "item:eternal_starlight:radianite_brick_wall",
+  "item:eternal_starlight:radianite_bricks",
+  "item:eternal_starlight:radianite_pillar",
+  "item:eternal_starlight:radianite_slab",
+  "item:eternal_starlight:radianite_stairs",
+  "item:eternal_starlight:radianite_wall"
  ]
 }

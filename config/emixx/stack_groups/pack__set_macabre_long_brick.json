@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "macabre:cracked_long_brick",
-  "macabre:long_brick",
-  "macabre:long_brick_slab",
-  "macabre:long_brick_stairs"
+  "item:macabre:cracked_long_brick",
+  "item:macabre:long_brick",
+  "item:macabre:long_brick_slab",
+  "item:macabre:long_brick_stairs"
  ]
 }

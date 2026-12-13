@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betternether:roof_tile_cincinnasite",
-  "betternether:roof_tile_cincinnasite_slab",
-  "betternether:roof_tile_cincinnasite_stairs"
+  "item:betternether:roof_tile_cincinnasite",
+  "item:betternether:roof_tile_cincinnasite_slab",
+  "item:betternether:roof_tile_cincinnasite_stairs"
  ]
 }

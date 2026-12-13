@@ -4,19 +4,19 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "undergarden:depthrock",
-  "undergarden:depthrock_brick_slab",
-  "undergarden:depthrock_brick_stairs",
-  "undergarden:depthrock_brick_wall",
-  "undergarden:depthrock_bricks",
-  "undergarden:depthrock_button",
-  "undergarden:depthrock_pressure_plate",
-  "undergarden:depthrock_slab",
-  "undergarden:depthrock_stairs",
-  "undergarden:depthrock_tile_slab",
-  "undergarden:depthrock_tile_stairs",
-  "undergarden:depthrock_tiles",
-  "undergarden:depthrock_wall",
-  "undergarden:polished_depthrock"
+  "item:undergarden:depthrock",
+  "item:undergarden:depthrock_brick_slab",
+  "item:undergarden:depthrock_brick_stairs",
+  "item:undergarden:depthrock_brick_wall",
+  "item:undergarden:depthrock_bricks",
+  "item:undergarden:depthrock_button",
+  "item:undergarden:depthrock_pressure_plate",
+  "item:undergarden:depthrock_slab",
+  "item:undergarden:depthrock_stairs",
+  "item:undergarden:depthrock_tile_slab",
+  "item:undergarden:depthrock_tile_stairs",
+  "item:undergarden:depthrock_tiles",
+  "item:undergarden:depthrock_wall",
+  "item:undergarden:polished_depthrock"
  ]
 }

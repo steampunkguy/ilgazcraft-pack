@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "alexscaves:smooth_bone",
-  "alexscaves:smooth_bone_slab",
-  "alexscaves:smooth_bone_stairs",
-  "alexscaves:smooth_bone_wall"
+  "item:alexscaves:smooth_bone",
+  "item:alexscaves:smooth_bone_slab",
+  "item:alexscaves:smooth_bone_stairs",
+  "item:alexscaves:smooth_bone_wall"
  ]
 }

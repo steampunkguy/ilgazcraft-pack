@@ -4,16 +4,16 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "goety_invaded:alchemist_servant_spawn_egg",
-  "goety_invaded:archivist_servant_spawn_egg",
-  "goety_invaded:basher_servant_spawn_egg",
-  "goety_invaded:firecaller_servant_spawn_egg",
-  "goety_invaded:inquisitor_servant_spawn_egg",
-  "goety_invaded:invoker_servant_spawn_egg",
-  "goety_invaded:marauder_servant_spawn_egg",
-  "goety_invaded:necromancer_servant_spawn_egg",
-  "goety_invaded:provoker_servant_spawn_egg",
-  "goety_invaded:sorcerer_servant_spawn_egg",
-  "goety_invaded:surrendered_servant_spawn_egg"
+  "item:goety_invaded:alchemist_servant_spawn_egg",
+  "item:goety_invaded:archivist_servant_spawn_egg",
+  "item:goety_invaded:basher_servant_spawn_egg",
+  "item:goety_invaded:firecaller_servant_spawn_egg",
+  "item:goety_invaded:inquisitor_servant_spawn_egg",
+  "item:goety_invaded:invoker_servant_spawn_egg",
+  "item:goety_invaded:marauder_servant_spawn_egg",
+  "item:goety_invaded:necromancer_servant_spawn_egg",
+  "item:goety_invaded:provoker_servant_spawn_egg",
+  "item:goety_invaded:sorcerer_servant_spawn_egg",
+  "item:goety_invaded:surrendered_servant_spawn_egg"
  ]
 }

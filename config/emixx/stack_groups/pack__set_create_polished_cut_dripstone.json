@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:polished_cut_dripstone_slab",
-  "create:polished_cut_dripstone_stairs",
-  "create:polished_cut_dripstone_wall"
+  "item:create:polished_cut_dripstone_slab",
+  "item:create:polished_cut_dripstone_stairs",
+  "item:create:polished_cut_dripstone_wall"
  ]
 }

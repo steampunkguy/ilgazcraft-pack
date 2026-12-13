@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:chiseled_tidestone",
-  "antarchy:tidestone",
-  "antarchy:tidestone_brick_slab",
-  "antarchy:tidestone_brick_stairs",
-  "antarchy:tidestone_brick_wall",
-  "antarchy:tidestone_bricks",
-  "antarchy:tidestone_pillar",
-  "antarchy:tidestone_slab",
-  "antarchy:tidestone_stairs",
-  "antarchy:tidestone_wall"
+  "item:antarchy:chiseled_tidestone",
+  "item:antarchy:tidestone",
+  "item:antarchy:tidestone_brick_slab",
+  "item:antarchy:tidestone_brick_stairs",
+  "item:antarchy:tidestone_brick_wall",
+  "item:antarchy:tidestone_bricks",
+  "item:antarchy:tidestone_pillar",
+  "item:antarchy:tidestone_slab",
+  "item:antarchy:tidestone_stairs",
+  "item:antarchy:tidestone_wall"
  ]
 }

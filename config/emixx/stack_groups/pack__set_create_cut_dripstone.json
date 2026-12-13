@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:cut_dripstone",
-  "create:cut_dripstone_brick_slab",
-  "create:cut_dripstone_brick_stairs",
-  "create:cut_dripstone_brick_wall",
-  "create:cut_dripstone_bricks",
-  "create:cut_dripstone_slab",
-  "create:cut_dripstone_stairs",
-  "create:cut_dripstone_wall",
-  "create:polished_cut_dripstone"
+  "item:create:cut_dripstone",
+  "item:create:cut_dripstone_brick_slab",
+  "item:create:cut_dripstone_brick_stairs",
+  "item:create:cut_dripstone_brick_wall",
+  "item:create:cut_dripstone_bricks",
+  "item:create:cut_dripstone_slab",
+  "item:create:cut_dripstone_stairs",
+  "item:create:cut_dripstone_wall",
+  "item:create:polished_cut_dripstone"
  ]
 }

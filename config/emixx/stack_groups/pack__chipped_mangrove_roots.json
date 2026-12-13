@@ -4,11 +4,11 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:blue_mangrove_roots",
-  "chipped:crimson_mangrove_roots",
-  "chipped:flowery_mangrove_roots",
-  "chipped:leafy_mangrove_roots",
-  "chipped:lush_mangrove_roots",
-  "chipped:thin_mangrove_roots"
+  "item:chipped:blue_mangrove_roots",
+  "item:chipped:crimson_mangrove_roots",
+  "item:chipped:flowery_mangrove_roots",
+  "item:chipped:leafy_mangrove_roots",
+  "item:chipped:lush_mangrove_roots",
+  "item:chipped:thin_mangrove_roots"
  ]
 }

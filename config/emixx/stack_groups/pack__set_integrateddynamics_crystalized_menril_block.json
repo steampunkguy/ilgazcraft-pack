@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "integrateddynamics:crystalized_menril_block",
-  "integrateddynamics:crystalized_menril_block_slab",
-  "integrateddynamics:crystalized_menril_block_stairs"
+  "item:integrateddynamics:crystalized_menril_block",
+  "item:integrateddynamics:crystalized_menril_block_slab",
+  "item:integrateddynamics:crystalized_menril_block_stairs"
  ]
 }

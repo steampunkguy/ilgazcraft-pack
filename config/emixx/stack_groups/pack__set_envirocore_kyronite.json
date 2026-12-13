@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:kyronite",
-  "envirocore:kyronite_brick_slab",
-  "envirocore:kyronite_brick_stairs",
-  "envirocore:kyronite_brick_wall",
-  "envirocore:kyronite_polished",
-  "envirocore:kyronite_slab",
-  "envirocore:kyronite_stairs",
-  "envirocore:kyronite_tile_slab",
-  "envirocore:kyronite_tile_stairs",
-  "envirocore:kyronite_wall"
+  "item:envirocore:kyronite",
+  "item:envirocore:kyronite_brick_slab",
+  "item:envirocore:kyronite_brick_stairs",
+  "item:envirocore:kyronite_brick_wall",
+  "item:envirocore:kyronite_polished",
+  "item:envirocore:kyronite_slab",
+  "item:envirocore:kyronite_stairs",
+  "item:envirocore:kyronite_tile_slab",
+  "item:envirocore:kyronite_tile_stairs",
+  "item:envirocore:kyronite_wall"
  ]
 }

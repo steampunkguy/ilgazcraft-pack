@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "atmospheric:chiseled_peach_travertine",
-  "atmospheric:cut_peach_travertine",
-  "atmospheric:peach_travertine",
-  "atmospheric:peach_travertine_slab",
-  "atmospheric:peach_travertine_stairs",
-  "atmospheric:peach_travertine_wall"
+  "item:atmospheric:chiseled_peach_travertine",
+  "item:atmospheric:cut_peach_travertine",
+  "item:atmospheric:peach_travertine",
+  "item:atmospheric:peach_travertine_slab",
+  "item:atmospheric:peach_travertine_stairs",
+  "item:atmospheric:peach_travertine_wall"
  ]
 }

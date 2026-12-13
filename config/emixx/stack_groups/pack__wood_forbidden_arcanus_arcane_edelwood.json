@@ -4,8 +4,8 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "forbidden_arcanus:arcane_edelwood_door",
-  "forbidden_arcanus:arcane_edelwood_planks",
-  "forbidden_arcanus:arcane_edelwood_trapdoor"
+  "item:forbidden_arcanus:arcane_edelwood_door",
+  "item:forbidden_arcanus:arcane_edelwood_planks",
+  "item:forbidden_arcanus:arcane_edelwood_trapdoor"
  ]
 }

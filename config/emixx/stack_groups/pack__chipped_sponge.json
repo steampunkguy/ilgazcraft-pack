@@ -4,12 +4,12 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bulby_sponge",
-  "chipped:fine_sponge",
-  "chipped:giant_sponge",
-  "chipped:lush_sponge",
-  "chipped:old_sponge",
-  "chipped:smooth_sponge",
-  "chipped:soft_sponge"
+  "item:chipped:bulby_sponge",
+  "item:chipped:fine_sponge",
+  "item:chipped:giant_sponge",
+  "item:chipped:lush_sponge",
+  "item:chipped:old_sponge",
+  "item:chipped:smooth_sponge",
+  "item:chipped:soft_sponge"
  ]
 }

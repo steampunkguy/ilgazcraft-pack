@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "minecraft:orange_tulip",
-  "minecraft:pink_tulip",
-  "minecraft:red_tulip",
-  "minecraft:white_tulip"
+  "item:minecraft:orange_tulip",
+  "item:minecraft:pink_tulip",
+  "item:minecraft:red_tulip",
+  "item:minecraft:white_tulip"
  ]
 }

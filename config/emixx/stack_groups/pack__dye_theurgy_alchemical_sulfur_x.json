@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "theurgy:alchemical_sulfur_lime",
-  "theurgy:alchemical_sulfur_orange",
-  "theurgy:alchemical_sulfur_red",
-  "theurgy:alchemical_sulfur_silver"
+  "item:theurgy:alchemical_sulfur_lime",
+  "item:theurgy:alchemical_sulfur_orange",
+  "item:theurgy:alchemical_sulfur_red",
+  "item:theurgy:alchemical_sulfur_silver"
  ]
 }

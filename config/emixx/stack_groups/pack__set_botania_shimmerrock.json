@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:shimmerrock",
-  "botania:shimmerrock_slab",
-  "botania:shimmerrock_stairs"
+  "item:botania:shimmerrock",
+  "item:botania:shimmerrock_slab",
+  "item:botania:shimmerrock_stairs"
  ]
 }

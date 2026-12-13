@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:xerothium",
-  "envirocore:xerothium_brick_slab",
-  "envirocore:xerothium_brick_stairs",
-  "envirocore:xerothium_brick_wall",
-  "envirocore:xerothium_polished",
-  "envirocore:xerothium_slab",
-  "envirocore:xerothium_stairs",
-  "envirocore:xerothium_tile_slab",
-  "envirocore:xerothium_tile_stairs",
-  "envirocore:xerothium_wall"
+  "item:envirocore:xerothium",
+  "item:envirocore:xerothium_brick_slab",
+  "item:envirocore:xerothium_brick_stairs",
+  "item:envirocore:xerothium_brick_wall",
+  "item:envirocore:xerothium_polished",
+  "item:envirocore:xerothium_slab",
+  "item:envirocore:xerothium_stairs",
+  "item:envirocore:xerothium_tile_slab",
+  "item:envirocore:xerothium_tile_stairs",
+  "item:envirocore:xerothium_wall"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:brick_concrete_broken",
-  "hbm:brick_concrete_broken_slab",
-  "hbm:brick_concrete_broken_stairs"
+  "item:hbm:brick_concrete_broken",
+  "item:hbm:brick_concrete_broken_slab",
+  "item:hbm:brick_concrete_broken_stairs"
  ]
 }

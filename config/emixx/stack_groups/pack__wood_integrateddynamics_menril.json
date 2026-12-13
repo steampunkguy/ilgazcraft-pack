@@ -4,14 +4,14 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "integrateddynamics:menril_door",
-  "integrateddynamics:menril_fence",
-  "integrateddynamics:menril_fence_gate",
-  "integrateddynamics:menril_leaves",
-  "integrateddynamics:menril_log",
-  "integrateddynamics:menril_planks",
-  "integrateddynamics:menril_sapling",
-  "integrateddynamics:menril_slab",
-  "integrateddynamics:menril_wood"
+  "item:integrateddynamics:menril_door",
+  "item:integrateddynamics:menril_fence",
+  "item:integrateddynamics:menril_fence_gate",
+  "item:integrateddynamics:menril_leaves",
+  "item:integrateddynamics:menril_log",
+  "item:integrateddynamics:menril_planks",
+  "item:integrateddynamics:menril_sapling",
+  "item:integrateddynamics:menril_slab",
+  "item:integrateddynamics:menril_wood"
  ]
 }

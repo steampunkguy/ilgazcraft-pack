@@ -4,16 +4,16 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:broodstone",
-  "antarchy:broodstone_brick_slab",
-  "antarchy:broodstone_brick_stairs",
-  "antarchy:broodstone_brick_wall",
-  "antarchy:broodstone_bricks",
-  "antarchy:broodstone_pillar",
-  "antarchy:broodstone_slab",
-  "antarchy:broodstone_stairs",
-  "antarchy:broodstone_wall",
-  "antarchy:chiseled_broodstone",
-  "antarchy:polished_broodstone"
+  "item:antarchy:broodstone",
+  "item:antarchy:broodstone_brick_slab",
+  "item:antarchy:broodstone_brick_stairs",
+  "item:antarchy:broodstone_brick_wall",
+  "item:antarchy:broodstone_bricks",
+  "item:antarchy:broodstone_pillar",
+  "item:antarchy:broodstone_slab",
+  "item:antarchy:broodstone_stairs",
+  "item:antarchy:broodstone_wall",
+  "item:antarchy:chiseled_broodstone",
+  "item:antarchy:polished_broodstone"
  ]
 }

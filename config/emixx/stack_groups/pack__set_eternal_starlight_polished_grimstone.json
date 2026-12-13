@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:polished_grimstone_slab",
-  "eternal_starlight:polished_grimstone_stairs",
-  "eternal_starlight:polished_grimstone_tile_slab",
-  "eternal_starlight:polished_grimstone_tile_stairs",
-  "eternal_starlight:polished_grimstone_tile_wall",
-  "eternal_starlight:polished_grimstone_tiles",
-  "eternal_starlight:polished_grimstone_wall"
+  "item:eternal_starlight:polished_grimstone_slab",
+  "item:eternal_starlight:polished_grimstone_stairs",
+  "item:eternal_starlight:polished_grimstone_tile_slab",
+  "item:eternal_starlight:polished_grimstone_tile_stairs",
+  "item:eternal_starlight:polished_grimstone_tile_wall",
+  "item:eternal_starlight:polished_grimstone_tiles",
+  "item:eternal_starlight:polished_grimstone_wall"
  ]
 }

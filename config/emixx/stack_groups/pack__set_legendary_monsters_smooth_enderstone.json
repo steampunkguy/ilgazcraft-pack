@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "legendary_monsters:smooth_enderstone_slab",
-  "legendary_monsters:smooth_enderstone_stairs",
-  "legendary_monsters:smooth_enderstone_wall"
+  "item:legendary_monsters:smooth_enderstone_slab",
+  "item:legendary_monsters:smooth_enderstone_stairs",
+  "item:legendary_monsters:smooth_enderstone_wall"
  ]
 }

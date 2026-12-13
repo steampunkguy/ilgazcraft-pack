@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "embers:ashen_tile",
-  "embers:ashen_tile_slab",
-  "embers:ashen_tile_stairs",
-  "embers:ashen_tile_wall"
+  "item:embers:ashen_tile",
+  "item:embers:ashen_tile_slab",
+  "item:embers:ashen_tile_stairs",
+  "item:embers:ashen_tile_wall"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "supplementaries:blackstone_tile",
-  "supplementaries:blackstone_tile_slab",
-  "supplementaries:blackstone_tile_stairs",
-  "supplementaries:blackstone_tile_wall"
+  "item:supplementaries:blackstone_tile",
+  "item:supplementaries:blackstone_tile_slab",
+  "item:supplementaries:blackstone_tile_stairs",
+  "item:supplementaries:blackstone_tile_wall"
  ]
 }

@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "legendary_monsters:enderstone",
-  "legendary_monsters:enderstone_brick_slab",
-  "legendary_monsters:enderstone_brick_stairs",
-  "legendary_monsters:enderstone_brick_wall",
-  "legendary_monsters:enderstone_bricks",
-  "legendary_monsters:enderstone_pillar",
-  "legendary_monsters:enderstone_slab",
-  "legendary_monsters:enderstone_stairs",
-  "legendary_monsters:enderstone_wall",
-  "legendary_monsters:smooth_enderstone"
+  "item:legendary_monsters:enderstone",
+  "item:legendary_monsters:enderstone_brick_slab",
+  "item:legendary_monsters:enderstone_brick_stairs",
+  "item:legendary_monsters:enderstone_brick_wall",
+  "item:legendary_monsters:enderstone_bricks",
+  "item:legendary_monsters:enderstone_pillar",
+  "item:legendary_monsters:enderstone_slab",
+  "item:legendary_monsters:enderstone_stairs",
+  "item:legendary_monsters:enderstone_wall",
+  "item:legendary_monsters:smooth_enderstone"
  ]
 }

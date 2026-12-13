@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "createdeco:blue_andesite_lamp",
-  "createdeco:green_andesite_lamp",
-  "createdeco:red_andesite_lamp",
-  "createdeco:yellow_andesite_lamp"
+  "item:createdeco:blue_andesite_lamp",
+  "item:createdeco:green_andesite_lamp",
+  "item:createdeco:red_andesite_lamp",
+  "item:createdeco:yellow_andesite_lamp"
  ]
 }

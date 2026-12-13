@@ -4,11 +4,11 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "botania:black_pavement_slab",
-  "botania:blue_pavement_slab",
-  "botania:green_pavement_slab",
-  "botania:red_pavement_slab",
-  "botania:white_pavement_slab",
-  "botania:yellow_pavement_slab"
+  "item:botania:black_pavement_slab",
+  "item:botania:blue_pavement_slab",
+  "item:botania:green_pavement_slab",
+  "item:botania:red_pavement_slab",
+  "item:botania:white_pavement_slab",
+  "item:botania:yellow_pavement_slab"
  ]
 }

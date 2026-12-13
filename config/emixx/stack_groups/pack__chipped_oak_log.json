@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bundled_oak_log",
-  "chipped:center_cut_oak_log",
-  "chipped:damaged_oak_log",
-  "chipped:edge_cut_oak_log",
-  "chipped:firewood_oak_log",
-  "chipped:flowering_oak_log",
-  "chipped:mixed_oak_log",
-  "chipped:nailed_oak_log",
-  "chipped:overgrown_oak_log",
-  "chipped:planked_oak_log",
-  "chipped:reinforced_oak_log"
+  "item:chipped:bundled_oak_log",
+  "item:chipped:center_cut_oak_log",
+  "item:chipped:damaged_oak_log",
+  "item:chipped:edge_cut_oak_log",
+  "item:chipped:firewood_oak_log",
+  "item:chipped:flowering_oak_log",
+  "item:chipped:mixed_oak_log",
+  "item:chipped:nailed_oak_log",
+  "item:chipped:overgrown_oak_log",
+  "item:chipped:planked_oak_log",
+  "item:chipped:reinforced_oak_log"
  ]
 }

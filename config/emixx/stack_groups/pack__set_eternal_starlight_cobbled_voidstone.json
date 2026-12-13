@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:cobbled_voidstone",
-  "eternal_starlight:cobbled_voidstone_slab",
-  "eternal_starlight:cobbled_voidstone_stairs",
-  "eternal_starlight:cobbled_voidstone_wall"
+  "item:eternal_starlight:cobbled_voidstone",
+  "item:eternal_starlight:cobbled_voidstone_slab",
+  "item:eternal_starlight:cobbled_voidstone_stairs",
+  "item:eternal_starlight:cobbled_voidstone_wall"
  ]
 }

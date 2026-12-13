@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "elementalcraft:purerock",
-  "elementalcraft:purerock_slab",
-  "elementalcraft:purerock_stairs",
-  "elementalcraft:purerock_wall"
+  "item:elementalcraft:purerock",
+  "item:elementalcraft:purerock_slab",
+  "item:elementalcraft:purerock_stairs",
+  "item:elementalcraft:purerock_wall"
  ]
 }

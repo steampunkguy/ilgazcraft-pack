@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:crypt_stone",
-  "goety:crypt_stone_chiseled",
-  "goety:crypt_stone_polished",
-  "goety:crypt_stone_slab",
-  "goety:crypt_stone_stairs"
+  "item:goety:crypt_stone",
+  "item:goety:crypt_stone_chiseled",
+  "item:goety:crypt_stone_polished",
+  "item:goety:crypt_stone_slab",
+  "item:goety:crypt_stone_stairs"
  ]
 }

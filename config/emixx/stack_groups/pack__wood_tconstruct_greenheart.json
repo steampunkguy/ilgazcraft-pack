@@ -4,18 +4,18 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "tconstruct:greenheart_button",
-  "tconstruct:greenheart_door",
-  "tconstruct:greenheart_fence",
-  "tconstruct:greenheart_fence_gate",
-  "tconstruct:greenheart_hanging_sign",
-  "tconstruct:greenheart_log",
-  "tconstruct:greenheart_planks",
-  "tconstruct:greenheart_pressure_plate",
-  "tconstruct:greenheart_sign",
-  "tconstruct:greenheart_trapdoor",
-  "tconstruct:greenheart_wood",
-  "tconstruct:stripped_greenheart_log",
-  "tconstruct:stripped_greenheart_wood"
+  "item:tconstruct:greenheart_button",
+  "item:tconstruct:greenheart_door",
+  "item:tconstruct:greenheart_fence",
+  "item:tconstruct:greenheart_fence_gate",
+  "item:tconstruct:greenheart_hanging_sign",
+  "item:tconstruct:greenheart_log",
+  "item:tconstruct:greenheart_planks",
+  "item:tconstruct:greenheart_pressure_plate",
+  "item:tconstruct:greenheart_sign",
+  "item:tconstruct:greenheart_trapdoor",
+  "item:tconstruct:greenheart_wood",
+  "item:tconstruct:stripped_greenheart_log",
+  "item:tconstruct:stripped_greenheart_wood"
  ]
 }

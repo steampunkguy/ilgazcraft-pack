@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "environmental:blue_hanging_wisteria_leaves",
-  "environmental:pink_hanging_wisteria_leaves",
-  "environmental:purple_hanging_wisteria_leaves",
-  "environmental:white_hanging_wisteria_leaves"
+  "item:environmental:blue_hanging_wisteria_leaves",
+  "item:environmental:pink_hanging_wisteria_leaves",
+  "item:environmental:purple_hanging_wisteria_leaves",
+  "item:environmental:white_hanging_wisteria_leaves"
  ]
 }

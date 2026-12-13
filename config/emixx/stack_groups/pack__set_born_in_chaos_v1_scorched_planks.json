@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "born_in_chaos_v1:scorched_planks_button",
-  "born_in_chaos_v1:scorched_planks_fence",
-  "born_in_chaos_v1:scorched_planks_fence_gate",
-  "born_in_chaos_v1:scorched_planks_slab",
-  "born_in_chaos_v1:scorched_planks_stairs"
+  "item:born_in_chaos_v1:scorched_planks_button",
+  "item:born_in_chaos_v1:scorched_planks_fence",
+  "item:born_in_chaos_v1:scorched_planks_fence_gate",
+  "item:born_in_chaos_v1:scorched_planks_slab",
+  "item:born_in_chaos_v1:scorched_planks_stairs"
  ]
 }

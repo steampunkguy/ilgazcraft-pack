@@ -4,19 +4,19 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "hbm:platemetal_black",
-  "hbm:platemetal_blue",
-  "hbm:platemetal_cyan",
-  "hbm:platemetal_green",
-  "hbm:platemetal_light_blue",
-  "hbm:platemetal_light_gray",
-  "hbm:platemetal_lime",
-  "hbm:platemetal_magenta",
-  "hbm:platemetal_orange",
-  "hbm:platemetal_pink",
-  "hbm:platemetal_purple",
-  "hbm:platemetal_red",
-  "hbm:platemetal_white",
-  "hbm:platemetal_yellow"
+  "item:hbm:platemetal_black",
+  "item:hbm:platemetal_blue",
+  "item:hbm:platemetal_cyan",
+  "item:hbm:platemetal_green",
+  "item:hbm:platemetal_light_blue",
+  "item:hbm:platemetal_light_gray",
+  "item:hbm:platemetal_lime",
+  "item:hbm:platemetal_magenta",
+  "item:hbm:platemetal_orange",
+  "item:hbm:platemetal_pink",
+  "item:hbm:platemetal_purple",
+  "item:hbm:platemetal_red",
+  "item:hbm:platemetal_white",
+  "item:hbm:platemetal_yellow"
  ]
 }

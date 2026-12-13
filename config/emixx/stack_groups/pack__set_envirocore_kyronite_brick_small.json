@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:kyronite_brick_small",
-  "envirocore:kyronite_brick_small_slab",
-  "envirocore:kyronite_brick_small_stairs",
-  "envirocore:kyronite_brick_small_wall"
+  "item:envirocore:kyronite_brick_small",
+  "item:envirocore:kyronite_brick_small_slab",
+  "item:envirocore:kyronite_brick_small_stairs",
+  "item:envirocore:kyronite_brick_small_wall"
  ]
 }

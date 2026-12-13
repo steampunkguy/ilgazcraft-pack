@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "embers:archaic_tile",
-  "embers:archaic_tile_slab",
-  "embers:archaic_tile_stairs"
+  "item:embers:archaic_tile",
+  "item:embers:archaic_tile_slab",
+  "item:embers:archaic_tile_stairs"
  ]
 }

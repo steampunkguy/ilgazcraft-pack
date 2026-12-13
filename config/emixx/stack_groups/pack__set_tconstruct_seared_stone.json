@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "tconstruct:seared_stone",
-  "tconstruct:seared_stone_slab",
-  "tconstruct:seared_stone_stairs"
+  "item:tconstruct:seared_stone",
+  "item:tconstruct:seared_stone_slab",
+  "item:tconstruct:seared_stone_stairs"
  ]
 }

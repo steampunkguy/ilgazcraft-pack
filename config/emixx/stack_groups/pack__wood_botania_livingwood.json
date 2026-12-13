@@ -4,15 +4,15 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:livingwood_door",
-  "botania:livingwood_fence",
-  "botania:livingwood_fence_gate",
-  "botania:livingwood_hanging_sign",
-  "botania:livingwood_log",
-  "botania:livingwood_planks",
-  "botania:livingwood_sign",
-  "botania:livingwood_slab",
-  "botania:livingwood_stairs",
-  "botania:stripped_livingwood_log"
+  "item:botania:livingwood_door",
+  "item:botania:livingwood_fence",
+  "item:botania:livingwood_fence_gate",
+  "item:botania:livingwood_hanging_sign",
+  "item:botania:livingwood_log",
+  "item:botania:livingwood_planks",
+  "item:botania:livingwood_sign",
+  "item:botania:livingwood_slab",
+  "item:botania:livingwood_stairs",
+  "item:botania:stripped_livingwood_log"
  ]
 }

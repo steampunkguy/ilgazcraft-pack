@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:nanorite_cobble",
-  "envirocore:nanorite_cobble_slab",
-  "envirocore:nanorite_cobble_stairs",
-  "envirocore:nanorite_cobble_wall"
+  "item:envirocore:nanorite_cobble",
+  "item:envirocore:nanorite_cobble_slab",
+  "item:envirocore:nanorite_cobble_stairs",
+  "item:envirocore:nanorite_cobble_wall"
  ]
 }

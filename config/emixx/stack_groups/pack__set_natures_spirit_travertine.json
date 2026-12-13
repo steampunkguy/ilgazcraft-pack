@@ -4,17 +4,17 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "natures_spirit:chiseled_travertine",
-  "natures_spirit:travertine",
-  "natures_spirit:travertine_brick_slab",
-  "natures_spirit:travertine_brick_stairs",
-  "natures_spirit:travertine_brick_wall",
-  "natures_spirit:travertine_bricks",
-  "natures_spirit:travertine_slab",
-  "natures_spirit:travertine_stairs",
-  "natures_spirit:travertine_tile_slab",
-  "natures_spirit:travertine_tile_stairs",
-  "natures_spirit:travertine_tile_wall",
-  "natures_spirit:travertine_tiles"
+  "item:natures_spirit:chiseled_travertine",
+  "item:natures_spirit:travertine",
+  "item:natures_spirit:travertine_brick_slab",
+  "item:natures_spirit:travertine_brick_stairs",
+  "item:natures_spirit:travertine_brick_wall",
+  "item:natures_spirit:travertine_bricks",
+  "item:natures_spirit:travertine_slab",
+  "item:natures_spirit:travertine_stairs",
+  "item:natures_spirit:travertine_tile_slab",
+  "item:natures_spirit:travertine_tile_stairs",
+  "item:natures_spirit:travertine_tile_wall",
+  "item:natures_spirit:travertine_tiles"
  ]
 }

@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:livingrock",
-  "botania:livingrock_bricks",
-  "botania:livingrock_slab",
-  "botania:livingrock_stairs",
-  "botania:livingrock_wall",
-  "botania:polished_livingrock"
+  "item:botania:livingrock",
+  "item:botania:livingrock_bricks",
+  "item:botania:livingrock_slab",
+  "item:botania:livingrock_stairs",
+  "item:botania:livingrock_wall",
+  "item:botania:polished_livingrock"
  ]
 }

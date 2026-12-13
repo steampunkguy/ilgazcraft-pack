@@ -4,14 +4,14 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bloomed_warped_roots",
-  "chipped:flowering_warped_roots",
-  "chipped:half_grown_warped_roots",
-  "chipped:lily_warped_roots",
-  "chipped:mangled_warped_roots",
-  "chipped:overgrown_warped_roots",
-  "chipped:stem_warped_roots",
-  "chipped:wiggly_warped_roots",
-  "chipped:young_warped_roots"
+  "item:chipped:bloomed_warped_roots",
+  "item:chipped:flowering_warped_roots",
+  "item:chipped:half_grown_warped_roots",
+  "item:chipped:lily_warped_roots",
+  "item:chipped:mangled_warped_roots",
+  "item:chipped:overgrown_warped_roots",
+  "item:chipped:stem_warped_roots",
+  "item:chipped:wiggly_warped_roots",
+  "item:chipped:young_warped_roots"
  ]
 }

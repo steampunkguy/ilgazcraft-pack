@@ -4,15 +4,15 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:broken_shroomlight",
-  "chipped:cracked_shroomlight",
-  "chipped:double_inlayed_shroomlight",
-  "chipped:hived_shroomlight",
-  "chipped:inlayed_shroomlight",
-  "chipped:polished_shroomlight",
-  "chipped:reinforced_shroomlight",
-  "chipped:shimmering_shroomlight",
-  "chipped:smooth_shroomlight",
-  "chipped:thick_inlayed_shroomlight"
+  "item:chipped:broken_shroomlight",
+  "item:chipped:cracked_shroomlight",
+  "item:chipped:double_inlayed_shroomlight",
+  "item:chipped:hived_shroomlight",
+  "item:chipped:inlayed_shroomlight",
+  "item:chipped:polished_shroomlight",
+  "item:chipped:reinforced_shroomlight",
+  "item:chipped:shimmering_shroomlight",
+  "item:chipped:smooth_shroomlight",
+  "item:chipped:thick_inlayed_shroomlight"
  ]
 }

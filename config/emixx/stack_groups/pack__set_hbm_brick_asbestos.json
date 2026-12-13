@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:brick_asbestos",
-  "hbm:brick_asbestos_slab",
-  "hbm:brick_asbestos_stairs"
+  "item:hbm:brick_asbestos",
+  "item:hbm:brick_asbestos_slab",
+  "item:hbm:brick_asbestos_stairs"
  ]
 }

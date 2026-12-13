@@ -4,18 +4,18 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "tconstruct:enderbark_button",
-  "tconstruct:enderbark_door",
-  "tconstruct:enderbark_fence",
-  "tconstruct:enderbark_fence_gate",
-  "tconstruct:enderbark_hanging_sign",
-  "tconstruct:enderbark_log",
-  "tconstruct:enderbark_planks",
-  "tconstruct:enderbark_pressure_plate",
-  "tconstruct:enderbark_sign",
-  "tconstruct:enderbark_trapdoor",
-  "tconstruct:enderbark_wood",
-  "tconstruct:stripped_enderbark_log",
-  "tconstruct:stripped_enderbark_wood"
+  "item:tconstruct:enderbark_button",
+  "item:tconstruct:enderbark_door",
+  "item:tconstruct:enderbark_fence",
+  "item:tconstruct:enderbark_fence_gate",
+  "item:tconstruct:enderbark_hanging_sign",
+  "item:tconstruct:enderbark_log",
+  "item:tconstruct:enderbark_planks",
+  "item:tconstruct:enderbark_pressure_plate",
+  "item:tconstruct:enderbark_sign",
+  "item:tconstruct:enderbark_trapdoor",
+  "item:tconstruct:enderbark_wood",
+  "item:tconstruct:stripped_enderbark_log",
+  "item:tconstruct:stripped_enderbark_wood"
  ]
 }

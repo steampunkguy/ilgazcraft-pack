@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:metamorphic_swamp_stone",
-  "botania:metamorphic_swamp_stone_slab",
-  "botania:metamorphic_swamp_stone_stairs",
-  "botania:metamorphic_swamp_stone_wall"
+  "item:botania:metamorphic_swamp_stone",
+  "item:botania:metamorphic_swamp_stone_slab",
+  "item:botania:metamorphic_swamp_stone_stairs",
+  "item:botania:metamorphic_swamp_stone_wall"
  ]
 }

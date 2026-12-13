@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:chiseled_springstone",
-  "eternal_starlight:springstone",
-  "eternal_starlight:springstone_brick_slab",
-  "eternal_starlight:springstone_brick_stairs",
-  "eternal_starlight:springstone_brick_wall",
-  "eternal_starlight:springstone_bricks",
-  "eternal_starlight:springstone_slab",
-  "eternal_starlight:springstone_stairs",
-  "eternal_starlight:springstone_wall"
+  "item:eternal_starlight:chiseled_springstone",
+  "item:eternal_starlight:springstone",
+  "item:eternal_starlight:springstone_brick_slab",
+  "item:eternal_starlight:springstone_brick_stairs",
+  "item:eternal_starlight:springstone_brick_wall",
+  "item:eternal_starlight:springstone_bricks",
+  "item:eternal_starlight:springstone_slab",
+  "item:eternal_starlight:springstone_stairs",
+  "item:eternal_starlight:springstone_wall"
  ]
 }

@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "atmospheric:chiseled_saffron_travertine",
-  "atmospheric:cut_saffron_travertine",
-  "atmospheric:saffron_travertine",
-  "atmospheric:saffron_travertine_slab",
-  "atmospheric:saffron_travertine_stairs",
-  "atmospheric:saffron_travertine_wall"
+  "item:atmospheric:chiseled_saffron_travertine",
+  "item:atmospheric:cut_saffron_travertine",
+  "item:atmospheric:saffron_travertine",
+  "item:atmospheric:saffron_travertine_slab",
+  "item:atmospheric:saffron_travertine_stairs",
+  "item:atmospheric:saffron_travertine_wall"
  ]
 }

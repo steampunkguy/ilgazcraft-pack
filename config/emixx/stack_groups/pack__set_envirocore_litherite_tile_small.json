@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:litherite_tile_small",
-  "envirocore:litherite_tile_small_slab",
-  "envirocore:litherite_tile_small_stairs"
+  "item:envirocore:litherite_tile_small",
+  "item:envirocore:litherite_tile_small_slab",
+  "item:envirocore:litherite_tile_small_stairs"
  ]
 }

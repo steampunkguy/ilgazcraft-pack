@@ -4,7 +4,7 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "guardvillagers:guard_spawn_egg",
-  "guardvillagers:illusioner_spawn_egg"
+  "item:guardvillagers:guard_spawn_egg",
+  "item:guardvillagers:illusioner_spawn_egg"
  ]
 }

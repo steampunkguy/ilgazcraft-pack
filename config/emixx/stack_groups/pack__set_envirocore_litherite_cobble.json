@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:litherite_cobble",
-  "envirocore:litherite_cobble_slab",
-  "envirocore:litherite_cobble_stairs",
-  "envirocore:litherite_cobble_wall"
+  "item:envirocore:litherite_cobble",
+  "item:envirocore:litherite_cobble_slab",
+  "item:envirocore:litherite_cobble_stairs",
+  "item:envirocore:litherite_cobble_wall"
  ]
 }

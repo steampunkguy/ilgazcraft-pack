@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "skarrier_mobs:wrong_deepslate_polished",
-  "skarrier_mobs:wrong_deepslate_polished_slab",
-  "skarrier_mobs:wrong_deepslate_polished_stairs",
-  "skarrier_mobs:wrong_deepslate_polished_wall"
+  "item:skarrier_mobs:wrong_deepslate_polished",
+  "item:skarrier_mobs:wrong_deepslate_polished_slab",
+  "item:skarrier_mobs:wrong_deepslate_polished_stairs",
+  "item:skarrier_mobs:wrong_deepslate_polished_wall"
  ]
 }

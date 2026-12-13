@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:polished_cut_diorite_slab",
-  "create:polished_cut_diorite_stairs",
-  "create:polished_cut_diorite_wall"
+  "item:create:polished_cut_diorite_slab",
+  "item:create:polished_cut_diorite_stairs",
+  "item:create:polished_cut_diorite_wall"
  ]
 }

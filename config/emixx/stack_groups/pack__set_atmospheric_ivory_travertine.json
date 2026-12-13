@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "atmospheric:chiseled_ivory_travertine",
-  "atmospheric:cut_ivory_travertine",
-  "atmospheric:ivory_travertine",
-  "atmospheric:ivory_travertine_slab",
-  "atmospheric:ivory_travertine_stairs",
-  "atmospheric:ivory_travertine_wall"
+  "item:atmospheric:chiseled_ivory_travertine",
+  "item:atmospheric:cut_ivory_travertine",
+  "item:atmospheric:ivory_travertine",
+  "item:atmospheric:ivory_travertine_slab",
+  "item:atmospheric:ivory_travertine_stairs",
+  "item:atmospheric:ivory_travertine_wall"
  ]
 }

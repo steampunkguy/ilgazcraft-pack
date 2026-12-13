@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:rustic_soulwood_tiles",
-  "malum:rustic_soulwood_tiles_slab",
-  "malum:rustic_soulwood_tiles_stairs"
+  "item:malum:rustic_soulwood_tiles",
+  "item:malum:rustic_soulwood_tiles_slab",
+  "item:malum:rustic_soulwood_tiles_stairs"
  ]
 }

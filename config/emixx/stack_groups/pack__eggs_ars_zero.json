@@ -4,9 +4,9 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "ars_zero:acolyte_spawn_egg",
-  "ars_zero:bone_golem_spawn_egg",
-  "ars_zero:lich_spawn_egg",
-  "ars_zero:necromancer_spawn_egg"
+  "item:ars_zero:acolyte_spawn_egg",
+  "item:ars_zero:bone_golem_spawn_egg",
+  "item:ars_zero:lich_spawn_egg",
+  "item:ars_zero:necromancer_spawn_egg"
  ]
 }

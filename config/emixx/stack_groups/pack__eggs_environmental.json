@@ -4,16 +4,16 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "environmental:deer_spawn_egg",
-  "environmental:duck_spawn_egg",
-  "environmental:koi_spawn_egg",
-  "environmental:pinecone_golem_spawn_egg",
-  "environmental:reindeer_spawn_egg",
-  "environmental:slabfish_spawn_egg",
-  "environmental:tapir_spawn_egg",
-  "environmental:yak_spawn_egg",
-  "environmental:zebra_spawn_egg",
-  "environmental:zonkey_spawn_egg",
-  "environmental:zorse_spawn_egg"
+  "item:environmental:deer_spawn_egg",
+  "item:environmental:duck_spawn_egg",
+  "item:environmental:koi_spawn_egg",
+  "item:environmental:pinecone_golem_spawn_egg",
+  "item:environmental:reindeer_spawn_egg",
+  "item:environmental:slabfish_spawn_egg",
+  "item:environmental:tapir_spawn_egg",
+  "item:environmental:yak_spawn_egg",
+  "item:environmental:zebra_spawn_egg",
+  "item:environmental:zonkey_spawn_egg",
+  "item:environmental:zorse_spawn_egg"
  ]
 }

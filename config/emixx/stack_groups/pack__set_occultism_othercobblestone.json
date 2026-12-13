@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "occultism:othercobblestone",
-  "occultism:othercobblestone_slab",
-  "occultism:othercobblestone_stairs",
-  "occultism:othercobblestone_wall"
+  "item:occultism:othercobblestone",
+  "item:occultism:othercobblestone_slab",
+  "item:occultism:othercobblestone_stairs",
+  "item:occultism:othercobblestone_wall"
  ]
 }

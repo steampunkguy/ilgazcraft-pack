@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:cut_copper",
-  "minecraft:cut_copper_slab",
-  "minecraft:cut_copper_stairs"
+  "item:minecraft:cut_copper",
+  "item:minecraft:cut_copper_slab",
+  "item:minecraft:cut_copper_stairs"
  ]
 }

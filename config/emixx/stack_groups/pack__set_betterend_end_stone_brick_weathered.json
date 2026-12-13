@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:end_stone_brick_weathered",
-  "betterend:end_stone_brick_weathered_slab",
-  "betterend:end_stone_brick_weathered_stairs",
-  "betterend:end_stone_brick_weathered_wall"
+  "item:betterend:end_stone_brick_weathered",
+  "item:betterend:end_stone_brick_weathered_slab",
+  "item:betterend:end_stone_brick_weathered_stairs",
+  "item:betterend:end_stone_brick_weathered_wall"
  ]
 }

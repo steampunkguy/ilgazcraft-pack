@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:vivid_leaves",
-  "botania:vivid_log",
-  "botania:vivid_planks",
-  "botania:vivid_slab",
-  "botania:vivid_stairs"
+  "item:botania:vivid_leaves",
+  "item:botania:vivid_log",
+  "item:botania:vivid_planks",
+  "item:botania:vivid_slab",
+  "item:botania:vivid_stairs"
  ]
 }

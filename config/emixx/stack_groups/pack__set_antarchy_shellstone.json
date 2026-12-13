@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:chiseled_shellstone",
-  "antarchy:shellstone",
-  "antarchy:shellstone_brick_slab",
-  "antarchy:shellstone_brick_stairs",
-  "antarchy:shellstone_brick_wall",
-  "antarchy:shellstone_bricks",
-  "antarchy:shellstone_pillar",
-  "antarchy:shellstone_slab",
-  "antarchy:shellstone_stairs",
-  "antarchy:shellstone_wall"
+  "item:antarchy:chiseled_shellstone",
+  "item:antarchy:shellstone",
+  "item:antarchy:shellstone_brick_slab",
+  "item:antarchy:shellstone_brick_stairs",
+  "item:antarchy:shellstone_brick_wall",
+  "item:antarchy:shellstone_bricks",
+  "item:antarchy:shellstone_pillar",
+  "item:antarchy:shellstone_slab",
+  "item:antarchy:shellstone_stairs",
+  "item:antarchy:shellstone_wall"
  ]
 }

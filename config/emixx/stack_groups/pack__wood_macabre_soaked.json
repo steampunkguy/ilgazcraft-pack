@@ -4,15 +4,15 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "macabre:soaked_button",
-  "macabre:soaked_fence",
-  "macabre:soaked_leaves",
-  "macabre:soaked_log",
-  "macabre:soaked_planks",
-  "macabre:soaked_pressure_plate",
-  "macabre:soaked_slab",
-  "macabre:soaked_stairs",
-  "macabre:soaked_trapdoor",
-  "macabre:soaked_wood"
+  "item:macabre:soaked_button",
+  "item:macabre:soaked_fence",
+  "item:macabre:soaked_leaves",
+  "item:macabre:soaked_log",
+  "item:macabre:soaked_planks",
+  "item:macabre:soaked_pressure_plate",
+  "item:macabre:soaked_slab",
+  "item:macabre:soaked_stairs",
+  "item:macabre:soaked_trapdoor",
+  "item:macabre:soaked_wood"
  ]
 }

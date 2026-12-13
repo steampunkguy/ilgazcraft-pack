@@ -4,10 +4,10 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "forbidden_arcanus:hephaestus_forge_tier_1",
-  "forbidden_arcanus:hephaestus_forge_tier_2",
-  "forbidden_arcanus:hephaestus_forge_tier_3",
-  "forbidden_arcanus:hephaestus_forge_tier_4",
-  "forbidden_arcanus:hephaestus_forge_tier_5"
+  "item:forbidden_arcanus:hephaestus_forge_tier_1",
+  "item:forbidden_arcanus:hephaestus_forge_tier_2",
+  "item:forbidden_arcanus:hephaestus_forge_tier_3",
+  "item:forbidden_arcanus:hephaestus_forge_tier_4",
+  "item:forbidden_arcanus:hephaestus_forge_tier_5"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:brick_ducrete",
-  "hbm:brick_ducrete_slab",
-  "hbm:brick_ducrete_stairs"
+  "item:hbm:brick_ducrete",
+  "item:hbm:brick_ducrete_slab",
+  "item:hbm:brick_ducrete_stairs"
  ]
 }

@@ -4,12 +4,12 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:broken_cobweb",
-  "chipped:dense_cobweb",
-  "chipped:hanging_broken_cobweb",
-  "chipped:hanging_cobweb",
-  "chipped:scattered_cobweb",
-  "chipped:stretched_cobweb",
-  "chipped:stringy_cobweb"
+  "item:chipped:broken_cobweb",
+  "item:chipped:dense_cobweb",
+  "item:chipped:hanging_broken_cobweb",
+  "item:chipped:hanging_cobweb",
+  "item:chipped:scattered_cobweb",
+  "item:chipped:stretched_cobweb",
+  "item:chipped:stringy_cobweb"
  ]
 }

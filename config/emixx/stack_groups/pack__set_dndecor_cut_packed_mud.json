@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "dndecor:cut_packed_mud",
-  "dndecor:cut_packed_mud_brick_slab",
-  "dndecor:cut_packed_mud_brick_stairs",
-  "dndecor:cut_packed_mud_brick_wall",
-  "dndecor:cut_packed_mud_bricks",
-  "dndecor:cut_packed_mud_slab",
-  "dndecor:cut_packed_mud_stairs",
-  "dndecor:cut_packed_mud_wall",
-  "dndecor:polished_cut_packed_mud"
+  "item:dndecor:cut_packed_mud",
+  "item:dndecor:cut_packed_mud_brick_slab",
+  "item:dndecor:cut_packed_mud_brick_stairs",
+  "item:dndecor:cut_packed_mud_brick_wall",
+  "item:dndecor:cut_packed_mud_bricks",
+  "item:dndecor:cut_packed_mud_slab",
+  "item:dndecor:cut_packed_mud_stairs",
+  "item:dndecor:cut_packed_mud_wall",
+  "item:dndecor:polished_cut_packed_mud"
  ]
 }

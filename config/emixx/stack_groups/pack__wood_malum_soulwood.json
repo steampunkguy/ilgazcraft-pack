@@ -4,16 +4,16 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "malum:soulwood_beam",
-  "malum:soulwood_boat",
-  "malum:soulwood_chest_boat",
-  "malum:soulwood_door",
-  "malum:soulwood_leaves",
-  "malum:soulwood_log",
-  "malum:soulwood_planks",
-  "malum:soulwood_sapling",
-  "malum:soulwood_sign",
-  "malum:soulwood_trapdoor",
-  "malum:stripped_soulwood_log"
+  "item:malum:soulwood_beam",
+  "item:malum:soulwood_boat",
+  "item:malum:soulwood_chest_boat",
+  "item:malum:soulwood_door",
+  "item:malum:soulwood_leaves",
+  "item:malum:soulwood_log",
+  "item:malum:soulwood_planks",
+  "item:malum:soulwood_sapling",
+  "item:malum:soulwood_sign",
+  "item:malum:soulwood_trapdoor",
+  "item:malum:stripped_soulwood_log"
  ]
 }

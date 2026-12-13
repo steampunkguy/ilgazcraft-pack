@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goetyhostility:granite_tiles",
-  "goetyhostility:granite_tiles_slab",
-  "goetyhostility:granite_tiles_stairs",
-  "goetyhostility:granite_tiles_wall"
+  "item:goetyhostility:granite_tiles",
+  "item:goetyhostility:granite_tiles_slab",
+  "item:goetyhostility:granite_tiles_stairs",
+  "item:goetyhostility:granite_tiles_wall"
  ]
 }

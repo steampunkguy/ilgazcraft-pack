@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "aether:icestone",
-  "aether:icestone_slab",
-  "aether:icestone_stairs",
-  "aether:icestone_wall"
+  "item:aether:icestone",
+  "item:aether:icestone_slab",
+  "item:aether:icestone_stairs",
+  "item:aether:icestone_wall"
  ]
 }

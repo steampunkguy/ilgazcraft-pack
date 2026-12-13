@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "natures_spirit:chiseled_pink_sandstone",
-  "natures_spirit:cut_pink_sandstone",
-  "natures_spirit:pink_sandstone",
-  "natures_spirit:pink_sandstone_slab",
-  "natures_spirit:pink_sandstone_stairs",
-  "natures_spirit:pink_sandstone_wall",
-  "natures_spirit:smooth_pink_sandstone"
+  "item:natures_spirit:chiseled_pink_sandstone",
+  "item:natures_spirit:cut_pink_sandstone",
+  "item:natures_spirit:pink_sandstone",
+  "item:natures_spirit:pink_sandstone_slab",
+  "item:natures_spirit:pink_sandstone_stairs",
+  "item:natures_spirit:pink_sandstone_wall",
+  "item:natures_spirit:smooth_pink_sandstone"
  ]
 }

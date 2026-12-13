@@ -4,12 +4,12 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "mutantmonsters:creeper_minion_spawn_egg",
-  "mutantmonsters:mutant_creeper_spawn_egg",
-  "mutantmonsters:mutant_enderman_spawn_egg",
-  "mutantmonsters:mutant_skeleton_spawn_egg",
-  "mutantmonsters:mutant_snow_golem_spawn_egg",
-  "mutantmonsters:mutant_zombie_spawn_egg",
-  "mutantmonsters:spider_pig_spawn_egg"
+  "item:mutantmonsters:creeper_minion_spawn_egg",
+  "item:mutantmonsters:mutant_creeper_spawn_egg",
+  "item:mutantmonsters:mutant_enderman_spawn_egg",
+  "item:mutantmonsters:mutant_skeleton_spawn_egg",
+  "item:mutantmonsters:mutant_snow_golem_spawn_egg",
+  "item:mutantmonsters:mutant_zombie_spawn_egg",
+  "item:mutantmonsters:spider_pig_spawn_egg"
  ]
 }

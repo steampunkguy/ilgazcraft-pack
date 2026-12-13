@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:chiseled_metamorphic_desert_bricks",
-  "botania:metamorphic_desert_bricks",
-  "botania:metamorphic_desert_bricks_slab",
-  "botania:metamorphic_desert_bricks_stairs",
-  "botania:metamorphic_desert_bricks_wall"
+  "item:botania:chiseled_metamorphic_desert_bricks",
+  "item:botania:metamorphic_desert_bricks",
+  "item:botania:metamorphic_desert_bricks_slab",
+  "item:botania:metamorphic_desert_bricks_stairs",
+  "item:botania:metamorphic_desert_bricks_wall"
  ]
 }

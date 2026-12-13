@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "tconstruct:nahuatl",
-  "tconstruct:nahuatl_fence",
-  "tconstruct:nahuatl_slab",
-  "tconstruct:nahuatl_stairs"
+  "item:tconstruct:nahuatl",
+  "item:tconstruct:nahuatl_fence",
+  "item:tconstruct:nahuatl_slab",
+  "item:tconstruct:nahuatl_stairs"
  ]
 }

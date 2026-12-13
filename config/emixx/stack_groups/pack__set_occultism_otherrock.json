@@ -4,13 +4,13 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "occultism:otherrock",
-  "occultism:otherrock_bricks",
-  "occultism:otherrock_button",
-  "occultism:otherrock_pressure_plate",
-  "occultism:otherrock_slab",
-  "occultism:otherrock_stairs",
-  "occultism:otherrock_wall",
-  "occultism:polished_otherrock"
+  "item:occultism:otherrock",
+  "item:occultism:otherrock_bricks",
+  "item:occultism:otherrock_button",
+  "item:occultism:otherrock_pressure_plate",
+  "item:occultism:otherrock_slab",
+  "item:occultism:otherrock_stairs",
+  "item:occultism:otherrock_wall",
+  "item:occultism:polished_otherrock"
  ]
 }

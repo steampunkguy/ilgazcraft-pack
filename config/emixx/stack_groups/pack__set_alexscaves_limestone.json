@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "alexscaves:limestone",
-  "alexscaves:limestone_chiseled",
-  "alexscaves:limestone_pillar",
-  "alexscaves:limestone_slab",
-  "alexscaves:limestone_stairs",
-  "alexscaves:limestone_wall",
-  "alexscaves:smooth_limestone"
+  "item:alexscaves:limestone",
+  "item:alexscaves:limestone_chiseled",
+  "item:alexscaves:limestone_pillar",
+  "item:alexscaves:limestone_slab",
+  "item:alexscaves:limestone_stairs",
+  "item:alexscaves:limestone_wall",
+  "item:alexscaves:smooth_limestone"
  ]
 }

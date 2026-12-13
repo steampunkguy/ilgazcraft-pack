@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:cut_runewood_planks",
-  "malum:runewood_planks_button",
-  "malum:runewood_planks_fence",
-  "malum:runewood_planks_fence_gate",
-  "malum:runewood_planks_pressure_plate",
-  "malum:runewood_planks_slab",
-  "malum:runewood_planks_stairs"
+  "item:malum:cut_runewood_planks",
+  "item:malum:runewood_planks_button",
+  "item:malum:runewood_planks_fence",
+  "item:malum:runewood_planks_fence_gate",
+  "item:malum:runewood_planks_pressure_plate",
+  "item:malum:runewood_planks_slab",
+  "item:malum:runewood_planks_stairs"
  ]
 }

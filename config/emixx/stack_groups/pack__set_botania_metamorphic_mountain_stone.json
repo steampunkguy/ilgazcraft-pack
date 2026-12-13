@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:metamorphic_mountain_stone",
-  "botania:metamorphic_mountain_stone_slab",
-  "botania:metamorphic_mountain_stone_stairs",
-  "botania:metamorphic_mountain_stone_wall"
+  "item:botania:metamorphic_mountain_stone",
+  "item:botania:metamorphic_mountain_stone_slab",
+  "item:botania:metamorphic_mountain_stone_stairs",
+  "item:botania:metamorphic_mountain_stone_wall"
  ]
 }

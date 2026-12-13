@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "atmospheric:dolerite",
-  "atmospheric:dolerite_slab",
-  "atmospheric:dolerite_stairs",
-  "atmospheric:dolerite_wall",
-  "atmospheric:polished_dolerite"
+  "item:atmospheric:dolerite",
+  "item:atmospheric:dolerite_slab",
+  "item:atmospheric:dolerite_stairs",
+  "item:atmospheric:dolerite_wall",
+  "item:atmospheric:polished_dolerite"
  ]
 }

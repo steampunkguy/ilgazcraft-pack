@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:slate_marble",
-  "goety:slate_marble_slab",
-  "goety:slate_marble_stairs"
+  "item:goety:slate_marble",
+  "item:goety:slate_marble_slab",
+  "item:goety:slate_marble_stairs"
  ]
 }

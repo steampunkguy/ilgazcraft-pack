@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:rustic_runewood_planks",
-  "malum:rustic_runewood_planks_slab",
-  "malum:rustic_runewood_planks_stairs"
+  "item:malum:rustic_runewood_planks",
+  "item:malum:rustic_runewood_planks_slab",
+  "item:malum:rustic_runewood_planks_stairs"
  ]
 }

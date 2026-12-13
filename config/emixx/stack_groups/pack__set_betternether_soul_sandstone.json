@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betternether:soul_sandstone",
-  "betternether:soul_sandstone_chiseled",
-  "betternether:soul_sandstone_cut",
-  "betternether:soul_sandstone_slab",
-  "betternether:soul_sandstone_smooth",
-  "betternether:soul_sandstone_stairs",
-  "betternether:soul_sandstone_wall"
+  "item:betternether:soul_sandstone",
+  "item:betternether:soul_sandstone_chiseled",
+  "item:betternether:soul_sandstone_cut",
+  "item:betternether:soul_sandstone_slab",
+  "item:betternether:soul_sandstone_smooth",
+  "item:betternether:soul_sandstone_stairs",
+  "item:betternether:soul_sandstone_wall"
  ]
 }

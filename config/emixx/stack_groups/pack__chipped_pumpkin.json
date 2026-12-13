@@ -4,8 +4,8 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:end_pumpkin",
-  "chipped:nether_pumpkin",
-  "chipped:overgrown_pumpkin"
+  "item:chipped:end_pumpkin",
+  "item:chipped:nether_pumpkin",
+  "item:chipped:overgrown_pumpkin"
  ]
 }

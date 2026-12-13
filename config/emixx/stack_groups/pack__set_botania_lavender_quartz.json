@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:chiseled_lavender_quartz",
-  "botania:lavender_quartz",
-  "botania:lavender_quartz_pillar",
-  "botania:lavender_quartz_slab",
-  "botania:lavender_quartz_stairs"
+  "item:botania:chiseled_lavender_quartz",
+  "item:botania:lavender_quartz",
+  "item:botania:lavender_quartz_pillar",
+  "item:botania:lavender_quartz_slab",
+  "item:botania:lavender_quartz_stairs"
  ]
 }

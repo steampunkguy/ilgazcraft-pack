@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:twisted_rock_tiles_slab",
-  "malum:twisted_rock_tiles_stairs",
-  "malum:twisted_rock_tiles_wall"
+  "item:malum:twisted_rock_tiles_slab",
+  "item:malum:twisted_rock_tiles_stairs",
+  "item:malum:twisted_rock_tiles_wall"
  ]
 }

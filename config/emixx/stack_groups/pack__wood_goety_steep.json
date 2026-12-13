@@ -4,13 +4,13 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "goety:steep_button",
-  "goety:steep_fence",
-  "goety:steep_fence_gate",
-  "goety:steep_planks",
-  "goety:steep_pressure_plate",
-  "goety:steep_slab",
-  "goety:steep_stairs",
-  "goety:steep_wood"
+  "item:goety:steep_button",
+  "item:goety:steep_fence",
+  "item:goety:steep_fence_gate",
+  "item:goety:steep_planks",
+  "item:goety:steep_pressure_plate",
+  "item:goety:steep_slab",
+  "item:goety:steep_stairs",
+  "item:goety:steep_wood"
  ]
 }

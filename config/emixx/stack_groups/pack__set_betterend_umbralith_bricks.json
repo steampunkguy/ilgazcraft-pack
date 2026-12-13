@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:umbralith_bricks_slab",
-  "betterend:umbralith_bricks_stairs",
-  "betterend:umbralith_bricks_wall"
+  "item:betterend:umbralith_bricks_slab",
+  "item:betterend:umbralith_bricks_stairs",
+  "item:betterend:umbralith_bricks_wall"
  ]
 }

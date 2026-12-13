@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bundled_mangrove_log",
-  "chipped:center_cut_mangrove_log",
-  "chipped:damaged_mangrove_log",
-  "chipped:edge_cut_mangrove_log",
-  "chipped:firewood_mangrove_log",
-  "chipped:flowering_mangrove_log",
-  "chipped:mixed_mangrove_log",
-  "chipped:nailed_mangrove_log",
-  "chipped:overgrown_mangrove_log",
-  "chipped:planked_mangrove_log",
-  "chipped:reinforced_mangrove_log"
+  "item:chipped:bundled_mangrove_log",
+  "item:chipped:center_cut_mangrove_log",
+  "item:chipped:damaged_mangrove_log",
+  "item:chipped:edge_cut_mangrove_log",
+  "item:chipped:firewood_mangrove_log",
+  "item:chipped:flowering_mangrove_log",
+  "item:chipped:mixed_mangrove_log",
+  "item:chipped:nailed_mangrove_log",
+  "item:chipped:overgrown_mangrove_log",
+  "item:chipped:planked_mangrove_log",
+  "item:chipped:reinforced_mangrove_log"
  ]
 }

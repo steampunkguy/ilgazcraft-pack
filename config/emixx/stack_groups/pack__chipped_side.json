@@ -4,10 +4,10 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:blank_lodestone_side",
-  "chipped:glowing_lodestone_side",
-  "chipped:ring_lodestone_side",
-  "chipped:sea_lodestone_side",
-  "chipped:shroomlight_lodestone_side"
+  "item:chipped:blank_lodestone_side",
+  "item:chipped:glowing_lodestone_side",
+  "item:chipped:ring_lodestone_side",
+  "item:chipped:sea_lodestone_side",
+  "item:chipped:shroomlight_lodestone_side"
  ]
 }

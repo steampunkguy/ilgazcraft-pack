@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "tfmg:rebar_concrete",
-  "tfmg:rebar_concrete_slab",
-  "tfmg:rebar_concrete_stairs",
-  "tfmg:rebar_concrete_wall"
+  "item:tfmg:rebar_concrete",
+  "item:tfmg:rebar_concrete_slab",
+  "item:tfmg:rebar_concrete_stairs",
+  "item:tfmg:rebar_concrete_wall"
  ]
 }

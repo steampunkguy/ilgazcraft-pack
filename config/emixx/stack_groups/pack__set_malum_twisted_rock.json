@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:chiseled_twisted_rock",
-  "malum:cut_twisted_rock",
-  "malum:twisted_rock",
-  "malum:twisted_rock_bricks",
-  "malum:twisted_rock_button",
-  "malum:twisted_rock_pressure_plate",
-  "malum:twisted_rock_slab",
-  "malum:twisted_rock_stairs",
-  "malum:twisted_rock_tiles",
-  "malum:twisted_rock_wall"
+  "item:malum:chiseled_twisted_rock",
+  "item:malum:cut_twisted_rock",
+  "item:malum:twisted_rock",
+  "item:malum:twisted_rock_bricks",
+  "item:malum:twisted_rock_button",
+  "item:malum:twisted_rock_pressure_plate",
+  "item:malum:twisted_rock_slab",
+  "item:malum:twisted_rock_stairs",
+  "item:malum:twisted_rock_tiles",
+  "item:malum:twisted_rock_wall"
  ]
 }

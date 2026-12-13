@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "deeperdarker:cobbled_sculk_stone",
-  "deeperdarker:cobbled_sculk_stone_slab",
-  "deeperdarker:cobbled_sculk_stone_stairs",
-  "deeperdarker:cobbled_sculk_stone_wall"
+  "item:deeperdarker:cobbled_sculk_stone",
+  "item:deeperdarker:cobbled_sculk_stone_slab",
+  "item:deeperdarker:cobbled_sculk_stone_stairs",
+  "item:deeperdarker:cobbled_sculk_stone_wall"
  ]
 }

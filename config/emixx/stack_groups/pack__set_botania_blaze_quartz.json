@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:blaze_quartz",
-  "botania:blaze_quartz_pillar",
-  "botania:blaze_quartz_slab",
-  "botania:blaze_quartz_stairs",
-  "botania:chiseled_blaze_quartz"
+  "item:botania:blaze_quartz",
+  "item:botania:blaze_quartz_pillar",
+  "item:botania:blaze_quartz_slab",
+  "item:botania:blaze_quartz_stairs",
+  "item:botania:chiseled_blaze_quartz"
  ]
 }

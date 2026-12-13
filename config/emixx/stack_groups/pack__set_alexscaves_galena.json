@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "alexscaves:galena",
-  "alexscaves:galena_brick_slab",
-  "alexscaves:galena_brick_stairs",
-  "alexscaves:galena_brick_wall",
-  "alexscaves:galena_bricks",
-  "alexscaves:galena_pillar",
-  "alexscaves:galena_slab",
-  "alexscaves:galena_stairs",
-  "alexscaves:galena_wall"
+  "item:alexscaves:galena",
+  "item:alexscaves:galena_brick_slab",
+  "item:alexscaves:galena_brick_stairs",
+  "item:alexscaves:galena_brick_wall",
+  "item:alexscaves:galena_bricks",
+  "item:alexscaves:galena_pillar",
+  "item:alexscaves:galena_slab",
+  "item:alexscaves:galena_stairs",
+  "item:alexscaves:galena_wall"
  ]
 }

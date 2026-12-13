@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "environmental:blue_wisteria_sapling",
-  "environmental:pink_wisteria_sapling",
-  "environmental:purple_wisteria_sapling",
-  "environmental:white_wisteria_sapling"
+  "item:environmental:blue_wisteria_sapling",
+  "item:environmental:pink_wisteria_sapling",
+  "item:environmental:purple_wisteria_sapling",
+  "item:environmental:white_wisteria_sapling"
  ]
 }

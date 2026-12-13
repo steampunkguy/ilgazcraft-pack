@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "lightmanscurrency:coin_chest_magnet_upgrade_1",
-  "lightmanscurrency:coin_chest_magnet_upgrade_2",
-  "lightmanscurrency:coin_chest_magnet_upgrade_3",
-  "lightmanscurrency:coin_chest_magnet_upgrade_4"
+  "item:lightmanscurrency:coin_chest_magnet_upgrade_1",
+  "item:lightmanscurrency:coin_chest_magnet_upgrade_2",
+  "item:lightmanscurrency:coin_chest_magnet_upgrade_3",
+  "item:lightmanscurrency:coin_chest_magnet_upgrade_4"
  ]
 }

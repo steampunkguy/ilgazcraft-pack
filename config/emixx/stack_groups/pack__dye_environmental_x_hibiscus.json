@@ -4,11 +4,11 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "environmental:magenta_hibiscus",
-  "environmental:orange_hibiscus",
-  "environmental:pink_hibiscus",
-  "environmental:purple_hibiscus",
-  "environmental:red_hibiscus",
-  "environmental:yellow_hibiscus"
+  "item:environmental:magenta_hibiscus",
+  "item:environmental:orange_hibiscus",
+  "item:environmental:pink_hibiscus",
+  "item:environmental:purple_hibiscus",
+  "item:environmental:red_hibiscus",
+  "item:environmental:yellow_hibiscus"
  ]
 }

@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:quartz",
-  "minecraft:quartz_bricks",
-  "minecraft:quartz_pillar",
-  "minecraft:quartz_slab",
-  "minecraft:quartz_stairs",
-  "minecraft:smooth_quartz"
+  "item:minecraft:quartz",
+  "item:minecraft:quartz_bricks",
+  "item:minecraft:quartz_pillar",
+  "item:minecraft:quartz_slab",
+  "item:minecraft:quartz_stairs",
+  "item:minecraft:smooth_quartz"
  ]
 }

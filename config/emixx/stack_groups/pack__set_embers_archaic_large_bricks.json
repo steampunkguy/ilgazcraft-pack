@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "embers:archaic_large_bricks",
-  "embers:archaic_large_bricks_slab",
-  "embers:archaic_large_bricks_stairs"
+  "item:embers:archaic_large_bricks",
+  "item:embers:archaic_large_bricks_slab",
+  "item:embers:archaic_large_bricks_stairs"
  ]
 }

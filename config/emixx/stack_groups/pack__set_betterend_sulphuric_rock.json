@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:sulphuric_rock",
-  "betterend:sulphuric_rock_bricks",
-  "betterend:sulphuric_rock_button",
-  "betterend:sulphuric_rock_pillar",
-  "betterend:sulphuric_rock_polished",
-  "betterend:sulphuric_rock_slab",
-  "betterend:sulphuric_rock_stairs",
-  "betterend:sulphuric_rock_tiles",
-  "betterend:sulphuric_rock_wall"
+  "item:betterend:sulphuric_rock",
+  "item:betterend:sulphuric_rock_bricks",
+  "item:betterend:sulphuric_rock_button",
+  "item:betterend:sulphuric_rock_pillar",
+  "item:betterend:sulphuric_rock_polished",
+  "item:betterend:sulphuric_rock_slab",
+  "item:betterend:sulphuric_rock_stairs",
+  "item:betterend:sulphuric_rock_tiles",
+  "item:betterend:sulphuric_rock_wall"
  ]
 }

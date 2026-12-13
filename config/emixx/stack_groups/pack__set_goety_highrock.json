@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:highrock",
-  "goety:highrock_brick_slab",
-  "goety:highrock_brick_stairs",
-  "goety:highrock_brick_wall",
-  "goety:highrock_bricks",
-  "goety:highrock_slab",
-  "goety:highrock_stairs",
-  "goety:highrock_wall",
-  "goety:polished_highrock"
+  "item:goety:highrock",
+  "item:goety:highrock_brick_slab",
+  "item:goety:highrock_brick_stairs",
+  "item:goety:highrock_brick_wall",
+  "item:goety:highrock_bricks",
+  "item:goety:highrock_slab",
+  "item:goety:highrock_stairs",
+  "item:goety:highrock_wall",
+  "item:goety:polished_highrock"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:lightstone_tile",
-  "hbm:lightstone_tile_slab",
-  "hbm:lightstone_tile_stairs"
+  "item:hbm:lightstone_tile",
+  "item:hbm:lightstone_tile_slab",
+  "item:hbm:lightstone_tile_stairs"
  ]
 }

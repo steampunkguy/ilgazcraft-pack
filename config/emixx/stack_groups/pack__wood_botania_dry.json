@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:dry_leaves",
-  "botania:dry_log",
-  "botania:dry_planks",
-  "botania:dry_slab",
-  "botania:dry_stairs"
+  "item:botania:dry_leaves",
+  "item:botania:dry_log",
+  "item:botania:dry_planks",
+  "item:botania:dry_slab",
+  "item:botania:dry_stairs"
  ]
 }

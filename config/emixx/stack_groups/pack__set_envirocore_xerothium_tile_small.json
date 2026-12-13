@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:xerothium_tile_small",
-  "envirocore:xerothium_tile_small_slab",
-  "envirocore:xerothium_tile_small_stairs"
+  "item:envirocore:xerothium_tile_small",
+  "item:envirocore:xerothium_tile_small_slab",
+  "item:envirocore:xerothium_tile_small_stairs"
  ]
 }

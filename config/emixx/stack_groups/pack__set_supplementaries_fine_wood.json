@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "supplementaries:fine_wood",
-  "supplementaries:fine_wood_slab",
-  "supplementaries:fine_wood_stairs"
+  "item:supplementaries:fine_wood",
+  "item:supplementaries:fine_wood_slab",
+  "item:supplementaries:fine_wood_stairs"
  ]
 }

@@ -4,16 +4,16 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "goetyiron:alchemist_servant_spawn_egg",
-  "goetyiron:archevoker_servant_spawn_egg",
-  "goetyiron:citadel_keeper_servant_spawn_egg",
-  "goetyiron:cryomancer_servant_spawn_egg",
-  "goetyiron:cultist_servant_spawn_egg",
-  "goetyiron:dead_king_servant_spawn_egg",
-  "goetyiron:fire_boss_servant_spawn_egg",
-  "goetyiron:frost_giant_spider_servant_spawn_egg",
-  "goetyiron:ironspell_necromancer_servant_spawn_egg",
-  "goetyiron:priest_servant_spawn_egg",
-  "goetyiron:pyromancer_servant_spawn_egg"
+  "item:goetyiron:alchemist_servant_spawn_egg",
+  "item:goetyiron:archevoker_servant_spawn_egg",
+  "item:goetyiron:citadel_keeper_servant_spawn_egg",
+  "item:goetyiron:cryomancer_servant_spawn_egg",
+  "item:goetyiron:cultist_servant_spawn_egg",
+  "item:goetyiron:dead_king_servant_spawn_egg",
+  "item:goetyiron:fire_boss_servant_spawn_egg",
+  "item:goetyiron:frost_giant_spider_servant_spawn_egg",
+  "item:goetyiron:ironspell_necromancer_servant_spawn_egg",
+  "item:goetyiron:priest_servant_spawn_egg",
+  "item:goetyiron:pyromancer_servant_spawn_egg"
  ]
 }

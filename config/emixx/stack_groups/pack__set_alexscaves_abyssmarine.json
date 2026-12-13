@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "alexscaves:abyssmarine",
-  "alexscaves:abyssmarine_brick_slab",
-  "alexscaves:abyssmarine_brick_stairs",
-  "alexscaves:abyssmarine_brick_wall",
-  "alexscaves:abyssmarine_bricks",
-  "alexscaves:abyssmarine_pillar",
-  "alexscaves:abyssmarine_slab",
-  "alexscaves:abyssmarine_stairs",
-  "alexscaves:abyssmarine_tiles",
-  "alexscaves:abyssmarine_wall"
+  "item:alexscaves:abyssmarine",
+  "item:alexscaves:abyssmarine_brick_slab",
+  "item:alexscaves:abyssmarine_brick_stairs",
+  "item:alexscaves:abyssmarine_brick_wall",
+  "item:alexscaves:abyssmarine_bricks",
+  "item:alexscaves:abyssmarine_pillar",
+  "item:alexscaves:abyssmarine_slab",
+  "item:alexscaves:abyssmarine_stairs",
+  "item:alexscaves:abyssmarine_tiles",
+  "item:alexscaves:abyssmarine_wall"
  ]
 }

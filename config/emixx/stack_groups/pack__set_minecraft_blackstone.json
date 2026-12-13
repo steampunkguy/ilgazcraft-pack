@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:blackstone",
-  "minecraft:blackstone_slab",
-  "minecraft:blackstone_stairs",
-  "minecraft:blackstone_wall",
-  "minecraft:polished_blackstone"
+  "item:minecraft:blackstone",
+  "item:minecraft:blackstone_slab",
+  "item:minecraft:blackstone_stairs",
+  "item:minecraft:blackstone_wall",
+  "item:minecraft:polished_blackstone"
  ]
 }

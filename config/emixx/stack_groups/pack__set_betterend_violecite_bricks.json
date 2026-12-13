@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:violecite_bricks_slab",
-  "betterend:violecite_bricks_stairs",
-  "betterend:violecite_bricks_wall"
+  "item:betterend:violecite_bricks_slab",
+  "item:betterend:violecite_bricks_stairs",
+  "item:betterend:violecite_bricks_wall"
  ]
 }

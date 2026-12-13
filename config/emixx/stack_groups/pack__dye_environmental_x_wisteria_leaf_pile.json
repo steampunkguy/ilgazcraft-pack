@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "environmental:blue_wisteria_leaf_pile",
-  "environmental:pink_wisteria_leaf_pile",
-  "environmental:purple_wisteria_leaf_pile",
-  "environmental:white_wisteria_leaf_pile"
+  "item:environmental:blue_wisteria_leaf_pile",
+  "item:environmental:pink_wisteria_leaf_pile",
+  "item:environmental:purple_wisteria_leaf_pile",
+  "item:environmental:white_wisteria_leaf_pile"
  ]
 }

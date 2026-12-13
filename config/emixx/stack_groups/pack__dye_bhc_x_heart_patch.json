@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "bhc:blue_heart_patch",
-  "bhc:green_heart_patch",
-  "bhc:red_heart_patch",
-  "bhc:yellow_heart_patch"
+  "item:bhc:blue_heart_patch",
+  "item:bhc:green_heart_patch",
+  "item:bhc:red_heart_patch",
+  "item:bhc:yellow_heart_patch"
  ]
 }

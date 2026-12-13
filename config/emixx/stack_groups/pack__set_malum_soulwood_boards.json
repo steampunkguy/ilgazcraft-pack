@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "malum:soulwood_boards",
-  "malum:soulwood_boards_slab",
-  "malum:soulwood_boards_stairs",
-  "malum:soulwood_boards_wall"
+  "item:malum:soulwood_boards",
+  "item:malum:soulwood_boards_slab",
+  "item:malum:soulwood_boards_stairs",
+  "item:malum:soulwood_boards_wall"
  ]
 }

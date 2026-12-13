@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "tconstruct:scorched_road",
-  "tconstruct:scorched_road_slab",
-  "tconstruct:scorched_road_stairs"
+  "item:tconstruct:scorched_road",
+  "item:tconstruct:scorched_road_slab",
+  "item:tconstruct:scorched_road_stairs"
  ]
 }

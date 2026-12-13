@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "dndecor:cut_blackstone",
-  "dndecor:cut_blackstone_brick_slab",
-  "dndecor:cut_blackstone_brick_stairs",
-  "dndecor:cut_blackstone_brick_wall",
-  "dndecor:cut_blackstone_bricks",
-  "dndecor:cut_blackstone_slab",
-  "dndecor:cut_blackstone_stairs",
-  "dndecor:cut_blackstone_wall",
-  "dndecor:polished_cut_blackstone"
+  "item:dndecor:cut_blackstone",
+  "item:dndecor:cut_blackstone_brick_slab",
+  "item:dndecor:cut_blackstone_brick_stairs",
+  "item:dndecor:cut_blackstone_brick_wall",
+  "item:dndecor:cut_blackstone_bricks",
+  "item:dndecor:cut_blackstone_slab",
+  "item:dndecor:cut_blackstone_stairs",
+  "item:dndecor:cut_blackstone_wall",
+  "item:dndecor:polished_cut_blackstone"
  ]
 }

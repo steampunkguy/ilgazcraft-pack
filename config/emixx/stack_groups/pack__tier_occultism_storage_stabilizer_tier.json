@@ -4,11 +4,11 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "occultism:storage_stabilizer_tier0",
-  "occultism:storage_stabilizer_tier1",
-  "occultism:storage_stabilizer_tier2",
-  "occultism:storage_stabilizer_tier3",
-  "occultism:storage_stabilizer_tier4",
-  "occultism:storage_stabilizer_tier5"
+  "item:occultism:storage_stabilizer_tier0",
+  "item:occultism:storage_stabilizer_tier1",
+  "item:occultism:storage_stabilizer_tier2",
+  "item:occultism:storage_stabilizer_tier3",
+  "item:occultism:storage_stabilizer_tier4",
+  "item:occultism:storage_stabilizer_tier5"
  ]
 }

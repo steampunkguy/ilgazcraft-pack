@@ -4,15 +4,15 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:ionite",
-  "envirocore:ionite_brick_slab",
-  "envirocore:ionite_brick_stairs",
-  "envirocore:ionite_brick_wall",
-  "envirocore:ionite_polished",
-  "envirocore:ionite_slab",
-  "envirocore:ionite_stairs",
-  "envirocore:ionite_tile_slab",
-  "envirocore:ionite_tile_stairs",
-  "envirocore:ionite_wall"
+  "item:envirocore:ionite",
+  "item:envirocore:ionite_brick_slab",
+  "item:envirocore:ionite_brick_stairs",
+  "item:envirocore:ionite_brick_wall",
+  "item:envirocore:ionite_polished",
+  "item:envirocore:ionite_slab",
+  "item:envirocore:ionite_stairs",
+  "item:envirocore:ionite_tile_slab",
+  "item:envirocore:ionite_tile_stairs",
+  "item:envirocore:ionite_wall"
  ]
 }

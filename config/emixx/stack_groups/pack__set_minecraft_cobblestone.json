@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:cobblestone",
-  "minecraft:cobblestone_slab",
-  "minecraft:cobblestone_stairs",
-  "minecraft:cobblestone_wall",
-  "minecraft:mossy_cobblestone"
+  "item:minecraft:cobblestone",
+  "item:minecraft:cobblestone_slab",
+  "item:minecraft:cobblestone_stairs",
+  "item:minecraft:cobblestone_wall",
+  "item:minecraft:mossy_cobblestone"
  ]
 }

@@ -4,18 +4,18 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "natures_spirit:chert",
-  "natures_spirit:chert_brick_slab",
-  "natures_spirit:chert_brick_stairs",
-  "natures_spirit:chert_brick_wall",
-  "natures_spirit:chert_bricks",
-  "natures_spirit:chert_slab",
-  "natures_spirit:chert_stairs",
-  "natures_spirit:chert_tile_slab",
-  "natures_spirit:chert_tile_stairs",
-  "natures_spirit:chert_tile_wall",
-  "natures_spirit:chert_tiles",
-  "natures_spirit:chiseled_chert",
-  "natures_spirit:polished_chert"
+  "item:natures_spirit:chert",
+  "item:natures_spirit:chert_brick_slab",
+  "item:natures_spirit:chert_brick_stairs",
+  "item:natures_spirit:chert_brick_wall",
+  "item:natures_spirit:chert_bricks",
+  "item:natures_spirit:chert_slab",
+  "item:natures_spirit:chert_stairs",
+  "item:natures_spirit:chert_tile_slab",
+  "item:natures_spirit:chert_tile_stairs",
+  "item:natures_spirit:chert_tile_wall",
+  "item:natures_spirit:chert_tiles",
+  "item:natures_spirit:chiseled_chert",
+  "item:natures_spirit:polished_chert"
  ]
 }

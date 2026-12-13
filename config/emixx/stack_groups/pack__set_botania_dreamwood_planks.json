@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:dreamwood_planks_slab",
-  "botania:dreamwood_planks_stairs",
-  "botania:mossy_dreamwood_planks"
+  "item:botania:dreamwood_planks_slab",
+  "item:botania:dreamwood_planks_stairs",
+  "item:botania:mossy_dreamwood_planks"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "embers:sealed_wood_tile",
-  "embers:sealed_wood_tile_slab",
-  "embers:sealed_wood_tile_stairs"
+  "item:embers:sealed_wood_tile",
+  "item:embers:sealed_wood_tile_slab",
+  "item:embers:sealed_wood_tile_stairs"
  ]
 }

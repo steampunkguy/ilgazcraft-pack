@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:cobbled_deepslate",
-  "minecraft:cobbled_deepslate_slab",
-  "minecraft:cobbled_deepslate_stairs",
-  "minecraft:cobbled_deepslate_wall"
+  "item:minecraft:cobbled_deepslate",
+  "item:minecraft:cobbled_deepslate_slab",
+  "item:minecraft:cobbled_deepslate_stairs",
+  "item:minecraft:cobbled_deepslate_wall"
  ]
 }

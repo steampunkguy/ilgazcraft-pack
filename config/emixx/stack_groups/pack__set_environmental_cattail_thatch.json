@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "environmental:cattail_thatch",
-  "environmental:cattail_thatch_slab",
-  "environmental:cattail_thatch_stairs"
+  "item:environmental:cattail_thatch",
+  "item:environmental:cattail_thatch_slab",
+  "item:environmental:cattail_thatch_stairs"
  ]
 }

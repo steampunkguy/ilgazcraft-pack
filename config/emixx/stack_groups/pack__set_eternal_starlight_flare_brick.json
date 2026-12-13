@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "eternal_starlight:flare_brick",
-  "eternal_starlight:flare_brick_slab",
-  "eternal_starlight:flare_brick_stairs",
-  "eternal_starlight:flare_brick_wall"
+  "item:eternal_starlight:flare_brick",
+  "item:eternal_starlight:flare_brick_slab",
+  "item:eternal_starlight:flare_brick_stairs",
+  "item:eternal_starlight:flare_brick_wall"
  ]
 }

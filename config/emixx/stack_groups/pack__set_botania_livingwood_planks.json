@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:livingwood_planks_slab",
-  "botania:livingwood_planks_stairs",
-  "botania:mossy_livingwood_planks"
+  "item:botania:livingwood_planks_slab",
+  "item:botania:livingwood_planks_stairs",
+  "item:botania:mossy_livingwood_planks"
  ]
 }

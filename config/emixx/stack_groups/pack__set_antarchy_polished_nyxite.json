@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:polished_nyxite_button",
-  "antarchy:polished_nyxite_pressure_plate",
-  "antarchy:polished_nyxite_slab",
-  "antarchy:polished_nyxite_stairs",
-  "antarchy:polished_nyxite_wall"
+  "item:antarchy:polished_nyxite_button",
+  "item:antarchy:polished_nyxite_pressure_plate",
+  "item:antarchy:polished_nyxite_slab",
+  "item:antarchy:polished_nyxite_stairs",
+  "item:antarchy:polished_nyxite_wall"
  ]
 }

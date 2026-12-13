@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "dndecor:cut_gabbro",
-  "dndecor:cut_gabbro_brick_slab",
-  "dndecor:cut_gabbro_brick_stairs",
-  "dndecor:cut_gabbro_brick_wall",
-  "dndecor:cut_gabbro_bricks",
-  "dndecor:cut_gabbro_slab",
-  "dndecor:cut_gabbro_stairs",
-  "dndecor:cut_gabbro_wall",
-  "dndecor:polished_cut_gabbro"
+  "item:dndecor:cut_gabbro",
+  "item:dndecor:cut_gabbro_brick_slab",
+  "item:dndecor:cut_gabbro_brick_stairs",
+  "item:dndecor:cut_gabbro_brick_wall",
+  "item:dndecor:cut_gabbro_bricks",
+  "item:dndecor:cut_gabbro_slab",
+  "item:dndecor:cut_gabbro_stairs",
+  "item:dndecor:cut_gabbro_wall",
+  "item:dndecor:polished_cut_gabbro"
  ]
 }

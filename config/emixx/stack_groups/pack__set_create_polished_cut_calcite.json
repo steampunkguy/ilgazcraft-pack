@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:polished_cut_calcite_slab",
-  "create:polished_cut_calcite_stairs",
-  "create:polished_cut_calcite_wall"
+  "item:create:polished_cut_calcite_slab",
+  "item:create:polished_cut_calcite_stairs",
+  "item:create:polished_cut_calcite_wall"
  ]
 }

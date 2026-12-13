@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:shimmerwood_planks",
-  "botania:shimmerwood_planks_slab",
-  "botania:shimmerwood_planks_stairs"
+  "item:botania:shimmerwood_planks",
+  "item:botania:shimmerwood_planks_slab",
+  "item:botania:shimmerwood_planks_stairs"
  ]
 }

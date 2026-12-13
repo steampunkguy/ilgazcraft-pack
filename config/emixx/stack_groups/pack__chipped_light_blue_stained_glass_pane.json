@@ -4,15 +4,15 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:circular_light_blue_stained_glass_pane",
-  "chipped:fancy_light_blue_stained_glass_pane",
-  "chipped:large_diamond_light_blue_stained_glass_pane",
-  "chipped:ornate_light_blue_stained_glass_pane",
-  "chipped:raster_light_blue_stained_glass_pane",
-  "chipped:small_light_blue_stained_glass_pane",
-  "chipped:square_light_blue_stained_glass_pane",
-  "chipped:tiled_light_blue_stained_glass_pane",
-  "chipped:vertical_stiped_light_blue_stained_glass_pane",
-  "chipped:woven_light_blue_stained_glass_pane"
+  "item:chipped:circular_light_blue_stained_glass_pane",
+  "item:chipped:fancy_light_blue_stained_glass_pane",
+  "item:chipped:large_diamond_light_blue_stained_glass_pane",
+  "item:chipped:ornate_light_blue_stained_glass_pane",
+  "item:chipped:raster_light_blue_stained_glass_pane",
+  "item:chipped:small_light_blue_stained_glass_pane",
+  "item:chipped:square_light_blue_stained_glass_pane",
+  "item:chipped:tiled_light_blue_stained_glass_pane",
+  "item:chipped:vertical_stiped_light_blue_stained_glass_pane",
+  "item:chipped:woven_light_blue_stained_glass_pane"
  ]
 }

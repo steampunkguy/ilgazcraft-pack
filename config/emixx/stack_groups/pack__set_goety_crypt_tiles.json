@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:crypt_tiles",
-  "goety:crypt_tiles_slab",
-  "goety:crypt_tiles_stairs",
-  "goety:crypt_tiles_wall"
+  "item:goety:crypt_tiles",
+  "item:goety:crypt_tiles_slab",
+  "item:goety:crypt_tiles_stairs",
+  "item:goety:crypt_tiles_wall"
  ]
 }

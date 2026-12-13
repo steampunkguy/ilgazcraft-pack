@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:infused_leaves",
-  "botania:infused_log",
-  "botania:infused_planks",
-  "botania:infused_slab",
-  "botania:infused_stairs"
+  "item:botania:infused_leaves",
+  "item:botania:infused_log",
+  "item:botania:infused_planks",
+  "item:botania:infused_slab",
+  "item:botania:infused_stairs"
  ]
 }

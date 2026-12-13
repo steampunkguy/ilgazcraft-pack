@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:pladium_brick_small",
-  "envirocore:pladium_brick_small_slab",
-  "envirocore:pladium_brick_small_stairs",
-  "envirocore:pladium_brick_small_wall"
+  "item:envirocore:pladium_brick_small",
+  "item:envirocore:pladium_brick_small_slab",
+  "item:envirocore:pladium_brick_small_stairs",
+  "item:envirocore:pladium_brick_small_wall"
  ]
 }

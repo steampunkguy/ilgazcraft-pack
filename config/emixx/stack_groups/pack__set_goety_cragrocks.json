@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goety:cragrocks",
-  "goety:cragrocks_fence",
-  "goety:cragrocks_slab",
-  "goety:cragrocks_stairs",
-  "goety:cragrocks_wall",
-  "goety:mossy_cragrocks"
+  "item:goety:cragrocks",
+  "item:goety:cragrocks_fence",
+  "item:goety:cragrocks_slab",
+  "item:goety:cragrocks_stairs",
+  "item:goety:cragrocks_wall",
+  "item:goety:mossy_cragrocks"
  ]
 }

@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "botania:scorched_leaves",
-  "botania:scorched_log",
-  "botania:scorched_planks",
-  "botania:scorched_slab",
-  "botania:scorched_stairs"
+  "item:botania:scorched_leaves",
+  "item:botania:scorched_log",
+  "item:botania:scorched_planks",
+  "item:botania:scorched_slab",
+  "item:botania:scorched_stairs"
  ]
 }

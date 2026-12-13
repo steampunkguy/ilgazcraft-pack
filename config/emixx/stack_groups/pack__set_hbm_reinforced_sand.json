@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "hbm:reinforced_sand",
-  "hbm:reinforced_sand_slab",
-  "hbm:reinforced_sand_stairs"
+  "item:hbm:reinforced_sand",
+  "item:hbm:reinforced_sand_slab",
+  "item:hbm:reinforced_sand_stairs"
  ]
 }

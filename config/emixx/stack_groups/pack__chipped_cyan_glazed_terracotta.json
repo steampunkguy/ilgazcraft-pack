@@ -4,12 +4,12 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:decorated_cyan_glazed_terracotta",
-  "chipped:hexagonical_cyan_glazed_terracotta",
-  "chipped:minimized_cyan_glazed_terracotta",
-  "chipped:paved_cyan_glazed_terracotta",
-  "chipped:shrunken_cyan_glazed_terracotta",
-  "chipped:starry_cyan_glazed_terracotta",
-  "chipped:waved_cyan_glazed_terracotta"
+  "item:chipped:decorated_cyan_glazed_terracotta",
+  "item:chipped:hexagonical_cyan_glazed_terracotta",
+  "item:chipped:minimized_cyan_glazed_terracotta",
+  "item:chipped:paved_cyan_glazed_terracotta",
+  "item:chipped:shrunken_cyan_glazed_terracotta",
+  "item:chipped:starry_cyan_glazed_terracotta",
+  "item:chipped:waved_cyan_glazed_terracotta"
  ]
 }

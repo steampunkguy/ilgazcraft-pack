@@ -4,11 +4,11 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "atmospheric:chiseled_persimmon_travertine",
-  "atmospheric:cut_persimmon_travertine",
-  "atmospheric:persimmon_travertine",
-  "atmospheric:persimmon_travertine_slab",
-  "atmospheric:persimmon_travertine_stairs",
-  "atmospheric:persimmon_travertine_wall"
+  "item:atmospheric:chiseled_persimmon_travertine",
+  "item:atmospheric:cut_persimmon_travertine",
+  "item:atmospheric:persimmon_travertine",
+  "item:atmospheric:persimmon_travertine_slab",
+  "item:atmospheric:persimmon_travertine_stairs",
+  "item:atmospheric:persimmon_travertine_wall"
  ]
 }

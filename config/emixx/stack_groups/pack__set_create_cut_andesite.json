@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create:cut_andesite",
-  "create:cut_andesite_brick_slab",
-  "create:cut_andesite_brick_stairs",
-  "create:cut_andesite_brick_wall",
-  "create:cut_andesite_bricks",
-  "create:cut_andesite_slab",
-  "create:cut_andesite_stairs",
-  "create:cut_andesite_wall",
-  "create:polished_cut_andesite"
+  "item:create:cut_andesite",
+  "item:create:cut_andesite_brick_slab",
+  "item:create:cut_andesite_brick_stairs",
+  "item:create:cut_andesite_brick_wall",
+  "item:create:cut_andesite_bricks",
+  "item:create:cut_andesite_slab",
+  "item:create:cut_andesite_stairs",
+  "item:create:cut_andesite_wall",
+  "item:create:polished_cut_andesite"
  ]
 }

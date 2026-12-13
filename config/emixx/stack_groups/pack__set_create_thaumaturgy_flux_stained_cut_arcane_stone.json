@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "create_thaumaturgy:flux_stained_cut_arcane_stone",
-  "create_thaumaturgy:flux_stained_cut_arcane_stone_slab",
-  "create_thaumaturgy:flux_stained_cut_arcane_stone_stairs",
-  "create_thaumaturgy:flux_stained_cut_arcane_stone_wall"
+  "item:create_thaumaturgy:flux_stained_cut_arcane_stone",
+  "item:create_thaumaturgy:flux_stained_cut_arcane_stone_slab",
+  "item:create_thaumaturgy:flux_stained_cut_arcane_stone_stairs",
+  "item:create_thaumaturgy:flux_stained_cut_arcane_stone_wall"
  ]
 }

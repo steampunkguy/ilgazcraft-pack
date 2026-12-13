@@ -4,12 +4,12 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "antarchy:chiseled_dream_sandstone",
-  "antarchy:cut_dream_sandstone",
-  "antarchy:dream_sandstone",
-  "antarchy:dream_sandstone_slab",
-  "antarchy:dream_sandstone_stairs",
-  "antarchy:dream_sandstone_wall",
-  "antarchy:smooth_dream_sandstone"
+  "item:antarchy:chiseled_dream_sandstone",
+  "item:antarchy:cut_dream_sandstone",
+  "item:antarchy:dream_sandstone",
+  "item:antarchy:dream_sandstone_slab",
+  "item:antarchy:dream_sandstone_stairs",
+  "item:antarchy:dream_sandstone_wall",
+  "item:antarchy:smooth_dream_sandstone"
  ]
 }

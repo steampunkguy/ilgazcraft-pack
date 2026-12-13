@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "embers:caminite_large_bricks",
-  "embers:caminite_large_bricks_slab",
-  "embers:caminite_large_bricks_stairs"
+  "item:embers:caminite_large_bricks",
+  "item:embers:caminite_large_bricks_slab",
+  "item:embers:caminite_large_bricks_stairs"
  ]
 }

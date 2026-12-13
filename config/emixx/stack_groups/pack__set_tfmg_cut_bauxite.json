@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "tfmg:cut_bauxite",
-  "tfmg:cut_bauxite_brick_slab",
-  "tfmg:cut_bauxite_brick_stairs",
-  "tfmg:cut_bauxite_brick_wall",
-  "tfmg:cut_bauxite_bricks",
-  "tfmg:cut_bauxite_slab",
-  "tfmg:cut_bauxite_stairs",
-  "tfmg:cut_bauxite_wall",
-  "tfmg:polished_cut_bauxite"
+  "item:tfmg:cut_bauxite",
+  "item:tfmg:cut_bauxite_brick_slab",
+  "item:tfmg:cut_bauxite_brick_stairs",
+  "item:tfmg:cut_bauxite_brick_wall",
+  "item:tfmg:cut_bauxite_bricks",
+  "item:tfmg:cut_bauxite_slab",
+  "item:tfmg:cut_bauxite_stairs",
+  "item:tfmg:cut_bauxite_wall",
+  "item:tfmg:polished_cut_bauxite"
  ]
 }

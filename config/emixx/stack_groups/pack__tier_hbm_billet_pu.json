@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "hbm:billet_pu238",
-  "hbm:billet_pu239",
-  "hbm:billet_pu240",
-  "hbm:billet_pu241"
+  "item:hbm:billet_pu238",
+  "item:hbm:billet_pu239",
+  "item:hbm:billet_pu240",
+  "item:hbm:billet_pu241"
  ]
 }

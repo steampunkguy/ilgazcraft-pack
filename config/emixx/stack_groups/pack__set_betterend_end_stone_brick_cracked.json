@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:end_stone_brick_cracked",
-  "betterend:end_stone_brick_cracked_slab",
-  "betterend:end_stone_brick_cracked_stairs",
-  "betterend:end_stone_brick_cracked_wall"
+  "item:betterend:end_stone_brick_cracked",
+  "item:betterend:end_stone_brick_cracked_slab",
+  "item:betterend:end_stone_brick_cracked_stairs",
+  "item:betterend:end_stone_brick_cracked_wall"
  ]
 }

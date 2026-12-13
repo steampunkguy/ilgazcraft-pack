@@ -4,10 +4,10 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "born_in_chaos_v1:scorched_log",
-  "born_in_chaos_v1:scorched_planks",
-  "born_in_chaos_v1:scorched_wood",
-  "born_in_chaos_v1:stripped_scorched_log",
-  "born_in_chaos_v1:stripped_scorched_wood"
+  "item:born_in_chaos_v1:scorched_log",
+  "item:born_in_chaos_v1:scorched_planks",
+  "item:born_in_chaos_v1:scorched_wood",
+  "item:born_in_chaos_v1:stripped_scorched_log",
+  "item:born_in_chaos_v1:stripped_scorched_wood"
  ]
 }

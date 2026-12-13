@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "occultism:ritual_dummy/craft_stabilizer_tier1",
-  "occultism:ritual_dummy/craft_stabilizer_tier2",
-  "occultism:ritual_dummy/craft_stabilizer_tier3",
-  "occultism:ritual_dummy/craft_stabilizer_tier4"
+  "item:occultism:ritual_dummy/craft_stabilizer_tier1",
+  "item:occultism:ritual_dummy/craft_stabilizer_tier2",
+  "item:occultism:ritual_dummy/craft_stabilizer_tier3",
+  "item:occultism:ritual_dummy/craft_stabilizer_tier4"
  ]
 }

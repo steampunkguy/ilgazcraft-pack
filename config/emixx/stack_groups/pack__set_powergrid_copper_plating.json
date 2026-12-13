@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "powergrid:copper_plating",
-  "powergrid:copper_plating_slab",
-  "powergrid:copper_plating_stairs"
+  "item:powergrid:copper_plating",
+  "item:powergrid:copper_plating_slab",
+  "item:powergrid:copper_plating_stairs"
  ]
 }

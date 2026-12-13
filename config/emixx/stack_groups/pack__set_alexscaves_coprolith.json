@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "alexscaves:coprolith",
-  "alexscaves:coprolith_slab",
-  "alexscaves:coprolith_stairs",
-  "alexscaves:coprolith_wall",
-  "alexscaves:smooth_coprolith"
+  "item:alexscaves:coprolith",
+  "item:alexscaves:coprolith_slab",
+  "item:alexscaves:coprolith_stairs",
+  "item:alexscaves:coprolith_wall",
+  "item:alexscaves:smooth_coprolith"
  ]
 }

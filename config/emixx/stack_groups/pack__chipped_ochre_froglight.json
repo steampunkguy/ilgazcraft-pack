@@ -4,13 +4,13 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:ad_astra_ochre_froglight",
-  "chipped:ancient_ochre_froglight",
-  "chipped:barred_ochre_froglight",
-  "chipped:elemental_ochre_froglight",
-  "chipped:exposed_ochre_froglight",
-  "chipped:glass_ochre_froglight",
-  "chipped:reinforced_ochre_froglight",
-  "chipped:round_ochre_froglight"
+  "item:chipped:ad_astra_ochre_froglight",
+  "item:chipped:ancient_ochre_froglight",
+  "item:chipped:barred_ochre_froglight",
+  "item:chipped:elemental_ochre_froglight",
+  "item:chipped:exposed_ochre_froglight",
+  "item:chipped:glass_ochre_froglight",
+  "item:chipped:reinforced_ochre_froglight",
+  "item:chipped:round_ochre_froglight"
  ]
 }

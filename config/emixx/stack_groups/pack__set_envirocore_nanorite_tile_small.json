@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:nanorite_tile_small",
-  "envirocore:nanorite_tile_small_slab",
-  "envirocore:nanorite_tile_small_stairs"
+  "item:envirocore:nanorite_tile_small",
+  "item:envirocore:nanorite_tile_small_slab",
+  "item:envirocore:nanorite_tile_small_stairs"
  ]
 }

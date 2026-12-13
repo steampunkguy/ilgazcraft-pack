@@ -4,9 +4,9 @@
  "description": "Spawn eggs",
  "color": "#F0D0A0",
  "includes": [
-  "goety_mastery_of_magic:gazer_spawn_egg",
-  "goety_mastery_of_magic:ghiaccio_spawn_egg",
-  "goety_mastery_of_magic:ice_monarch_spawn_egg",
-  "goety_mastery_of_magic:vampirator_servant_spawn_egg"
+  "item:goety_mastery_of_magic:gazer_spawn_egg",
+  "item:goety_mastery_of_magic:ghiaccio_spawn_egg",
+  "item:goety_mastery_of_magic:ice_monarch_spawn_egg",
+  "item:goety_mastery_of_magic:vampirator_servant_spawn_egg"
  ]
 }

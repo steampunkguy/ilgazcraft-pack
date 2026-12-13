@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "botania:stripped_livingwood",
-  "botania:stripped_livingwood_slab",
-  "botania:stripped_livingwood_stairs",
-  "botania:stripped_livingwood_wall"
+  "item:botania:stripped_livingwood",
+  "item:botania:stripped_livingwood_slab",
+  "item:botania:stripped_livingwood_stairs",
+  "item:botania:stripped_livingwood_wall"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "bhc:blue_heart_canister",
-  "bhc:green_heart_canister",
-  "bhc:red_heart_canister",
-  "bhc:yellow_heart_canister"
+  "item:bhc:blue_heart_canister",
+  "item:bhc:green_heart_canister",
+  "item:bhc:red_heart_canister",
+  "item:bhc:yellow_heart_canister"
  ]
 }

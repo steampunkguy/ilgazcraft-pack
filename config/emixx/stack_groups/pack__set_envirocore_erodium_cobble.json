@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:erodium_cobble",
-  "envirocore:erodium_cobble_slab",
-  "envirocore:erodium_cobble_stairs",
-  "envirocore:erodium_cobble_wall"
+  "item:envirocore:erodium_cobble",
+  "item:envirocore:erodium_cobble_slab",
+  "item:envirocore:erodium_cobble_stairs",
+  "item:envirocore:erodium_cobble_wall"
  ]
 }

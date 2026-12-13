@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:virid_jadestone",
-  "betterend:virid_jadestone_bricks",
-  "betterend:virid_jadestone_button",
-  "betterend:virid_jadestone_pillar",
-  "betterend:virid_jadestone_polished",
-  "betterend:virid_jadestone_slab",
-  "betterend:virid_jadestone_stairs",
-  "betterend:virid_jadestone_tiles",
-  "betterend:virid_jadestone_wall"
+  "item:betterend:virid_jadestone",
+  "item:betterend:virid_jadestone_bricks",
+  "item:betterend:virid_jadestone_button",
+  "item:betterend:virid_jadestone_pillar",
+  "item:betterend:virid_jadestone_polished",
+  "item:betterend:virid_jadestone_slab",
+  "item:betterend:virid_jadestone_stairs",
+  "item:betterend:virid_jadestone_tiles",
+  "item:betterend:virid_jadestone_wall"
  ]
 }

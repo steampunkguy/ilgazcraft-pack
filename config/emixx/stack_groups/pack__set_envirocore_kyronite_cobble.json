@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "envirocore:kyronite_cobble",
-  "envirocore:kyronite_cobble_slab",
-  "envirocore:kyronite_cobble_stairs",
-  "envirocore:kyronite_cobble_wall"
+  "item:envirocore:kyronite_cobble",
+  "item:envirocore:kyronite_cobble_slab",
+  "item:envirocore:kyronite_cobble_stairs",
+  "item:envirocore:kyronite_cobble_wall"
  ]
 }

@@ -4,15 +4,15 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bulbed_brown_mushroom",
-  "chipped:button_brown_mushroom",
-  "chipped:clustered_brown_mushroom",
-  "chipped:double_brown_mushroom",
-  "chipped:franken_brown_mushroom",
-  "chipped:hooded_brown_mushroom",
-  "chipped:micro_brown_mushroom",
-  "chipped:mini_brown_mushroom",
-  "chipped:umbrella_brown_mushroom",
-  "chipped:wicked_brown_mushroom"
+  "item:chipped:bulbed_brown_mushroom",
+  "item:chipped:button_brown_mushroom",
+  "item:chipped:clustered_brown_mushroom",
+  "item:chipped:double_brown_mushroom",
+  "item:chipped:franken_brown_mushroom",
+  "item:chipped:hooded_brown_mushroom",
+  "item:chipped:micro_brown_mushroom",
+  "item:chipped:mini_brown_mushroom",
+  "item:chipped:umbrella_brown_mushroom",
+  "item:chipped:wicked_brown_mushroom"
  ]
 }

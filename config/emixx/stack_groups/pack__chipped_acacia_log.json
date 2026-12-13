@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bundled_acacia_log",
-  "chipped:center_cut_acacia_log",
-  "chipped:damaged_acacia_log",
-  "chipped:edge_cut_acacia_log",
-  "chipped:firewood_acacia_log",
-  "chipped:flowering_acacia_log",
-  "chipped:mixed_acacia_log",
-  "chipped:nailed_acacia_log",
-  "chipped:overgrown_acacia_log",
-  "chipped:planked_acacia_log",
-  "chipped:reinforced_acacia_log"
+  "item:chipped:bundled_acacia_log",
+  "item:chipped:center_cut_acacia_log",
+  "item:chipped:damaged_acacia_log",
+  "item:chipped:edge_cut_acacia_log",
+  "item:chipped:firewood_acacia_log",
+  "item:chipped:flowering_acacia_log",
+  "item:chipped:mixed_acacia_log",
+  "item:chipped:nailed_acacia_log",
+  "item:chipped:overgrown_acacia_log",
+  "item:chipped:planked_acacia_log",
+  "item:chipped:reinforced_acacia_log"
  ]
 }

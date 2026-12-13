@@ -4,14 +4,14 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betterend:azure_jadestone",
-  "betterend:azure_jadestone_bricks",
-  "betterend:azure_jadestone_button",
-  "betterend:azure_jadestone_pillar",
-  "betterend:azure_jadestone_polished",
-  "betterend:azure_jadestone_slab",
-  "betterend:azure_jadestone_stairs",
-  "betterend:azure_jadestone_tiles",
-  "betterend:azure_jadestone_wall"
+  "item:betterend:azure_jadestone",
+  "item:betterend:azure_jadestone_bricks",
+  "item:betterend:azure_jadestone_button",
+  "item:betterend:azure_jadestone_pillar",
+  "item:betterend:azure_jadestone_polished",
+  "item:betterend:azure_jadestone_slab",
+  "item:betterend:azure_jadestone_stairs",
+  "item:betterend:azure_jadestone_tiles",
+  "item:betterend:azure_jadestone_wall"
  ]
 }

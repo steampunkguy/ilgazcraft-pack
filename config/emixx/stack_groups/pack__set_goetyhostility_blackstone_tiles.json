@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goetyhostility:blackstone_tiles",
-  "goetyhostility:blackstone_tiles_slab",
-  "goetyhostility:blackstone_tiles_stairs",
-  "goetyhostility:blackstone_tiles_wall"
+  "item:goetyhostility:blackstone_tiles",
+  "item:goetyhostility:blackstone_tiles_slab",
+  "item:goetyhostility:blackstone_tiles_stairs",
+  "item:goetyhostility:blackstone_tiles_wall"
  ]
 }

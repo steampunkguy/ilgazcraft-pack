@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "l2hostility:charm_of_looting_1",
-  "l2hostility:charm_of_looting_2",
-  "l2hostility:charm_of_looting_3",
-  "l2hostility:charm_of_looting_4"
+  "item:l2hostility:charm_of_looting_1",
+  "item:l2hostility:charm_of_looting_2",
+  "item:l2hostility:charm_of_looting_3",
+  "item:l2hostility:charm_of_looting_4"
  ]
 }

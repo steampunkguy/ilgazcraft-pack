@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "betternether:nether_ruby",
-  "betternether:nether_ruby_slab",
-  "betternether:nether_ruby_stairs"
+  "item:betternether:nether_ruby",
+  "item:betternether:nether_ruby_slab",
+  "item:betternether:nether_ruby_stairs"
  ]
 }

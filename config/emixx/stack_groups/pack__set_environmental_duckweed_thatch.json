@@ -4,8 +4,8 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "environmental:duckweed_thatch",
-  "environmental:duckweed_thatch_slab",
-  "environmental:duckweed_thatch_stairs"
+  "item:environmental:duckweed_thatch",
+  "item:environmental:duckweed_thatch_slab",
+  "item:environmental:duckweed_thatch_stairs"
  ]
 }

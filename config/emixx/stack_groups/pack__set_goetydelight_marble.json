@@ -4,13 +4,13 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "goetydelight:marble",
-  "goetydelight:marble_button",
-  "goetydelight:marble_fence",
-  "goetydelight:marble_fence_gate",
-  "goetydelight:marble_pressure_plate",
-  "goetydelight:marble_slab",
-  "goetydelight:marble_stairs",
-  "goetydelight:marble_wall"
+  "item:goetydelight:marble",
+  "item:goetydelight:marble_button",
+  "item:goetydelight:marble_fence",
+  "item:goetydelight:marble_fence_gate",
+  "item:goetydelight:marble_pressure_plate",
+  "item:goetydelight:marble_slab",
+  "item:goetydelight:marble_stairs",
+  "item:goetydelight:marble_wall"
  ]
 }

@@ -4,8 +4,8 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "hbm:waste_leaves",
-  "hbm:waste_log",
-  "hbm:waste_planks"
+  "item:hbm:waste_leaves",
+  "item:hbm:waste_log",
+  "item:hbm:waste_planks"
  ]
 }

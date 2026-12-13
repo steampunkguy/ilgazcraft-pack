@@ -4,16 +4,16 @@
  "description": "Wood set",
  "color": "#A07850",
  "includes": [
-  "malum:runewood_beam",
-  "malum:runewood_boat",
-  "malum:runewood_chest_boat",
-  "malum:runewood_door",
-  "malum:runewood_leaves",
-  "malum:runewood_log",
-  "malum:runewood_planks",
-  "malum:runewood_sapling",
-  "malum:runewood_sign",
-  "malum:runewood_trapdoor",
-  "malum:stripped_runewood_log"
+  "item:malum:runewood_beam",
+  "item:malum:runewood_boat",
+  "item:malum:runewood_chest_boat",
+  "item:malum:runewood_door",
+  "item:malum:runewood_leaves",
+  "item:malum:runewood_log",
+  "item:malum:runewood_planks",
+  "item:malum:runewood_sapling",
+  "item:malum:runewood_sign",
+  "item:malum:runewood_trapdoor",
+  "item:malum:stripped_runewood_log"
  ]
 }

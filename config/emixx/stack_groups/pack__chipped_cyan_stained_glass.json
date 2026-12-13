@@ -4,15 +4,15 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:circular_cyan_stained_glass",
-  "chipped:fancy_cyan_stained_glass",
-  "chipped:large_diamond_cyan_stained_glass",
-  "chipped:ornate_cyan_stained_glass",
-  "chipped:raster_cyan_stained_glass",
-  "chipped:small_cyan_stained_glass",
-  "chipped:square_cyan_stained_glass",
-  "chipped:tiled_cyan_stained_glass",
-  "chipped:vertical_stiped_cyan_stained_glass",
-  "chipped:woven_cyan_stained_glass"
+  "item:chipped:circular_cyan_stained_glass",
+  "item:chipped:fancy_cyan_stained_glass",
+  "item:chipped:large_diamond_cyan_stained_glass",
+  "item:chipped:ornate_cyan_stained_glass",
+  "item:chipped:raster_cyan_stained_glass",
+  "item:chipped:small_cyan_stained_glass",
+  "item:chipped:square_cyan_stained_glass",
+  "item:chipped:tiled_cyan_stained_glass",
+  "item:chipped:vertical_stiped_cyan_stained_glass",
+  "item:chipped:woven_cyan_stained_glass"
  ]
 }

@@ -4,9 +4,9 @@
  "description": "Numbered tiers",
  "color": "#C0C0C0",
  "includes": [
-  "rftoolsdim:part_memory_0",
-  "rftoolsdim:part_memory_1",
-  "rftoolsdim:part_memory_2",
-  "rftoolsdim:part_memory_3"
+  "item:rftoolsdim:part_memory_0",
+  "item:rftoolsdim:part_memory_1",
+  "item:rftoolsdim:part_memory_2",
+  "item:rftoolsdim:part_memory_3"
  ]
 }

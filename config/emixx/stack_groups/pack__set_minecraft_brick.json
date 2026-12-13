@@ -4,9 +4,9 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "minecraft:brick",
-  "minecraft:brick_slab",
-  "minecraft:brick_stairs",
-  "minecraft:brick_wall"
+  "item:minecraft:brick",
+  "item:minecraft:brick_slab",
+  "item:minecraft:brick_stairs",
+  "item:minecraft:brick_wall"
  ]
 }

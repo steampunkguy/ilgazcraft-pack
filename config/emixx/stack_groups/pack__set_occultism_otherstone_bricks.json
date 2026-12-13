@@ -4,10 +4,10 @@
  "description": "Block set",
  "color": "#909090",
  "includes": [
-  "occultism:chiseled_otherstone_bricks",
-  "occultism:cracked_otherstone_bricks",
-  "occultism:otherstone_bricks_slab",
-  "occultism:otherstone_bricks_stairs",
-  "occultism:otherstone_bricks_wall"
+  "item:occultism:chiseled_otherstone_bricks",
+  "item:occultism:cracked_otherstone_bricks",
+  "item:occultism:otherstone_bricks_slab",
+  "item:occultism:otherstone_bricks_stairs",
+  "item:occultism:otherstone_bricks_wall"
  ]
 }

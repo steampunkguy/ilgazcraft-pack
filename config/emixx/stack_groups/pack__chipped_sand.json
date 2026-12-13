@@ -4,15 +4,15 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:ash_sand",
-  "chipped:coarse_sand",
-  "chipped:desert_sand",
-  "chipped:kelp_sand",
-  "chipped:overgrown_sand",
-  "chipped:pearl_sand",
-  "chipped:soft_sand",
-  "chipped:tar_sand",
-  "chipped:wet_sand",
-  "chipped:white_sand"
+  "item:chipped:ash_sand",
+  "item:chipped:coarse_sand",
+  "item:chipped:desert_sand",
+  "item:chipped:kelp_sand",
+  "item:chipped:overgrown_sand",
+  "item:chipped:pearl_sand",
+  "item:chipped:soft_sand",
+  "item:chipped:tar_sand",
+  "item:chipped:wet_sand",
+  "item:chipped:white_sand"
  ]
 }

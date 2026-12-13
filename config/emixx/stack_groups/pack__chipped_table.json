@@ -4,9 +4,9 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:carpenters_table",
-  "chipped:loom_table",
-  "chipped:mason_table",
-  "chipped:tinkering_table"
+  "item:chipped:carpenters_table",
+  "item:chipped:loom_table",
+  "item:chipped:mason_table",
+  "item:chipped:tinkering_table"
  ]
 }

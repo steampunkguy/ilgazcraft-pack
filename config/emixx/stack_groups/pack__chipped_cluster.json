@@ -4,9 +4,9 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:brown_mushroom_cluster",
-  "chipped:crimson_fungus_cluster",
-  "chipped:red_mushroom_cluster",
-  "chipped:warped_fungus_cluster"
+  "item:chipped:brown_mushroom_cluster",
+  "item:chipped:crimson_fungus_cluster",
+  "item:chipped:red_mushroom_cluster",
+  "item:chipped:warped_fungus_cluster"
  ]
 }

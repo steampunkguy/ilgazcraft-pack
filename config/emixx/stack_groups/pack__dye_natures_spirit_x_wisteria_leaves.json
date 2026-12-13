@@ -4,9 +4,9 @@
  "description": "Colour variants",
  "color": "#E070A0",
  "includes": [
-  "natures_spirit:blue_wisteria_leaves",
-  "natures_spirit:pink_wisteria_leaves",
-  "natures_spirit:purple_wisteria_leaves",
-  "natures_spirit:white_wisteria_leaves"
+  "item:natures_spirit:blue_wisteria_leaves",
+  "item:natures_spirit:pink_wisteria_leaves",
+  "item:natures_spirit:purple_wisteria_leaves",
+  "item:natures_spirit:white_wisteria_leaves"
  ]
 }

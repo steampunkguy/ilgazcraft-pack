@@ -4,16 +4,16 @@
  "description": "Chipped variants",
  "color": "#80A0D0",
  "includes": [
-  "chipped:bundled_cherry_log",
-  "chipped:center_cut_cherry_log",
-  "chipped:damaged_cherry_log",
-  "chipped:edge_cut_cherry_log",
-  "chipped:firewood_cherry_log",
-  "chipped:flowering_cherry_log",
-  "chipped:mixed_cherry_log",
-  "chipped:nailed_cherry_log",
-  "chipped:overgrown_cherry_log",
-  "chipped:planked_cherry_log",
-  "chipped:reinforced_cherry_log"
+  "item:chipped:bundled_cherry_log",
+  "item:chipped:center_cut_cherry_log",
+  "item:chipped:damaged_cherry_log",
+  "item:chipped:edge_cut_cherry_log",
+  "item:chipped:firewood_cherry_log",
+  "item:chipped:flowering_cherry_log",
+  "item:chipped:mixed_cherry_log",
+  "item:chipped:nailed_cherry_log",
+  "item:chipped:overgrown_cherry_log",
+  "item:chipped:planked_cherry_log",
+  "item:chipped:reinforced_cherry_log"
  ]
 }
