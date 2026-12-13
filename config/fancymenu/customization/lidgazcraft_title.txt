@@ -113,7 +113,7 @@ element {
   instance_identifier = lgz_play
   button_element_executable_block_identifier = lgz_play_block
   [executable_block:lgz_play_block][type:generic] = [executables:lgz_play_a0;]
-  [executable_action_instance:lgz_play_a0][action_type:join_last_world] = 
+  [executable_action_instance:lgz_play_a0][action_type:joinserver] = 185.206.150.36:25577
   label = §lPlay Ilgazcraft
   anchor_point = element
   anchor_point_element = mc_titlescreen_realms_button
@@ -126,7 +126,7 @@ element {
   nine_slice_custom_background = true
   nine_slice_border_x = 3
   nine_slice_border_y = 3
-  hoverlabel = §e§lContinue where you left off
+  hoverlabel = §e§lJoin the Ilgazcraft server
   stay_on_screen = true
   is_hidden = false
 }
@@ -225,6 +225,61 @@ element {
   height = 12
   stay_on_screen = true
   is_hidden = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = lgz_server_build
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.8
+  source_mode = direct
+  source = §7Server: {"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}
+  case_mode = normal
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  enable_scrolling = false
+  interactable = false
+  anchor_point = top-left
+  x = 10
+  y = 82
+  width = 260
+  height = 12
+  stay_on_screen = true
+  is_hidden = false
+  element_loading_requirement_container_identifier = lgz_server_build_req
+  [loading_requirement_container_meta:lgz_server_build_req] = [groups:][instances:lgz_sb_online;lgz_sb_motd;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][container:lgz_server_build_req][req_id:lgz_sb_online] = 185.206.150.36:25577
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][container:lgz_server_build_req][req_id:lgz_sb_motd] = ["mode":"starts-with","text":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}","compare_with":"build "]$
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = lgz_outdated
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.8
+  source_mode = direct
+  source = §c§lYour pack is out of date! §cClose the game and relaunch to update.
+  case_mode = normal
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  enable_scrolling = false
+  interactable = false
+  anchor_point = top-left
+  x = 10
+  y = 94
+  width = 260
+  height = 12
+  stay_on_screen = true
+  is_hidden = false
+  element_loading_requirement_container_identifier = lgz_outdated_req
+  [loading_requirement_container_meta:lgz_outdated_req] = [groups:][instances:lgz_od_online;lgz_od_motd;lgz_od_same;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][container:lgz_outdated_req][req_id:lgz_od_online] = 185.206.150.36:25577
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][container:lgz_outdated_req][req_id:lgz_od_motd] = ["mode":"starts-with","text":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}","compare_with":"build "]$
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if_not][container:lgz_outdated_req][req_id:lgz_od_same] = ["mode":"ends-with","text":"{"placeholder":"file_text","values":{"path_or_url":"/config/fancymenu/assets/lidgazcraft/version.txt","mode":"all","separator":"\\n","last_lines":"1"}}","compare_with":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}"]$
 }
 
 element {
