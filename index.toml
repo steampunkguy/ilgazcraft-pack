@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "ee5f048044c057ecdee1427617293e21b709157a80a37212fe93f1542d46c028"
+hash = "81f3c1d046a95157fda39d53cbdcd46ca3349b26c9debaf9ac8a1479259a4ec4"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "ecd9896e0792c03e6fd48fd48ef02b65d1c82071d4c06e9575b486482503b4f9"
+hash = "2869b610bd7eaf616304019d3111e6e45a70e7034d34401e25c75bb4a47dd3f3"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -34217,7 +34217,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me.pw.toml"
-hash = "955f871e6591992dfe32049613942ee990c23c44e3c25cc50ac766408530916f"
+hash = "34e16aa3350a27393e596301457c832e7650a8924be57b9ca546a017480179d2"
 metafile = true
 
 [[files]]
@@ -34573,6 +34573,11 @@ metafile = true
 [[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "01111c2e1923beb5495d414e9cc6f8d3d0d458256870d981ab3aaf4ab0e9679b"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "f21961480712dba17e6a4770e39ef2f6226c3f82b0354b9e56f8532cb18d69fb"
 metafile = true
 
 [[files]]
