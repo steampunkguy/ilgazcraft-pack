@@ -1,0 +1,13 @@
+name = "Ilgazcraft: Aftermath (Lite)"
+author = "steampunkguy"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index-lite.toml"
+hash-format = "sha256"
+hash = "5b6d31c9eb20a80109238767fe9b216ef850a945fd34f73b0c14ed6b2b58594a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"
