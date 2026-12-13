@@ -4309,12 +4309,20 @@ file = "config/fancymenu/assets/lidgazcraft/king.png"
 hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
+file = "config/fancymenu/assets/lidgazcraft/latest.txt"
+hash = "bdc69cd030fa07a89d1e0e3f35c5646b976f3a9b19e3dee3ed60a1ee20e27373"
+
+[[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
 hash = "58eb73c3d0da8eff225bbeded187459885381d92c5522a9a64234d7122a803f4"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/subtitle.png"
 hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
+
+[[files]]
+file = "config/fancymenu/assets/lidgazcraft/version.txt"
+hash = "4b6a03045c0a7c4cd50ee7c49b579b1d51b6935515cb71cc706392455cc2618f"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4326,7 +4334,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/lidgazcraft_title.txt"
-hash = "e2fd22ae04a326e12609c0da9ae2c084178266bfcdb8eb35910cbd1016c8437e"
+hash = "6a4882def9f66c047cd62df41e1e8975d192504ea0bcf13fcd5b50c7d1e045a4"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -21326,71 +21334,71 @@ hash = "ddfc28f5dc32cbdece8a0050902ee30ba3cdc6e8c4553226c1f0a7e96acb1adb"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_aquamarine_shale_ore.json"
-hash = "229a77907684d9b597ce692bc9fb35f842e4c27ef526b4299e8afe05d3cb6470"
+hash = "6b64b68455f7527c74edc3e471ee67697bb8109b8cceb10d8821b7a6626d4044"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_marble_ore.json"
-hash = "cec2c246dff696c4180d0fdf5da9eea79ff87d01edbeb153db8db39ed7d2ecc5"
+hash = "876460a2fe59156ace7be193840845aceb5854213aed08026ebddf4bb34ee0f7"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/astralsorcery__generate_rock_crystal_ore.json"
-hash = "6a6e36c8ae007eb39198f1a44b1c73626fc8f81cdace15b898b40490bccb2aef"
+hash = "ce5d27a352ae9d459cad5cdafd2b2d1277cfd3619420e996b3fd3c91d08648a4"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/elementalcraft__inert_crystal_ore.json"
-hash = "c659e8cf7d6b5054d3d768d45641137ae16687ac01c6d0261ed56d7c2fa2e6b7"
+hash = "6aa7ed592e659479015c5307058027e653ff0dabb11812f7c07aa07c92c1b19a"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/evilcraft__add_feature_dark_ore.json"
-hash = "d69990bb0dad32afaca80dbcfafb13851d504fb6ea5efe5edc249893e709beef"
+hash = "24c9a4994d34cc0225ce9e07210b924f941652e8b05d96f6d0a7d2bb704273b2"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/forbidden_arcanus__add_arcane_crystal_ore.json"
-hash = "157fe0f845376b6700cbdbff9daf5af765cfa405366ba68e5732357058b1e70f"
+hash = "1dbdb98ef7734b10f06f7a29d34b530c2a2aecee23334e7aa2b307698b564876"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/goety__add_jade_ore.json"
-hash = "cfdffa39b6119bda35e03cddb22cb553338adbb065a0c223b3b4bb22b1d7ca6a"
+hash = "4deff5c6cae79e7911b7804633a020ca9ba119d795b72198e92090769a1bade2"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/irons_spellbooks__add_mithril_ore.json"
-hash = "6293fae4f0913bebdd3e46abc92338cd70d859444471cb2f6dddfc05945b8e09"
+hash = "c921b12fd95385bbf7074f12ebb998560e0167344dc2fbbdfc8c6f19d1fa2935"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__brilliant_ore.json"
-hash = "dcb801483927930ffeb6d324951dbd527747a627f7d685ccd9b26a29a14c90b7"
+hash = "771e7a479590fb7a434cf2eaa2188eb3fd7f2a1dec89f90b69e7b0ec1adf4479"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__cthonic_gold_ore.json"
-hash = "e0a529936fbc9babb8eec59e192d2d24fa4079e2b95f1f8220dc05570ad78b99"
+hash = "4d31af3ddefa466ef701a32c6a40c73270856a68a30ea189c4aaa82c212f8975"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__deepslate_quartz_geode.json"
-hash = "67a2a16c46463648ac67478d3678f23a278f160191cebbb06d071e4ee29c1716"
+hash = "539aad112df8428cbae6fbd461e92d5efb0178940bf53f46a2bcadaf373bf35a"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__natural_quartz_ore.json"
-hash = "dbfb2bf9ebc9e7b33fe5f7526c4a78351f65468912658d3a3df0051023b0fe5f"
+hash = "3148c9ec08754eb118acbaa0c226005b0d17c693f5a03bf890406cc39a3136c9"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__quartz_geode.json"
-hash = "b572326eea80b69aa6017178e0939f8669a38e45adda8a265a2e8bfda7f34ee3"
+hash = "f6ae90f9db1dc9cb65ca3c5cf0ec8a9a3d8fad630817f7e46aacb002fb99e2b0"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/malum__soulstone_ore.json"
-hash = "293a21cbddf83707ff15097a89878edbdcebcf7de94d48b4d65c2fd28e8ed9dc"
+hash = "bb8586c1d33b6602490bc6c7c415017a07883d447aad1f6ab5beb42fbd982d7f"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/thaumaturge__add_crystals.json"
-hash = "abf1039bab208d945e8f7b2c380e58668861b5d67e2891b9d2dd12889141173a"
+hash = "ce2518fc4890a935c6e7499cded10676a5925d253c69a58d23d2c3bf9a95a4bc"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/thaumaturge__add_ores.json"
-hash = "671ee63f92235f3b138624363a79d24335d4d27dbb48f66bd891b36f6d2c6427"
+hash = "1f8e020b60fbcdb25ac7906d05e3c8f1805d5e093e91309a814799583912db8c"
 
 [[files]]
 file = "kubejs/data/packtweaks/neoforge/biome_modifier/veil_ores/theurgy__add_sal_ammoniac_ore.json"
-hash = "f3b08934759f9a71e4b9e9651adb1a0fed32b1df1330c34511abe09097aa2f03"
+hash = "80e65c90bc22d2a2c50ef8729ac72455c03ee0f78f9ea734424ee4261d635afc"
 
 [[files]]
 file = "kubejs/data/packtweaks/nuclear_radiation/armor_protection/alexscaves_hazmat_boots.json"

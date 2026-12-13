@@ -216,7 +216,7 @@ element {
   appearance_delay_seconds = 0.7
   button_element_executable_block_identifier = lgz_github_block
   [executable_block:lgz_github_block][type:generic] = [executables:lgz_github_a0;]
-  [executable_action_instance:lgz_github_a0][action_type:openlink] = https://github.com/steampunkguy/test-modpack
+  [executable_action_instance:lgz_github_a0][action_type:openlink] = https://github.com/steampunkguy/ilgazcraft-pack
   label = GitHub
   anchor_point = top-left
   x = 10
@@ -228,7 +228,53 @@ element {
   nine_slice_custom_background = true
   nine_slice_border_x = 3
   nine_slice_border_y = 3
-  hoverlabel = §bsteampunkguy/test-modpack
+  hoverlabel = §bsteampunkguy/ilgazcraft-pack
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = lgz_version_installed
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.8
+  source_mode = resource
+  source = [source:local]/config/fancymenu/assets/lidgazcraft/version.txt
+  case_mode = normal
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  enable_scrolling = false
+  interactable = false
+  anchor_point = top-left
+  x = 10
+  y = 82
+  width = 200
+  height = 12
+  stay_on_screen = true
+  is_hidden = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = lgz_version_latest
+  fade_in = every_time
+  fade_in_speed = 1.0
+  appearance_delay = every_time
+  appearance_delay_seconds = 0.8
+  source_mode = resource
+  source = [source:web]https://steampunkguy.github.io/ilgazcraft-pack/config/fancymenu/assets/lidgazcraft/latest.txt
+  case_mode = normal
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  enable_scrolling = false
+  interactable = false
+  anchor_point = top-left
+  x = 10
+  y = 94
+  width = 200
+  height = 12
   stay_on_screen = true
   is_hidden = false
 }
