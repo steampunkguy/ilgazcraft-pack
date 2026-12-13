@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_botania_livingwood_planks",
+ "name": "Livingwood planks (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:livingwood_planks_slab",
+  "botania:livingwood_planks_stairs",
+  "botania:mossy_livingwood_planks"
+ ]
+}

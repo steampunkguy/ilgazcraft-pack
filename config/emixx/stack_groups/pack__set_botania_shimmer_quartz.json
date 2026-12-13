@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_shimmer_quartz",
+ "name": "Shimmer quartz (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_shimmer_quartz",
+  "botania:shimmer_quartz",
+  "botania:shimmer_quartz_pillar",
+  "botania:shimmer_quartz_slab",
+  "botania:shimmer_quartz_stairs"
+ ]
+}

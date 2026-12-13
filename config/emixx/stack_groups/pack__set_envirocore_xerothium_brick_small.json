@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_xerothium_brick_small",
+ "name": "Xerothium brick small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:xerothium_brick_small",
+  "envirocore:xerothium_brick_small_slab",
+  "envirocore:xerothium_brick_small_stairs",
+  "envirocore:xerothium_brick_small_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_sophisticatedstorage_limited_gold_barrel",
+ "name": "Limited gold barrel (sophisticatedstorage)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "sophisticatedstorage:limited_gold_barrel_1",
+  "sophisticatedstorage:limited_gold_barrel_2",
+  "sophisticatedstorage:limited_gold_barrel_3",
+  "sophisticatedstorage:limited_gold_barrel_4"
+ ]
+}

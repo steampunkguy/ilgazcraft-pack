@@ -1,0 +1,19 @@
+{
+ "id": "pack:set_antarchy_broodstone",
+ "name": "Broodstone (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:broodstone",
+  "antarchy:broodstone_brick_slab",
+  "antarchy:broodstone_brick_stairs",
+  "antarchy:broodstone_brick_wall",
+  "antarchy:broodstone_bricks",
+  "antarchy:broodstone_pillar",
+  "antarchy:broodstone_slab",
+  "antarchy:broodstone_stairs",
+  "antarchy:broodstone_wall",
+  "antarchy:chiseled_broodstone",
+  "antarchy:polished_broodstone"
+ ]
+}

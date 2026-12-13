@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_ars_nouveau_sourcestone_large_bricks",
+ "name": "Sourcestone large bricks (ars_nouveau)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ars_nouveau:sourcestone_large_bricks",
+  "ars_nouveau:sourcestone_large_bricks_slab",
+  "ars_nouveau:sourcestone_large_bricks_stairs"
+ ]
+}

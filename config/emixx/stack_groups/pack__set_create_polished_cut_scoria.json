@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_create_polished_cut_scoria",
+ "name": "Polished cut scoria (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:polished_cut_scoria_slab",
+  "create:polished_cut_scoria_stairs",
+  "create:polished_cut_scoria_wall"
+ ]
+}

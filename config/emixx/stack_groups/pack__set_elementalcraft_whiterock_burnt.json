@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_elementalcraft_whiterock_burnt",
+ "name": "Whiterock burnt (elementalcraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "elementalcraft:whiterock_burnt",
+  "elementalcraft:whiterock_burnt_slab",
+  "elementalcraft:whiterock_burnt_stairs",
+  "elementalcraft:whiterock_burnt_wall"
+ ]
+}

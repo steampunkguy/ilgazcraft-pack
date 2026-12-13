@@ -1,0 +1,17 @@
+{
+ "id": "pack:eggs_irons_spellbooks",
+ "name": "Spawn eggs (irons_spellbooks)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "irons_spellbooks:apothecarist_spawn_egg",
+  "irons_spellbooks:archevoker_spawn_egg",
+  "irons_spellbooks:cryomancer_spawn_egg",
+  "irons_spellbooks:dead_king_corpse_spawn_egg",
+  "irons_spellbooks:ice_spider_spawn_egg",
+  "irons_spellbooks:keeper_spawn_egg",
+  "irons_spellbooks:necromancer_spawn_egg",
+  "irons_spellbooks:priest_spawn_egg",
+  "irons_spellbooks:pyromancer_spawn_egg"
+ ]
+}

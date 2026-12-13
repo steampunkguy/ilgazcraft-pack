@@ -1,0 +1,14 @@
+{
+ "id": "pack:rechiseled_purpur_pillar",
+ "name": "Purpur pillar (Rechiseled)",
+ "description": "Rechiseled variants",
+ "color": "#80A0D0",
+ "includes": [
+  "rechiseled:purpur_pillar",
+  "rechiseled:purpur_pillar_connecting",
+  "rechiseled:purpur_pillar_slab",
+  "rechiseled:purpur_pillar_slab_connecting",
+  "rechiseled:purpur_pillar_stairs",
+  "rechiseled:purpur_pillar_stairs_connecting"
+ ]
+}

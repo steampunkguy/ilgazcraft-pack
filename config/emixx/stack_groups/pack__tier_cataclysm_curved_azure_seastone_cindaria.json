@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_cataclysm_curved_azure_seastone_cindaria",
+ "name": "Curved azure seastone cindaria (cataclysm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "cataclysm:curved_azure_seastone_cindaria_1",
+  "cataclysm:curved_azure_seastone_cindaria_2",
+  "cataclysm:curved_azure_seastone_cindaria_3",
+  "cataclysm:curved_azure_seastone_cindaria_4"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:eggs_immersiveengineering",
+ "name": "Spawn eggs (immersiveengineering)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "immersiveengineering:bulwark_spawn_egg",
+  "immersiveengineering:commando_spawn_egg",
+  "immersiveengineering:fusilier_spawn_egg"
+ ]
+}

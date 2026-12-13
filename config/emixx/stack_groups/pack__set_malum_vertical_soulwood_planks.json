@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_malum_vertical_soulwood_planks",
+ "name": "Vertical soulwood planks (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:vertical_soulwood_planks",
+  "malum:vertical_soulwood_planks_slab",
+  "malum:vertical_soulwood_planks_stairs"
+ ]
+}

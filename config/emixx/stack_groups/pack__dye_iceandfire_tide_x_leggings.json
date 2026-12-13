@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_iceandfire_tide_x_leggings",
+ "name": "Tide leggings (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:tide_blue_leggings",
+  "iceandfire:tide_green_leggings",
+  "iceandfire:tide_purple_leggings",
+  "iceandfire:tide_red_leggings"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "pack:dye_botania_x_pavement_stairs",
+ "name": "Pavement stairs (botania)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "botania:black_pavement_stairs",
+  "botania:blue_pavement_stairs",
+  "botania:green_pavement_stairs",
+  "botania:red_pavement_stairs",
+  "botania:white_pavement_stairs",
+  "botania:yellow_pavement_stairs"
+ ]
+}

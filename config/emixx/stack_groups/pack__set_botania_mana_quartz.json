@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_mana_quartz",
+ "name": "Mana quartz (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_mana_quartz",
+  "botania:mana_quartz",
+  "botania:mana_quartz_pillar",
+  "botania:mana_quartz_slab",
+  "botania:mana_quartz_stairs"
+ ]
+}

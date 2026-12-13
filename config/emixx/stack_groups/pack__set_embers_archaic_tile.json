@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_embers_archaic_tile",
+ "name": "Archaic tile (embers)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "embers:archaic_tile",
+  "embers:archaic_tile_slab",
+  "embers:archaic_tile_stairs"
+ ]
+}

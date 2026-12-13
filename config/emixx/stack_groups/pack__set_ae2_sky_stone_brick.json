@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_ae2_sky_stone_brick",
+ "name": "Sky stone brick (ae2)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ae2:sky_stone_brick",
+  "ae2:sky_stone_brick_slab",
+  "ae2:sky_stone_brick_stairs",
+  "ae2:sky_stone_brick_wall"
+ ]
+}

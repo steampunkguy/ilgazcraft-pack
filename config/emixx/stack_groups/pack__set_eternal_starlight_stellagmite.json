@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_stellagmite",
+ "name": "Stellagmite (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:stellagmite",
+  "eternal_starlight:stellagmite_slab",
+  "eternal_starlight:stellagmite_stairs",
+  "eternal_starlight:stellagmite_wall"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:wood_macabre_drenched",
+ "name": "Drenched wood (macabre)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "macabre:drenched_button",
+  "macabre:drenched_door",
+  "macabre:drenched_fence",
+  "macabre:drenched_planks",
+  "macabre:drenched_pressure_plate",
+  "macabre:drenched_stairs",
+  "macabre:drenched_trapdoor"
+ ]
+}

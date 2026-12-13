@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_create_cut_diorite",
+ "name": "Cut diorite (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:cut_diorite",
+  "create:cut_diorite_brick_slab",
+  "create:cut_diorite_brick_stairs",
+  "create:cut_diorite_brick_wall",
+  "create:cut_diorite_bricks",
+  "create:cut_diorite_slab",
+  "create:cut_diorite_stairs",
+  "create:cut_diorite_wall",
+  "create:polished_cut_diorite"
+ ]
+}

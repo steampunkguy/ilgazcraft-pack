@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_dndecor_solid_x_container",
+ "name": "Solid container (dndecor)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "dndecor:solid_black_container",
+  "dndecor:solid_blue_container",
+  "dndecor:solid_brown_container",
+  "dndecor:solid_cyan_container",
+  "dndecor:solid_gray_container",
+  "dndecor:solid_green_container",
+  "dndecor:solid_light_blue_container",
+  "dndecor:solid_light_gray_container",
+  "dndecor:solid_lime_container",
+  "dndecor:solid_magenta_container",
+  "dndecor:solid_orange_container",
+  "dndecor:solid_pink_container",
+  "dndecor:solid_purple_container",
+  "dndecor:solid_red_container",
+  "dndecor:solid_white_container",
+  "dndecor:solid_yellow_container"
+ ]
+}

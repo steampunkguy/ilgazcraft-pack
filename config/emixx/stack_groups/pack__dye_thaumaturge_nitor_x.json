@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_thaumaturge_nitor_x",
+ "name": "Nitor (thaumaturge)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "thaumaturge:nitor_black",
+  "thaumaturge:nitor_blue",
+  "thaumaturge:nitor_brown",
+  "thaumaturge:nitor_cyan",
+  "thaumaturge:nitor_gray",
+  "thaumaturge:nitor_green",
+  "thaumaturge:nitor_light_blue",
+  "thaumaturge:nitor_light_gray",
+  "thaumaturge:nitor_lime",
+  "thaumaturge:nitor_magenta",
+  "thaumaturge:nitor_orange",
+  "thaumaturge:nitor_pink",
+  "thaumaturge:nitor_purple",
+  "thaumaturge:nitor_red",
+  "thaumaturge:nitor_white",
+  "thaumaturge:nitor_yellow"
+ ]
+}

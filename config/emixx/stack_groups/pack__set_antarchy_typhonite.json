@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_antarchy_typhonite",
+ "name": "Typhonite (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:chiseled_typhonite",
+  "antarchy:typhonite",
+  "antarchy:typhonite_brick_slab",
+  "antarchy:typhonite_brick_stairs",
+  "antarchy:typhonite_brick_wall",
+  "antarchy:typhonite_bricks",
+  "antarchy:typhonite_pillar",
+  "antarchy:typhonite_slab",
+  "antarchy:typhonite_stairs",
+  "antarchy:typhonite_wall"
+ ]
+}

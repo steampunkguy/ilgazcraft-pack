@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_embers_ashen_tile",
+ "name": "Ashen tile (embers)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "embers:ashen_tile",
+  "embers:ashen_tile_slab",
+  "embers:ashen_tile_stairs",
+  "embers:ashen_tile_wall"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_thunderous",
+ "name": "Thunderous wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:thunderous_leaves",
+  "botania:thunderous_log",
+  "botania:thunderous_planks",
+  "botania:thunderous_slab",
+  "botania:thunderous_stairs"
+ ]
+}

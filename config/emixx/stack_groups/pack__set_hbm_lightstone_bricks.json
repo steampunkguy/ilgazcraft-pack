@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_hbm_lightstone_bricks",
+ "name": "Lightstone bricks (hbm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "hbm:lightstone_bricks",
+  "hbm:lightstone_bricks_chiseled",
+  "hbm:lightstone_bricks_slab",
+  "hbm:lightstone_bricks_stairs"
+ ]
+}

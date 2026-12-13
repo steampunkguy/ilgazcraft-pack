@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_neovitae_dungeon_stone",
+ "name": "Dungeon stone (neovitae)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "neovitae:dungeon_stone",
+  "neovitae:dungeon_stone_slab",
+  "neovitae:dungeon_stone_stairs",
+  "neovitae:dungeon_stone_wall"
+ ]
+}

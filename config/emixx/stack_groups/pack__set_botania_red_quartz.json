@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_red_quartz",
+ "name": "Red quartz (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_red_quartz",
+  "botania:red_quartz",
+  "botania:red_quartz_pillar",
+  "botania:red_quartz_slab",
+  "botania:red_quartz_stairs"
+ ]
+}

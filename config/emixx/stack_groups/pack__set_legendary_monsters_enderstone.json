@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_legendary_monsters_enderstone",
+ "name": "Enderstone (legendary_monsters)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "legendary_monsters:enderstone",
+  "legendary_monsters:enderstone_brick_slab",
+  "legendary_monsters:enderstone_brick_stairs",
+  "legendary_monsters:enderstone_brick_wall",
+  "legendary_monsters:enderstone_bricks",
+  "legendary_monsters:enderstone_pillar",
+  "legendary_monsters:enderstone_slab",
+  "legendary_monsters:enderstone_stairs",
+  "legendary_monsters:enderstone_wall",
+  "legendary_monsters:smooth_enderstone"
+ ]
+}

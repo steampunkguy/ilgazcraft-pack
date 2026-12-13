@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_jungle_x",
+ "name": "Card display jungle (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_jungle_black",
+  "lightmanscurrency:card_display_jungle_blue",
+  "lightmanscurrency:card_display_jungle_brown",
+  "lightmanscurrency:card_display_jungle_cyan",
+  "lightmanscurrency:card_display_jungle_gray",
+  "lightmanscurrency:card_display_jungle_green",
+  "lightmanscurrency:card_display_jungle_light_blue",
+  "lightmanscurrency:card_display_jungle_light_gray",
+  "lightmanscurrency:card_display_jungle_lime",
+  "lightmanscurrency:card_display_jungle_magenta",
+  "lightmanscurrency:card_display_jungle_orange",
+  "lightmanscurrency:card_display_jungle_pink",
+  "lightmanscurrency:card_display_jungle_purple",
+  "lightmanscurrency:card_display_jungle_white",
+  "lightmanscurrency:card_display_jungle_yellow"
+ ]
+}

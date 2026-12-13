@@ -1,0 +1,16 @@
+{
+ "id": "pack:set_goetydelight_marble",
+ "name": "Marble (goetydelight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetydelight:marble",
+  "goetydelight:marble_button",
+  "goetydelight:marble_fence",
+  "goetydelight:marble_fence_gate",
+  "goetydelight:marble_pressure_plate",
+  "goetydelight:marble_slab",
+  "goetydelight:marble_stairs",
+  "goetydelight:marble_wall"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "pack:chipped_glowstone",
+ "name": "Glowstone (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:broken_glowstone",
+  "chipped:bulbed_glowstone",
+  "chipped:cracked_glowstone",
+  "chipped:double_inlayed_glowstone",
+  "chipped:hived_glowstone",
+  "chipped:inlayed_glowstone",
+  "chipped:nether_engraved_glowstone",
+  "chipped:patterned_glowstone",
+  "chipped:polished_glowstone",
+  "chipped:shimmering_glowstone",
+  "chipped:smooth_glowstone",
+  "chipped:thick_inlayed_glowstone",
+  "chipped:wither_engraved_glowstone"
+ ]
+}

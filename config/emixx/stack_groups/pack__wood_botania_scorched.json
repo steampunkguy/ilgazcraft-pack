@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_scorched",
+ "name": "Scorched wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:scorched_leaves",
+  "botania:scorched_log",
+  "botania:scorched_planks",
+  "botania:scorched_slab",
+  "botania:scorched_stairs"
+ ]
+}

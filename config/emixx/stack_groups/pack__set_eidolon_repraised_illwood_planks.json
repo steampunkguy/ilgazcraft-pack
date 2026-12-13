@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eidolon_repraised_illwood_planks",
+ "name": "Illwood planks (eidolon_repraised)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eidolon_repraised:illwood_planks_fence",
+  "eidolon_repraised:illwood_planks_fence_gate",
+  "eidolon_repraised:illwood_planks_slab",
+  "eidolon_repraised:illwood_planks_stairs"
+ ]
+}

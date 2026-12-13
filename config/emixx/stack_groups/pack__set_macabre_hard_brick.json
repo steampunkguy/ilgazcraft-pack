@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_macabre_hard_brick",
+ "name": "Hard brick (macabre)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "macabre:hard_brick",
+  "macabre:hard_brick_pillar",
+  "macabre:hard_brick_slab",
+  "macabre:hard_brick_stairs"
+ ]
+}

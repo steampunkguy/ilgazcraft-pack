@@ -1,0 +1,23 @@
+{
+ "id": "pack:set_deeperdarker_gloomslate",
+ "name": "Gloomslate (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:chiseled_gloomslate",
+  "deeperdarker:gloomslate",
+  "deeperdarker:gloomslate_brick_slab",
+  "deeperdarker:gloomslate_brick_stairs",
+  "deeperdarker:gloomslate_brick_wall",
+  "deeperdarker:gloomslate_bricks",
+  "deeperdarker:gloomslate_slab",
+  "deeperdarker:gloomslate_stairs",
+  "deeperdarker:gloomslate_tile_slab",
+  "deeperdarker:gloomslate_tile_stairs",
+  "deeperdarker:gloomslate_tile_wall",
+  "deeperdarker:gloomslate_tiles",
+  "deeperdarker:gloomslate_wall",
+  "deeperdarker:polished_gloomslate",
+  "deeperdarker:smooth_gloomslate"
+ ]
+}

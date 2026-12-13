@@ -1,0 +1,13 @@
+{
+ "id": "pack:dye_alexscaves_gelatin_x",
+ "name": "Gelatin (alexscaves)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "alexscaves:gelatin_blue",
+  "alexscaves:gelatin_green",
+  "alexscaves:gelatin_pink",
+  "alexscaves:gelatin_red",
+  "alexscaves:gelatin_yellow"
+ ]
+}

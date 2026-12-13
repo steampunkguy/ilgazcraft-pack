@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_envirocore_pladium",
+ "name": "Pladium (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:pladium",
+  "envirocore:pladium_brick_slab",
+  "envirocore:pladium_brick_stairs",
+  "envirocore:pladium_brick_wall",
+  "envirocore:pladium_polished",
+  "envirocore:pladium_slab",
+  "envirocore:pladium_stairs",
+  "envirocore:pladium_tile_slab",
+  "envirocore:pladium_tile_stairs",
+  "envirocore:pladium_wall"
+ ]
+}

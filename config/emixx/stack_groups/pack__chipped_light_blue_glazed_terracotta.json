@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_light_blue_glazed_terracotta",
+ "name": "Light blue glazed terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:decorated_light_blue_glazed_terracotta",
+  "chipped:hexagonical_light_blue_glazed_terracotta",
+  "chipped:minimized_light_blue_glazed_terracotta",
+  "chipped:paved_light_blue_glazed_terracotta",
+  "chipped:shrunken_light_blue_glazed_terracotta",
+  "chipped:starry_light_blue_glazed_terracotta",
+  "chipped:waved_light_blue_glazed_terracotta"
+ ]
+}

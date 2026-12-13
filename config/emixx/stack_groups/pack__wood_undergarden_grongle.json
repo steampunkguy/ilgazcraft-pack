@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_undergarden_grongle",
+ "name": "Grongle wood (undergarden)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "undergarden:grongle_boat",
+  "undergarden:grongle_button",
+  "undergarden:grongle_chest_boat",
+  "undergarden:grongle_door",
+  "undergarden:grongle_fence",
+  "undergarden:grongle_fence_gate",
+  "undergarden:grongle_hanging_sign",
+  "undergarden:grongle_leaves",
+  "undergarden:grongle_log",
+  "undergarden:grongle_planks",
+  "undergarden:grongle_pressure_plate",
+  "undergarden:grongle_sapling",
+  "undergarden:grongle_sign",
+  "undergarden:grongle_slab",
+  "undergarden:grongle_stairs",
+  "undergarden:grongle_trapdoor",
+  "undergarden:grongle_wood",
+  "undergarden:stripped_grongle_log",
+  "undergarden:stripped_grongle_wood"
+ ]
+}

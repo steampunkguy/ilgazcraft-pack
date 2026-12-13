@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_rftoolsdim_part_energy",
+ "name": "Part energy (rftoolsdim)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "rftoolsdim:part_energy_0",
+  "rftoolsdim:part_energy_1",
+  "rftoolsdim:part_energy_2",
+  "rftoolsdim:part_energy_3"
+ ]
+}

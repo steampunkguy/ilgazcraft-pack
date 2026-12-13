@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_lightmanscurrency_speed_upgrade",
+ "name": "Speed upgrade (lightmanscurrency)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "lightmanscurrency:speed_upgrade_1",
+  "lightmanscurrency:speed_upgrade_2",
+  "lightmanscurrency:speed_upgrade_3",
+  "lightmanscurrency:speed_upgrade_4",
+  "lightmanscurrency:speed_upgrade_5"
+ ]
+}

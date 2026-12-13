@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_atmospheric_persimmon_travertine",
+ "name": "Persimmon travertine (atmospheric)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "atmospheric:chiseled_persimmon_travertine",
+  "atmospheric:cut_persimmon_travertine",
+  "atmospheric:persimmon_travertine",
+  "atmospheric:persimmon_travertine_slab",
+  "atmospheric:persimmon_travertine_stairs",
+  "atmospheric:persimmon_travertine_wall"
+ ]
+}

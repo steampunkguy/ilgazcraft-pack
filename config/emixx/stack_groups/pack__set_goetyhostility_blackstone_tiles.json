@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_blackstone_tiles",
+ "name": "Blackstone tiles (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:blackstone_tiles",
+  "goetyhostility:blackstone_tiles_slab",
+  "goetyhostility:blackstone_tiles_stairs",
+  "goetyhostility:blackstone_tiles_wall"
+ ]
+}

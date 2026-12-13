@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_crimson_x",
+ "name": "Card display crimson (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_crimson_black",
+  "lightmanscurrency:card_display_crimson_blue",
+  "lightmanscurrency:card_display_crimson_brown",
+  "lightmanscurrency:card_display_crimson_cyan",
+  "lightmanscurrency:card_display_crimson_gray",
+  "lightmanscurrency:card_display_crimson_green",
+  "lightmanscurrency:card_display_crimson_light_blue",
+  "lightmanscurrency:card_display_crimson_light_gray",
+  "lightmanscurrency:card_display_crimson_lime",
+  "lightmanscurrency:card_display_crimson_magenta",
+  "lightmanscurrency:card_display_crimson_orange",
+  "lightmanscurrency:card_display_crimson_pink",
+  "lightmanscurrency:card_display_crimson_purple",
+  "lightmanscurrency:card_display_crimson_white",
+  "lightmanscurrency:card_display_crimson_yellow"
+ ]
+}

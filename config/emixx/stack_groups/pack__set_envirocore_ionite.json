@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_envirocore_ionite",
+ "name": "Ionite (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:ionite",
+  "envirocore:ionite_brick_slab",
+  "envirocore:ionite_brick_stairs",
+  "envirocore:ionite_brick_wall",
+  "envirocore:ionite_polished",
+  "envirocore:ionite_slab",
+  "envirocore:ionite_stairs",
+  "envirocore:ionite_tile_slab",
+  "envirocore:ionite_tile_stairs",
+  "envirocore:ionite_wall"
+ ]
+}

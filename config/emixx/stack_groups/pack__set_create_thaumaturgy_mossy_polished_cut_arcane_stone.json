@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_create_thaumaturgy_mossy_polished_cut_arcane_stone",
+ "name": "Mossy polished cut arcane stone (create_thaumaturgy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create_thaumaturgy:mossy_polished_cut_arcane_stone",
+  "create_thaumaturgy:mossy_polished_cut_arcane_stone_slab",
+  "create_thaumaturgy:mossy_polished_cut_arcane_stone_stairs",
+  "create_thaumaturgy:mossy_polished_cut_arcane_stone_wall"
+ ]
+}

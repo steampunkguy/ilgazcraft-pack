@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_elementalcraft_whiterock_mossy",
+ "name": "Whiterock mossy (elementalcraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "elementalcraft:whiterock_mossy_slab",
+  "elementalcraft:whiterock_mossy_stairs",
+  "elementalcraft:whiterock_mossy_wall"
+ ]
+}

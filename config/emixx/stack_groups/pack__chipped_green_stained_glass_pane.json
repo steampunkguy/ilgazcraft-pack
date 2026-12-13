@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_green_stained_glass_pane",
+ "name": "Green stained glass pane (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:circular_green_stained_glass_pane",
+  "chipped:fancy_green_stained_glass_pane",
+  "chipped:large_diamond_green_stained_glass_pane",
+  "chipped:ornate_green_stained_glass_pane",
+  "chipped:raster_green_stained_glass_pane",
+  "chipped:small_green_stained_glass_pane",
+  "chipped:square_green_stained_glass_pane",
+  "chipped:tiled_green_stained_glass_pane",
+  "chipped:vertical_stiped_green_stained_glass_pane",
+  "chipped:woven_green_stained_glass_pane"
+ ]
+}

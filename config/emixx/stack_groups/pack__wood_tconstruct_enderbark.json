@@ -1,0 +1,21 @@
+{
+ "id": "pack:wood_tconstruct_enderbark",
+ "name": "Enderbark wood (tconstruct)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "tconstruct:enderbark_button",
+  "tconstruct:enderbark_door",
+  "tconstruct:enderbark_fence",
+  "tconstruct:enderbark_fence_gate",
+  "tconstruct:enderbark_hanging_sign",
+  "tconstruct:enderbark_log",
+  "tconstruct:enderbark_planks",
+  "tconstruct:enderbark_pressure_plate",
+  "tconstruct:enderbark_sign",
+  "tconstruct:enderbark_trapdoor",
+  "tconstruct:enderbark_wood",
+  "tconstruct:stripped_enderbark_log",
+  "tconstruct:stripped_enderbark_wood"
+ ]
+}

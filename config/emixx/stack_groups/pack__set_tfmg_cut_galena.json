@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_tfmg_cut_galena",
+ "name": "Cut galena (tfmg)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tfmg:cut_galena",
+  "tfmg:cut_galena_brick_slab",
+  "tfmg:cut_galena_brick_stairs",
+  "tfmg:cut_galena_brick_wall",
+  "tfmg:cut_galena_bricks",
+  "tfmg:cut_galena_slab",
+  "tfmg:cut_galena_stairs",
+  "tfmg:cut_galena_wall",
+  "tfmg:polished_cut_galena"
+ ]
+}

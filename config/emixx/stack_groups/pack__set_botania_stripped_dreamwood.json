@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_stripped_dreamwood",
+ "name": "Stripped dreamwood (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:stripped_dreamwood",
+  "botania:stripped_dreamwood_slab",
+  "botania:stripped_dreamwood_stairs",
+  "botania:stripped_dreamwood_wall"
+ ]
+}

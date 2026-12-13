@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_deeperdarker_polished_gloomslate",
+ "name": "Polished gloomslate (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:polished_gloomslate_slab",
+  "deeperdarker:polished_gloomslate_stairs",
+  "deeperdarker:polished_gloomslate_wall"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_aether_mossy_holystone",
+ "name": "Mossy holystone (aether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "aether:mossy_holystone_slab",
+  "aether:mossy_holystone_stairs",
+  "aether:mossy_holystone_wall"
+ ]
+}

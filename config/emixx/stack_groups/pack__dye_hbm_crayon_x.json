@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_hbm_crayon_x",
+ "name": "Crayon (hbm)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "hbm:crayon_black",
+  "hbm:crayon_blue",
+  "hbm:crayon_brown",
+  "hbm:crayon_cyan",
+  "hbm:crayon_gray",
+  "hbm:crayon_green",
+  "hbm:crayon_lime",
+  "hbm:crayon_magenta",
+  "hbm:crayon_orange",
+  "hbm:crayon_pink",
+  "hbm:crayon_purple",
+  "hbm:crayon_red",
+  "hbm:crayon_silver",
+  "hbm:crayon_white",
+  "hbm:crayon_yellow"
+ ]
+}

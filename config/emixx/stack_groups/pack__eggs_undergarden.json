@@ -1,0 +1,30 @@
+{
+ "id": "pack:eggs_undergarden",
+ "name": "Spawn eggs (undergarden)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "undergarden:brute_spawn_egg",
+  "undergarden:denizen_spawn_egg",
+  "undergarden:dweller_spawn_egg",
+  "undergarden:forgotten_guardian_spawn_egg",
+  "undergarden:forgotten_spawn_egg",
+  "undergarden:gloomper_spawn_egg",
+  "undergarden:greater_dweller_spawn_egg",
+  "undergarden:gwib_spawn_egg",
+  "undergarden:gwibling_spawn_egg",
+  "undergarden:minion_spawn_egg",
+  "undergarden:mog_spawn_egg",
+  "undergarden:muncher_spawn_egg",
+  "undergarden:mysterious_pot_spawn_egg",
+  "undergarden:nargoyle_spawn_egg",
+  "undergarden:rotbeast_spawn_egg",
+  "undergarden:rotbelcher_spawn_egg",
+  "undergarden:rotling_spawn_egg",
+  "undergarden:rotwalker_spawn_egg",
+  "undergarden:scintling_spawn_egg",
+  "undergarden:smog_mog_spawn_egg",
+  "undergarden:sploogie_spawn_egg",
+  "undergarden:stoneborn_spawn_egg"
+ ]
+}

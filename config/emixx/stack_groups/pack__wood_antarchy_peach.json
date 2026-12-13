@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_antarchy_peach",
+ "name": "Peach wood (antarchy)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "antarchy:peach_boat",
+  "antarchy:peach_button",
+  "antarchy:peach_chest_boat",
+  "antarchy:peach_door",
+  "antarchy:peach_fence",
+  "antarchy:peach_fence_gate",
+  "antarchy:peach_hanging_sign",
+  "antarchy:peach_leaves",
+  "antarchy:peach_log",
+  "antarchy:peach_planks",
+  "antarchy:peach_pressure_plate",
+  "antarchy:peach_sapling",
+  "antarchy:peach_sign",
+  "antarchy:peach_slab",
+  "antarchy:peach_stairs",
+  "antarchy:peach_trapdoor",
+  "antarchy:peach_wood",
+  "antarchy:stripped_peach_log",
+  "antarchy:stripped_peach_wood"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_golden",
+ "name": "Golden wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:golden_leaves",
+  "botania:golden_log",
+  "botania:golden_planks",
+  "botania:golden_slab",
+  "botania:golden_stairs"
+ ]
+}

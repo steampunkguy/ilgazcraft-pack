@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_bhc_x_heart_canister",
+ "name": "Heart canister (bhc)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "bhc:blue_heart_canister",
+  "bhc:green_heart_canister",
+  "bhc:red_heart_canister",
+  "bhc:yellow_heart_canister"
+ ]
+}

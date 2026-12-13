@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_lavender_quartz",
+ "name": "Lavender quartz (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_lavender_quartz",
+  "botania:lavender_quartz",
+  "botania:lavender_quartz_pillar",
+  "botania:lavender_quartz_slab",
+  "botania:lavender_quartz_stairs"
+ ]
+}

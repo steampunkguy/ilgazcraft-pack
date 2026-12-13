@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_hbm_primer",
+ "name": "Primer (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:primer_357",
+  "hbm:primer_44",
+  "hbm:primer_50",
+  "hbm:primer_9"
+ ]
+}

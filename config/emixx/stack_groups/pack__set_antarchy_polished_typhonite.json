@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_antarchy_polished_typhonite",
+ "name": "Polished typhonite (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:polished_typhonite",
+  "antarchy:polished_typhonite_slab",
+  "antarchy:polished_typhonite_stairs",
+  "antarchy:polished_typhonite_wall"
+ ]
+}

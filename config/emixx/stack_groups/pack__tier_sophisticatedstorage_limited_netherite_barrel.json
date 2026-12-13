@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_sophisticatedstorage_limited_netherite_barrel",
+ "name": "Limited netherite barrel (sophisticatedstorage)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "sophisticatedstorage:limited_netherite_barrel_1",
+  "sophisticatedstorage:limited_netherite_barrel_2",
+  "sophisticatedstorage:limited_netherite_barrel_3",
+  "sophisticatedstorage:limited_netherite_barrel_4"
+ ]
+}

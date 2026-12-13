@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_environmental_plum",
+ "name": "Plum wood (environmental)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "environmental:plum_boat",
+  "environmental:plum_bookshelf",
+  "environmental:plum_button",
+  "environmental:plum_chest",
+  "environmental:plum_chest_boat",
+  "environmental:plum_door",
+  "environmental:plum_fence",
+  "environmental:plum_fence_gate",
+  "environmental:plum_hanging_sign",
+  "environmental:plum_ladder",
+  "environmental:plum_leaves",
+  "environmental:plum_log",
+  "environmental:plum_planks",
+  "environmental:plum_pressure_plate",
+  "environmental:plum_sapling",
+  "environmental:plum_sign",
+  "environmental:plum_slab",
+  "environmental:plum_stairs",
+  "environmental:plum_trapdoor",
+  "environmental:plum_wood",
+  "environmental:stripped_plum_log",
+  "environmental:stripped_plum_wood"
+ ]
+}

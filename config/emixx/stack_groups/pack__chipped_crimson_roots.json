@@ -1,0 +1,11 @@
+{
+ "id": "pack:chipped_crimson_roots",
+ "name": "Crimson roots (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:budding_crimson_roots",
+  "chipped:flowered_crimson_roots",
+  "chipped:sprouting_crimson_roots"
+ ]
+}

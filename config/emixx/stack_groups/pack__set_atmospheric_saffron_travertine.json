@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_atmospheric_saffron_travertine",
+ "name": "Saffron travertine (atmospheric)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "atmospheric:chiseled_saffron_travertine",
+  "atmospheric:cut_saffron_travertine",
+  "atmospheric:saffron_travertine",
+  "atmospheric:saffron_travertine_slab",
+  "atmospheric:saffron_travertine_stairs",
+  "atmospheric:saffron_travertine_wall"
+ ]
+}

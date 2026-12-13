@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_macabre_long_brick",
+ "name": "Long brick (macabre)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "macabre:cracked_long_brick",
+  "macabre:long_brick",
+  "macabre:long_brick_slab",
+  "macabre:long_brick_stairs"
+ ]
+}

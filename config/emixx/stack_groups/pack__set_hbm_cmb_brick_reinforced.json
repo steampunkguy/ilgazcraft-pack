@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_hbm_cmb_brick_reinforced",
+ "name": "Cmb brick reinforced (hbm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "hbm:cmb_brick_reinforced",
+  "hbm:cmb_brick_reinforced_slab",
+  "hbm:cmb_brick_reinforced_stairs"
+ ]
+}

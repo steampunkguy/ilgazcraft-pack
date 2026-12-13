@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_hbm_ingot_pu",
+ "name": "Ingot pu (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:ingot_pu238",
+  "hbm:ingot_pu239",
+  "hbm:ingot_pu240",
+  "hbm:ingot_pu241"
+ ]
+}

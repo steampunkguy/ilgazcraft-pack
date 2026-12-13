@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_atmospheric_carmine_pavement",
+ "name": "Carmine pavement (atmospheric)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "atmospheric:carmine_pavement",
+  "atmospheric:carmine_pavement_slab",
+  "atmospheric:carmine_pavement_stairs",
+  "atmospheric:carmine_pavement_wall"
+ ]
+}

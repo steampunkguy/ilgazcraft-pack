@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_malum_vertical_runewood_planks",
+ "name": "Vertical runewood planks (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:vertical_runewood_planks",
+  "malum:vertical_runewood_planks_slab",
+  "malum:vertical_runewood_planks_stairs"
+ ]
+}

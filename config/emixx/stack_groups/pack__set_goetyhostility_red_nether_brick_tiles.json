@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_red_nether_brick_tiles",
+ "name": "Red nether brick tiles (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:red_nether_brick_tiles",
+  "goetyhostility:red_nether_brick_tiles_slab",
+  "goetyhostility:red_nether_brick_tiles_stairs",
+  "goetyhostility:red_nether_brick_tiles_wall"
+ ]
+}

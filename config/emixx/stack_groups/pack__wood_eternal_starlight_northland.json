@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_eternal_starlight_northland",
+ "name": "Northland wood (eternal_starlight)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "eternal_starlight:northland_boat",
+  "eternal_starlight:northland_button",
+  "eternal_starlight:northland_chest_boat",
+  "eternal_starlight:northland_door",
+  "eternal_starlight:northland_fence",
+  "eternal_starlight:northland_fence_gate",
+  "eternal_starlight:northland_hanging_sign",
+  "eternal_starlight:northland_leaves",
+  "eternal_starlight:northland_log",
+  "eternal_starlight:northland_planks",
+  "eternal_starlight:northland_pressure_plate",
+  "eternal_starlight:northland_sapling",
+  "eternal_starlight:northland_sign",
+  "eternal_starlight:northland_slab",
+  "eternal_starlight:northland_stairs",
+  "eternal_starlight:northland_trapdoor",
+  "eternal_starlight:northland_wood",
+  "eternal_starlight:stripped_northland_log",
+  "eternal_starlight:stripped_northland_wood"
+ ]
+}

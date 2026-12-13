@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_black_iridescent",
+ "name": "Black iridescent wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:black_iridescent_leaves",
+  "botania:black_iridescent_log",
+  "botania:black_iridescent_planks",
+  "botania:black_iridescent_slab",
+  "botania:black_iridescent_stairs"
+ ]
+}

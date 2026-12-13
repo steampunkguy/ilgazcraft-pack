@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_sugi_mosaic",
+ "name": "Sugi mosaic (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:sugi_mosaic",
+  "natures_spirit:sugi_mosaic_slab",
+  "natures_spirit:sugi_mosaic_stairs"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_betterend_end_stone_brick_cracked",
+ "name": "End stone brick cracked (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:end_stone_brick_cracked",
+  "betterend:end_stone_brick_cracked_slab",
+  "betterend:end_stone_brick_cracked_stairs",
+  "betterend:end_stone_brick_cracked_wall"
+ ]
+}

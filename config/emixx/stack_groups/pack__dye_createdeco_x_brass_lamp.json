@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_createdeco_x_brass_lamp",
+ "name": "Brass lamp (createdeco)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "createdeco:blue_brass_lamp",
+  "createdeco:green_brass_lamp",
+  "createdeco:red_brass_lamp",
+  "createdeco:yellow_brass_lamp"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_create_cut_veridium",
+ "name": "Cut veridium (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:cut_veridium",
+  "create:cut_veridium_brick_slab",
+  "create:cut_veridium_brick_stairs",
+  "create:cut_veridium_brick_wall",
+  "create:cut_veridium_bricks",
+  "create:cut_veridium_slab",
+  "create:cut_veridium_stairs",
+  "create:cut_veridium_wall",
+  "create:polished_cut_veridium"
+ ]
+}

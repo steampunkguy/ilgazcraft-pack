@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_ars_zero_corrupted_sourcestone",
+ "name": "Corrupted sourcestone (ars_zero)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ars_zero:corrupted_sourcestone",
+  "ars_zero:corrupted_sourcestone_slab",
+  "ars_zero:corrupted_sourcestone_stairs",
+  "ars_zero:smooth_corrupted_sourcestone"
+ ]
+}

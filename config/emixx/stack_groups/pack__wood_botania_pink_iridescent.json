@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_pink_iridescent",
+ "name": "Pink iridescent wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:pink_iridescent_leaves",
+  "botania:pink_iridescent_log",
+  "botania:pink_iridescent_planks",
+  "botania:pink_iridescent_slab",
+  "botania:pink_iridescent_stairs"
+ ]
+}

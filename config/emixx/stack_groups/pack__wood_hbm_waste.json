@@ -1,0 +1,11 @@
+{
+ "id": "pack:wood_hbm_waste",
+ "name": "Waste wood (hbm)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "hbm:waste_leaves",
+  "hbm:waste_log",
+  "hbm:waste_planks"
+ ]
+}

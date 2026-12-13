@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betterend_virid_jadestone_bricks",
+ "name": "Virid jadestone bricks (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:virid_jadestone_bricks_slab",
+  "betterend:virid_jadestone_bricks_stairs",
+  "betterend:virid_jadestone_bricks_wall"
+ ]
+}

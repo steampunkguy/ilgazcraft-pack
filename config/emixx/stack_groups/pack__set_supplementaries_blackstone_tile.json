@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_supplementaries_blackstone_tile",
+ "name": "Blackstone tile (supplementaries)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "supplementaries:blackstone_tile",
+  "supplementaries:blackstone_tile_slab",
+  "supplementaries:blackstone_tile_stairs",
+  "supplementaries:blackstone_tile_wall"
+ ]
+}

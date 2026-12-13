@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_lightmanscurrency_coin_chest_magnet_upgrade",
+ "name": "Coin chest magnet upgrade (lightmanscurrency)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "lightmanscurrency:coin_chest_magnet_upgrade_1",
+  "lightmanscurrency:coin_chest_magnet_upgrade_2",
+  "lightmanscurrency:coin_chest_magnet_upgrade_3",
+  "lightmanscurrency:coin_chest_magnet_upgrade_4"
+ ]
+}

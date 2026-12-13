@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_metamorphic_fungal_cobblestone",
+ "name": "Metamorphic fungal cobblestone (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:metamorphic_fungal_cobblestone",
+  "botania:metamorphic_fungal_cobblestone_slab",
+  "botania:metamorphic_fungal_cobblestone_stairs",
+  "botania:metamorphic_fungal_cobblestone_wall"
+ ]
+}

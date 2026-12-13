@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_wisteria_mosaic",
+ "name": "Wisteria mosaic (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:wisteria_mosaic",
+  "natures_spirit:wisteria_mosaic_slab",
+  "natures_spirit:wisteria_mosaic_stairs"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_metamorphic_forest_cobblestone",
+ "name": "Metamorphic forest cobblestone (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:metamorphic_forest_cobblestone",
+  "botania:metamorphic_forest_cobblestone_slab",
+  "botania:metamorphic_forest_cobblestone_stairs",
+  "botania:metamorphic_forest_cobblestone_wall"
+ ]
+}

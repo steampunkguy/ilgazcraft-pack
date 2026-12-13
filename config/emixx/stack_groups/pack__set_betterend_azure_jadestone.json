@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_betterend_azure_jadestone",
+ "name": "Azure jadestone (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:azure_jadestone",
+  "betterend:azure_jadestone_bricks",
+  "betterend:azure_jadestone_button",
+  "betterend:azure_jadestone_pillar",
+  "betterend:azure_jadestone_polished",
+  "betterend:azure_jadestone_slab",
+  "betterend:azure_jadestone_stairs",
+  "betterend:azure_jadestone_tiles",
+  "betterend:azure_jadestone_wall"
+ ]
+}

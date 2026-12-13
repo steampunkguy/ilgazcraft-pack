@@ -1,0 +1,23 @@
+{
+ "id": "pack:chipped_end_stone_bricks",
+ "name": "End stone bricks (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:cracked_disordered_end_stone_bricks",
+  "chipped:cracked_end_stone_bricks",
+  "chipped:edged_end_stone_bricks",
+  "chipped:end_stone_bricks",
+  "chipped:etched_end_stone_bricks",
+  "chipped:layed_end_stone_bricks",
+  "chipped:massive_end_stone_bricks",
+  "chipped:offset_end_stone_bricks",
+  "chipped:pillar_end_stone_bricks",
+  "chipped:rounded_end_stone_bricks",
+  "chipped:small_end_stone_bricks",
+  "chipped:stacked_end_stone_bricks",
+  "chipped:tiny_end_stone_bricks",
+  "chipped:tiny_layered_end_stone_bricks",
+  "chipped:vertical_disordered_end_stone_bricks"
+ ]
+}

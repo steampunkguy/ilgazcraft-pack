@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_wariumce_era",
+ "name": "Era (wariumce)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "wariumce:era_1",
+  "wariumce:era_2",
+  "wariumce:era_3",
+  "wariumce:era_4"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "pack:wood_environmental_wisteria",
+ "name": "Wisteria wood (environmental)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "environmental:stripped_wisteria_log",
+  "environmental:stripped_wisteria_wood",
+  "environmental:wisteria_boat",
+  "environmental:wisteria_bookshelf",
+  "environmental:wisteria_button",
+  "environmental:wisteria_chest",
+  "environmental:wisteria_chest_boat",
+  "environmental:wisteria_door",
+  "environmental:wisteria_fence",
+  "environmental:wisteria_fence_gate",
+  "environmental:wisteria_hanging_sign",
+  "environmental:wisteria_ladder",
+  "environmental:wisteria_leaves",
+  "environmental:wisteria_log",
+  "environmental:wisteria_planks",
+  "environmental:wisteria_pressure_plate",
+  "environmental:wisteria_sign",
+  "environmental:wisteria_slab",
+  "environmental:wisteria_stairs",
+  "environmental:wisteria_trapdoor",
+  "environmental:wisteria_wood"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_brown_glazed_terracotta",
+ "name": "Brown glazed terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:decorated_brown_glazed_terracotta",
+  "chipped:hexagonical_brown_glazed_terracotta",
+  "chipped:minimized_brown_glazed_terracotta",
+  "chipped:paved_brown_glazed_terracotta",
+  "chipped:shrunken_brown_glazed_terracotta",
+  "chipped:starry_brown_glazed_terracotta",
+  "chipped:waved_brown_glazed_terracotta"
+ ]
+}

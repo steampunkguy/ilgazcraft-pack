@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betternether_wart_roof",
+ "name": "Wart roof (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:wart_roof",
+  "betternether:wart_roof_slab",
+  "betternether:wart_roof_stairs"
+ ]
+}

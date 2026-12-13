@@ -1,0 +1,12 @@
+{
+ "id": "pack:eggs_ars_zero",
+ "name": "Spawn eggs (ars_zero)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "ars_zero:acolyte_spawn_egg",
+  "ars_zero:bone_golem_spawn_egg",
+  "ars_zero:lich_spawn_egg",
+  "ars_zero:necromancer_spawn_egg"
+ ]
+}

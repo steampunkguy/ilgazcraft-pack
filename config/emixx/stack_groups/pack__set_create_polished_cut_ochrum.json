@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_create_polished_cut_ochrum",
+ "name": "Polished cut ochrum (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:polished_cut_ochrum_slab",
+  "create:polished_cut_ochrum_stairs",
+  "create:polished_cut_ochrum_wall"
+ ]
+}

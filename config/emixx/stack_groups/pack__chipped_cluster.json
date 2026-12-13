@@ -1,0 +1,12 @@
+{
+ "id": "pack:chipped_cluster",
+ "name": "Cluster (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:brown_mushroom_cluster",
+  "chipped:crimson_fungus_cluster",
+  "chipped:red_mushroom_cluster",
+  "chipped:warped_fungus_cluster"
+ ]
+}

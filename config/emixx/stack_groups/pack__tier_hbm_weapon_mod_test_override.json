@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_hbm_weapon_mod_test_override",
+ "name": "Weapon mod test override (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:weapon_mod_test_override_10",
+  "hbm:weapon_mod_test_override_15",
+  "hbm:weapon_mod_test_override_20",
+  "hbm:weapon_mod_test_override_5"
+ ]
+}

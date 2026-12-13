@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_atmospheric_ivory_travertine",
+ "name": "Ivory travertine (atmospheric)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "atmospheric:chiseled_ivory_travertine",
+  "atmospheric:cut_ivory_travertine",
+  "atmospheric:ivory_travertine",
+  "atmospheric:ivory_travertine_slab",
+  "atmospheric:ivory_travertine_stairs",
+  "atmospheric:ivory_travertine_wall"
+ ]
+}

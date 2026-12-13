@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_environmental_grass_thatch",
+ "name": "Grass thatch (environmental)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "environmental:grass_thatch",
+  "environmental:grass_thatch_slab",
+  "environmental:grass_thatch_stairs"
+ ]
+}

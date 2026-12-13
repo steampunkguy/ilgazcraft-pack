@@ -1,0 +1,22 @@
+{
+ "id": "pack:eggs_mowziesmobs",
+ "name": "Spawn eggs (mowziesmobs)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "mowziesmobs:bluff_spawn_egg",
+  "mowziesmobs:elokosa_howler_spawn_egg",
+  "mowziesmobs:elokosa_spawn_egg",
+  "mowziesmobs:foliaath_spawn_egg",
+  "mowziesmobs:frostmaw_spawn_egg",
+  "mowziesmobs:grottol_spawn_egg",
+  "mowziesmobs:lantern_spawn_egg",
+  "mowziesmobs:naga_spawn_egg",
+  "mowziesmobs:sculptor_spawn_egg",
+  "mowziesmobs:umvuthana_crane_spawn_egg",
+  "mowziesmobs:umvuthana_raptor_spawn_egg",
+  "mowziesmobs:umvuthana_spawn_egg",
+  "mowziesmobs:umvuthi_spawn_egg",
+  "mowziesmobs:wroughtnaut_spawn_egg"
+ ]
+}

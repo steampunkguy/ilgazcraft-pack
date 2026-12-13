@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_theurgy_alchemical_sulfur_x",
+ "name": "Alchemical sulfur (theurgy)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "theurgy:alchemical_sulfur_lime",
+  "theurgy:alchemical_sulfur_orange",
+  "theurgy:alchemical_sulfur_red",
+  "theurgy:alchemical_sulfur_silver"
+ ]
+}

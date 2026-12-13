@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_minecraft_waxed_weathered_cut_copper",
+ "name": "Waxed weathered cut copper (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:waxed_weathered_cut_copper",
+  "minecraft:waxed_weathered_cut_copper_slab",
+  "minecraft:waxed_weathered_cut_copper_stairs"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:eggs_neovitae",
+ "name": "Spawn eggs (neovitae)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "neovitae:daemonium_animaris_spawn_egg",
+  "neovitae:daemonium_corrodis_spawn_egg",
+  "neovitae:daemonium_cruoris_spawn_egg",
+  "neovitae:daemonium_doloris_spawn_egg",
+  "neovitae:daemonium_fervidis_spawn_egg",
+  "neovitae:daemonium_glaciaris_spawn_egg",
+  "neovitae:daemonium_ignis_spawn_egg",
+  "neovitae:daemonium_pestis_spawn_egg",
+  "neovitae:daemonium_rancoris_spawn_egg",
+  "neovitae:daemonium_voraxis_spawn_egg",
+  "neovitae:slime_vitae_spawn_egg"
+ ]
+}

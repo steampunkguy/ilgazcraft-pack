@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_envirocore_aethium",
+ "name": "Aethium (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:aethium",
+  "envirocore:aethium_brick_slab",
+  "envirocore:aethium_brick_stairs",
+  "envirocore:aethium_brick_wall",
+  "envirocore:aethium_polished",
+  "envirocore:aethium_slab",
+  "envirocore:aethium_stairs",
+  "envirocore:aethium_tile_slab",
+  "envirocore:aethium_tile_stairs",
+  "envirocore:aethium_wall"
+ ]
+}

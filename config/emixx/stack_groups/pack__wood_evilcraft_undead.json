@@ -1,0 +1,16 @@
+{
+ "id": "pack:wood_evilcraft_undead",
+ "name": "Undead wood (evilcraft)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "evilcraft:undead_fence",
+  "evilcraft:undead_fence_gate",
+  "evilcraft:undead_leaves",
+  "evilcraft:undead_log",
+  "evilcraft:undead_planks",
+  "evilcraft:undead_sapling",
+  "evilcraft:undead_slab",
+  "evilcraft:undead_wood"
+ ]
+}

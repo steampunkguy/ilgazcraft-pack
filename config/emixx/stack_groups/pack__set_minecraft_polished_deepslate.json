@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_minecraft_polished_deepslate",
+ "name": "Polished deepslate (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:polished_deepslate",
+  "minecraft:polished_deepslate_slab",
+  "minecraft:polished_deepslate_stairs",
+  "minecraft:polished_deepslate_wall"
+ ]
+}

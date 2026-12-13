@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_deeperdarker_echo",
+ "name": "Echo wood (deeperdarker)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "deeperdarker:echo_boat",
+  "deeperdarker:echo_button",
+  "deeperdarker:echo_chest_boat",
+  "deeperdarker:echo_door",
+  "deeperdarker:echo_fence",
+  "deeperdarker:echo_fence_gate",
+  "deeperdarker:echo_hanging_sign",
+  "deeperdarker:echo_leaves",
+  "deeperdarker:echo_log",
+  "deeperdarker:echo_planks",
+  "deeperdarker:echo_pressure_plate",
+  "deeperdarker:echo_sapling",
+  "deeperdarker:echo_sign",
+  "deeperdarker:echo_slab",
+  "deeperdarker:echo_stairs",
+  "deeperdarker:echo_trapdoor",
+  "deeperdarker:echo_wood",
+  "deeperdarker:stripped_echo_log",
+  "deeperdarker:stripped_echo_wood"
+ ]
+}

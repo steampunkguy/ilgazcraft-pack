@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_natures_spirit_x_wisteria_vines",
+ "name": "Wisteria vines (natures_spirit)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "natures_spirit:blue_wisteria_vines",
+  "natures_spirit:pink_wisteria_vines",
+  "natures_spirit:purple_wisteria_vines",
+  "natures_spirit:white_wisteria_vines"
+ ]
+}

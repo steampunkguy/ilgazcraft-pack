@@ -1,0 +1,15 @@
+{
+ "id": "pack:dye_iceandfire_armor_x_boots",
+ "name": "Armor boots (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:armor_black_boots",
+  "iceandfire:armor_blue_boots",
+  "iceandfire:armor_gray_boots",
+  "iceandfire:armor_green_boots",
+  "iceandfire:armor_red_boots",
+  "iceandfire:armor_silver_boots",
+  "iceandfire:armor_white_boots"
+ ]
+}

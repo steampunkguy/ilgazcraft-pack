@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_wariumce_aluminum_plating",
+ "name": "Aluminum plating (wariumce)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "wariumce:aluminum_plating",
+  "wariumce:aluminum_plating_slab",
+  "wariumce:aluminum_plating_stairs"
+ ]
+}

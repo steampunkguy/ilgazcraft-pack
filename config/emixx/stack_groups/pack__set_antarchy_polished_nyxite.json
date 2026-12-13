@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_antarchy_polished_nyxite",
+ "name": "Polished nyxite (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:polished_nyxite_button",
+  "antarchy:polished_nyxite_pressure_plate",
+  "antarchy:polished_nyxite_slab",
+  "antarchy:polished_nyxite_stairs",
+  "antarchy:polished_nyxite_wall"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betterend_pythadendron",
+ "name": "Pythadendron wood (betterend)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betterend:pythadendron_barrel",
+  "betterend:pythadendron_boat",
+  "betterend:pythadendron_bookshelf",
+  "betterend:pythadendron_button",
+  "betterend:pythadendron_chest",
+  "betterend:pythadendron_chest_boat",
+  "betterend:pythadendron_door",
+  "betterend:pythadendron_fence",
+  "betterend:pythadendron_hanging_sign",
+  "betterend:pythadendron_ladder",
+  "betterend:pythadendron_leaves",
+  "betterend:pythadendron_log",
+  "betterend:pythadendron_planks",
+  "betterend:pythadendron_sapling",
+  "betterend:pythadendron_sign",
+  "betterend:pythadendron_slab",
+  "betterend:pythadendron_stairs",
+  "betterend:pythadendron_trapdoor"
+ ]
+}

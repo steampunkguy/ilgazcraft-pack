@@ -1,0 +1,14 @@
+{
+ "id": "pack:eggs_infinity",
+ "name": "Spawn eggs (infinity)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "infinity:ant_spawn_egg",
+  "infinity:bishop_spawn_egg",
+  "infinity:chaos_creeper_spawn_egg",
+  "infinity:chaos_pawn_spawn_egg",
+  "infinity:chaos_skeleton_spawn_egg",
+  "infinity:chaos_slime_spawn_egg"
+ ]
+}

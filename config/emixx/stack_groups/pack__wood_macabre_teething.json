@@ -1,0 +1,20 @@
+{
+ "id": "pack:wood_macabre_teething",
+ "name": "Teething wood (macabre)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "macabre:teething_button",
+  "macabre:teething_door",
+  "macabre:teething_fence",
+  "macabre:teething_fence_gate",
+  "macabre:teething_leaves",
+  "macabre:teething_log",
+  "macabre:teething_planks",
+  "macabre:teething_pressure_plate",
+  "macabre:teething_slab",
+  "macabre:teething_stairs",
+  "macabre:teething_trapdoor",
+  "macabre:teething_wood"
+ ]
+}

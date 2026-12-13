@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_antarchy_polished_tidestone",
+ "name": "Polished tidestone (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:polished_tidestone",
+  "antarchy:polished_tidestone_slab",
+  "antarchy:polished_tidestone_stairs",
+  "antarchy:polished_tidestone_wall"
+ ]
+}

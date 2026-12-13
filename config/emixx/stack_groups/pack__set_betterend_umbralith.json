@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_betterend_umbralith",
+ "name": "Umbralith (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:umbralith",
+  "betterend:umbralith_bricks",
+  "betterend:umbralith_button",
+  "betterend:umbralith_pillar",
+  "betterend:umbralith_polished",
+  "betterend:umbralith_slab",
+  "betterend:umbralith_stairs",
+  "betterend:umbralith_tiles",
+  "betterend:umbralith_wall"
+ ]
+}

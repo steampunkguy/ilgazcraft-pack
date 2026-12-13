@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_hbm_stamp",
+ "name": "Stamp (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:stamp_357",
+  "hbm:stamp_44",
+  "hbm:stamp_50",
+  "hbm:stamp_9"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_betterend_terminite_bulb_lantern_x",
+ "name": "Terminite bulb lantern (betterend)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "betterend:terminite_bulb_lantern_black",
+  "betterend:terminite_bulb_lantern_blue",
+  "betterend:terminite_bulb_lantern_brown",
+  "betterend:terminite_bulb_lantern_cyan",
+  "betterend:terminite_bulb_lantern_gray",
+  "betterend:terminite_bulb_lantern_green",
+  "betterend:terminite_bulb_lantern_light_blue",
+  "betterend:terminite_bulb_lantern_light_gray",
+  "betterend:terminite_bulb_lantern_lime",
+  "betterend:terminite_bulb_lantern_magenta",
+  "betterend:terminite_bulb_lantern_orange",
+  "betterend:terminite_bulb_lantern_pink",
+  "betterend:terminite_bulb_lantern_purple",
+  "betterend:terminite_bulb_lantern_red",
+  "betterend:terminite_bulb_lantern_white",
+  "betterend:terminite_bulb_lantern_yellow"
+ ]
+}

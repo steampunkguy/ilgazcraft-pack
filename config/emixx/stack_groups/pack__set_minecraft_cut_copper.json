@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_minecraft_cut_copper",
+ "name": "Cut copper (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:cut_copper",
+  "minecraft:cut_copper_slab",
+  "minecraft:cut_copper_stairs"
+ ]
+}

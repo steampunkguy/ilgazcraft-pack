@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_broken_blackstone_tiles",
+ "name": "Broken blackstone tiles (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:broken_blackstone_tiles",
+  "goetyhostility:broken_blackstone_tiles_slab",
+  "goetyhostility:broken_blackstone_tiles_stairs",
+  "goetyhostility:broken_blackstone_tiles_wall"
+ ]
+}

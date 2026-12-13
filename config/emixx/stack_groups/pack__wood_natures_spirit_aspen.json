@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_natures_spirit_aspen",
+ "name": "Aspen wood (natures_spirit)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "natures_spirit:aspen_boat",
+  "natures_spirit:aspen_button",
+  "natures_spirit:aspen_chest_boat",
+  "natures_spirit:aspen_door",
+  "natures_spirit:aspen_fence",
+  "natures_spirit:aspen_fence_gate",
+  "natures_spirit:aspen_hanging_sign",
+  "natures_spirit:aspen_leaves",
+  "natures_spirit:aspen_log",
+  "natures_spirit:aspen_planks",
+  "natures_spirit:aspen_pressure_plate",
+  "natures_spirit:aspen_sapling",
+  "natures_spirit:aspen_sign",
+  "natures_spirit:aspen_slab",
+  "natures_spirit:aspen_stairs",
+  "natures_spirit:aspen_trapdoor",
+  "natures_spirit:aspen_wood",
+  "natures_spirit:stripped_aspen_log",
+  "natures_spirit:stripped_aspen_wood"
+ ]
+}

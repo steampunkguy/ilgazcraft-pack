@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_deeperdarker_smooth_sculk_stone",
+ "name": "Smooth sculk stone (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:smooth_sculk_stone_slab",
+  "deeperdarker:smooth_sculk_stone_stairs",
+  "deeperdarker:smooth_sculk_stone_wall"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_botania_shimmerwood_planks",
+ "name": "Shimmerwood planks (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:shimmerwood_planks",
+  "botania:shimmerwood_planks_slab",
+  "botania:shimmerwood_planks_stairs"
+ ]
+}

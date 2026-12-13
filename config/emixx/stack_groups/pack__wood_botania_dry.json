@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_dry",
+ "name": "Dry wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:dry_leaves",
+  "botania:dry_log",
+  "botania:dry_planks",
+  "botania:dry_slab",
+  "botania:dry_stairs"
+ ]
+}

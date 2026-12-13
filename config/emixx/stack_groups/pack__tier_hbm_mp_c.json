@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_hbm_mp_c",
+ "name": "Mp c (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:mp_c_1",
+  "hbm:mp_c_2",
+  "hbm:mp_c_3",
+  "hbm:mp_c_4",
+  "hbm:mp_c_5"
+ ]
+}

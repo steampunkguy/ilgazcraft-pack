@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_extrahnn_ultimate_sim_chamber_v",
+ "name": "Ultimate sim chamber v (extrahnn)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "extrahnn:ultimate_sim_chamber_v1",
+  "extrahnn:ultimate_sim_chamber_v2",
+  "extrahnn:ultimate_sim_chamber_v3",
+  "extrahnn:ultimate_sim_chamber_v4"
+ ]
+}

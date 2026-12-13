@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_hbm_lightstone_tile",
+ "name": "Lightstone tile (hbm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "hbm:lightstone_tile",
+  "hbm:lightstone_tile_slab",
+  "hbm:lightstone_tile_stairs"
+ ]
+}

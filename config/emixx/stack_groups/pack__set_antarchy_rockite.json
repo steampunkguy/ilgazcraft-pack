@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_antarchy_rockite",
+ "name": "Rockite (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:rockite",
+  "antarchy:rockite_brick_slab",
+  "antarchy:rockite_brick_stairs",
+  "antarchy:rockite_brick_wall",
+  "antarchy:rockite_bricks",
+  "antarchy:rockite_pillar",
+  "antarchy:rockite_slab",
+  "antarchy:rockite_stairs",
+  "antarchy:rockite_wall"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_ars_nouveau_sourcestone_alternating",
+ "name": "Sourcestone alternating (ars_nouveau)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ars_nouveau:sourcestone_alternating",
+  "ars_nouveau:sourcestone_alternating_slab",
+  "ars_nouveau:sourcestone_alternating_stairs"
+ ]
+}

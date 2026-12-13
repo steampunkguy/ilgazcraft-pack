@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_vending_machine_x",
+ "name": "Vending machine (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:vending_machine_black",
+  "lightmanscurrency:vending_machine_blue",
+  "lightmanscurrency:vending_machine_brown",
+  "lightmanscurrency:vending_machine_cyan",
+  "lightmanscurrency:vending_machine_gray",
+  "lightmanscurrency:vending_machine_green",
+  "lightmanscurrency:vending_machine_light_blue",
+  "lightmanscurrency:vending_machine_light_gray",
+  "lightmanscurrency:vending_machine_lime",
+  "lightmanscurrency:vending_machine_magenta",
+  "lightmanscurrency:vending_machine_orange",
+  "lightmanscurrency:vending_machine_pink",
+  "lightmanscurrency:vending_machine_purple",
+  "lightmanscurrency:vending_machine_red",
+  "lightmanscurrency:vending_machine_yellow"
+ ]
+}

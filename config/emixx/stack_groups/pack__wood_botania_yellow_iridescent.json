@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_yellow_iridescent",
+ "name": "Yellow iridescent wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:yellow_iridescent_leaves",
+  "botania:yellow_iridescent_log",
+  "botania:yellow_iridescent_planks",
+  "botania:yellow_iridescent_slab",
+  "botania:yellow_iridescent_stairs"
+ ]
+}

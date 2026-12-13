@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_cbc_enhanced_shells_gravitational_shell_mk",
+ "name": "Gravitational shell mk (cbc_enhanced_shells)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "cbc_enhanced_shells:gravitational_shell_mk1",
+  "cbc_enhanced_shells:gravitational_shell_mk2",
+  "cbc_enhanced_shells:gravitational_shell_mk3",
+  "cbc_enhanced_shells:gravitational_shell_mk4",
+  "cbc_enhanced_shells:gravitational_shell_mk5"
+ ]
+}

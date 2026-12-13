@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_eternal_starlight_polished_grimstone",
+ "name": "Polished grimstone (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:polished_grimstone_slab",
+  "eternal_starlight:polished_grimstone_stairs",
+  "eternal_starlight:polished_grimstone_tile_slab",
+  "eternal_starlight:polished_grimstone_tile_stairs",
+  "eternal_starlight:polished_grimstone_tile_wall",
+  "eternal_starlight:polished_grimstone_tiles",
+  "eternal_starlight:polished_grimstone_wall"
+ ]
+}

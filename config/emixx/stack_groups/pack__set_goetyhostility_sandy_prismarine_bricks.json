@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_goetyhostility_sandy_prismarine_bricks",
+ "name": "Sandy prismarine bricks (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:sandy_prismarine_bricks_slab",
+  "goetyhostility:sandy_prismarine_bricks_stairs",
+  "goetyhostility:sandy_prismarine_bricks_wall"
+ ]
+}

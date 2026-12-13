@@ -1,0 +1,25 @@
+{
+ "id": "pack:wood_betterend_umbrella_tree",
+ "name": "Umbrella tree wood (betterend)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betterend:umbrella_tree_barrel",
+  "betterend:umbrella_tree_boat",
+  "betterend:umbrella_tree_bookshelf",
+  "betterend:umbrella_tree_button",
+  "betterend:umbrella_tree_chest",
+  "betterend:umbrella_tree_chest_boat",
+  "betterend:umbrella_tree_door",
+  "betterend:umbrella_tree_fence",
+  "betterend:umbrella_tree_hanging_sign",
+  "betterend:umbrella_tree_ladder",
+  "betterend:umbrella_tree_log",
+  "betterend:umbrella_tree_planks",
+  "betterend:umbrella_tree_sapling",
+  "betterend:umbrella_tree_sign",
+  "betterend:umbrella_tree_slab",
+  "betterend:umbrella_tree_stairs",
+  "betterend:umbrella_tree_trapdoor"
+ ]
+}

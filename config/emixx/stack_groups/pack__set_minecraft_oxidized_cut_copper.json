@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_minecraft_oxidized_cut_copper",
+ "name": "Oxidized cut copper (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:oxidized_cut_copper",
+  "minecraft:oxidized_cut_copper_slab",
+  "minecraft:oxidized_cut_copper_stairs"
+ ]
+}

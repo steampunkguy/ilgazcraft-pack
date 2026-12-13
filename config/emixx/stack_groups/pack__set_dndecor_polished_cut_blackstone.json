@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_dndecor_polished_cut_blackstone",
+ "name": "Polished cut blackstone (dndecor)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "dndecor:polished_cut_blackstone_slab",
+  "dndecor:polished_cut_blackstone_stairs",
+  "dndecor:polished_cut_blackstone_wall"
+ ]
+}

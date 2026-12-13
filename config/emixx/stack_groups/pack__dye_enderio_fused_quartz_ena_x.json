@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_enderio_fused_quartz_ena_x",
+ "name": "Fused quartz ena (enderio)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "enderio:fused_quartz_ena_black",
+  "enderio:fused_quartz_ena_blue",
+  "enderio:fused_quartz_ena_brown",
+  "enderio:fused_quartz_ena_cyan",
+  "enderio:fused_quartz_ena_gray",
+  "enderio:fused_quartz_ena_green",
+  "enderio:fused_quartz_ena_light_blue",
+  "enderio:fused_quartz_ena_light_gray",
+  "enderio:fused_quartz_ena_lime",
+  "enderio:fused_quartz_ena_magenta",
+  "enderio:fused_quartz_ena_orange",
+  "enderio:fused_quartz_ena_pink",
+  "enderio:fused_quartz_ena_purple",
+  "enderio:fused_quartz_ena_red",
+  "enderio:fused_quartz_ena_white",
+  "enderio:fused_quartz_ena_yellow"
+ ]
+}

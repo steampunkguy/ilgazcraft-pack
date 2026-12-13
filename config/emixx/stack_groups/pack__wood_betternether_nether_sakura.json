@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betternether_nether_sakura",
+ "name": "Nether sakura wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:nether_sakura_barrel",
+  "betternether:nether_sakura_boat",
+  "betternether:nether_sakura_bookshelf",
+  "betternether:nether_sakura_button",
+  "betternether:nether_sakura_chest",
+  "betternether:nether_sakura_chest_boat",
+  "betternether:nether_sakura_door",
+  "betternether:nether_sakura_fence",
+  "betternether:nether_sakura_hanging_sign",
+  "betternether:nether_sakura_ladder",
+  "betternether:nether_sakura_leaves",
+  "betternether:nether_sakura_log",
+  "betternether:nether_sakura_planks",
+  "betternether:nether_sakura_sapling",
+  "betternether:nether_sakura_sign",
+  "betternether:nether_sakura_slab",
+  "betternether:nether_sakura_stairs",
+  "betternether:nether_sakura_trapdoor"
+ ]
+}

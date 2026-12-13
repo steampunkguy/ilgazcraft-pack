@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_alexscaves_abyssmarine",
+ "name": "Abyssmarine (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:abyssmarine",
+  "alexscaves:abyssmarine_brick_slab",
+  "alexscaves:abyssmarine_brick_stairs",
+  "alexscaves:abyssmarine_brick_wall",
+  "alexscaves:abyssmarine_bricks",
+  "alexscaves:abyssmarine_pillar",
+  "alexscaves:abyssmarine_slab",
+  "alexscaves:abyssmarine_stairs",
+  "alexscaves:abyssmarine_tiles",
+  "alexscaves:abyssmarine_wall"
+ ]
+}

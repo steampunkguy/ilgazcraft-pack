@@ -1,0 +1,20 @@
+{
+ "id": "pack:tier_industrialforegoing_range_addon_tier",
+ "name": "Range addon tier (industrialforegoing)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "industrialforegoing:range_addon_tier_0",
+  "industrialforegoing:range_addon_tier_1",
+  "industrialforegoing:range_addon_tier_10",
+  "industrialforegoing:range_addon_tier_11",
+  "industrialforegoing:range_addon_tier_2",
+  "industrialforegoing:range_addon_tier_3",
+  "industrialforegoing:range_addon_tier_4",
+  "industrialforegoing:range_addon_tier_5",
+  "industrialforegoing:range_addon_tier_6",
+  "industrialforegoing:range_addon_tier_7",
+  "industrialforegoing:range_addon_tier_8",
+  "industrialforegoing:range_addon_tier_9"
+ ]
+}

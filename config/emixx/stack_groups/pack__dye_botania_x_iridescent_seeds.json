@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_botania_x_iridescent_seeds",
+ "name": "Iridescent seeds (botania)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "botania:black_iridescent_seeds",
+  "botania:blue_iridescent_seeds",
+  "botania:brown_iridescent_seeds",
+  "botania:cyan_iridescent_seeds",
+  "botania:gray_iridescent_seeds",
+  "botania:green_iridescent_seeds",
+  "botania:light_blue_iridescent_seeds",
+  "botania:light_gray_iridescent_seeds",
+  "botania:lime_iridescent_seeds",
+  "botania:magenta_iridescent_seeds",
+  "botania:orange_iridescent_seeds",
+  "botania:pink_iridescent_seeds",
+  "botania:purple_iridescent_seeds",
+  "botania:red_iridescent_seeds",
+  "botania:white_iridescent_seeds",
+  "botania:yellow_iridescent_seeds"
+ ]
+}

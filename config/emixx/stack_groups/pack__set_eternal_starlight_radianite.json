@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_eternal_starlight_radianite",
+ "name": "Radianite (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:chiseled_radianite",
+  "eternal_starlight:radianite",
+  "eternal_starlight:radianite_brick_slab",
+  "eternal_starlight:radianite_brick_stairs",
+  "eternal_starlight:radianite_brick_wall",
+  "eternal_starlight:radianite_bricks",
+  "eternal_starlight:radianite_pillar",
+  "eternal_starlight:radianite_slab",
+  "eternal_starlight:radianite_stairs",
+  "eternal_starlight:radianite_wall"
+ ]
+}

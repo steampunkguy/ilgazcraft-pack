@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_minecraft_blackstone",
+ "name": "Blackstone (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:blackstone",
+  "minecraft:blackstone_slab",
+  "minecraft:blackstone_stairs",
+  "minecraft:blackstone_wall",
+  "minecraft:polished_blackstone"
+ ]
+}

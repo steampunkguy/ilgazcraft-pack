@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_mossy_cobbled_travertine",
+ "name": "Mossy cobbled travertine (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:mossy_cobbled_travertine_slab",
+  "natures_spirit:mossy_cobbled_travertine_stairs",
+  "natures_spirit:mossy_cobbled_travertine_wall"
+ ]
+}

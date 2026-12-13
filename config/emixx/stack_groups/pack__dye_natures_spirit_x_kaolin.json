@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_natures_spirit_x_kaolin",
+ "name": "Kaolin (natures_spirit)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "natures_spirit:black_kaolin",
+  "natures_spirit:blue_kaolin",
+  "natures_spirit:brown_kaolin",
+  "natures_spirit:cyan_kaolin",
+  "natures_spirit:gray_kaolin",
+  "natures_spirit:green_kaolin",
+  "natures_spirit:light_blue_kaolin",
+  "natures_spirit:light_gray_kaolin",
+  "natures_spirit:lime_kaolin",
+  "natures_spirit:magenta_kaolin",
+  "natures_spirit:orange_kaolin",
+  "natures_spirit:pink_kaolin",
+  "natures_spirit:purple_kaolin",
+  "natures_spirit:red_kaolin",
+  "natures_spirit:white_kaolin",
+  "natures_spirit:yellow_kaolin"
+ ]
+}

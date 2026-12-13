@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_dndecor_x_container",
+ "name": "Container (dndecor)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "dndecor:black_container",
+  "dndecor:blue_container",
+  "dndecor:brown_container",
+  "dndecor:cyan_container",
+  "dndecor:gray_container",
+  "dndecor:green_container",
+  "dndecor:light_blue_container",
+  "dndecor:light_gray_container",
+  "dndecor:lime_container",
+  "dndecor:magenta_container",
+  "dndecor:orange_container",
+  "dndecor:pink_container",
+  "dndecor:purple_container",
+  "dndecor:red_container",
+  "dndecor:white_container",
+  "dndecor:yellow_container"
+ ]
+}

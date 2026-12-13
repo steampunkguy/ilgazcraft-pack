@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_occultism_chalk_x_impure",
+ "name": "Chalk impure (occultism)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "occultism:chalk_black_impure",
+  "occultism:chalk_blue_impure",
+  "occultism:chalk_brown_impure",
+  "occultism:chalk_cyan_impure",
+  "occultism:chalk_gray_impure",
+  "occultism:chalk_green_impure",
+  "occultism:chalk_light_blue_impure",
+  "occultism:chalk_light_gray_impure",
+  "occultism:chalk_lime_impure",
+  "occultism:chalk_magenta_impure",
+  "occultism:chalk_orange_impure",
+  "occultism:chalk_pink_impure",
+  "occultism:chalk_purple_impure",
+  "occultism:chalk_red_impure",
+  "occultism:chalk_white_impure",
+  "occultism:chalk_yellow_impure"
+ ]
+}

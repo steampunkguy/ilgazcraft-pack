@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_acacia_x",
+ "name": "Card display acacia (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_acacia_black",
+  "lightmanscurrency:card_display_acacia_blue",
+  "lightmanscurrency:card_display_acacia_brown",
+  "lightmanscurrency:card_display_acacia_cyan",
+  "lightmanscurrency:card_display_acacia_gray",
+  "lightmanscurrency:card_display_acacia_green",
+  "lightmanscurrency:card_display_acacia_light_blue",
+  "lightmanscurrency:card_display_acacia_light_gray",
+  "lightmanscurrency:card_display_acacia_lime",
+  "lightmanscurrency:card_display_acacia_magenta",
+  "lightmanscurrency:card_display_acacia_orange",
+  "lightmanscurrency:card_display_acacia_pink",
+  "lightmanscurrency:card_display_acacia_purple",
+  "lightmanscurrency:card_display_acacia_white",
+  "lightmanscurrency:card_display_acacia_yellow"
+ ]
+}

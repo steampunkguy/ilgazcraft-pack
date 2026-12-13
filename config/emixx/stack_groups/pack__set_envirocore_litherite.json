@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_envirocore_litherite",
+ "name": "Litherite (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:litherite",
+  "envirocore:litherite_brick_slab",
+  "envirocore:litherite_brick_stairs",
+  "envirocore:litherite_brick_wall",
+  "envirocore:litherite_polished",
+  "envirocore:litherite_slab",
+  "envirocore:litherite_stairs",
+  "envirocore:litherite_tile_slab",
+  "envirocore:litherite_tile_stairs",
+  "envirocore:litherite_wall"
+ ]
+}

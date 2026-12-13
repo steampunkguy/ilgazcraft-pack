@@ -1,0 +1,16 @@
+{
+ "id": "pack:tier_inventorypets_petachieve",
+ "name": "Petachieve (inventorypets)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "inventorypets:petachieve_1",
+  "inventorypets:petachieve_10",
+  "inventorypets:petachieve_20",
+  "inventorypets:petachieve_30",
+  "inventorypets:petachieve_40",
+  "inventorypets:petachieve_5",
+  "inventorypets:petachieve_50",
+  "inventorypets:petachieve_60"
+ ]
+}

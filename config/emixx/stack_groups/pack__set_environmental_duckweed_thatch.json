@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_environmental_duckweed_thatch",
+ "name": "Duckweed thatch (environmental)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "environmental:duckweed_thatch",
+  "environmental:duckweed_thatch_slab",
+  "environmental:duckweed_thatch_stairs"
+ ]
+}

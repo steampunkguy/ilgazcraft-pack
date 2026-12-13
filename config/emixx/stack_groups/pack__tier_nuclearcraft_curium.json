@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_nuclearcraft_curium",
+ "name": "Curium (nuclearcraft)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "nuclearcraft:curium_243",
+  "nuclearcraft:curium_245",
+  "nuclearcraft:curium_246",
+  "nuclearcraft:curium_247"
+ ]
+}

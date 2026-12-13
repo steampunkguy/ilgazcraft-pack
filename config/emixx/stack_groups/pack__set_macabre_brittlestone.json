@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_macabre_brittlestone",
+ "name": "Brittlestone (macabre)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "macabre:brittlestone",
+  "macabre:brittlestone_slab",
+  "macabre:brittlestone_stairs"
+ ]
+}

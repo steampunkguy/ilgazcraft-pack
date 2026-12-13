@@ -1,0 +1,27 @@
+{
+ "id": "pack:chipped_iron_bars",
+ "name": "Iron bars (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:barbed_iron_bars",
+  "chipped:bolted_iron_bars",
+  "chipped:chained_iron_bars",
+  "chipped:crossbolted_iron_bars",
+  "chipped:crossed_iron_bars",
+  "chipped:floral_iron_bars",
+  "chipped:harp_iron_bars",
+  "chipped:linked_iron_bars",
+  "chipped:loose_iron_bars",
+  "chipped:piked_iron_bars",
+  "chipped:railed_iron_bars",
+  "chipped:sighthole_iron_bars",
+  "chipped:stepped_iron_bars",
+  "chipped:sturdy_iron_bars",
+  "chipped:supported_iron_bars",
+  "chipped:thorned_iron_bars",
+  "chipped:vined_iron_bars",
+  "chipped:woven_iron_bars",
+  "chipped:zippered_iron_bars"
+ ]
+}

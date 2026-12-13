@@ -1,0 +1,19 @@
+{
+ "id": "pack:set_antarchy_arkrose",
+ "name": "Arkrose (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:arkrose",
+  "antarchy:arkrose_brick_slab",
+  "antarchy:arkrose_brick_stairs",
+  "antarchy:arkrose_brick_wall",
+  "antarchy:arkrose_bricks",
+  "antarchy:arkrose_pillar",
+  "antarchy:arkrose_slab",
+  "antarchy:arkrose_stairs",
+  "antarchy:arkrose_wall",
+  "antarchy:chiseled_arkrose",
+  "antarchy:polished_arkrose"
+ ]
+}

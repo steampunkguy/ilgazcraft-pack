@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eidolon_repraised_polished_planks",
+ "name": "Polished planks (eidolon_repraised)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eidolon_repraised:polished_planks_fence",
+  "eidolon_repraised:polished_planks_fence_gate",
+  "eidolon_repraised:polished_planks_slab",
+  "eidolon_repraised:polished_planks_stairs"
+ ]
+}

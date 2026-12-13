@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_minecraft_quartz",
+ "name": "Quartz (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:quartz",
+  "minecraft:quartz_bricks",
+  "minecraft:quartz_pillar",
+  "minecraft:quartz_slab",
+  "minecraft:quartz_stairs",
+  "minecraft:smooth_quartz"
+ ]
+}

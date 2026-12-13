@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betternether_gloomwood",
+ "name": "Gloomwood wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:gloomwood_barrel",
+  "betternether:gloomwood_boat",
+  "betternether:gloomwood_bookshelf",
+  "betternether:gloomwood_button",
+  "betternether:gloomwood_chest",
+  "betternether:gloomwood_chest_boat",
+  "betternether:gloomwood_door",
+  "betternether:gloomwood_fence",
+  "betternether:gloomwood_hanging_sign",
+  "betternether:gloomwood_ladder",
+  "betternether:gloomwood_leaves",
+  "betternether:gloomwood_log",
+  "betternether:gloomwood_planks",
+  "betternether:gloomwood_sapling",
+  "betternether:gloomwood_sign",
+  "betternether:gloomwood_slab",
+  "betternether:gloomwood_stairs",
+  "betternether:gloomwood_trapdoor"
+ ]
+}

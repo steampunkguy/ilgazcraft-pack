@@ -1,0 +1,24 @@
+{
+ "id": "pack:wood_betternether_nether_mushroom",
+ "name": "Nether mushroom wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:nether_mushroom_barrel",
+  "betternether:nether_mushroom_boat",
+  "betternether:nether_mushroom_bookshelf",
+  "betternether:nether_mushroom_button",
+  "betternether:nether_mushroom_chest",
+  "betternether:nether_mushroom_chest_boat",
+  "betternether:nether_mushroom_door",
+  "betternether:nether_mushroom_fence",
+  "betternether:nether_mushroom_hanging_sign",
+  "betternether:nether_mushroom_ladder",
+  "betternether:nether_mushroom_planks",
+  "betternether:nether_mushroom_sign",
+  "betternether:nether_mushroom_slab",
+  "betternether:nether_mushroom_stairs",
+  "betternether:nether_mushroom_stem",
+  "betternether:nether_mushroom_trapdoor"
+ ]
+}

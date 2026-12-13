@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_metamorphic_plains_bricks",
+ "name": "Metamorphic plains bricks (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_metamorphic_plains_bricks",
+  "botania:metamorphic_plains_bricks",
+  "botania:metamorphic_plains_bricks_slab",
+  "botania:metamorphic_plains_bricks_stairs",
+  "botania:metamorphic_plains_bricks_wall"
+ ]
+}

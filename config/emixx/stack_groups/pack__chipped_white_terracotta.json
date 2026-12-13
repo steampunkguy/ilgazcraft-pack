@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_white_terracotta",
+ "name": "White terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:chiseled_white_terracotta",
+  "chipped:circular_white_terracotta",
+  "chipped:crossed_white_terracotta",
+  "chipped:curled_white_terracotta",
+  "chipped:cut_white_terracotta",
+  "chipped:decorated_white_terracotta",
+  "chipped:hexagonical_white_terracotta",
+  "chipped:inscribed_white_terracotta",
+  "chipped:layered_white_terracotta",
+  "chipped:starry_white_terracotta",
+  "chipped:triangular_white_terracotta"
+ ]
+}

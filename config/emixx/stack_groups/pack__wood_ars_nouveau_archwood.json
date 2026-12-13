@@ -1,0 +1,21 @@
+{
+ "id": "pack:wood_ars_nouveau_archwood",
+ "name": "Archwood wood (ars_nouveau)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "ars_nouveau:archwood_boat",
+  "ars_nouveau:archwood_button",
+  "ars_nouveau:archwood_chest",
+  "ars_nouveau:archwood_door",
+  "ars_nouveau:archwood_fence",
+  "ars_nouveau:archwood_fence_gate",
+  "ars_nouveau:archwood_hanging_sign",
+  "ars_nouveau:archwood_planks",
+  "ars_nouveau:archwood_pressure_plate",
+  "ars_nouveau:archwood_sign",
+  "ars_nouveau:archwood_slab",
+  "ars_nouveau:archwood_stairs",
+  "ars_nouveau:archwood_trapdoor"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "pack:set_occultism_otherrock",
+ "name": "Otherrock (occultism)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "occultism:otherrock",
+  "occultism:otherrock_bricks",
+  "occultism:otherrock_button",
+  "occultism:otherrock_pressure_plate",
+  "occultism:otherrock_slab",
+  "occultism:otherrock_stairs",
+  "occultism:otherrock_wall",
+  "occultism:polished_otherrock"
+ ]
+}

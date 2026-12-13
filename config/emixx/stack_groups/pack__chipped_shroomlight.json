@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_shroomlight",
+ "name": "Shroomlight (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:broken_shroomlight",
+  "chipped:cracked_shroomlight",
+  "chipped:double_inlayed_shroomlight",
+  "chipped:hived_shroomlight",
+  "chipped:inlayed_shroomlight",
+  "chipped:polished_shroomlight",
+  "chipped:reinforced_shroomlight",
+  "chipped:shimmering_shroomlight",
+  "chipped:smooth_shroomlight",
+  "chipped:thick_inlayed_shroomlight"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:wood_forbidden_arcanus_arcane_edelwood",
+ "name": "Arcane edelwood wood (forbidden_arcanus)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "forbidden_arcanus:arcane_edelwood_door",
+  "forbidden_arcanus:arcane_edelwood_planks",
+  "forbidden_arcanus:arcane_edelwood_trapdoor"
+ ]
+}

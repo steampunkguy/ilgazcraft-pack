@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_envirocore_erodium",
+ "name": "Erodium (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:erodium",
+  "envirocore:erodium_brick_slab",
+  "envirocore:erodium_brick_stairs",
+  "envirocore:erodium_brick_wall",
+  "envirocore:erodium_polished",
+  "envirocore:erodium_slab",
+  "envirocore:erodium_stairs",
+  "envirocore:erodium_tile_slab",
+  "envirocore:erodium_tile_stairs",
+  "envirocore:erodium_wall"
+ ]
+}

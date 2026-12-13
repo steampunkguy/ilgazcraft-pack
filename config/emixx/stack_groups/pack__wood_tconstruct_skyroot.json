@@ -1,0 +1,21 @@
+{
+ "id": "pack:wood_tconstruct_skyroot",
+ "name": "Skyroot wood (tconstruct)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "tconstruct:skyroot_button",
+  "tconstruct:skyroot_door",
+  "tconstruct:skyroot_fence",
+  "tconstruct:skyroot_fence_gate",
+  "tconstruct:skyroot_hanging_sign",
+  "tconstruct:skyroot_log",
+  "tconstruct:skyroot_planks",
+  "tconstruct:skyroot_pressure_plate",
+  "tconstruct:skyroot_sign",
+  "tconstruct:skyroot_trapdoor",
+  "tconstruct:skyroot_wood",
+  "tconstruct:stripped_skyroot_log",
+  "tconstruct:stripped_skyroot_wood"
+ ]
+}

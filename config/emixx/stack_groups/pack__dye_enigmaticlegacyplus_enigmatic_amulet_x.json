@@ -1,0 +1,13 @@
+{
+ "id": "pack:dye_enigmaticlegacyplus_enigmatic_amulet_x",
+ "name": "Enigmatic amulet (enigmaticlegacyplus)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "enigmaticlegacyplus:enigmatic_amulet_black",
+  "enigmaticlegacyplus:enigmatic_amulet_blue",
+  "enigmaticlegacyplus:enigmatic_amulet_green",
+  "enigmaticlegacyplus:enigmatic_amulet_magenta",
+  "enigmaticlegacyplus:enigmatic_amulet_red"
+ ]
+}

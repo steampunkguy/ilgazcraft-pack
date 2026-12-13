@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_minecraft_mossy_cobblestone",
+ "name": "Mossy cobblestone (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:mossy_cobblestone_slab",
+  "minecraft:mossy_cobblestone_stairs",
+  "minecraft:mossy_cobblestone_wall"
+ ]
+}

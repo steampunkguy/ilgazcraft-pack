@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_goety_cragrocks",
+ "name": "Cragrocks (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:cragrocks",
+  "goety:cragrocks_fence",
+  "goety:cragrocks_slab",
+  "goety:cragrocks_stairs",
+  "goety:cragrocks_wall",
+  "goety:mossy_cragrocks"
+ ]
+}

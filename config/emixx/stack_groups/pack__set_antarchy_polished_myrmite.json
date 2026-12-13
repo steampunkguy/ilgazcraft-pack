@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_antarchy_polished_myrmite",
+ "name": "Polished myrmite (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:polished_myrmite_slab",
+  "antarchy:polished_myrmite_stairs",
+  "antarchy:polished_myrmite_wall"
+ ]
+}

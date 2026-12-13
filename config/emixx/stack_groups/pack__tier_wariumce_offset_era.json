@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_wariumce_offset_era",
+ "name": "Offset era (wariumce)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "wariumce:offset_era_1",
+  "wariumce:offset_era_2",
+  "wariumce:offset_era_3",
+  "wariumce:offset_era_4"
+ ]
+}

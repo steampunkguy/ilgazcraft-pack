@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_goety_crypt_stone_polished",
+ "name": "Crypt stone polished (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:crypt_stone_polished_slab",
+  "goety:crypt_stone_polished_stairs",
+  "goety:crypt_stone_polished_wall"
+ ]
+}

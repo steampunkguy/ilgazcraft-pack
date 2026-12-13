@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_dndecor_x_flywheel",
+ "name": "Flywheel (dndecor)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "dndecor:black_flywheel",
+  "dndecor:blue_flywheel",
+  "dndecor:brown_flywheel",
+  "dndecor:cyan_flywheel",
+  "dndecor:gray_flywheel",
+  "dndecor:green_flywheel",
+  "dndecor:light_blue_flywheel",
+  "dndecor:light_gray_flywheel",
+  "dndecor:lime_flywheel",
+  "dndecor:magenta_flywheel",
+  "dndecor:orange_flywheel",
+  "dndecor:pink_flywheel",
+  "dndecor:purple_flywheel",
+  "dndecor:red_flywheel",
+  "dndecor:white_flywheel",
+  "dndecor:yellow_flywheel"
+ ]
+}

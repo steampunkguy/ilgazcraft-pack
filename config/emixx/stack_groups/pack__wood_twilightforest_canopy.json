@@ -1,0 +1,29 @@
+{
+ "id": "pack:wood_twilightforest_canopy",
+ "name": "Canopy wood (twilightforest)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "twilightforest:canopy_boat",
+  "twilightforest:canopy_bookshelf",
+  "twilightforest:canopy_button",
+  "twilightforest:canopy_chest",
+  "twilightforest:canopy_chest_boat",
+  "twilightforest:canopy_door",
+  "twilightforest:canopy_fence",
+  "twilightforest:canopy_fence_gate",
+  "twilightforest:canopy_hanging_sign",
+  "twilightforest:canopy_leaves",
+  "twilightforest:canopy_log",
+  "twilightforest:canopy_planks",
+  "twilightforest:canopy_pressure_plate",
+  "twilightforest:canopy_sapling",
+  "twilightforest:canopy_sign",
+  "twilightforest:canopy_slab",
+  "twilightforest:canopy_stairs",
+  "twilightforest:canopy_trapdoor",
+  "twilightforest:canopy_wood",
+  "twilightforest:stripped_canopy_log",
+  "twilightforest:stripped_canopy_wood"
+ ]
+}

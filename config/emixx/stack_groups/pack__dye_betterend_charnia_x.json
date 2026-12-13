@@ -1,0 +1,14 @@
+{
+ "id": "pack:dye_betterend_charnia_x",
+ "name": "Charnia (betterend)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "betterend:charnia_cyan",
+  "betterend:charnia_green",
+  "betterend:charnia_light_blue",
+  "betterend:charnia_orange",
+  "betterend:charnia_purple",
+  "betterend:charnia_red"
+ ]
+}

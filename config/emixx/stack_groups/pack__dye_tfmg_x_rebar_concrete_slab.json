@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_tfmg_x_rebar_concrete_slab",
+ "name": "Rebar concrete slab (tfmg)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "tfmg:black_rebar_concrete_slab",
+  "tfmg:blue_rebar_concrete_slab",
+  "tfmg:brown_rebar_concrete_slab",
+  "tfmg:cyan_rebar_concrete_slab",
+  "tfmg:gray_rebar_concrete_slab",
+  "tfmg:green_rebar_concrete_slab",
+  "tfmg:light_blue_rebar_concrete_slab",
+  "tfmg:light_gray_rebar_concrete_slab",
+  "tfmg:lime_rebar_concrete_slab",
+  "tfmg:magenta_rebar_concrete_slab",
+  "tfmg:orange_rebar_concrete_slab",
+  "tfmg:pink_rebar_concrete_slab",
+  "tfmg:purple_rebar_concrete_slab",
+  "tfmg:red_rebar_concrete_slab",
+  "tfmg:white_rebar_concrete_slab",
+  "tfmg:yellow_rebar_concrete_slab"
+ ]
+}

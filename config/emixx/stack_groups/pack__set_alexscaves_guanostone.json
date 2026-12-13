@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_alexscaves_guanostone",
+ "name": "Guanostone (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:guanostone",
+  "alexscaves:guanostone_brick_slab",
+  "alexscaves:guanostone_brick_stairs",
+  "alexscaves:guanostone_brick_wall",
+  "alexscaves:guanostone_bricks",
+  "alexscaves:guanostone_chiseled",
+  "alexscaves:guanostone_slab",
+  "alexscaves:guanostone_stairs",
+  "alexscaves:guanostone_tiles",
+  "alexscaves:guanostone_wall"
+ ]
+}

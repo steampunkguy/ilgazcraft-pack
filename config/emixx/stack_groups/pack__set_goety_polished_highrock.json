@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_goety_polished_highrock",
+ "name": "Polished highrock (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:polished_highrock_slab",
+  "goety:polished_highrock_stairs",
+  "goety:polished_highrock_wall"
+ ]
+}

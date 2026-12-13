@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_dndesires_polished_cut_breccia",
+ "name": "Polished cut breccia (dndesires)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "dndesires:polished_cut_breccia_slab",
+  "dndesires:polished_cut_breccia_stairs",
+  "dndesires:polished_cut_breccia_wall"
+ ]
+}

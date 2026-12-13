@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_excessive_utilities_colored_cobblestone_x",
+ "name": "Colored cobblestone (excessive_utilities)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "excessive_utilities:colored_cobblestone_black",
+  "excessive_utilities:colored_cobblestone_blue",
+  "excessive_utilities:colored_cobblestone_brown",
+  "excessive_utilities:colored_cobblestone_cyan",
+  "excessive_utilities:colored_cobblestone_gray",
+  "excessive_utilities:colored_cobblestone_green",
+  "excessive_utilities:colored_cobblestone_light_blue",
+  "excessive_utilities:colored_cobblestone_light_gray",
+  "excessive_utilities:colored_cobblestone_lime",
+  "excessive_utilities:colored_cobblestone_magenta",
+  "excessive_utilities:colored_cobblestone_orange",
+  "excessive_utilities:colored_cobblestone_pink",
+  "excessive_utilities:colored_cobblestone_purple",
+  "excessive_utilities:colored_cobblestone_red",
+  "excessive_utilities:colored_cobblestone_white",
+  "excessive_utilities:colored_cobblestone_yellow"
+ ]
+}

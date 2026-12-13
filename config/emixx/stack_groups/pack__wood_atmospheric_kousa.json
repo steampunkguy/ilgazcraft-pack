@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_atmospheric_kousa",
+ "name": "Kousa wood (atmospheric)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "atmospheric:kousa_boat",
+  "atmospheric:kousa_bookshelf",
+  "atmospheric:kousa_button",
+  "atmospheric:kousa_chest",
+  "atmospheric:kousa_chest_boat",
+  "atmospheric:kousa_door",
+  "atmospheric:kousa_fence",
+  "atmospheric:kousa_fence_gate",
+  "atmospheric:kousa_hanging_sign",
+  "atmospheric:kousa_ladder",
+  "atmospheric:kousa_leaves",
+  "atmospheric:kousa_log",
+  "atmospheric:kousa_planks",
+  "atmospheric:kousa_pressure_plate",
+  "atmospheric:kousa_sapling",
+  "atmospheric:kousa_sign",
+  "atmospheric:kousa_slab",
+  "atmospheric:kousa_stairs",
+  "atmospheric:kousa_trapdoor",
+  "atmospheric:kousa_wood",
+  "atmospheric:stripped_kousa_log",
+  "atmospheric:stripped_kousa_wood"
+ ]
+}

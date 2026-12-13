@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_hbm_pink",
+ "name": "Pink wood (hbm)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "hbm:pink_barrel",
+  "hbm:pink_log",
+  "hbm:pink_planks",
+  "hbm:pink_slab",
+  "hbm:pink_stairs"
+ ]
+}

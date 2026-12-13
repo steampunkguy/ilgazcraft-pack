@@ -1,0 +1,14 @@
+{
+ "id": "pack:tier_hbm_sellafield",
+ "name": "Sellafield (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:sellafield_0",
+  "hbm:sellafield_1",
+  "hbm:sellafield_2",
+  "hbm:sellafield_3",
+  "hbm:sellafield_4",
+  "hbm:sellafield_5"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_corporea_brick",
+ "name": "Corporea brick (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:corporea_brick",
+  "botania:corporea_brick_slab",
+  "botania:corporea_brick_stairs",
+  "botania:corporea_brick_wall"
+ ]
+}

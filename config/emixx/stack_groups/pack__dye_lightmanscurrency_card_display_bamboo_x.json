@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_bamboo_x",
+ "name": "Card display bamboo (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_bamboo_black",
+  "lightmanscurrency:card_display_bamboo_blue",
+  "lightmanscurrency:card_display_bamboo_brown",
+  "lightmanscurrency:card_display_bamboo_cyan",
+  "lightmanscurrency:card_display_bamboo_gray",
+  "lightmanscurrency:card_display_bamboo_green",
+  "lightmanscurrency:card_display_bamboo_light_blue",
+  "lightmanscurrency:card_display_bamboo_light_gray",
+  "lightmanscurrency:card_display_bamboo_lime",
+  "lightmanscurrency:card_display_bamboo_magenta",
+  "lightmanscurrency:card_display_bamboo_orange",
+  "lightmanscurrency:card_display_bamboo_pink",
+  "lightmanscurrency:card_display_bamboo_purple",
+  "lightmanscurrency:card_display_bamboo_white",
+  "lightmanscurrency:card_display_bamboo_yellow"
+ ]
+}

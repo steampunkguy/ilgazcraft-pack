@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_eternal_starlight_polished_thermabysslate",
+ "name": "Polished thermabysslate (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:chiseled_polished_thermabysslate",
+  "eternal_starlight:polished_thermabysslate",
+  "eternal_starlight:polished_thermabysslate_brick_slab",
+  "eternal_starlight:polished_thermabysslate_brick_stairs",
+  "eternal_starlight:polished_thermabysslate_brick_wall",
+  "eternal_starlight:polished_thermabysslate_bricks",
+  "eternal_starlight:polished_thermabysslate_slab",
+  "eternal_starlight:polished_thermabysslate_stairs",
+  "eternal_starlight:polished_thermabysslate_wall"
+ ]
+}

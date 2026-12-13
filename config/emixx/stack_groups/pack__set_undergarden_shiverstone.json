@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_undergarden_shiverstone",
+ "name": "Shiverstone (undergarden)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "undergarden:shiverstone",
+  "undergarden:shiverstone_brick_slab",
+  "undergarden:shiverstone_brick_stairs",
+  "undergarden:shiverstone_brick_wall",
+  "undergarden:shiverstone_bricks",
+  "undergarden:shiverstone_button",
+  "undergarden:shiverstone_pressure_plate",
+  "undergarden:shiverstone_slab",
+  "undergarden:shiverstone_stairs",
+  "undergarden:shiverstone_wall"
+ ]
+}

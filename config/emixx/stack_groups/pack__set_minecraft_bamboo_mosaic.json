@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_minecraft_bamboo_mosaic",
+ "name": "Bamboo mosaic (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:bamboo_mosaic",
+  "minecraft:bamboo_mosaic_slab",
+  "minecraft:bamboo_mosaic_stairs"
+ ]
+}

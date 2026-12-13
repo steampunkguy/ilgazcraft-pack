@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_environmental_cattail_thatch",
+ "name": "Cattail thatch (environmental)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "environmental:cattail_thatch",
+  "environmental:cattail_thatch_slab",
+  "environmental:cattail_thatch_stairs"
+ ]
+}

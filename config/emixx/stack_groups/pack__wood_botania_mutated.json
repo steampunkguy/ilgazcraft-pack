@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_mutated",
+ "name": "Mutated wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:mutated_leaves",
+  "botania:mutated_log",
+  "botania:mutated_planks",
+  "botania:mutated_slab",
+  "botania:mutated_stairs"
+ ]
+}

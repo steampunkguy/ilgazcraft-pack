@@ -1,0 +1,16 @@
+{
+ "id": "pack:set_betterend_smaragdant_crystal",
+ "name": "Smaragdant crystal (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:smaragdant_crystal",
+  "betterend:smaragdant_crystal_bricks",
+  "betterend:smaragdant_crystal_pillar",
+  "betterend:smaragdant_crystal_polished",
+  "betterend:smaragdant_crystal_slab",
+  "betterend:smaragdant_crystal_stairs",
+  "betterend:smaragdant_crystal_tiles",
+  "betterend:smaragdant_crystal_wall"
+ ]
+}

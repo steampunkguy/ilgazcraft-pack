@@ -1,0 +1,21 @@
+{
+ "id": "pack:wood_forbidden_arcanus_edelwood",
+ "name": "Edelwood wood (forbidden_arcanus)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "forbidden_arcanus:edelwood_boat",
+  "forbidden_arcanus:edelwood_button",
+  "forbidden_arcanus:edelwood_chest_boat",
+  "forbidden_arcanus:edelwood_door",
+  "forbidden_arcanus:edelwood_fence",
+  "forbidden_arcanus:edelwood_fence_gate",
+  "forbidden_arcanus:edelwood_ladder",
+  "forbidden_arcanus:edelwood_log",
+  "forbidden_arcanus:edelwood_planks",
+  "forbidden_arcanus:edelwood_pressure_plate",
+  "forbidden_arcanus:edelwood_slab",
+  "forbidden_arcanus:edelwood_stairs",
+  "forbidden_arcanus:edelwood_trapdoor"
+ ]
+}

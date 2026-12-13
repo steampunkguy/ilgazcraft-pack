@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_betternether_basalt_bricks",
+ "name": "Basalt bricks (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:basalt_bricks",
+  "betternether:basalt_bricks_slab",
+  "betternether:basalt_bricks_stairs",
+  "betternether:basalt_bricks_wall"
+ ]
+}

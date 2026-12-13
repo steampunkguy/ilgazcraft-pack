@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betternether_stalagnate_roof",
+ "name": "Stalagnate roof (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:stalagnate_roof",
+  "betternether:stalagnate_roof_slab",
+  "betternether:stalagnate_roof_stairs"
+ ]
+}

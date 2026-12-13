@@ -1,0 +1,17 @@
+{
+ "id": "pack:chipped_warped_fungus",
+ "name": "Warped fungus (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bulbed_warped_fungus",
+  "chipped:button_warped_fungus",
+  "chipped:double_warped_fungus",
+  "chipped:franken_warped_fungus",
+  "chipped:hooded_warped_fungus",
+  "chipped:micro_warped_fungus",
+  "chipped:mini_warped_fungus",
+  "chipped:umbrella_warped_fungus",
+  "chipped:wicked_warped_fungus"
+ ]
+}

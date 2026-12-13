@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_coconut_thatch",
+ "name": "Coconut thatch (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:coconut_thatch",
+  "natures_spirit:coconut_thatch_slab",
+  "natures_spirit:coconut_thatch_stairs"
+ ]
+}

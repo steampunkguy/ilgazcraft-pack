@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goety_shade_bricks",
+ "name": "Shade bricks (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:shade_bricks",
+  "goety:shade_bricks_slab",
+  "goety:shade_bricks_stairs",
+  "goety:shade_bricks_wall"
+ ]
+}

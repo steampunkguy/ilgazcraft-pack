@@ -1,0 +1,21 @@
+{
+ "id": "pack:wood_deeperdarker_bloom",
+ "name": "Bloom wood (deeperdarker)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "deeperdarker:bloom_boat",
+  "deeperdarker:bloom_button",
+  "deeperdarker:bloom_chest_boat",
+  "deeperdarker:bloom_door",
+  "deeperdarker:bloom_fence",
+  "deeperdarker:bloom_fence_gate",
+  "deeperdarker:bloom_hanging_sign",
+  "deeperdarker:bloom_planks",
+  "deeperdarker:bloom_pressure_plate",
+  "deeperdarker:bloom_sign",
+  "deeperdarker:bloom_slab",
+  "deeperdarker:bloom_stairs",
+  "deeperdarker:bloom_trapdoor"
+ ]
+}

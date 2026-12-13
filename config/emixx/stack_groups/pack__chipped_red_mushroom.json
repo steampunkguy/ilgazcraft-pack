@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_red_mushroom",
+ "name": "Red mushroom (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bulbed_red_mushroom",
+  "chipped:button_red_mushroom",
+  "chipped:clustered_red_mushroom",
+  "chipped:double_red_mushroom",
+  "chipped:franken_red_mushroom",
+  "chipped:hooded_red_mushroom",
+  "chipped:micro_red_mushroom",
+  "chipped:mini_red_mushroom",
+  "chipped:umbrella_red_mushroom",
+  "chipped:wicked_red_mushroom"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_embers_caminite_large_bricks",
+ "name": "Caminite large bricks (embers)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "embers:caminite_large_bricks",
+  "embers:caminite_large_bricks_slab",
+  "embers:caminite_large_bricks_stairs"
+ ]
+}

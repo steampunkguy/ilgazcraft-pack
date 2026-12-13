@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_gold_block",
+ "name": "Gold block (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:ancient_gold_block",
+  "chipped:chipped_gold_block",
+  "chipped:embossed_gold_block",
+  "chipped:engraved_gold_block",
+  "chipped:layered_gold_block",
+  "chipped:plated_gold_block",
+  "chipped:pressed_gold_block",
+  "chipped:reinforced_gold_block",
+  "chipped:sheet_gold_block",
+  "chipped:shuttered_gold_block",
+  "chipped:stacked_gold_block"
+ ]
+}

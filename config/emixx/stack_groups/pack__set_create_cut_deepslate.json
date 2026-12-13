@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_create_cut_deepslate",
+ "name": "Cut deepslate (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:cut_deepslate",
+  "create:cut_deepslate_brick_slab",
+  "create:cut_deepslate_brick_stairs",
+  "create:cut_deepslate_brick_wall",
+  "create:cut_deepslate_bricks",
+  "create:cut_deepslate_slab",
+  "create:cut_deepslate_stairs",
+  "create:cut_deepslate_wall",
+  "create:polished_cut_deepslate"
+ ]
+}

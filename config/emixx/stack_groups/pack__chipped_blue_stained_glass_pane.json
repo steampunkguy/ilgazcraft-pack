@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_blue_stained_glass_pane",
+ "name": "Blue stained glass pane (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:circular_blue_stained_glass_pane",
+  "chipped:fancy_blue_stained_glass_pane",
+  "chipped:large_diamond_blue_stained_glass_pane",
+  "chipped:ornate_blue_stained_glass_pane",
+  "chipped:raster_blue_stained_glass_pane",
+  "chipped:small_blue_stained_glass_pane",
+  "chipped:square_blue_stained_glass_pane",
+  "chipped:tiled_blue_stained_glass_pane",
+  "chipped:vertical_stiped_blue_stained_glass_pane",
+  "chipped:woven_blue_stained_glass_pane"
+ ]
+}

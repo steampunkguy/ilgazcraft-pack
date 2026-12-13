@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_refurbished_furniture_x_toilet",
+ "name": "Toilet (refurbished_furniture)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "refurbished_furniture:black_toilet",
+  "refurbished_furniture:blue_toilet",
+  "refurbished_furniture:brown_toilet",
+  "refurbished_furniture:cyan_toilet",
+  "refurbished_furniture:gray_toilet",
+  "refurbished_furniture:green_toilet",
+  "refurbished_furniture:light_blue_toilet",
+  "refurbished_furniture:light_gray_toilet",
+  "refurbished_furniture:lime_toilet",
+  "refurbished_furniture:magenta_toilet",
+  "refurbished_furniture:orange_toilet",
+  "refurbished_furniture:pink_toilet",
+  "refurbished_furniture:purple_toilet",
+  "refurbished_furniture:red_toilet",
+  "refurbished_furniture:white_toilet",
+  "refurbished_furniture:yellow_toilet"
+ ]
+}

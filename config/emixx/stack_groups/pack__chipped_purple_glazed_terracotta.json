@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_purple_glazed_terracotta",
+ "name": "Purple glazed terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:decorated_purple_glazed_terracotta",
+  "chipped:hexagonical_purple_glazed_terracotta",
+  "chipped:minimized_purple_glazed_terracotta",
+  "chipped:paved_purple_glazed_terracotta",
+  "chipped:shrunken_purple_glazed_terracotta",
+  "chipped:starry_purple_glazed_terracotta",
+  "chipped:waved_purple_glazed_terracotta"
+ ]
+}

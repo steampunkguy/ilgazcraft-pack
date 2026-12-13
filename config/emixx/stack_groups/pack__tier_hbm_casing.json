@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_hbm_casing",
+ "name": "Casing (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:casing_357",
+  "hbm:casing_44",
+  "hbm:casing_50",
+  "hbm:casing_9"
+ ]
+}

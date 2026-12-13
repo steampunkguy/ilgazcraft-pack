@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_alexscaves_pewen",
+ "name": "Pewen wood (alexscaves)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "alexscaves:pewen_boat",
+  "alexscaves:pewen_button",
+  "alexscaves:pewen_chest_boat",
+  "alexscaves:pewen_door",
+  "alexscaves:pewen_fence",
+  "alexscaves:pewen_fence_gate",
+  "alexscaves:pewen_hanging_sign",
+  "alexscaves:pewen_log",
+  "alexscaves:pewen_planks",
+  "alexscaves:pewen_pressure_plate",
+  "alexscaves:pewen_sapling",
+  "alexscaves:pewen_sign",
+  "alexscaves:pewen_slab",
+  "alexscaves:pewen_stairs",
+  "alexscaves:pewen_trapdoor",
+  "alexscaves:pewen_wood",
+  "alexscaves:stripped_pewen_log",
+  "alexscaves:stripped_pewen_wood"
+ ]
+}

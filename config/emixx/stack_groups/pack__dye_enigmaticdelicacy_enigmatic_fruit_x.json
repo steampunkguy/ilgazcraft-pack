@@ -1,0 +1,13 @@
+{
+ "id": "pack:dye_enigmaticdelicacy_enigmatic_fruit_x",
+ "name": "Enigmatic fruit (enigmaticdelicacy)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "enigmaticdelicacy:enigmatic_fruit_black",
+  "enigmaticdelicacy:enigmatic_fruit_blue",
+  "enigmaticdelicacy:enigmatic_fruit_green",
+  "enigmaticdelicacy:enigmatic_fruit_magenta",
+  "enigmaticdelicacy:enigmatic_fruit_red"
+ ]
+}

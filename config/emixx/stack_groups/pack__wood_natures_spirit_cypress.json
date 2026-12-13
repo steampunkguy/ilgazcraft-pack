@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_natures_spirit_cypress",
+ "name": "Cypress wood (natures_spirit)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "natures_spirit:cypress_boat",
+  "natures_spirit:cypress_button",
+  "natures_spirit:cypress_chest_boat",
+  "natures_spirit:cypress_door",
+  "natures_spirit:cypress_fence",
+  "natures_spirit:cypress_fence_gate",
+  "natures_spirit:cypress_hanging_sign",
+  "natures_spirit:cypress_leaves",
+  "natures_spirit:cypress_log",
+  "natures_spirit:cypress_planks",
+  "natures_spirit:cypress_pressure_plate",
+  "natures_spirit:cypress_sapling",
+  "natures_spirit:cypress_sign",
+  "natures_spirit:cypress_slab",
+  "natures_spirit:cypress_stairs",
+  "natures_spirit:cypress_trapdoor",
+  "natures_spirit:cypress_wood",
+  "natures_spirit:stripped_cypress_log",
+  "natures_spirit:stripped_cypress_wood"
+ ]
+}

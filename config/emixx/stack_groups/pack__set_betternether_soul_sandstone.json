@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_betternether_soul_sandstone",
+ "name": "Soul sandstone (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:soul_sandstone",
+  "betternether:soul_sandstone_chiseled",
+  "betternether:soul_sandstone_cut",
+  "betternether:soul_sandstone_slab",
+  "betternether:soul_sandstone_smooth",
+  "betternether:soul_sandstone_stairs",
+  "betternether:soul_sandstone_wall"
+ ]
+}

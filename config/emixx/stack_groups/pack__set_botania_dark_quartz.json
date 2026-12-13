@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_dark_quartz",
+ "name": "Dark quartz (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_dark_quartz",
+  "botania:dark_quartz",
+  "botania:dark_quartz_pillar",
+  "botania:dark_quartz_slab",
+  "botania:dark_quartz_stairs"
+ ]
+}

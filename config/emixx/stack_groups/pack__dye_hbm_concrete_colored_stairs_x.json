@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_hbm_concrete_colored_stairs_x",
+ "name": "Concrete colored stairs (hbm)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "hbm:concrete_colored_stairs_black",
+  "hbm:concrete_colored_stairs_blue",
+  "hbm:concrete_colored_stairs_brown",
+  "hbm:concrete_colored_stairs_cyan",
+  "hbm:concrete_colored_stairs_gray",
+  "hbm:concrete_colored_stairs_green",
+  "hbm:concrete_colored_stairs_light_blue",
+  "hbm:concrete_colored_stairs_lime",
+  "hbm:concrete_colored_stairs_magenta",
+  "hbm:concrete_colored_stairs_orange",
+  "hbm:concrete_colored_stairs_pink",
+  "hbm:concrete_colored_stairs_purple",
+  "hbm:concrete_colored_stairs_red",
+  "hbm:concrete_colored_stairs_silver",
+  "hbm:concrete_colored_stairs_white",
+  "hbm:concrete_colored_stairs_yellow"
+ ]
+}

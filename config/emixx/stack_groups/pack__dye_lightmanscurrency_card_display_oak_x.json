@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_oak_x",
+ "name": "Card display oak (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_oak_black",
+  "lightmanscurrency:card_display_oak_blue",
+  "lightmanscurrency:card_display_oak_brown",
+  "lightmanscurrency:card_display_oak_cyan",
+  "lightmanscurrency:card_display_oak_gray",
+  "lightmanscurrency:card_display_oak_green",
+  "lightmanscurrency:card_display_oak_light_blue",
+  "lightmanscurrency:card_display_oak_light_gray",
+  "lightmanscurrency:card_display_oak_lime",
+  "lightmanscurrency:card_display_oak_magenta",
+  "lightmanscurrency:card_display_oak_orange",
+  "lightmanscurrency:card_display_oak_pink",
+  "lightmanscurrency:card_display_oak_purple",
+  "lightmanscurrency:card_display_oak_white",
+  "lightmanscurrency:card_display_oak_yellow"
+ ]
+}

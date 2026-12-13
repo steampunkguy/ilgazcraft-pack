@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_lime_iridescent",
+ "name": "Lime iridescent wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:lime_iridescent_leaves",
+  "botania:lime_iridescent_log",
+  "botania:lime_iridescent_planks",
+  "botania:lime_iridescent_slab",
+  "botania:lime_iridescent_stairs"
+ ]
+}

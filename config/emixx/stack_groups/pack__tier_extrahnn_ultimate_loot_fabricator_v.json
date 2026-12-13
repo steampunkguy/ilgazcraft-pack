@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_extrahnn_ultimate_loot_fabricator_v",
+ "name": "Ultimate loot fabricator v (extrahnn)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "extrahnn:ultimate_loot_fabricator_v1",
+  "extrahnn:ultimate_loot_fabricator_v2",
+  "extrahnn:ultimate_loot_fabricator_v3",
+  "extrahnn:ultimate_loot_fabricator_v4"
+ ]
+}

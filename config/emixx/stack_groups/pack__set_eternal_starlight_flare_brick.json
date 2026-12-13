@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_flare_brick",
+ "name": "Flare brick (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:flare_brick",
+  "eternal_starlight:flare_brick_slab",
+  "eternal_starlight:flare_brick_stairs",
+  "eternal_starlight:flare_brick_wall"
+ ]
+}

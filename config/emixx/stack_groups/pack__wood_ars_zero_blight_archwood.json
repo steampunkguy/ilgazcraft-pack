@@ -1,0 +1,24 @@
+{
+ "id": "pack:wood_ars_zero_blight_archwood",
+ "name": "Blight archwood wood (ars_zero)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "ars_zero:blight_archwood_button",
+  "ars_zero:blight_archwood_door",
+  "ars_zero:blight_archwood_fence",
+  "ars_zero:blight_archwood_fence_gate",
+  "ars_zero:blight_archwood_hanging_sign",
+  "ars_zero:blight_archwood_leaves",
+  "ars_zero:blight_archwood_log",
+  "ars_zero:blight_archwood_planks",
+  "ars_zero:blight_archwood_pressure_plate",
+  "ars_zero:blight_archwood_sign",
+  "ars_zero:blight_archwood_slab",
+  "ars_zero:blight_archwood_stairs",
+  "ars_zero:blight_archwood_trapdoor",
+  "ars_zero:blight_archwood_wood",
+  "ars_zero:stripped_blight_archwood_log",
+  "ars_zero:stripped_blight_archwood_wood"
+ ]
+}

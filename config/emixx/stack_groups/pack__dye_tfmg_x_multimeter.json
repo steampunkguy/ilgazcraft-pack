@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_tfmg_x_multimeter",
+ "name": "Multimeter (tfmg)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "tfmg:black_multimeter",
+  "tfmg:blue_multimeter",
+  "tfmg:brown_multimeter",
+  "tfmg:cyan_multimeter",
+  "tfmg:gray_multimeter",
+  "tfmg:green_multimeter",
+  "tfmg:light_blue_multimeter",
+  "tfmg:light_gray_multimeter",
+  "tfmg:lime_multimeter",
+  "tfmg:magenta_multimeter",
+  "tfmg:orange_multimeter",
+  "tfmg:pink_multimeter",
+  "tfmg:purple_multimeter",
+  "tfmg:red_multimeter",
+  "tfmg:white_multimeter",
+  "tfmg:yellow_multimeter"
+ ]
+}

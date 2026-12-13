@@ -1,0 +1,16 @@
+{
+ "id": "pack:set_goety_end_rock",
+ "name": "End rock (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:end_rock",
+  "goety:end_rock_brick_slab",
+  "goety:end_rock_brick_stairs",
+  "goety:end_rock_brick_wall",
+  "goety:end_rock_bricks",
+  "goety:end_rock_chiseled",
+  "goety:end_rock_slab",
+  "goety:end_rock_stairs"
+ ]
+}

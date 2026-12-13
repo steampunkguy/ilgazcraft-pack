@@ -1,0 +1,19 @@
+{
+ "id": "pack:set_antarchy_myrmite",
+ "name": "Myrmite (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:chiseled_myrmite",
+  "antarchy:myrmite",
+  "antarchy:myrmite_brick_slab",
+  "antarchy:myrmite_brick_stairs",
+  "antarchy:myrmite_brick_wall",
+  "antarchy:myrmite_bricks",
+  "antarchy:myrmite_pillar",
+  "antarchy:myrmite_slab",
+  "antarchy:myrmite_stairs",
+  "antarchy:myrmite_wall",
+  "antarchy:polished_myrmite"
+ ]
+}

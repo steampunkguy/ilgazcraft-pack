@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_malum_rustic_soulwood_planks",
+ "name": "Rustic soulwood planks (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:rustic_soulwood_planks",
+  "malum:rustic_soulwood_planks_slab",
+  "malum:rustic_soulwood_planks_stairs"
+ ]
+}

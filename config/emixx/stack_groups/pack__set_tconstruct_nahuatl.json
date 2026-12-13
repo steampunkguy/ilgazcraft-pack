@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_tconstruct_nahuatl",
+ "name": "Nahuatl (tconstruct)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tconstruct:nahuatl",
+  "tconstruct:nahuatl_fence",
+  "tconstruct:nahuatl_slab",
+  "tconstruct:nahuatl_stairs"
+ ]
+}

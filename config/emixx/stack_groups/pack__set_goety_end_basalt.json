@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_goety_end_basalt",
+ "name": "End basalt (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:end_basalt",
+  "goety:end_basalt_brick_slab",
+  "goety:end_basalt_brick_stairs",
+  "goety:end_basalt_bricks",
+  "goety:end_basalt_slab",
+  "goety:end_basalt_stairs"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_legendary_monsters_smooth_enderstone",
+ "name": "Smooth enderstone (legendary_monsters)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "legendary_monsters:smooth_enderstone_slab",
+  "legendary_monsters:smooth_enderstone_stairs",
+  "legendary_monsters:smooth_enderstone_wall"
+ ]
+}

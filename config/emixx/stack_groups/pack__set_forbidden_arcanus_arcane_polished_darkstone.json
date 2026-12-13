@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_forbidden_arcanus_arcane_polished_darkstone",
+ "name": "Arcane polished darkstone (forbidden_arcanus)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "forbidden_arcanus:arcane_polished_darkstone",
+  "forbidden_arcanus:arcane_polished_darkstone_pillar",
+  "forbidden_arcanus:arcane_polished_darkstone_slab",
+  "forbidden_arcanus:arcane_polished_darkstone_stairs",
+  "forbidden_arcanus:arcane_polished_darkstone_wall",
+  "forbidden_arcanus:chiseled_arcane_polished_darkstone"
+ ]
+}

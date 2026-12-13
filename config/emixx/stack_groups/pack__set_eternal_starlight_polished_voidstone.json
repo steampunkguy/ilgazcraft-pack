@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_polished_voidstone",
+ "name": "Polished voidstone (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:polished_voidstone",
+  "eternal_starlight:polished_voidstone_slab",
+  "eternal_starlight:polished_voidstone_stairs",
+  "eternal_starlight:polished_voidstone_wall"
+ ]
+}

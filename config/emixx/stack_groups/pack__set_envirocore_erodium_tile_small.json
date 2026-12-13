@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_envirocore_erodium_tile_small",
+ "name": "Erodium tile small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:erodium_tile_small",
+  "envirocore:erodium_tile_small_slab",
+  "envirocore:erodium_tile_small_stairs"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:wood_goety_weathered_dark_oak",
+ "name": "Weathered dark oak wood (goety)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "goety:weathered_dark_oak_fence",
+  "goety:weathered_dark_oak_planks",
+  "goety:weathered_dark_oak_slab",
+  "goety:weathered_dark_oak_stairs"
+ ]
+}

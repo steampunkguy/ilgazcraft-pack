@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_hbm_nugget_pu",
+ "name": "Nugget pu (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:nugget_pu238",
+  "hbm:nugget_pu239",
+  "hbm:nugget_pu240",
+  "hbm:nugget_pu241"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betternether_nether_reed_roof",
+ "name": "Nether reed roof (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:nether_reed_roof",
+  "betternether:nether_reed_roof_slab",
+  "betternether:nether_reed_roof_stairs"
+ ]
+}

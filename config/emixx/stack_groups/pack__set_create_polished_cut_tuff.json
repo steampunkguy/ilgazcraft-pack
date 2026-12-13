@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_create_polished_cut_tuff",
+ "name": "Polished cut tuff (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:polished_cut_tuff_slab",
+  "create:polished_cut_tuff_stairs",
+  "create:polished_cut_tuff_wall"
+ ]
+}

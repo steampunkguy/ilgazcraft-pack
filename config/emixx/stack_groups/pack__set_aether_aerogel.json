@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_aether_aerogel",
+ "name": "Aerogel (aether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "aether:aerogel",
+  "aether:aerogel_slab",
+  "aether:aerogel_stairs",
+  "aether:aerogel_wall"
+ ]
+}

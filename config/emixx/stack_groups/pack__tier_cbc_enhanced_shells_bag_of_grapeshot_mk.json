@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_cbc_enhanced_shells_bag_of_grapeshot_mk",
+ "name": "Bag of grapeshot mk (cbc_enhanced_shells)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "cbc_enhanced_shells:bag_of_grapeshot_mk1",
+  "cbc_enhanced_shells:bag_of_grapeshot_mk2",
+  "cbc_enhanced_shells:bag_of_grapeshot_mk3",
+  "cbc_enhanced_shells:bag_of_grapeshot_mk4",
+  "cbc_enhanced_shells:bag_of_grapeshot_mk5"
+ ]
+}

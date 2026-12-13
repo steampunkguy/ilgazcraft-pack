@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_sandy_granite_bricks",
+ "name": "Sandy granite bricks (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:sandy_granite_bricks",
+  "goetyhostility:sandy_granite_bricks_slab",
+  "goetyhostility:sandy_granite_bricks_stairs",
+  "goetyhostility:sandy_granite_bricks_wall"
+ ]
+}

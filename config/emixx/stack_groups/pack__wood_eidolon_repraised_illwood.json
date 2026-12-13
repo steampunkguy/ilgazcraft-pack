@@ -1,0 +1,17 @@
+{
+ "id": "pack:wood_eidolon_repraised_illwood",
+ "name": "Illwood wood (eidolon_repraised)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "eidolon_repraised:illwood_button",
+  "eidolon_repraised:illwood_hanging_sign",
+  "eidolon_repraised:illwood_leaves",
+  "eidolon_repraised:illwood_log",
+  "eidolon_repraised:illwood_planks",
+  "eidolon_repraised:illwood_pressure_plate",
+  "eidolon_repraised:illwood_sapling",
+  "eidolon_repraised:illwood_sign",
+  "eidolon_repraised:stripped_illwood_log"
+ ]
+}

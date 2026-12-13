@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betterend_violecite_bricks",
+ "name": "Violecite bricks (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:violecite_bricks_slab",
+  "betterend:violecite_bricks_stairs",
+  "betterend:violecite_bricks_wall"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_evergreen_thatch",
+ "name": "Evergreen thatch (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:evergreen_thatch",
+  "natures_spirit:evergreen_thatch_slab",
+  "natures_spirit:evergreen_thatch_stairs"
+ ]
+}

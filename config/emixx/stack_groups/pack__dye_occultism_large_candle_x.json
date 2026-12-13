@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_occultism_large_candle_x",
+ "name": "Large candle (occultism)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "occultism:large_candle_black",
+  "occultism:large_candle_blue",
+  "occultism:large_candle_brown",
+  "occultism:large_candle_cyan",
+  "occultism:large_candle_gray",
+  "occultism:large_candle_green",
+  "occultism:large_candle_light_blue",
+  "occultism:large_candle_light_gray",
+  "occultism:large_candle_lime",
+  "occultism:large_candle_magenta",
+  "occultism:large_candle_orange",
+  "occultism:large_candle_pink",
+  "occultism:large_candle_purple",
+  "occultism:large_candle_red",
+  "occultism:large_candle_white",
+  "occultism:large_candle_yellow"
+ ]
+}

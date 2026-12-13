@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_cbc_enhanced_shells_aa_missile_mk",
+ "name": "Aa missile mk (cbc_enhanced_shells)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "cbc_enhanced_shells:aa_missile_mk1",
+  "cbc_enhanced_shells:aa_missile_mk2",
+  "cbc_enhanced_shells:aa_missile_mk3",
+  "cbc_enhanced_shells:aa_missile_mk4",
+  "cbc_enhanced_shells:aa_missile_mk5"
+ ]
+}

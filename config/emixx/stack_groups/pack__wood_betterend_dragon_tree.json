@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betterend_dragon_tree",
+ "name": "Dragon tree wood (betterend)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betterend:dragon_tree_barrel",
+  "betterend:dragon_tree_boat",
+  "betterend:dragon_tree_bookshelf",
+  "betterend:dragon_tree_button",
+  "betterend:dragon_tree_chest",
+  "betterend:dragon_tree_chest_boat",
+  "betterend:dragon_tree_door",
+  "betterend:dragon_tree_fence",
+  "betterend:dragon_tree_hanging_sign",
+  "betterend:dragon_tree_ladder",
+  "betterend:dragon_tree_leaves",
+  "betterend:dragon_tree_log",
+  "betterend:dragon_tree_planks",
+  "betterend:dragon_tree_sapling",
+  "betterend:dragon_tree_sign",
+  "betterend:dragon_tree_slab",
+  "betterend:dragon_tree_stairs",
+  "betterend:dragon_tree_trapdoor"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goety_marble",
+ "name": "Marble (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:cracked_marble",
+  "goety:marble",
+  "goety:marble_slab",
+  "goety:marble_stairs"
+ ]
+}

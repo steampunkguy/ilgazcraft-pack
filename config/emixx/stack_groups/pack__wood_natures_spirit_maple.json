@@ -1,0 +1,25 @@
+{
+ "id": "pack:wood_natures_spirit_maple",
+ "name": "Maple wood (natures_spirit)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "natures_spirit:maple_boat",
+  "natures_spirit:maple_button",
+  "natures_spirit:maple_chest_boat",
+  "natures_spirit:maple_door",
+  "natures_spirit:maple_fence",
+  "natures_spirit:maple_fence_gate",
+  "natures_spirit:maple_hanging_sign",
+  "natures_spirit:maple_log",
+  "natures_spirit:maple_planks",
+  "natures_spirit:maple_pressure_plate",
+  "natures_spirit:maple_sign",
+  "natures_spirit:maple_slab",
+  "natures_spirit:maple_stairs",
+  "natures_spirit:maple_trapdoor",
+  "natures_spirit:maple_wood",
+  "natures_spirit:stripped_maple_log",
+  "natures_spirit:stripped_maple_wood"
+ ]
+}

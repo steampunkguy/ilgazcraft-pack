@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_environmental_x_wisteria_leaves",
+ "name": "Wisteria leaves (environmental)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "environmental:blue_wisteria_leaves",
+  "environmental:pink_wisteria_leaves",
+  "environmental:purple_wisteria_leaves",
+  "environmental:white_wisteria_leaves"
+ ]
+}

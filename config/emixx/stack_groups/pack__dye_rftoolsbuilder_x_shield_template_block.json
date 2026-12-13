@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_rftoolsbuilder_x_shield_template_block",
+ "name": "Shield template block (rftoolsbuilder)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "rftoolsbuilder:blue_shield_template_block",
+  "rftoolsbuilder:green_shield_template_block",
+  "rftoolsbuilder:red_shield_template_block",
+  "rftoolsbuilder:yellow_shield_template_block"
+ ]
+}

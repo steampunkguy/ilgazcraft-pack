@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_malum_smooth_twisted_rock",
+ "name": "Smooth twisted rock (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:smooth_twisted_rock",
+  "malum:smooth_twisted_rock_slab",
+  "malum:smooth_twisted_rock_stairs",
+  "malum:smooth_twisted_rock_wall"
+ ]
+}

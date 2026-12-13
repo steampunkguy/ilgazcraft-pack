@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_metamorphic_forest_bricks",
+ "name": "Metamorphic forest bricks (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_metamorphic_forest_bricks",
+  "botania:metamorphic_forest_bricks",
+  "botania:metamorphic_forest_bricks_slab",
+  "botania:metamorphic_forest_bricks_stairs",
+  "botania:metamorphic_forest_bricks_wall"
+ ]
+}

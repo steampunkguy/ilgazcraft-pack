@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_justdirethings_gooblock_tier",
+ "name": "Gooblock tier (justdirethings)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "justdirethings:gooblock_tier1",
+  "justdirethings:gooblock_tier2",
+  "justdirethings:gooblock_tier3",
+  "justdirethings:gooblock_tier4"
+ ]
+}

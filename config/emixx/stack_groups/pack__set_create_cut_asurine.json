@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_create_cut_asurine",
+ "name": "Cut asurine (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:cut_asurine",
+  "create:cut_asurine_brick_slab",
+  "create:cut_asurine_brick_stairs",
+  "create:cut_asurine_brick_wall",
+  "create:cut_asurine_bricks",
+  "create:cut_asurine_slab",
+  "create:cut_asurine_stairs",
+  "create:cut_asurine_wall",
+  "create:polished_cut_asurine"
+ ]
+}

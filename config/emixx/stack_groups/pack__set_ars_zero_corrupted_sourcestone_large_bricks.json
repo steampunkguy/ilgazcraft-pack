@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_ars_zero_corrupted_sourcestone_large_bricks",
+ "name": "Corrupted sourcestone large bricks (ars_zero)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ars_zero:corrupted_sourcestone_large_bricks",
+  "ars_zero:corrupted_sourcestone_large_bricks_slab",
+  "ars_zero:corrupted_sourcestone_large_bricks_stairs",
+  "ars_zero:smooth_corrupted_sourcestone_large_bricks"
+ ]
+}

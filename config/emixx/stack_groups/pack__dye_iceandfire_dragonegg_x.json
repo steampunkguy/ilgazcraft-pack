@@ -1,0 +1,15 @@
+{
+ "id": "pack:dye_iceandfire_dragonegg_x",
+ "name": "Dragonegg (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:dragonegg_black",
+  "iceandfire:dragonegg_blue",
+  "iceandfire:dragonegg_gray",
+  "iceandfire:dragonegg_green",
+  "iceandfire:dragonegg_red",
+  "iceandfire:dragonegg_silver",
+  "iceandfire:dragonegg_white"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_ars_nouveau_gilded_sourcestone_alternating",
+ "name": "Gilded sourcestone alternating (ars_nouveau)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ars_nouveau:gilded_sourcestone_alternating",
+  "ars_nouveau:gilded_sourcestone_alternating_slab",
+  "ars_nouveau:gilded_sourcestone_alternating_stairs",
+  "ars_nouveau:smooth_gilded_sourcestone_alternating"
+ ]
+}

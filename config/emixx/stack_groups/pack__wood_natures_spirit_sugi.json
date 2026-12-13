@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_natures_spirit_sugi",
+ "name": "Sugi wood (natures_spirit)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "natures_spirit:stripped_sugi_log",
+  "natures_spirit:stripped_sugi_wood",
+  "natures_spirit:sugi_boat",
+  "natures_spirit:sugi_button",
+  "natures_spirit:sugi_chest_boat",
+  "natures_spirit:sugi_door",
+  "natures_spirit:sugi_fence",
+  "natures_spirit:sugi_fence_gate",
+  "natures_spirit:sugi_hanging_sign",
+  "natures_spirit:sugi_leaves",
+  "natures_spirit:sugi_log",
+  "natures_spirit:sugi_planks",
+  "natures_spirit:sugi_pressure_plate",
+  "natures_spirit:sugi_sapling",
+  "natures_spirit:sugi_sign",
+  "natures_spirit:sugi_slab",
+  "natures_spirit:sugi_stairs",
+  "natures_spirit:sugi_trapdoor",
+  "natures_spirit:sugi_wood"
+ ]
+}

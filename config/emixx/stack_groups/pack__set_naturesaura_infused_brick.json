@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_naturesaura_infused_brick",
+ "name": "Infused brick (naturesaura)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "naturesaura:infused_brick",
+  "naturesaura:infused_brick_slab",
+  "naturesaura:infused_brick_stairs"
+ ]
+}

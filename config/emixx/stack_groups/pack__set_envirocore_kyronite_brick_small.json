@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_kyronite_brick_small",
+ "name": "Kyronite brick small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:kyronite_brick_small",
+  "envirocore:kyronite_brick_small_slab",
+  "envirocore:kyronite_brick_small_stairs",
+  "envirocore:kyronite_brick_small_wall"
+ ]
+}

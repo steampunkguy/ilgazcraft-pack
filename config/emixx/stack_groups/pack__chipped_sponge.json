@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_sponge",
+ "name": "Sponge (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bulby_sponge",
+  "chipped:fine_sponge",
+  "chipped:giant_sponge",
+  "chipped:lush_sponge",
+  "chipped:old_sponge",
+  "chipped:smooth_sponge",
+  "chipped:soft_sponge"
+ ]
+}

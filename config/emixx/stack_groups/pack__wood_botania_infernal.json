@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_infernal",
+ "name": "Infernal wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:infernal_leaves",
+  "botania:infernal_log",
+  "botania:infernal_planks",
+  "botania:infernal_slab",
+  "botania:infernal_stairs"
+ ]
+}

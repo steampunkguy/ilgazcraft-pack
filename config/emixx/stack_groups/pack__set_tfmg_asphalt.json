@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_tfmg_asphalt",
+ "name": "Asphalt (tfmg)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tfmg:asphalt",
+  "tfmg:asphalt_slab",
+  "tfmg:asphalt_stairs",
+  "tfmg:asphalt_wall"
+ ]
+}

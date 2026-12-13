@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_ars_nouveau_x_archwood_wood",
+ "name": "Archwood wood (ars_nouveau)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "ars_nouveau:blue_archwood_wood",
+  "ars_nouveau:green_archwood_wood",
+  "ars_nouveau:purple_archwood_wood",
+  "ars_nouveau:red_archwood_wood"
+ ]
+}

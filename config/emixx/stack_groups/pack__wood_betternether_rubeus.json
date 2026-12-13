@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betternether_rubeus",
+ "name": "Rubeus wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:rubeus_barrel",
+  "betternether:rubeus_boat",
+  "betternether:rubeus_bookshelf",
+  "betternether:rubeus_button",
+  "betternether:rubeus_chest",
+  "betternether:rubeus_chest_boat",
+  "betternether:rubeus_door",
+  "betternether:rubeus_fence",
+  "betternether:rubeus_hanging_sign",
+  "betternether:rubeus_ladder",
+  "betternether:rubeus_leaves",
+  "betternether:rubeus_log",
+  "betternether:rubeus_planks",
+  "betternether:rubeus_sapling",
+  "betternether:rubeus_sign",
+  "betternether:rubeus_slab",
+  "betternether:rubeus_stairs",
+  "betternether:rubeus_trapdoor"
+ ]
+}

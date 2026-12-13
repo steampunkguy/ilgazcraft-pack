@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_natures_spirit_kaolin",
+ "name": "Kaolin (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:kaolin",
+  "natures_spirit:kaolin_brick_slab",
+  "natures_spirit:kaolin_brick_stairs",
+  "natures_spirit:kaolin_bricks",
+  "natures_spirit:kaolin_slab",
+  "natures_spirit:kaolin_stairs"
+ ]
+}

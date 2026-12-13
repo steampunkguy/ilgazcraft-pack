@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_kyronite_cobble",
+ "name": "Kyronite cobble (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:kyronite_cobble",
+  "envirocore:kyronite_cobble_slab",
+  "envirocore:kyronite_cobble_stairs",
+  "envirocore:kyronite_cobble_wall"
+ ]
+}

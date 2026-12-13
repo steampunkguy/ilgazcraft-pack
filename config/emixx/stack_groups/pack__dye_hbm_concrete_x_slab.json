@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_hbm_concrete_x_slab",
+ "name": "Concrete slab (hbm)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "hbm:concrete_black_slab",
+  "hbm:concrete_blue_slab",
+  "hbm:concrete_brown_slab",
+  "hbm:concrete_cyan_slab",
+  "hbm:concrete_gray_slab",
+  "hbm:concrete_green_slab",
+  "hbm:concrete_light_blue_slab",
+  "hbm:concrete_lime_slab",
+  "hbm:concrete_magenta_slab",
+  "hbm:concrete_orange_slab",
+  "hbm:concrete_pink_slab",
+  "hbm:concrete_purple_slab",
+  "hbm:concrete_red_slab",
+  "hbm:concrete_silver_slab",
+  "hbm:concrete_white_slab",
+  "hbm:concrete_yellow_slab"
+ ]
+}

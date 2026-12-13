@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_purple_iridescent",
+ "name": "Purple iridescent wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:purple_iridescent_leaves",
+  "botania:purple_iridescent_log",
+  "botania:purple_iridescent_planks",
+  "botania:purple_iridescent_slab",
+  "botania:purple_iridescent_stairs"
+ ]
+}

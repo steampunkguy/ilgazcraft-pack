@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_macabre_ba",
+ "name": "Ba (macabre)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "macabre:ba_1",
+  "macabre:ba_2",
+  "macabre:ba_3",
+  "macabre:ba_4"
+ ]
+}

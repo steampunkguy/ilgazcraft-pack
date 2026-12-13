@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_undergarden_tremblecrust",
+ "name": "Tremblecrust (undergarden)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "undergarden:tremblecrust",
+  "undergarden:tremblecrust_brick_slab",
+  "undergarden:tremblecrust_brick_stairs",
+  "undergarden:tremblecrust_brick_wall",
+  "undergarden:tremblecrust_bricks",
+  "undergarden:tremblecrust_button",
+  "undergarden:tremblecrust_pressure_plate",
+  "undergarden:tremblecrust_slab",
+  "undergarden:tremblecrust_stairs",
+  "undergarden:tremblecrust_wall"
+ ]
+}

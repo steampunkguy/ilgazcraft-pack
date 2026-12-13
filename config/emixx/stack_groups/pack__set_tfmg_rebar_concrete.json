@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_tfmg_rebar_concrete",
+ "name": "Rebar concrete (tfmg)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tfmg:rebar_concrete",
+  "tfmg:rebar_concrete_slab",
+  "tfmg:rebar_concrete_stairs",
+  "tfmg:rebar_concrete_wall"
+ ]
+}

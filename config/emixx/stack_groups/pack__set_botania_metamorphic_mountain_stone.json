@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_metamorphic_mountain_stone",
+ "name": "Metamorphic mountain stone (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:metamorphic_mountain_stone",
+  "botania:metamorphic_mountain_stone_slab",
+  "botania:metamorphic_mountain_stone_stairs",
+  "botania:metamorphic_mountain_stone_wall"
+ ]
+}

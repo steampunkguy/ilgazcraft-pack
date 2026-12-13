@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_joshua_mosaic",
+ "name": "Joshua mosaic (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:joshua_mosaic",
+  "natures_spirit:joshua_mosaic_slab",
+  "natures_spirit:joshua_mosaic_stairs"
+ ]
+}

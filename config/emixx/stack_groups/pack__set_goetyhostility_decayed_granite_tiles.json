@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_decayed_granite_tiles",
+ "name": "Decayed granite tiles (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:decayed_granite_tiles",
+  "goetyhostility:decayed_granite_tiles_slab",
+  "goetyhostility:decayed_granite_tiles_stairs",
+  "goetyhostility:decayed_granite_tiles_wall"
+ ]
+}

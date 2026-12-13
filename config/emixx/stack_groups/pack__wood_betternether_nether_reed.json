@@ -1,0 +1,24 @@
+{
+ "id": "pack:wood_betternether_nether_reed",
+ "name": "Nether reed wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:nether_reed_barrel",
+  "betternether:nether_reed_bookshelf",
+  "betternether:nether_reed_button",
+  "betternether:nether_reed_chest",
+  "betternether:nether_reed_chest_raft",
+  "betternether:nether_reed_door",
+  "betternether:nether_reed_fence",
+  "betternether:nether_reed_hanging_sign",
+  "betternether:nether_reed_ladder",
+  "betternether:nether_reed_planks",
+  "betternether:nether_reed_raft",
+  "betternether:nether_reed_sign",
+  "betternether:nether_reed_slab",
+  "betternether:nether_reed_stairs",
+  "betternether:nether_reed_stem",
+  "betternether:nether_reed_trapdoor"
+ ]
+}

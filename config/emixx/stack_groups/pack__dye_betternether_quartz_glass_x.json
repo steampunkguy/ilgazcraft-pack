@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_betternether_quartz_glass_x",
+ "name": "Quartz glass (betternether)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "betternether:quartz_glass_black",
+  "betternether:quartz_glass_blue",
+  "betternether:quartz_glass_brown",
+  "betternether:quartz_glass_cyan",
+  "betternether:quartz_glass_gray",
+  "betternether:quartz_glass_green",
+  "betternether:quartz_glass_light_blue",
+  "betternether:quartz_glass_light_gray",
+  "betternether:quartz_glass_lime",
+  "betternether:quartz_glass_magenta",
+  "betternether:quartz_glass_orange",
+  "betternether:quartz_glass_pink",
+  "betternether:quartz_glass_purple",
+  "betternether:quartz_glass_red",
+  "betternether:quartz_glass_white",
+  "betternether:quartz_glass_yellow"
+ ]
+}

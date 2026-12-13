@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_goety_jade",
+ "name": "Jade (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:jade",
+  "goety:jade_pillar",
+  "goety:jade_slab",
+  "goety:jade_stairs",
+  "goety:jade_tiles"
+ ]
+}

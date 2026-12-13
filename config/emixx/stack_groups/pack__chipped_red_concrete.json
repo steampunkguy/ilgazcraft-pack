@@ -1,0 +1,24 @@
+{
+ "id": "pack:chipped_red_concrete",
+ "name": "Red concrete (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bolted_red_concrete",
+  "chipped:creeper_red_concrete",
+  "chipped:grid_red_concrete",
+  "chipped:grill_red_concrete",
+  "chipped:hazard_red_concrete",
+  "chipped:mosaic_red_concrete",
+  "chipped:pegged_red_concrete",
+  "chipped:railed_red_concrete",
+  "chipped:reinforced_red_concrete",
+  "chipped:rusted_red_concrete",
+  "chipped:smooth_red_concrete",
+  "chipped:stacked_red_concrete",
+  "chipped:stop_red_concrete",
+  "chipped:striped_red_concrete",
+  "chipped:warning_red_concrete",
+  "chipped:wired_red_concrete"
+ ]
+}

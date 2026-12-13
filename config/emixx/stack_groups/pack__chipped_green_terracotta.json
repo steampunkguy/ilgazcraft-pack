@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_green_terracotta",
+ "name": "Green terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:chiseled_green_terracotta",
+  "chipped:circular_green_terracotta",
+  "chipped:crossed_green_terracotta",
+  "chipped:curled_green_terracotta",
+  "chipped:cut_green_terracotta",
+  "chipped:decorated_green_terracotta",
+  "chipped:hexagonical_green_terracotta",
+  "chipped:inscribed_green_terracotta",
+  "chipped:layered_green_terracotta",
+  "chipped:starry_green_terracotta",
+  "chipped:triangular_green_terracotta"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pack:chipped_yellow_concrete",
+ "name": "Yellow concrete (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bolted_yellow_concrete",
+  "chipped:creeper_yellow_concrete",
+  "chipped:grid_yellow_concrete",
+  "chipped:grill_yellow_concrete",
+  "chipped:hazard_yellow_concrete",
+  "chipped:mosaic_yellow_concrete",
+  "chipped:pegged_yellow_concrete",
+  "chipped:railed_yellow_concrete",
+  "chipped:reinforced_yellow_concrete",
+  "chipped:rusted_yellow_concrete",
+  "chipped:smooth_yellow_concrete",
+  "chipped:stacked_yellow_concrete",
+  "chipped:stop_yellow_concrete",
+  "chipped:striped_yellow_concrete",
+  "chipped:warning_yellow_concrete",
+  "chipped:wired_yellow_concrete"
+ ]
+}

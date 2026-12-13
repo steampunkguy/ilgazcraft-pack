@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_metamorphic_mountain_bricks",
+ "name": "Metamorphic mountain bricks (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_metamorphic_mountain_bricks",
+  "botania:metamorphic_mountain_bricks",
+  "botania:metamorphic_mountain_bricks_slab",
+  "botania:metamorphic_mountain_bricks_stairs",
+  "botania:metamorphic_mountain_bricks_wall"
+ ]
+}

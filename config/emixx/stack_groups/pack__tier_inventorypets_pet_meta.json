@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_inventorypets_pet_meta",
+ "name": "Pet meta (inventorypets)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "inventorypets:pet_meta_100",
+  "inventorypets:pet_meta_25",
+  "inventorypets:pet_meta_50",
+  "inventorypets:pet_meta_75"
+ ]
+}

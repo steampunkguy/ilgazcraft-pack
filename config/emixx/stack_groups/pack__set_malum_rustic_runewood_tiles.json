@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_malum_rustic_runewood_tiles",
+ "name": "Rustic runewood tiles (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:rustic_runewood_tiles",
+  "malum:rustic_runewood_tiles_slab",
+  "malum:rustic_runewood_tiles_stairs"
+ ]
+}

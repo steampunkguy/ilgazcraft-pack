@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_purple_stained_glass_pane",
+ "name": "Purple stained glass pane (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:circular_purple_stained_glass_pane",
+  "chipped:fancy_purple_stained_glass_pane",
+  "chipped:large_diamond_purple_stained_glass_pane",
+  "chipped:ornate_purple_stained_glass_pane",
+  "chipped:raster_purple_stained_glass_pane",
+  "chipped:small_purple_stained_glass_pane",
+  "chipped:square_purple_stained_glass_pane",
+  "chipped:tiled_purple_stained_glass_pane",
+  "chipped:vertical_stiped_purple_stained_glass_pane",
+  "chipped:woven_purple_stained_glass_pane"
+ ]
+}

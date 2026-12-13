@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betterend_lucernia",
+ "name": "Lucernia wood (betterend)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betterend:lucernia_barrel",
+  "betterend:lucernia_boat",
+  "betterend:lucernia_bookshelf",
+  "betterend:lucernia_button",
+  "betterend:lucernia_chest",
+  "betterend:lucernia_chest_boat",
+  "betterend:lucernia_door",
+  "betterend:lucernia_fence",
+  "betterend:lucernia_hanging_sign",
+  "betterend:lucernia_ladder",
+  "betterend:lucernia_leaves",
+  "betterend:lucernia_log",
+  "betterend:lucernia_planks",
+  "betterend:lucernia_sapling",
+  "betterend:lucernia_sign",
+  "betterend:lucernia_slab",
+  "betterend:lucernia_stairs",
+  "betterend:lucernia_trapdoor"
+ ]
+}

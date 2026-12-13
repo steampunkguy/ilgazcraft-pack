@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_eidolon_repraised_smooth_stone_tiles",
+ "name": "Smooth stone tiles (eidolon_repraised)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eidolon_repraised:smooth_stone_tiles",
+  "eidolon_repraised:smooth_stone_tiles_slab",
+  "eidolon_repraised:smooth_stone_tiles_stairs"
+ ]
+}

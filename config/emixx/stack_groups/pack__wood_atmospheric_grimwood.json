@@ -1,0 +1,28 @@
+{
+ "id": "pack:wood_atmospheric_grimwood",
+ "name": "Grimwood wood (atmospheric)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "atmospheric:grimwood_boat",
+  "atmospheric:grimwood_bookshelf",
+  "atmospheric:grimwood_button",
+  "atmospheric:grimwood_chest",
+  "atmospheric:grimwood_chest_boat",
+  "atmospheric:grimwood_door",
+  "atmospheric:grimwood_fence",
+  "atmospheric:grimwood_fence_gate",
+  "atmospheric:grimwood_hanging_sign",
+  "atmospheric:grimwood_ladder",
+  "atmospheric:grimwood_leaves",
+  "atmospheric:grimwood_log",
+  "atmospheric:grimwood_planks",
+  "atmospheric:grimwood_pressure_plate",
+  "atmospheric:grimwood_sapling",
+  "atmospheric:grimwood_sign",
+  "atmospheric:grimwood_slab",
+  "atmospheric:grimwood_stairs",
+  "atmospheric:grimwood_trapdoor",
+  "atmospheric:stripped_grimwood_log"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_integrateddynamics_crystalized_menril_block",
+ "name": "Crystalized menril block (integrateddynamics)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "integrateddynamics:crystalized_menril_block",
+  "integrateddynamics:crystalized_menril_block_slab",
+  "integrateddynamics:crystalized_menril_block_stairs"
+ ]
+}

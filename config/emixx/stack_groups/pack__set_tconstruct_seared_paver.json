@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_tconstruct_seared_paver",
+ "name": "Seared paver (tconstruct)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tconstruct:seared_paver",
+  "tconstruct:seared_paver_slab",
+  "tconstruct:seared_paver_stairs"
+ ]
+}

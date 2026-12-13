@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_dndecor_cut_dolomite",
+ "name": "Cut dolomite (dndecor)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "dndecor:cut_dolomite",
+  "dndecor:cut_dolomite_brick_slab",
+  "dndecor:cut_dolomite_brick_stairs",
+  "dndecor:cut_dolomite_brick_wall",
+  "dndecor:cut_dolomite_bricks",
+  "dndecor:cut_dolomite_slab",
+  "dndecor:cut_dolomite_stairs",
+  "dndecor:cut_dolomite_wall",
+  "dndecor:polished_cut_dolomite"
+ ]
+}

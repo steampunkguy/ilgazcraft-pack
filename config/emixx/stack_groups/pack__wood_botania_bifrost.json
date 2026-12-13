@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_bifrost",
+ "name": "Bifrost wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:bifrost_leaves",
+  "botania:bifrost_log",
+  "botania:bifrost_planks",
+  "botania:bifrost_slab",
+  "botania:bifrost_stairs"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_polished_chert",
+ "name": "Polished chert (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:polished_chert_slab",
+  "natures_spirit:polished_chert_stairs",
+  "natures_spirit:polished_chert_wall"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_enderio_clear_glass_nm_x",
+ "name": "Clear glass nm (enderio)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "enderio:clear_glass_nm_black",
+  "enderio:clear_glass_nm_blue",
+  "enderio:clear_glass_nm_brown",
+  "enderio:clear_glass_nm_cyan",
+  "enderio:clear_glass_nm_gray",
+  "enderio:clear_glass_nm_green",
+  "enderio:clear_glass_nm_light_blue",
+  "enderio:clear_glass_nm_light_gray",
+  "enderio:clear_glass_nm_lime",
+  "enderio:clear_glass_nm_magenta",
+  "enderio:clear_glass_nm_orange",
+  "enderio:clear_glass_nm_pink",
+  "enderio:clear_glass_nm_purple",
+  "enderio:clear_glass_nm_red",
+  "enderio:clear_glass_nm_white",
+  "enderio:clear_glass_nm_yellow"
+ ]
+}

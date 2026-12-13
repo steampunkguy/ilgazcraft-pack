@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_create_thaumaturgy_cut_arcane_stone",
+ "name": "Cut arcane stone (create_thaumaturgy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create_thaumaturgy:cracked_cut_arcane_stone",
+  "create_thaumaturgy:cut_arcane_stone",
+  "create_thaumaturgy:cut_arcane_stone_slab",
+  "create_thaumaturgy:cut_arcane_stone_stairs",
+  "create_thaumaturgy:cut_arcane_stone_wall",
+  "create_thaumaturgy:mossy_cut_arcane_stone",
+  "create_thaumaturgy:polished_cut_arcane_stone"
+ ]
+}

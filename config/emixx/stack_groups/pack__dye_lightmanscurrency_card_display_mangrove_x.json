@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_mangrove_x",
+ "name": "Card display mangrove (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_mangrove_black",
+  "lightmanscurrency:card_display_mangrove_blue",
+  "lightmanscurrency:card_display_mangrove_brown",
+  "lightmanscurrency:card_display_mangrove_cyan",
+  "lightmanscurrency:card_display_mangrove_gray",
+  "lightmanscurrency:card_display_mangrove_green",
+  "lightmanscurrency:card_display_mangrove_light_blue",
+  "lightmanscurrency:card_display_mangrove_light_gray",
+  "lightmanscurrency:card_display_mangrove_lime",
+  "lightmanscurrency:card_display_mangrove_magenta",
+  "lightmanscurrency:card_display_mangrove_orange",
+  "lightmanscurrency:card_display_mangrove_pink",
+  "lightmanscurrency:card_display_mangrove_purple",
+  "lightmanscurrency:card_display_mangrove_white",
+  "lightmanscurrency:card_display_mangrove_yellow"
+ ]
+}

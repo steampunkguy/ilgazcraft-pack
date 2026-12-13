@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_coconut_mosaic",
+ "name": "Coconut mosaic (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:coconut_mosaic",
+  "natures_spirit:coconut_mosaic_slab",
+  "natures_spirit:coconut_mosaic_stairs"
+ ]
+}

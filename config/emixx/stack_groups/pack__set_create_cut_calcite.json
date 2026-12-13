@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_create_cut_calcite",
+ "name": "Cut calcite (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:cut_calcite",
+  "create:cut_calcite_brick_slab",
+  "create:cut_calcite_brick_stairs",
+  "create:cut_calcite_brick_wall",
+  "create:cut_calcite_bricks",
+  "create:cut_calcite_slab",
+  "create:cut_calcite_stairs",
+  "create:cut_calcite_wall",
+  "create:polished_cut_calcite"
+ ]
+}

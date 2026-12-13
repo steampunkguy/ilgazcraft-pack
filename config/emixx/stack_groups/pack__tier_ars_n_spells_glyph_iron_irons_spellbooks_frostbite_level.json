@@ -1,0 +1,18 @@
+{
+ "id": "pack:tier_ars_n_spells_glyph_iron_irons_spellbooks_frostbite_level",
+ "name": "Glyph iron irons spellbooks frostbite level (ars_n_spells)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_1",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_10",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_2",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_3",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_4",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_5",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_6",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_7",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_8",
+  "ars_n_spells:glyph_iron/irons_spellbooks/frostbite/level_9"
+ ]
+}

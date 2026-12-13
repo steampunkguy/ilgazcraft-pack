@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_cracked_granite_bricks",
+ "name": "Cracked granite bricks (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:cracked_granite_bricks",
+  "goetyhostility:cracked_granite_bricks_slab",
+  "goetyhostility:cracked_granite_bricks_stairs",
+  "goetyhostility:cracked_granite_bricks_wall"
+ ]
+}

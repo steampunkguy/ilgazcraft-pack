@@ -1,0 +1,14 @@
+{
+ "id": "pack:wood_naturesaura_ancient",
+ "name": "Ancient wood (naturesaura)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "naturesaura:ancient_leaves",
+  "naturesaura:ancient_log",
+  "naturesaura:ancient_planks",
+  "naturesaura:ancient_sapling",
+  "naturesaura:ancient_slab",
+  "naturesaura:ancient_stairs"
+ ]
+}

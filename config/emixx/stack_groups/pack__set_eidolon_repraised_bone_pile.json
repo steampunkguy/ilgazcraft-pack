@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_eidolon_repraised_bone_pile",
+ "name": "Bone pile (eidolon_repraised)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eidolon_repraised:bone_pile",
+  "eidolon_repraised:bone_pile_slab",
+  "eidolon_repraised:bone_pile_stairs"
+ ]
+}

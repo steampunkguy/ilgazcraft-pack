@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_betterend_sulphuric_rock",
+ "name": "Sulphuric rock (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:sulphuric_rock",
+  "betterend:sulphuric_rock_bricks",
+  "betterend:sulphuric_rock_button",
+  "betterend:sulphuric_rock_pillar",
+  "betterend:sulphuric_rock_polished",
+  "betterend:sulphuric_rock_slab",
+  "betterend:sulphuric_rock_stairs",
+  "betterend:sulphuric_rock_tiles",
+  "betterend:sulphuric_rock_wall"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_eidolon_repraised_polished",
+ "name": "Polished wood (eidolon_repraised)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "eidolon_repraised:polished_button",
+  "eidolon_repraised:polished_hanging_sign",
+  "eidolon_repraised:polished_planks",
+  "eidolon_repraised:polished_pressure_plate",
+  "eidolon_repraised:polished_sign"
+ ]
+}

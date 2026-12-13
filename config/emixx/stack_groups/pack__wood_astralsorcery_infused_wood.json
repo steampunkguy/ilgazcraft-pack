@@ -1,0 +1,11 @@
+{
+ "id": "pack:wood_astralsorcery_infused_wood",
+ "name": "Infused wood wood (astralsorcery)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "astralsorcery:infused_wood_planks",
+  "astralsorcery:infused_wood_slab",
+  "astralsorcery:infused_wood_stairs"
+ ]
+}

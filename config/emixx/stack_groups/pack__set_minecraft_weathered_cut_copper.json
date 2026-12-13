@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_minecraft_weathered_cut_copper",
+ "name": "Weathered cut copper (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:weathered_cut_copper",
+  "minecraft:weathered_cut_copper_slab",
+  "minecraft:weathered_cut_copper_stairs"
+ ]
+}

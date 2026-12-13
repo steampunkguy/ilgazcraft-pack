@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_cataclysm_polished_end_stone",
+ "name": "Polished end stone (cataclysm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "cataclysm:polished_end_stone",
+  "cataclysm:polished_end_stone_slab",
+  "cataclysm:polished_end_stone_stairs"
+ ]
+}

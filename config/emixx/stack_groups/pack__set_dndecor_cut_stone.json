@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_dndecor_cut_stone",
+ "name": "Cut stone (dndecor)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "dndecor:cut_stone",
+  "dndecor:cut_stone_brick_slab",
+  "dndecor:cut_stone_brick_stairs",
+  "dndecor:cut_stone_brick_wall",
+  "dndecor:cut_stone_bricks",
+  "dndecor:cut_stone_slab",
+  "dndecor:cut_stone_stairs",
+  "dndecor:cut_stone_wall",
+  "dndecor:polished_cut_stone"
+ ]
+}

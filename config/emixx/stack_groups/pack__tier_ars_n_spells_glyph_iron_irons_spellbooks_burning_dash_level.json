@@ -1,0 +1,18 @@
+{
+ "id": "pack:tier_ars_n_spells_glyph_iron_irons_spellbooks_burning_dash_level",
+ "name": "Glyph iron irons spellbooks burning dash level (ars_n_spells)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_1",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_10",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_2",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_3",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_4",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_5",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_6",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_7",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_8",
+  "ars_n_spells:glyph_iron/irons_spellbooks/burning_dash/level_9"
+ ]
+}

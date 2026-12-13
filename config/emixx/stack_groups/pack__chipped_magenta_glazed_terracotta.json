@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_magenta_glazed_terracotta",
+ "name": "Magenta glazed terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:decorated_magenta_glazed_terracotta",
+  "chipped:hexagonical_magenta_glazed_terracotta",
+  "chipped:minimized_magenta_glazed_terracotta",
+  "chipped:paved_magenta_glazed_terracotta",
+  "chipped:shrunken_magenta_glazed_terracotta",
+  "chipped:starry_magenta_glazed_terracotta",
+  "chipped:waved_magenta_glazed_terracotta"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_supplementaries_lapis_bricks",
+ "name": "Lapis bricks (supplementaries)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "supplementaries:lapis_bricks",
+  "supplementaries:lapis_bricks_slab",
+  "supplementaries:lapis_bricks_stairs",
+  "supplementaries:lapis_bricks_wall"
+ ]
+}

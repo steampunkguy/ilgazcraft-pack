@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_polished_toxite",
+ "name": "Polished toxite (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:polished_toxite",
+  "eternal_starlight:polished_toxite_slab",
+  "eternal_starlight:polished_toxite_stairs",
+  "eternal_starlight:polished_toxite_wall"
+ ]
+}

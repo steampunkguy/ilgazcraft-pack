@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_sophisticatedstorage_stack_upgrade_tier",
+ "name": "Stack upgrade tier (sophisticatedstorage)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "sophisticatedstorage:stack_upgrade_tier_1",
+  "sophisticatedstorage:stack_upgrade_tier_2",
+  "sophisticatedstorage:stack_upgrade_tier_3",
+  "sophisticatedstorage:stack_upgrade_tier_4",
+  "sophisticatedstorage:stack_upgrade_tier_5"
+ ]
+}

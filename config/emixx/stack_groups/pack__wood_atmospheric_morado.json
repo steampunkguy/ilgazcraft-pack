@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_atmospheric_morado",
+ "name": "Morado wood (atmospheric)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "atmospheric:morado_boat",
+  "atmospheric:morado_bookshelf",
+  "atmospheric:morado_button",
+  "atmospheric:morado_chest",
+  "atmospheric:morado_chest_boat",
+  "atmospheric:morado_door",
+  "atmospheric:morado_fence",
+  "atmospheric:morado_fence_gate",
+  "atmospheric:morado_hanging_sign",
+  "atmospheric:morado_ladder",
+  "atmospheric:morado_leaves",
+  "atmospheric:morado_log",
+  "atmospheric:morado_planks",
+  "atmospheric:morado_pressure_plate",
+  "atmospheric:morado_sapling",
+  "atmospheric:morado_sign",
+  "atmospheric:morado_slab",
+  "atmospheric:morado_stairs",
+  "atmospheric:morado_trapdoor",
+  "atmospheric:morado_wood",
+  "atmospheric:stripped_morado_log",
+  "atmospheric:stripped_morado_wood"
+ ]
+}

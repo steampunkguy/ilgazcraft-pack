@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_embers_caminite_bricks",
+ "name": "Caminite bricks (embers)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "embers:caminite_bricks",
+  "embers:caminite_bricks_slab",
+  "embers:caminite_bricks_stairs",
+  "embers:caminite_bricks_wall"
+ ]
+}

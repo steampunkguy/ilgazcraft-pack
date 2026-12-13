@@ -1,0 +1,28 @@
+{
+ "id": "pack:wood_aether_skyroot",
+ "name": "Skyroot wood (aether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "aether:skyroot_boat",
+  "aether:skyroot_bookshelf",
+  "aether:skyroot_button",
+  "aether:skyroot_chest_boat",
+  "aether:skyroot_door",
+  "aether:skyroot_fence",
+  "aether:skyroot_fence_gate",
+  "aether:skyroot_hanging_sign",
+  "aether:skyroot_leaves",
+  "aether:skyroot_log",
+  "aether:skyroot_planks",
+  "aether:skyroot_pressure_plate",
+  "aether:skyroot_sapling",
+  "aether:skyroot_sign",
+  "aether:skyroot_slab",
+  "aether:skyroot_stairs",
+  "aether:skyroot_trapdoor",
+  "aether:skyroot_wood",
+  "aether:stripped_skyroot_log",
+  "aether:stripped_skyroot_wood"
+ ]
+}

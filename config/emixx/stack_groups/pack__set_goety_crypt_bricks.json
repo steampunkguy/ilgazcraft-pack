@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goety_crypt_bricks",
+ "name": "Crypt bricks (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:crypt_bricks",
+  "goety:crypt_bricks_slab",
+  "goety:crypt_bricks_stairs",
+  "goety:crypt_bricks_wall"
+ ]
+}

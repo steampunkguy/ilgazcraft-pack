@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_warped_x",
+ "name": "Card display warped (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_warped_black",
+  "lightmanscurrency:card_display_warped_blue",
+  "lightmanscurrency:card_display_warped_brown",
+  "lightmanscurrency:card_display_warped_cyan",
+  "lightmanscurrency:card_display_warped_gray",
+  "lightmanscurrency:card_display_warped_green",
+  "lightmanscurrency:card_display_warped_light_blue",
+  "lightmanscurrency:card_display_warped_light_gray",
+  "lightmanscurrency:card_display_warped_lime",
+  "lightmanscurrency:card_display_warped_magenta",
+  "lightmanscurrency:card_display_warped_orange",
+  "lightmanscurrency:card_display_warped_pink",
+  "lightmanscurrency:card_display_warped_purple",
+  "lightmanscurrency:card_display_warped_white",
+  "lightmanscurrency:card_display_warped_yellow"
+ ]
+}

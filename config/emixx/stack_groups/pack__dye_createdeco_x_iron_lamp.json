@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_createdeco_x_iron_lamp",
+ "name": "Iron lamp (createdeco)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "createdeco:blue_iron_lamp",
+  "createdeco:green_iron_lamp",
+  "createdeco:red_iron_lamp",
+  "createdeco:yellow_iron_lamp"
+ ]
+}

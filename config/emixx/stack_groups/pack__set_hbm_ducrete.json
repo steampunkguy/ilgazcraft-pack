@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_hbm_ducrete",
+ "name": "Ducrete (hbm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "hbm:ducrete",
+  "hbm:ducrete_brick_slab",
+  "hbm:ducrete_slab",
+  "hbm:ducrete_smooth",
+  "hbm:ducrete_stairs"
+ ]
+}

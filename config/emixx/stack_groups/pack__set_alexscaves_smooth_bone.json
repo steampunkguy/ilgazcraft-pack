@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_alexscaves_smooth_bone",
+ "name": "Smooth bone (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:smooth_bone",
+  "alexscaves:smooth_bone_slab",
+  "alexscaves:smooth_bone_stairs",
+  "alexscaves:smooth_bone_wall"
+ ]
+}

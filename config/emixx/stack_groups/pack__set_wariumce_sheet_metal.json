@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_wariumce_sheet_metal",
+ "name": "Sheet metal (wariumce)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "wariumce:sheet_metal",
+  "wariumce:sheet_metal_slab",
+  "wariumce:sheet_metal_stairs"
+ ]
+}

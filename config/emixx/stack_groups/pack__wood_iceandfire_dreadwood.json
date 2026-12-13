@@ -1,0 +1,12 @@
+{
+ "id": "pack:wood_iceandfire_dreadwood",
+ "name": "Dreadwood wood (iceandfire)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "iceandfire:dreadwood_leaves",
+  "iceandfire:dreadwood_log",
+  "iceandfire:dreadwood_planks",
+  "iceandfire:dreadwood_sapling"
+ ]
+}

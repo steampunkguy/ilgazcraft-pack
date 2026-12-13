@@ -1,0 +1,29 @@
+{
+ "id": "pack:wood_goety_windswept",
+ "name": "Windswept wood (goety)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "goety:stripped_windswept_log",
+  "goety:stripped_windswept_wood",
+  "goety:windswept_boat",
+  "goety:windswept_bookshelf",
+  "goety:windswept_button",
+  "goety:windswept_chest",
+  "goety:windswept_chest_boat",
+  "goety:windswept_door",
+  "goety:windswept_fence",
+  "goety:windswept_fence_gate",
+  "goety:windswept_hanging_sign",
+  "goety:windswept_leaves",
+  "goety:windswept_log",
+  "goety:windswept_planks",
+  "goety:windswept_pressure_plate",
+  "goety:windswept_sapling",
+  "goety:windswept_sign",
+  "goety:windswept_slab",
+  "goety:windswept_stairs",
+  "goety:windswept_trapdoor",
+  "goety:windswept_wood"
+ ]
+}

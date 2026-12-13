@@ -1,0 +1,28 @@
+{
+ "id": "pack:wood_twilightforest_mining",
+ "name": "Mining wood (twilightforest)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "twilightforest:mining_boat",
+  "twilightforest:mining_button",
+  "twilightforest:mining_chest",
+  "twilightforest:mining_chest_boat",
+  "twilightforest:mining_door",
+  "twilightforest:mining_fence",
+  "twilightforest:mining_fence_gate",
+  "twilightforest:mining_hanging_sign",
+  "twilightforest:mining_leaves",
+  "twilightforest:mining_log",
+  "twilightforest:mining_planks",
+  "twilightforest:mining_pressure_plate",
+  "twilightforest:mining_sapling",
+  "twilightforest:mining_sign",
+  "twilightforest:mining_slab",
+  "twilightforest:mining_stairs",
+  "twilightforest:mining_trapdoor",
+  "twilightforest:mining_wood",
+  "twilightforest:stripped_mining_log",
+  "twilightforest:stripped_mining_wood"
+ ]
+}

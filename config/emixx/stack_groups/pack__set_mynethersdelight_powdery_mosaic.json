@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_mynethersdelight_powdery_mosaic",
+ "name": "Powdery mosaic (mynethersdelight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "mynethersdelight:powdery_mosaic",
+  "mynethersdelight:powdery_mosaic_slab",
+  "mynethersdelight:powdery_mosaic_stairs"
+ ]
+}

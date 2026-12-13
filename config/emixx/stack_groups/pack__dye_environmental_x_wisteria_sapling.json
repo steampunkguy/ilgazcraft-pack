@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_environmental_x_wisteria_sapling",
+ "name": "Wisteria sapling (environmental)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "environmental:blue_wisteria_sapling",
+  "environmental:pink_wisteria_sapling",
+  "environmental:purple_wisteria_sapling",
+  "environmental:white_wisteria_sapling"
+ ]
+}

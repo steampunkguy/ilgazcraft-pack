@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_antarchy_shellstone",
+ "name": "Shellstone (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:chiseled_shellstone",
+  "antarchy:shellstone",
+  "antarchy:shellstone_brick_slab",
+  "antarchy:shellstone_brick_stairs",
+  "antarchy:shellstone_brick_wall",
+  "antarchy:shellstone_bricks",
+  "antarchy:shellstone_pillar",
+  "antarchy:shellstone_slab",
+  "antarchy:shellstone_stairs",
+  "antarchy:shellstone_wall"
+ ]
+}

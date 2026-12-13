@@ -1,0 +1,28 @@
+{
+ "id": "pack:eggs_aether",
+ "name": "Spawn eggs (aether)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "aether:aechor_plant_spawn_egg",
+  "aether:aerbunny_spawn_egg",
+  "aether:aerwhale_spawn_egg",
+  "aether:blue_swet_spawn_egg",
+  "aether:cockatrice_spawn_egg",
+  "aether:evil_whirlwind_spawn_egg",
+  "aether:fire_minion_spawn_egg",
+  "aether:flying_cow_spawn_egg",
+  "aether:golden_swet_spawn_egg",
+  "aether:mimic_spawn_egg",
+  "aether:moa_spawn_egg",
+  "aether:phyg_spawn_egg",
+  "aether:sentry_spawn_egg",
+  "aether:sheepuff_spawn_egg",
+  "aether:slider_spawn_egg",
+  "aether:sun_spirit_spawn_egg",
+  "aether:valkyrie_queen_spawn_egg",
+  "aether:valkyrie_spawn_egg",
+  "aether:whirlwind_spawn_egg",
+  "aether:zephyr_spawn_egg"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_atmospheric_laurel",
+ "name": "Laurel wood (atmospheric)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "atmospheric:laurel_boat",
+  "atmospheric:laurel_bookshelf",
+  "atmospheric:laurel_button",
+  "atmospheric:laurel_chest",
+  "atmospheric:laurel_chest_boat",
+  "atmospheric:laurel_door",
+  "atmospheric:laurel_fence",
+  "atmospheric:laurel_fence_gate",
+  "atmospheric:laurel_hanging_sign",
+  "atmospheric:laurel_ladder",
+  "atmospheric:laurel_leaves",
+  "atmospheric:laurel_log",
+  "atmospheric:laurel_planks",
+  "atmospheric:laurel_pressure_plate",
+  "atmospheric:laurel_sapling",
+  "atmospheric:laurel_sign",
+  "atmospheric:laurel_slab",
+  "atmospheric:laurel_stairs",
+  "atmospheric:laurel_trapdoor",
+  "atmospheric:laurel_wood",
+  "atmospheric:stripped_laurel_log",
+  "atmospheric:stripped_laurel_wood"
+ ]
+}

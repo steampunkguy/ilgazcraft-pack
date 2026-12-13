@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_witchery_alder",
+ "name": "Alder wood (witchery)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "witchery:alder_boat",
+  "witchery:alder_button",
+  "witchery:alder_chest_boat",
+  "witchery:alder_door",
+  "witchery:alder_fence",
+  "witchery:alder_fence_gate",
+  "witchery:alder_hanging_sign",
+  "witchery:alder_leaves",
+  "witchery:alder_log",
+  "witchery:alder_planks",
+  "witchery:alder_pressure_plate",
+  "witchery:alder_sapling",
+  "witchery:alder_sign",
+  "witchery:alder_slab",
+  "witchery:alder_stairs",
+  "witchery:alder_trapdoor",
+  "witchery:alder_wood",
+  "witchery:stripped_alder_log",
+  "witchery:stripped_alder_wood"
+ ]
+}

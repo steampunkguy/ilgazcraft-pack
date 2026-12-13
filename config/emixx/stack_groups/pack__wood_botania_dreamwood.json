@@ -1,0 +1,18 @@
+{
+ "id": "pack:wood_botania_dreamwood",
+ "name": "Dreamwood wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:dreamwood_door",
+  "botania:dreamwood_fence",
+  "botania:dreamwood_fence_gate",
+  "botania:dreamwood_hanging_sign",
+  "botania:dreamwood_log",
+  "botania:dreamwood_planks",
+  "botania:dreamwood_sign",
+  "botania:dreamwood_slab",
+  "botania:dreamwood_stairs",
+  "botania:stripped_dreamwood_log"
+ ]
+}

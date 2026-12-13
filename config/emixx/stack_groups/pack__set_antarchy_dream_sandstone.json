@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_antarchy_dream_sandstone",
+ "name": "Dream sandstone (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:chiseled_dream_sandstone",
+  "antarchy:cut_dream_sandstone",
+  "antarchy:dream_sandstone",
+  "antarchy:dream_sandstone_slab",
+  "antarchy:dream_sandstone_stairs",
+  "antarchy:dream_sandstone_wall",
+  "antarchy:smooth_dream_sandstone"
+ ]
+}

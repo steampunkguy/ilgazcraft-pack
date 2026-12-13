@@ -1,0 +1,23 @@
+{
+ "id": "pack:set_goety_ominous_stone",
+ "name": "Ominous stone (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:chiseled_ominous_stone",
+  "goety:ominous_stone",
+  "goety:ominous_stone_brick_slab",
+  "goety:ominous_stone_brick_stairs",
+  "goety:ominous_stone_brick_wall",
+  "goety:ominous_stone_bricks",
+  "goety:ominous_stone_pillar",
+  "goety:ominous_stone_pillar_slab",
+  "goety:ominous_stone_slab",
+  "goety:ominous_stone_stairs",
+  "goety:ominous_stone_tile_slab",
+  "goety:ominous_stone_tile_stairs",
+  "goety:ominous_stone_tile_wall",
+  "goety:ominous_stone_tiles",
+  "goety:polished_ominous_stone"
+ ]
+}

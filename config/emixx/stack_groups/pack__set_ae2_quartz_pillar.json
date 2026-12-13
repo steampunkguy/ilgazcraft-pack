@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_ae2_quartz_pillar",
+ "name": "Quartz pillar (ae2)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ae2:quartz_pillar",
+  "ae2:quartz_pillar_slab",
+  "ae2:quartz_pillar_stairs",
+  "ae2:quartz_pillar_wall"
+ ]
+}

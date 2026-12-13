@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_black_terracotta",
+ "name": "Black terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:chiseled_black_terracotta",
+  "chipped:circular_black_terracotta",
+  "chipped:crossed_black_terracotta",
+  "chipped:curled_black_terracotta",
+  "chipped:cut_black_terracotta",
+  "chipped:decorated_black_terracotta",
+  "chipped:hexagonical_black_terracotta",
+  "chipped:inscribed_black_terracotta",
+  "chipped:layered_black_terracotta",
+  "chipped:starry_black_terracotta",
+  "chipped:triangular_black_terracotta"
+ ]
+}

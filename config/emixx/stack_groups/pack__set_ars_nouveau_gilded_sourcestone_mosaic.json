@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_ars_nouveau_gilded_sourcestone_mosaic",
+ "name": "Gilded sourcestone mosaic (ars_nouveau)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "ars_nouveau:gilded_sourcestone_mosaic",
+  "ars_nouveau:gilded_sourcestone_mosaic_slab",
+  "ars_nouveau:gilded_sourcestone_mosaic_stairs",
+  "ars_nouveau:smooth_gilded_sourcestone_mosaic"
+ ]
+}

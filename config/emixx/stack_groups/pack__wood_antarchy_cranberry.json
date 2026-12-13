@@ -1,0 +1,23 @@
+{
+ "id": "pack:wood_antarchy_cranberry",
+ "name": "Cranberry wood (antarchy)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "antarchy:cranberry_button",
+  "antarchy:cranberry_door",
+  "antarchy:cranberry_fence",
+  "antarchy:cranberry_fence_gate",
+  "antarchy:cranberry_leaves",
+  "antarchy:cranberry_log",
+  "antarchy:cranberry_planks",
+  "antarchy:cranberry_pressure_plate",
+  "antarchy:cranberry_sapling",
+  "antarchy:cranberry_slab",
+  "antarchy:cranberry_stairs",
+  "antarchy:cranberry_trapdoor",
+  "antarchy:cranberry_wood",
+  "antarchy:stripped_cranberry_log",
+  "antarchy:stripped_cranberry_wood"
+ ]
+}

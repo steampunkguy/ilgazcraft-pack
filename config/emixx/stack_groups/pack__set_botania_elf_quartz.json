@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_elf_quartz",
+ "name": "Elf quartz (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_elf_quartz",
+  "botania:elf_quartz",
+  "botania:elf_quartz_pillar",
+  "botania:elf_quartz_slab",
+  "botania:elf_quartz_stairs"
+ ]
+}

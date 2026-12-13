@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_heavy_sandy_prismarine",
+ "name": "Heavy sandy prismarine (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:heavy_sandy_prismarine",
+  "goetyhostility:heavy_sandy_prismarine_slab",
+  "goetyhostility:heavy_sandy_prismarine_stairs",
+  "goetyhostility:heavy_sandy_prismarine_wall"
+ ]
+}

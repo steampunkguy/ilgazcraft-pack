@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_thaumaturge_candle_x",
+ "name": "Candle (thaumaturge)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "thaumaturge:candle_black",
+  "thaumaturge:candle_blue",
+  "thaumaturge:candle_brown",
+  "thaumaturge:candle_cyan",
+  "thaumaturge:candle_gray",
+  "thaumaturge:candle_green",
+  "thaumaturge:candle_light_blue",
+  "thaumaturge:candle_light_gray",
+  "thaumaturge:candle_lime",
+  "thaumaturge:candle_magenta",
+  "thaumaturge:candle_orange",
+  "thaumaturge:candle_pink",
+  "thaumaturge:candle_purple",
+  "thaumaturge:candle_red",
+  "thaumaturge:candle_white",
+  "thaumaturge:candle_yellow"
+ ]
+}

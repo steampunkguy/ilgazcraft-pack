@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_natures_spirit_redwood",
+ "name": "Redwood wood (natures_spirit)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "natures_spirit:redwood_boat",
+  "natures_spirit:redwood_button",
+  "natures_spirit:redwood_chest_boat",
+  "natures_spirit:redwood_door",
+  "natures_spirit:redwood_fence",
+  "natures_spirit:redwood_fence_gate",
+  "natures_spirit:redwood_hanging_sign",
+  "natures_spirit:redwood_leaves",
+  "natures_spirit:redwood_log",
+  "natures_spirit:redwood_planks",
+  "natures_spirit:redwood_pressure_plate",
+  "natures_spirit:redwood_sapling",
+  "natures_spirit:redwood_sign",
+  "natures_spirit:redwood_slab",
+  "natures_spirit:redwood_stairs",
+  "natures_spirit:redwood_trapdoor",
+  "natures_spirit:redwood_wood",
+  "natures_spirit:stripped_redwood_log",
+  "natures_spirit:stripped_redwood_wood"
+ ]
+}

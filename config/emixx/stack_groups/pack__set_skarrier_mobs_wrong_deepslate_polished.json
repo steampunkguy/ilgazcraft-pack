@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_skarrier_mobs_wrong_deepslate_polished",
+ "name": "Wrong deepslate polished (skarrier_mobs)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "skarrier_mobs:wrong_deepslate_polished",
+  "skarrier_mobs:wrong_deepslate_polished_slab",
+  "skarrier_mobs:wrong_deepslate_polished_stairs",
+  "skarrier_mobs:wrong_deepslate_polished_wall"
+ ]
+}

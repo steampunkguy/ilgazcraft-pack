@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_hbm_stamp_desh",
+ "name": "Stamp desh (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:stamp_desh_357",
+  "hbm:stamp_desh_44",
+  "hbm:stamp_desh_50",
+  "hbm:stamp_desh_9"
+ ]
+}

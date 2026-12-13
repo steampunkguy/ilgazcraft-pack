@@ -1,0 +1,17 @@
+{
+ "id": "pack:wood_integrateddynamics_menril",
+ "name": "Menril wood (integrateddynamics)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "integrateddynamics:menril_door",
+  "integrateddynamics:menril_fence",
+  "integrateddynamics:menril_fence_gate",
+  "integrateddynamics:menril_leaves",
+  "integrateddynamics:menril_log",
+  "integrateddynamics:menril_planks",
+  "integrateddynamics:menril_sapling",
+  "integrateddynamics:menril_slab",
+  "integrateddynamics:menril_wood"
+ ]
+}

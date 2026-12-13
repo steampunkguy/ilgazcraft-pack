@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_malum_tainted_rock_bricks",
+ "name": "Tainted rock bricks (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:tainted_rock_bricks_slab",
+  "malum:tainted_rock_bricks_stairs",
+  "malum:tainted_rock_bricks_wall"
+ ]
+}

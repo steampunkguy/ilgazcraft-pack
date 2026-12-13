@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eidolon_repraised_elder_bricks",
+ "name": "Elder bricks (eidolon_repraised)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eidolon_repraised:elder_bricks",
+  "eidolon_repraised:elder_bricks_slab",
+  "eidolon_repraised:elder_bricks_stairs",
+  "eidolon_repraised:elder_bricks_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_nanorite_brick_small",
+ "name": "Nanorite brick small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:nanorite_brick_small",
+  "envirocore:nanorite_brick_small_slab",
+  "envirocore:nanorite_brick_small_stairs",
+  "envirocore:nanorite_brick_small_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_polished_springstone",
+ "name": "Polished springstone (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:polished_springstone",
+  "eternal_starlight:polished_springstone_slab",
+  "eternal_starlight:polished_springstone_stairs",
+  "eternal_starlight:polished_springstone_wall"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_goety_smooth_end_stone",
+ "name": "Smooth end stone (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:smooth_end_stone",
+  "goety:smooth_end_stone_fence",
+  "goety:smooth_end_stone_slab",
+  "goety:smooth_end_stone_stairs",
+  "goety:smooth_end_stone_wall"
+ ]
+}

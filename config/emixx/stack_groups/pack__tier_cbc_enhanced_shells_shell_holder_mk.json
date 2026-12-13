@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_cbc_enhanced_shells_shell_holder_mk",
+ "name": "Shell holder mk (cbc_enhanced_shells)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "cbc_enhanced_shells:shell_holder_mk1",
+  "cbc_enhanced_shells:shell_holder_mk2",
+  "cbc_enhanced_shells:shell_holder_mk3",
+  "cbc_enhanced_shells:shell_holder_mk4",
+  "cbc_enhanced_shells:shell_holder_mk5"
+ ]
+}

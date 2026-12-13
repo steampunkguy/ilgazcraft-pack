@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betterend_neon_cactus",
+ "name": "Neon cactus (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:neon_cactus",
+  "betterend:neon_cactus_slab",
+  "betterend:neon_cactus_stairs"
+ ]
+}

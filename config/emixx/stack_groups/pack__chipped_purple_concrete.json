@@ -1,0 +1,24 @@
+{
+ "id": "pack:chipped_purple_concrete",
+ "name": "Purple concrete (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bolted_purple_concrete",
+  "chipped:creeper_purple_concrete",
+  "chipped:grid_purple_concrete",
+  "chipped:grill_purple_concrete",
+  "chipped:hazard_purple_concrete",
+  "chipped:mosaic_purple_concrete",
+  "chipped:pegged_purple_concrete",
+  "chipped:railed_purple_concrete",
+  "chipped:reinforced_purple_concrete",
+  "chipped:rusted_purple_concrete",
+  "chipped:smooth_purple_concrete",
+  "chipped:stacked_purple_concrete",
+  "chipped:stop_purple_concrete",
+  "chipped:striped_purple_concrete",
+  "chipped:warning_purple_concrete",
+  "chipped:wired_purple_concrete"
+ ]
+}

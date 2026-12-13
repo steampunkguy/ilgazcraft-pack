@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_stripped_livingwood",
+ "name": "Stripped livingwood (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:stripped_livingwood",
+  "botania:stripped_livingwood_slab",
+  "botania:stripped_livingwood_stairs",
+  "botania:stripped_livingwood_wall"
+ ]
+}

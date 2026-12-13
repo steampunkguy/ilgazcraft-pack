@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_envirocore_xerothium_tile_small",
+ "name": "Xerothium tile small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:xerothium_tile_small",
+  "envirocore:xerothium_tile_small_slab",
+  "envirocore:xerothium_tile_small_stairs"
+ ]
+}

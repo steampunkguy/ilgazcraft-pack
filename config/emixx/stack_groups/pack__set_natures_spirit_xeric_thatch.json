@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_xeric_thatch",
+ "name": "Xeric thatch (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:xeric_thatch",
+  "natures_spirit:xeric_thatch_slab",
+  "natures_spirit:xeric_thatch_stairs"
+ ]
+}

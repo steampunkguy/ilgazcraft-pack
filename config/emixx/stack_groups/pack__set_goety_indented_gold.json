@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_goety_indented_gold",
+ "name": "Indented gold (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:chiseled_indented_gold",
+  "goety:indented_gold",
+  "goety:indented_gold_slab",
+  "goety:indented_gold_stairs",
+  "goety:indented_gold_wall"
+ ]
+}

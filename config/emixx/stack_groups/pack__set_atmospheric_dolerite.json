@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_atmospheric_dolerite",
+ "name": "Dolerite (atmospheric)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "atmospheric:dolerite",
+  "atmospheric:dolerite_slab",
+  "atmospheric:dolerite_stairs",
+  "atmospheric:dolerite_wall",
+  "atmospheric:polished_dolerite"
+ ]
+}

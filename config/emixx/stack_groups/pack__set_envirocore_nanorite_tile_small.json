@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_envirocore_nanorite_tile_small",
+ "name": "Nanorite tile small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:nanorite_tile_small",
+  "envirocore:nanorite_tile_small_slab",
+  "envirocore:nanorite_tile_small_stairs"
+ ]
+}

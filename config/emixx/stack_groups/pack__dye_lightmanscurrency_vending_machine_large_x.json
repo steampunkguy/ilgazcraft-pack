@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_vending_machine_large_x",
+ "name": "Vending machine large (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:vending_machine_large_black",
+  "lightmanscurrency:vending_machine_large_blue",
+  "lightmanscurrency:vending_machine_large_brown",
+  "lightmanscurrency:vending_machine_large_cyan",
+  "lightmanscurrency:vending_machine_large_gray",
+  "lightmanscurrency:vending_machine_large_green",
+  "lightmanscurrency:vending_machine_large_light_blue",
+  "lightmanscurrency:vending_machine_large_light_gray",
+  "lightmanscurrency:vending_machine_large_lime",
+  "lightmanscurrency:vending_machine_large_magenta",
+  "lightmanscurrency:vending_machine_large_orange",
+  "lightmanscurrency:vending_machine_large_pink",
+  "lightmanscurrency:vending_machine_large_purple",
+  "lightmanscurrency:vending_machine_large_red",
+  "lightmanscurrency:vending_machine_large_yellow"
+ ]
+}

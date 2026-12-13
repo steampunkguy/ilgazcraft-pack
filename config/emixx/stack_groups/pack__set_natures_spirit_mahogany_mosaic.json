@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_natures_spirit_mahogany_mosaic",
+ "name": "Mahogany mosaic (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:mahogany_mosaic",
+  "natures_spirit:mahogany_mosaic_slab",
+  "natures_spirit:mahogany_mosaic_stairs"
+ ]
+}

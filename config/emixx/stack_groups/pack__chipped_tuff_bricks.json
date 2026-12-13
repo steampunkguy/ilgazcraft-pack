@@ -1,0 +1,23 @@
+{
+ "id": "pack:chipped_tuff_bricks",
+ "name": "Tuff bricks (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:cracked_disordered_tuff_bricks",
+  "chipped:cracked_tuff_bricks",
+  "chipped:edged_tuff_bricks",
+  "chipped:etched_tuff_bricks",
+  "chipped:layed_tuff_bricks",
+  "chipped:massive_tuff_bricks",
+  "chipped:offset_tuff_bricks",
+  "chipped:pillar_tuff_bricks",
+  "chipped:rounded_tuff_bricks",
+  "chipped:small_tuff_bricks",
+  "chipped:stacked_tuff_bricks",
+  "chipped:tiny_layered_tuff_bricks",
+  "chipped:tiny_tuff_bricks",
+  "chipped:tuff_bricks",
+  "chipped:vertical_disordered_tuff_bricks"
+ ]
+}

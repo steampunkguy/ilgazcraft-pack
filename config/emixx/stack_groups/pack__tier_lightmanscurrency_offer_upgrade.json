@@ -1,0 +1,14 @@
+{
+ "id": "pack:tier_lightmanscurrency_offer_upgrade",
+ "name": "Offer upgrade (lightmanscurrency)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "lightmanscurrency:offer_upgrade_1",
+  "lightmanscurrency:offer_upgrade_2",
+  "lightmanscurrency:offer_upgrade_3",
+  "lightmanscurrency:offer_upgrade_4",
+  "lightmanscurrency:offer_upgrade_5",
+  "lightmanscurrency:offer_upgrade_6"
+ ]
+}

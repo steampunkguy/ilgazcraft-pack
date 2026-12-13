@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_natures_spirit_fir",
+ "name": "Fir wood (natures_spirit)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "natures_spirit:fir_boat",
+  "natures_spirit:fir_button",
+  "natures_spirit:fir_chest_boat",
+  "natures_spirit:fir_door",
+  "natures_spirit:fir_fence",
+  "natures_spirit:fir_fence_gate",
+  "natures_spirit:fir_hanging_sign",
+  "natures_spirit:fir_leaves",
+  "natures_spirit:fir_log",
+  "natures_spirit:fir_planks",
+  "natures_spirit:fir_pressure_plate",
+  "natures_spirit:fir_sapling",
+  "natures_spirit:fir_sign",
+  "natures_spirit:fir_slab",
+  "natures_spirit:fir_stairs",
+  "natures_spirit:fir_trapdoor",
+  "natures_spirit:fir_wood",
+  "natures_spirit:stripped_fir_log",
+  "natures_spirit:stripped_fir_wood"
+ ]
+}

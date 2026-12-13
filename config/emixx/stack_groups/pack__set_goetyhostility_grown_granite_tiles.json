@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_grown_granite_tiles",
+ "name": "Grown granite tiles (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:grown_granite_tiles",
+  "goetyhostility:grown_granite_tiles_slab",
+  "goetyhostility:grown_granite_tiles_stairs",
+  "goetyhostility:grown_granite_tiles_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_legendary_monsters_cobbled_enderstone",
+ "name": "Cobbled enderstone (legendary_monsters)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "legendary_monsters:cobbled_enderstone",
+  "legendary_monsters:cobbled_enderstone_slab",
+  "legendary_monsters:cobbled_enderstone_stairs",
+  "legendary_monsters:cobbled_enderstone_wall"
+ ]
+}

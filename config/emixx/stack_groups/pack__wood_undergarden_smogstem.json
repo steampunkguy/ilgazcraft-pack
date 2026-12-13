@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_undergarden_smogstem",
+ "name": "Smogstem wood (undergarden)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "undergarden:smogstem_boat",
+  "undergarden:smogstem_button",
+  "undergarden:smogstem_chest_boat",
+  "undergarden:smogstem_door",
+  "undergarden:smogstem_fence",
+  "undergarden:smogstem_fence_gate",
+  "undergarden:smogstem_hanging_sign",
+  "undergarden:smogstem_leaves",
+  "undergarden:smogstem_log",
+  "undergarden:smogstem_planks",
+  "undergarden:smogstem_pressure_plate",
+  "undergarden:smogstem_sapling",
+  "undergarden:smogstem_sign",
+  "undergarden:smogstem_slab",
+  "undergarden:smogstem_stairs",
+  "undergarden:smogstem_trapdoor",
+  "undergarden:smogstem_wood",
+  "undergarden:stripped_smogstem_log",
+  "undergarden:stripped_smogstem_wood"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_minecraft_prismarine",
+ "name": "Prismarine (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:prismarine",
+  "minecraft:prismarine_brick_slab",
+  "minecraft:prismarine_brick_stairs",
+  "minecraft:prismarine_bricks",
+  "minecraft:prismarine_slab",
+  "minecraft:prismarine_stairs",
+  "minecraft:prismarine_wall"
+ ]
+}

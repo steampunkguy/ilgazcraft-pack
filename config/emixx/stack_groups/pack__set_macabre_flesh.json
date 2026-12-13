@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_macabre_flesh",
+ "name": "Flesh (macabre)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "macabre:flesh",
+  "macabre:flesh_slab",
+  "macabre:flesh_stairs"
+ ]
+}

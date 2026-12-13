@@ -1,0 +1,13 @@
+{
+ "id": "pack:dye_alexscaves_sweetish_fish_x_bucket",
+ "name": "Sweetish fish bucket (alexscaves)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "alexscaves:sweetish_fish_blue_bucket",
+  "alexscaves:sweetish_fish_green_bucket",
+  "alexscaves:sweetish_fish_pink_bucket",
+  "alexscaves:sweetish_fish_red_bucket",
+  "alexscaves:sweetish_fish_yellow_bucket"
+ ]
+}

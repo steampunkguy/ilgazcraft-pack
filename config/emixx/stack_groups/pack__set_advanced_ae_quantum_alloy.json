@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_advanced_ae_quantum_alloy",
+ "name": "Quantum alloy (advanced_ae)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "advanced_ae:quantum_alloy",
+  "advanced_ae:quantum_alloy_slab",
+  "advanced_ae:quantum_alloy_stairs",
+  "advanced_ae:quantum_alloy_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_minecraft_brick",
+ "name": "Brick (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:brick",
+  "minecraft:brick_slab",
+  "minecraft:brick_stairs",
+  "minecraft:brick_wall"
+ ]
+}

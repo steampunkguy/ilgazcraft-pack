@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_pladium_brick_small",
+ "name": "Pladium brick small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:pladium_brick_small",
+  "envirocore:pladium_brick_small_slab",
+  "envirocore:pladium_brick_small_stairs",
+  "envirocore:pladium_brick_small_wall"
+ ]
+}

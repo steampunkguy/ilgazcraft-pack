@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_minecraft_exposed_cut_copper",
+ "name": "Exposed cut copper (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:exposed_cut_copper",
+  "minecraft:exposed_cut_copper_slab",
+  "minecraft:exposed_cut_copper_stairs"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_red_stained_glass",
+ "name": "Red stained glass (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:circular_red_stained_glass",
+  "chipped:fancy_red_stained_glass",
+  "chipped:large_diamond_red_stained_glass",
+  "chipped:ornate_red_stained_glass",
+  "chipped:raster_red_stained_glass",
+  "chipped:small_red_stained_glass",
+  "chipped:square_red_stained_glass",
+  "chipped:tiled_red_stained_glass",
+  "chipped:vertical_stiped_red_stained_glass",
+  "chipped:woven_red_stained_glass"
+ ]
+}

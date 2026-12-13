@@ -1,0 +1,16 @@
+{
+ "id": "pack:tier_hbm_stamp_book_printing",
+ "name": "Stamp book printing (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:stamp_book_printing1",
+  "hbm:stamp_book_printing2",
+  "hbm:stamp_book_printing3",
+  "hbm:stamp_book_printing4",
+  "hbm:stamp_book_printing5",
+  "hbm:stamp_book_printing6",
+  "hbm:stamp_book_printing7",
+  "hbm:stamp_book_printing8"
+ ]
+}

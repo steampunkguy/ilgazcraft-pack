@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goety_cobbled_ominous_stone",
+ "name": "Cobbled ominous stone (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:cobbled_ominous_stone",
+  "goety:cobbled_ominous_stone_slab",
+  "goety:cobbled_ominous_stone_stairs",
+  "goety:cobbled_ominous_stone_wall"
+ ]
+}

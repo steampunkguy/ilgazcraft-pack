@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_blaze_quartz",
+ "name": "Blaze quartz (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:blaze_quartz",
+  "botania:blaze_quartz_pillar",
+  "botania:blaze_quartz_slab",
+  "botania:blaze_quartz_stairs",
+  "botania:chiseled_blaze_quartz"
+ ]
+}

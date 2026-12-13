@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_aether_x_cape",
+ "name": "Cape (aether)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "aether:blue_cape",
+  "aether:red_cape",
+  "aether:white_cape",
+  "aether:yellow_cape"
+ ]
+}

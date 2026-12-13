@@ -1,0 +1,23 @@
+{
+ "id": "pack:set_goety_siltstone",
+ "name": "Siltstone (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:chiseled_siltstone",
+  "goety:siltstone",
+  "goety:siltstone_brick_slab",
+  "goety:siltstone_brick_stairs",
+  "goety:siltstone_brick_wall",
+  "goety:siltstone_bricks",
+  "goety:siltstone_pillar",
+  "goety:siltstone_slab",
+  "goety:siltstone_stairs",
+  "goety:siltstone_tile_slab",
+  "goety:siltstone_tile_stairs",
+  "goety:siltstone_tile_wall",
+  "goety:siltstone_tiles",
+  "goety:siltstone_wall",
+  "goety:smooth_siltstone"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_minecraft_granite",
+ "name": "Granite (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:granite",
+  "minecraft:granite_slab",
+  "minecraft:granite_stairs",
+  "minecraft:granite_wall",
+  "minecraft:polished_granite"
+ ]
+}

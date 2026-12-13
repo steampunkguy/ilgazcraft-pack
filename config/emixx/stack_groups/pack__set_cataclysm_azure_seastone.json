@@ -1,0 +1,21 @@
+{
+ "id": "pack:set_cataclysm_azure_seastone",
+ "name": "Azure seastone (cataclysm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "cataclysm:azure_seastone",
+  "cataclysm:azure_seastone_brick_slab",
+  "cataclysm:azure_seastone_brick_stairs",
+  "cataclysm:azure_seastone_brick_wall",
+  "cataclysm:azure_seastone_bricks",
+  "cataclysm:azure_seastone_fence",
+  "cataclysm:azure_seastone_pillar",
+  "cataclysm:azure_seastone_slab",
+  "cataclysm:azure_seastone_stairs",
+  "cataclysm:azure_seastone_tiles",
+  "cataclysm:azure_seastone_wall",
+  "cataclysm:chiseled_azure_seastone",
+  "cataclysm:polished_azure_seastone"
+ ]
+}

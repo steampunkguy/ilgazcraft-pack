@@ -1,0 +1,21 @@
+{
+ "id": "pack:wood_tconstruct_bloodshroom",
+ "name": "Bloodshroom wood (tconstruct)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "tconstruct:bloodshroom_button",
+  "tconstruct:bloodshroom_door",
+  "tconstruct:bloodshroom_fence",
+  "tconstruct:bloodshroom_fence_gate",
+  "tconstruct:bloodshroom_hanging_sign",
+  "tconstruct:bloodshroom_log",
+  "tconstruct:bloodshroom_planks",
+  "tconstruct:bloodshroom_pressure_plate",
+  "tconstruct:bloodshroom_sign",
+  "tconstruct:bloodshroom_trapdoor",
+  "tconstruct:bloodshroom_wood",
+  "tconstruct:stripped_bloodshroom_log",
+  "tconstruct:stripped_bloodshroom_wood"
+ ]
+}

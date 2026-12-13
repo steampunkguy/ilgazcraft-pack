@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_yungscavebiomes_ancient_sandstone",
+ "name": "Ancient sandstone (yungscavebiomes)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "yungscavebiomes:ancient_sandstone",
+  "yungscavebiomes:ancient_sandstone_slab",
+  "yungscavebiomes:ancient_sandstone_stairs",
+  "yungscavebiomes:ancient_sandstone_wall",
+  "yungscavebiomes:chiseled_ancient_sandstone",
+  "yungscavebiomes:cut_ancient_sandstone",
+  "yungscavebiomes:smooth_ancient_sandstone"
+ ]
+}

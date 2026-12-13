@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_dndecor_cut_basalt",
+ "name": "Cut basalt (dndecor)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "dndecor:cut_basalt",
+  "dndecor:cut_basalt_brick_slab",
+  "dndecor:cut_basalt_brick_stairs",
+  "dndecor:cut_basalt_brick_wall",
+  "dndecor:cut_basalt_bricks",
+  "dndecor:cut_basalt_slab",
+  "dndecor:cut_basalt_stairs",
+  "dndecor:cut_basalt_wall",
+  "dndecor:polished_cut_basalt"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_alexscaves_galena",
+ "name": "Galena (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:galena",
+  "alexscaves:galena_brick_slab",
+  "alexscaves:galena_brick_stairs",
+  "alexscaves:galena_brick_wall",
+  "alexscaves:galena_bricks",
+  "alexscaves:galena_pillar",
+  "alexscaves:galena_slab",
+  "alexscaves:galena_stairs",
+  "alexscaves:galena_wall"
+ ]
+}

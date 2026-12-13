@@ -1,0 +1,18 @@
+{
+ "id": "pack:set_antarchy_tidestone",
+ "name": "Tidestone (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:chiseled_tidestone",
+  "antarchy:tidestone",
+  "antarchy:tidestone_brick_slab",
+  "antarchy:tidestone_brick_stairs",
+  "antarchy:tidestone_brick_wall",
+  "antarchy:tidestone_bricks",
+  "antarchy:tidestone_pillar",
+  "antarchy:tidestone_slab",
+  "antarchy:tidestone_stairs",
+  "antarchy:tidestone_wall"
+ ]
+}

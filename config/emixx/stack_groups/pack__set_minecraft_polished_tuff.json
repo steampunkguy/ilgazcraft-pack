@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_minecraft_polished_tuff",
+ "name": "Polished tuff (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:polished_tuff",
+  "minecraft:polished_tuff_slab",
+  "minecraft:polished_tuff_stairs",
+  "minecraft:polished_tuff_wall"
+ ]
+}

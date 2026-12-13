@@ -1,0 +1,24 @@
+{
+ "id": "pack:chipped_light_blue_concrete",
+ "name": "Light blue concrete (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bolted_light_blue_concrete",
+  "chipped:creeper_light_blue_concrete",
+  "chipped:grid_light_blue_concrete",
+  "chipped:grill_light_blue_concrete",
+  "chipped:hazard_light_blue_concrete",
+  "chipped:mosaic_light_blue_concrete",
+  "chipped:pegged_light_blue_concrete",
+  "chipped:railed_light_blue_concrete",
+  "chipped:reinforced_light_blue_concrete",
+  "chipped:rusted_light_blue_concrete",
+  "chipped:smooth_light_blue_concrete",
+  "chipped:stacked_light_blue_concrete",
+  "chipped:stop_light_blue_concrete",
+  "chipped:striped_light_blue_concrete",
+  "chipped:warning_light_blue_concrete",
+  "chipped:wired_light_blue_concrete"
+ ]
+}

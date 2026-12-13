@@ -1,0 +1,14 @@
+{
+ "id": "pack:dye_environmental_x_hibiscus",
+ "name": "Hibiscus (environmental)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "environmental:magenta_hibiscus",
+  "environmental:orange_hibiscus",
+  "environmental:pink_hibiscus",
+  "environmental:purple_hibiscus",
+  "environmental:red_hibiscus",
+  "environmental:yellow_hibiscus"
+ ]
+}

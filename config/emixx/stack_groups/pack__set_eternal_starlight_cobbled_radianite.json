@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_cobbled_radianite",
+ "name": "Cobbled radianite (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:cobbled_radianite",
+  "eternal_starlight:cobbled_radianite_slab",
+  "eternal_starlight:cobbled_radianite_stairs",
+  "eternal_starlight:cobbled_radianite_wall"
+ ]
+}

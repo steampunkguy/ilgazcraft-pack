@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_createdeco_x_zinc_lamp",
+ "name": "Zinc lamp (createdeco)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "createdeco:blue_zinc_lamp",
+  "createdeco:green_zinc_lamp",
+  "createdeco:red_zinc_lamp",
+  "createdeco:yellow_zinc_lamp"
+ ]
+}

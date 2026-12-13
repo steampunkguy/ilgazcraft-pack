@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_botania_shimmerrock",
+ "name": "Shimmerrock (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:shimmerrock",
+  "botania:shimmerrock_slab",
+  "botania:shimmerrock_stairs"
+ ]
+}

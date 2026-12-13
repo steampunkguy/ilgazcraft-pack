@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_litherite_brick_small",
+ "name": "Litherite brick small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:litherite_brick_small",
+  "envirocore:litherite_brick_small_slab",
+  "envirocore:litherite_brick_small_stairs",
+  "envirocore:litherite_brick_small_wall"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_malum_twisted_rock_tiles",
+ "name": "Twisted rock tiles (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:twisted_rock_tiles_slab",
+  "malum:twisted_rock_tiles_stairs",
+  "malum:twisted_rock_tiles_wall"
+ ]
+}

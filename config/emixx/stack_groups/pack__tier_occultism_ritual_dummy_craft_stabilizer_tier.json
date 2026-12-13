@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_occultism_ritual_dummy_craft_stabilizer_tier",
+ "name": "Ritual dummy craft stabilizer tier (occultism)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "occultism:ritual_dummy/craft_stabilizer_tier1",
+  "occultism:ritual_dummy/craft_stabilizer_tier2",
+  "occultism:ritual_dummy/craft_stabilizer_tier3",
+  "occultism:ritual_dummy/craft_stabilizer_tier4"
+ ]
+}

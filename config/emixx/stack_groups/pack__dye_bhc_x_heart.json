@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_bhc_x_heart",
+ "name": "Heart (bhc)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "bhc:blue_heart",
+  "bhc:green_heart",
+  "bhc:red_heart",
+  "bhc:yellow_heart"
+ ]
+}

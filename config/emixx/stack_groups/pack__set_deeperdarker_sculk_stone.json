@@ -1,0 +1,22 @@
+{
+ "id": "pack:set_deeperdarker_sculk_stone",
+ "name": "Sculk stone (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:chiseled_sculk_stone",
+  "deeperdarker:sculk_stone",
+  "deeperdarker:sculk_stone_brick_slab",
+  "deeperdarker:sculk_stone_brick_stairs",
+  "deeperdarker:sculk_stone_brick_wall",
+  "deeperdarker:sculk_stone_bricks",
+  "deeperdarker:sculk_stone_slab",
+  "deeperdarker:sculk_stone_stairs",
+  "deeperdarker:sculk_stone_tile_slab",
+  "deeperdarker:sculk_stone_tile_stairs",
+  "deeperdarker:sculk_stone_tile_wall",
+  "deeperdarker:sculk_stone_tiles",
+  "deeperdarker:sculk_stone_wall",
+  "deeperdarker:smooth_sculk_stone"
+ ]
+}

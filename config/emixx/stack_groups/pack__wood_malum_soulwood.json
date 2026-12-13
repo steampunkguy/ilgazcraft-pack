@@ -1,0 +1,19 @@
+{
+ "id": "pack:wood_malum_soulwood",
+ "name": "Soulwood wood (malum)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "malum:soulwood_beam",
+  "malum:soulwood_boat",
+  "malum:soulwood_chest_boat",
+  "malum:soulwood_door",
+  "malum:soulwood_leaves",
+  "malum:soulwood_log",
+  "malum:soulwood_planks",
+  "malum:soulwood_sapling",
+  "malum:soulwood_sign",
+  "malum:soulwood_trapdoor",
+  "malum:stripped_soulwood_log"
+ ]
+}

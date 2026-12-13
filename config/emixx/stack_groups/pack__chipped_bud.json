@@ -1,0 +1,11 @@
+{
+ "id": "pack:chipped_bud",
+ "name": "Bud (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:crimson_roots_bud",
+  "chipped:small_crimson_roots_bud",
+  "chipped:wilted_crimson_roots_bud"
+ ]
+}

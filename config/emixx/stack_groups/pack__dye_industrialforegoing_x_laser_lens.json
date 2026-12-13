@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_industrialforegoing_x_laser_lens",
+ "name": "Laser lens (industrialforegoing)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "industrialforegoing:black_laser_lens",
+  "industrialforegoing:blue_laser_lens",
+  "industrialforegoing:brown_laser_lens",
+  "industrialforegoing:cyan_laser_lens",
+  "industrialforegoing:gray_laser_lens",
+  "industrialforegoing:green_laser_lens",
+  "industrialforegoing:light_blue_laser_lens",
+  "industrialforegoing:light_gray_laser_lens",
+  "industrialforegoing:lime_laser_lens",
+  "industrialforegoing:magenta_laser_lens",
+  "industrialforegoing:orange_laser_lens",
+  "industrialforegoing:pink_laser_lens",
+  "industrialforegoing:purple_laser_lens",
+  "industrialforegoing:red_laser_lens",
+  "industrialforegoing:white_laser_lens",
+  "industrialforegoing:yellow_laser_lens"
+ ]
+}

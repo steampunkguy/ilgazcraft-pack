@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_botania_x_iridescent_grass",
+ "name": "Iridescent grass (botania)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "botania:black_iridescent_grass",
+  "botania:blue_iridescent_grass",
+  "botania:brown_iridescent_grass",
+  "botania:cyan_iridescent_grass",
+  "botania:gray_iridescent_grass",
+  "botania:green_iridescent_grass",
+  "botania:light_blue_iridescent_grass",
+  "botania:light_gray_iridescent_grass",
+  "botania:lime_iridescent_grass",
+  "botania:magenta_iridescent_grass",
+  "botania:orange_iridescent_grass",
+  "botania:pink_iridescent_grass",
+  "botania:purple_iridescent_grass",
+  "botania:red_iridescent_grass",
+  "botania:white_iridescent_grass",
+  "botania:yellow_iridescent_grass"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_create_polished_cut_crimsite",
+ "name": "Polished cut crimsite (create)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "create:polished_cut_crimsite_slab",
+  "create:polished_cut_crimsite_stairs",
+  "create:polished_cut_crimsite_wall"
+ ]
+}

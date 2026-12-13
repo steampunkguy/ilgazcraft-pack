@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_cut_twilight_sandstone",
+ "name": "Cut twilight sandstone (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:cut_twilight_sandstone",
+  "eternal_starlight:cut_twilight_sandstone_slab",
+  "eternal_starlight:cut_twilight_sandstone_stairs",
+  "eternal_starlight:cut_twilight_sandstone_wall"
+ ]
+}

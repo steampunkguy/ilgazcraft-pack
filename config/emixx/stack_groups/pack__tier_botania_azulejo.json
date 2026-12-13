@@ -1,0 +1,24 @@
+{
+ "id": "pack:tier_botania_azulejo",
+ "name": "Azulejo (botania)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "botania:azulejo_0",
+  "botania:azulejo_1",
+  "botania:azulejo_10",
+  "botania:azulejo_11",
+  "botania:azulejo_12",
+  "botania:azulejo_13",
+  "botania:azulejo_14",
+  "botania:azulejo_15",
+  "botania:azulejo_2",
+  "botania:azulejo_3",
+  "botania:azulejo_4",
+  "botania:azulejo_5",
+  "botania:azulejo_6",
+  "botania:azulejo_7",
+  "botania:azulejo_8",
+  "botania:azulejo_9"
+ ]
+}

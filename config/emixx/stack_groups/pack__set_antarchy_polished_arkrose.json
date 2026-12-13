@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_antarchy_polished_arkrose",
+ "name": "Polished arkrose (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:polished_arkrose_slab",
+  "antarchy:polished_arkrose_stairs",
+  "antarchy:polished_arkrose_wall"
+ ]
+}

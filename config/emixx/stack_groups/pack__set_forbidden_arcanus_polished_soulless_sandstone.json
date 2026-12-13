@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_forbidden_arcanus_polished_soulless_sandstone",
+ "name": "Polished soulless sandstone (forbidden_arcanus)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "forbidden_arcanus:polished_soulless_sandstone",
+  "forbidden_arcanus:polished_soulless_sandstone_slab",
+  "forbidden_arcanus:polished_soulless_sandstone_stairs"
+ ]
+}

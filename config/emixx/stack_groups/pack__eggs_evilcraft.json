@@ -1,0 +1,13 @@
+{
+ "id": "pack:eggs_evilcraft",
+ "name": "Spawn eggs (evilcraft)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "evilcraft:controlled_zombie_spawn_egg",
+  "evilcraft:netherfish_spawn_egg",
+  "evilcraft:poisonous_libelle_spawn_egg",
+  "evilcraft:vengeance_spirit_spawn_egg",
+  "evilcraft:werewolf_spawn_egg"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betterend_sandy_jadestone_bricks",
+ "name": "Sandy jadestone bricks (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:sandy_jadestone_bricks_slab",
+  "betterend:sandy_jadestone_bricks_stairs",
+  "betterend:sandy_jadestone_bricks_wall"
+ ]
+}

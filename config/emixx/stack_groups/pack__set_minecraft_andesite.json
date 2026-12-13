@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_minecraft_andesite",
+ "name": "Andesite (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:andesite",
+  "minecraft:andesite_slab",
+  "minecraft:andesite_stairs",
+  "minecraft:andesite_wall",
+  "minecraft:polished_andesite"
+ ]
+}

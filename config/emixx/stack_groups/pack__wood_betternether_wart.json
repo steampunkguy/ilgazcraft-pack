@@ -1,0 +1,24 @@
+{
+ "id": "pack:wood_betternether_wart",
+ "name": "Wart wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:wart_barrel",
+  "betternether:wart_boat",
+  "betternether:wart_bookshelf",
+  "betternether:wart_button",
+  "betternether:wart_chest",
+  "betternether:wart_chest_boat",
+  "betternether:wart_door",
+  "betternether:wart_fence",
+  "betternether:wart_hanging_sign",
+  "betternether:wart_ladder",
+  "betternether:wart_log",
+  "betternether:wart_planks",
+  "betternether:wart_sign",
+  "betternether:wart_slab",
+  "betternether:wart_stairs",
+  "betternether:wart_trapdoor"
+ ]
+}

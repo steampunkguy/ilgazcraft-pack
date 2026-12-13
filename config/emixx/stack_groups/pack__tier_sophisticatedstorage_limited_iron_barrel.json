@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_sophisticatedstorage_limited_iron_barrel",
+ "name": "Limited iron barrel (sophisticatedstorage)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "sophisticatedstorage:limited_iron_barrel_1",
+  "sophisticatedstorage:limited_iron_barrel_2",
+  "sophisticatedstorage:limited_iron_barrel_3",
+  "sophisticatedstorage:limited_iron_barrel_4"
+ ]
+}

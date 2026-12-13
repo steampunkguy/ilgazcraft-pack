@@ -1,0 +1,20 @@
+{
+ "id": "pack:eggs_illagerinvasion",
+ "name": "Spawn eggs (illagerinvasion)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "illagerinvasion:alchemist_spawn_egg",
+  "illagerinvasion:archivist_spawn_egg",
+  "illagerinvasion:basher_spawn_egg",
+  "illagerinvasion:firecaller_spawn_egg",
+  "illagerinvasion:illusioner_spawn_egg",
+  "illagerinvasion:inquisitor_spawn_egg",
+  "illagerinvasion:invoker_spawn_egg",
+  "illagerinvasion:marauder_spawn_egg",
+  "illagerinvasion:necromancer_spawn_egg",
+  "illagerinvasion:provoker_spawn_egg",
+  "illagerinvasion:sorcerer_spawn_egg",
+  "illagerinvasion:surrendered_spawn_egg"
+ ]
+}

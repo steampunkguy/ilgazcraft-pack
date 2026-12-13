@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_tconstruct_blazewood",
+ "name": "Blazewood (tconstruct)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tconstruct:blazewood",
+  "tconstruct:blazewood_fence",
+  "tconstruct:blazewood_slab",
+  "tconstruct:blazewood_stairs"
+ ]
+}

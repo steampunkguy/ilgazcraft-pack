@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_orange_iridescent",
+ "name": "Orange iridescent wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:orange_iridescent_leaves",
+  "botania:orange_iridescent_log",
+  "botania:orange_iridescent_planks",
+  "botania:orange_iridescent_slab",
+  "botania:orange_iridescent_stairs"
+ ]
+}

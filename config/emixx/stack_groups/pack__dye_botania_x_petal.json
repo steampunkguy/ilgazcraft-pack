@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_botania_x_petal",
+ "name": "Petal (botania)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "botania:black_petal",
+  "botania:blue_petal",
+  "botania:brown_petal",
+  "botania:cyan_petal",
+  "botania:gray_petal",
+  "botania:green_petal",
+  "botania:light_blue_petal",
+  "botania:light_gray_petal",
+  "botania:lime_petal",
+  "botania:magenta_petal",
+  "botania:orange_petal",
+  "botania:pink_petal",
+  "botania:purple_petal",
+  "botania:red_petal",
+  "botania:white_petal",
+  "botania:yellow_petal"
+ ]
+}

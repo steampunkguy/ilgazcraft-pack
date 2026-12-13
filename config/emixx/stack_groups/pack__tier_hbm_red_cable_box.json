@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_hbm_red_cable_box",
+ "name": "Red cable box (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:red_cable_box_0",
+  "hbm:red_cable_box_1",
+  "hbm:red_cable_box_2",
+  "hbm:red_cable_box_3",
+  "hbm:red_cable_box_4"
+ ]
+}

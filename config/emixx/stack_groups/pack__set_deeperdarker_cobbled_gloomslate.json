@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_deeperdarker_cobbled_gloomslate",
+ "name": "Cobbled gloomslate (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:cobbled_gloomslate",
+  "deeperdarker:cobbled_gloomslate_slab",
+  "deeperdarker:cobbled_gloomslate_stairs",
+  "deeperdarker:cobbled_gloomslate_wall"
+ ]
+}

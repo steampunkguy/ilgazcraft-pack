@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_atmospheric_yucca",
+ "name": "Yucca wood (atmospheric)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "atmospheric:stripped_yucca_log",
+  "atmospheric:stripped_yucca_wood",
+  "atmospheric:yucca_boat",
+  "atmospheric:yucca_bookshelf",
+  "atmospheric:yucca_button",
+  "atmospheric:yucca_chest",
+  "atmospheric:yucca_chest_boat",
+  "atmospheric:yucca_door",
+  "atmospheric:yucca_fence",
+  "atmospheric:yucca_fence_gate",
+  "atmospheric:yucca_hanging_sign",
+  "atmospheric:yucca_ladder",
+  "atmospheric:yucca_leaves",
+  "atmospheric:yucca_log",
+  "atmospheric:yucca_planks",
+  "atmospheric:yucca_pressure_plate",
+  "atmospheric:yucca_sapling",
+  "atmospheric:yucca_sign",
+  "atmospheric:yucca_slab",
+  "atmospheric:yucca_stairs",
+  "atmospheric:yucca_trapdoor",
+  "atmospheric:yucca_wood"
+ ]
+}

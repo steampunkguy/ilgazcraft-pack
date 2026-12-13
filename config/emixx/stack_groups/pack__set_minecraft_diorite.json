@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_minecraft_diorite",
+ "name": "Diorite (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:diorite",
+  "minecraft:diorite_slab",
+  "minecraft:diorite_stairs",
+  "minecraft:diorite_wall",
+  "minecraft:polished_diorite"
+ ]
+}

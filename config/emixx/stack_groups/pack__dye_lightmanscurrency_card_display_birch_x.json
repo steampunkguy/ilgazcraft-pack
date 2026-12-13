@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_birch_x",
+ "name": "Card display birch (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_birch_black",
+  "lightmanscurrency:card_display_birch_blue",
+  "lightmanscurrency:card_display_birch_brown",
+  "lightmanscurrency:card_display_birch_cyan",
+  "lightmanscurrency:card_display_birch_gray",
+  "lightmanscurrency:card_display_birch_green",
+  "lightmanscurrency:card_display_birch_light_blue",
+  "lightmanscurrency:card_display_birch_light_gray",
+  "lightmanscurrency:card_display_birch_lime",
+  "lightmanscurrency:card_display_birch_magenta",
+  "lightmanscurrency:card_display_birch_orange",
+  "lightmanscurrency:card_display_birch_pink",
+  "lightmanscurrency:card_display_birch_purple",
+  "lightmanscurrency:card_display_birch_white",
+  "lightmanscurrency:card_display_birch_yellow"
+ ]
+}

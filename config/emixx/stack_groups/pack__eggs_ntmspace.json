@@ -1,0 +1,20 @@
+{
+ "id": "pack:eggs_ntmspace",
+ "name": "Spawn eggs (ntmspace)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "ntmspace:entity_bfa_spawn_egg",
+  "ntmspace:entity_depthsquid_spawn_egg",
+  "ntmspace:entity_meme_ufo_spawn_egg",
+  "ntmspace:entity_micro_ufo_spawn_egg",
+  "ntmspace:entity_mob_flesh_creeper_spawn_egg",
+  "ntmspace:entity_moon_cow_spawn_egg",
+  "ntmspace:entity_scrapfish_spawn_egg",
+  "ntmspace:entity_scutterfish_spawn_egg",
+  "ntmspace:entity_scuttlecrab_spawn_egg",
+  "ntmspace:entity_siftereel_spawn_egg",
+  "ntmspace:entity_tankbot_spawn_egg",
+  "ntmspace:entity_war_behemoth_spawn_egg"
+ ]
+}

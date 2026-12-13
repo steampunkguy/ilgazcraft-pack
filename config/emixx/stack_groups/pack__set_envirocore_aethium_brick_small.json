@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_aethium_brick_small",
+ "name": "Aethium brick small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:aethium_brick_small",
+  "envirocore:aethium_brick_small_slab",
+  "envirocore:aethium_brick_small_stairs",
+  "envirocore:aethium_brick_small_wall"
+ ]
+}

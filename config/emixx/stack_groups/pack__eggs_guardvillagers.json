@@ -1,0 +1,10 @@
+{
+ "id": "pack:eggs_guardvillagers",
+ "name": "Spawn eggs (guardvillagers)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "guardvillagers:guard_spawn_egg",
+  "guardvillagers:illusioner_spawn_egg"
+ ]
+}

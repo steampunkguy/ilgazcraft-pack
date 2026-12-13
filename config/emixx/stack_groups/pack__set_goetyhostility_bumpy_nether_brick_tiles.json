@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_bumpy_nether_brick_tiles",
+ "name": "Bumpy nether brick tiles (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:bumpy_nether_brick_tiles",
+  "goetyhostility:bumpy_nether_brick_tiles_slab",
+  "goetyhostility:bumpy_nether_brick_tiles_stairs",
+  "goetyhostility:bumpy_nether_brick_tiles_wall"
+ ]
+}

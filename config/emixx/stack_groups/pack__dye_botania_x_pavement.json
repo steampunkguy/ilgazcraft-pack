@@ -1,0 +1,14 @@
+{
+ "id": "pack:dye_botania_x_pavement",
+ "name": "Pavement (botania)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "botania:black_pavement",
+  "botania:blue_pavement",
+  "botania:green_pavement",
+  "botania:red_pavement",
+  "botania:white_pavement",
+  "botania:yellow_pavement"
+ ]
+}

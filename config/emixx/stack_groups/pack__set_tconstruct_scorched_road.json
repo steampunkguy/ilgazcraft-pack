@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_tconstruct_scorched_road",
+ "name": "Scorched road (tconstruct)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tconstruct:scorched_road",
+  "tconstruct:scorched_road_slab",
+  "tconstruct:scorched_road_stairs"
+ ]
+}

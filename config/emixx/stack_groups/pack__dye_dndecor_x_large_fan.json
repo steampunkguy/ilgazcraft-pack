@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_dndecor_x_large_fan",
+ "name": "Large fan (dndecor)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "dndecor:black_large_fan",
+  "dndecor:blue_large_fan",
+  "dndecor:brown_large_fan",
+  "dndecor:cyan_large_fan",
+  "dndecor:gray_large_fan",
+  "dndecor:green_large_fan",
+  "dndecor:light_blue_large_fan",
+  "dndecor:light_gray_large_fan",
+  "dndecor:lime_large_fan",
+  "dndecor:magenta_large_fan",
+  "dndecor:orange_large_fan",
+  "dndecor:pink_large_fan",
+  "dndecor:purple_large_fan",
+  "dndecor:red_large_fan",
+  "dndecor:white_large_fan",
+  "dndecor:yellow_large_fan"
+ ]
+}

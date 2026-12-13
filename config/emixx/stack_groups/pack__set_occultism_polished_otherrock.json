@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_occultism_polished_otherrock",
+ "name": "Polished otherrock (occultism)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "occultism:polished_otherrock_slab",
+  "occultism:polished_otherrock_stairs",
+  "occultism:polished_otherrock_wall"
+ ]
+}

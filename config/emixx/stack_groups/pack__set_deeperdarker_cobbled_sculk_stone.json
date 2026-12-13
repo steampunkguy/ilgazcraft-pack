@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_deeperdarker_cobbled_sculk_stone",
+ "name": "Cobbled sculk stone (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:cobbled_sculk_stone",
+  "deeperdarker:cobbled_sculk_stone_slab",
+  "deeperdarker:cobbled_sculk_stone_stairs",
+  "deeperdarker:cobbled_sculk_stone_wall"
+ ]
+}

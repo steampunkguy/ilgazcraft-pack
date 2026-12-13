@@ -1,0 +1,21 @@
+{
+ "id": "pack:wood_macabre_wasted",
+ "name": "Wasted wood (macabre)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "macabre:wasted_bookshelf",
+  "macabre:wasted_button",
+  "macabre:wasted_door",
+  "macabre:wasted_fence",
+  "macabre:wasted_fence_gate",
+  "macabre:wasted_leaves",
+  "macabre:wasted_log",
+  "macabre:wasted_planks",
+  "macabre:wasted_pressure_plate",
+  "macabre:wasted_slab",
+  "macabre:wasted_stairs",
+  "macabre:wasted_trapdoor",
+  "macabre:wasted_wood"
+ ]
+}

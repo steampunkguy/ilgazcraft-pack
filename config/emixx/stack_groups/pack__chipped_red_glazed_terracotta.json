@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_red_glazed_terracotta",
+ "name": "Red glazed terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:decorated_red_glazed_terracotta",
+  "chipped:hexagonical_red_glazed_terracotta",
+  "chipped:minimized_red_glazed_terracotta",
+  "chipped:paved_red_glazed_terracotta",
+  "chipped:shrunken_red_glazed_terracotta",
+  "chipped:starry_red_glazed_terracotta",
+  "chipped:waved_red_glazed_terracotta"
+ ]
+}

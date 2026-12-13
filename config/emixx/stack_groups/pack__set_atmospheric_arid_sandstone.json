@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_atmospheric_arid_sandstone",
+ "name": "Arid sandstone (atmospheric)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "atmospheric:arid_sandstone",
+  "atmospheric:arid_sandstone_slab",
+  "atmospheric:arid_sandstone_stairs",
+  "atmospheric:arid_sandstone_wall",
+  "atmospheric:chiseled_arid_sandstone",
+  "atmospheric:cut_arid_sandstone",
+  "atmospheric:smooth_arid_sandstone"
+ ]
+}

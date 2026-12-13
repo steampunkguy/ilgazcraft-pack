@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_betterend_end_stone_brick_weathered",
+ "name": "End stone brick weathered (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:end_stone_brick_weathered",
+  "betterend:end_stone_brick_weathered_slab",
+  "betterend:end_stone_brick_weathered_stairs",
+  "betterend:end_stone_brick_weathered_wall"
+ ]
+}

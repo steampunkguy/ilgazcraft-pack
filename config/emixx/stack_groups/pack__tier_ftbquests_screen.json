@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_ftbquests_screen",
+ "name": "Screen (ftbquests)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "ftbquests:screen_1",
+  "ftbquests:screen_3",
+  "ftbquests:screen_5",
+  "ftbquests:screen_7"
+ ]
+}

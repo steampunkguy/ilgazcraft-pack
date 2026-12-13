@@ -1,0 +1,21 @@
+{
+ "id": "pack:set_natures_spirit_chert",
+ "name": "Chert (natures_spirit)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "natures_spirit:chert",
+  "natures_spirit:chert_brick_slab",
+  "natures_spirit:chert_brick_stairs",
+  "natures_spirit:chert_brick_wall",
+  "natures_spirit:chert_bricks",
+  "natures_spirit:chert_slab",
+  "natures_spirit:chert_stairs",
+  "natures_spirit:chert_tile_slab",
+  "natures_spirit:chert_tile_stairs",
+  "natures_spirit:chert_tile_wall",
+  "natures_spirit:chert_tiles",
+  "natures_spirit:chiseled_chert",
+  "natures_spirit:polished_chert"
+ ]
+}

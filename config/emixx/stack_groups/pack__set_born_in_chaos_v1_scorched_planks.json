@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_born_in_chaos_v1_scorched_planks",
+ "name": "Scorched planks (born_in_chaos_v1)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "born_in_chaos_v1:scorched_planks_button",
+  "born_in_chaos_v1:scorched_planks_fence",
+  "born_in_chaos_v1:scorched_planks_fence_gate",
+  "born_in_chaos_v1:scorched_planks_slab",
+  "born_in_chaos_v1:scorched_planks_stairs"
+ ]
+}

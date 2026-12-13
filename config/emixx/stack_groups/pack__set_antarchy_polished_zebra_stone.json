@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_antarchy_polished_zebra_stone",
+ "name": "Polished zebra stone (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:polished_zebra_stone",
+  "antarchy:polished_zebra_stone_slab",
+  "antarchy:polished_zebra_stone_stairs",
+  "antarchy:polished_zebra_stone_wall"
+ ]
+}

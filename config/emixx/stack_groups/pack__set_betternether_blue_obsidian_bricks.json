@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betternether_blue_obsidian_bricks",
+ "name": "Blue obsidian bricks (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:blue_obsidian_bricks",
+  "betternether:blue_obsidian_bricks_slab",
+  "betternether:blue_obsidian_bricks_stairs"
+ ]
+}

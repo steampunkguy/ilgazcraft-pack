@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_iceandfire_tide_x_boots",
+ "name": "Tide boots (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:tide_blue_boots",
+  "iceandfire:tide_green_boots",
+  "iceandfire:tide_purple_boots",
+  "iceandfire:tide_red_boots"
+ ]
+}

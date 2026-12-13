@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_erodium_brick_small",
+ "name": "Erodium brick small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:erodium_brick_small",
+  "envirocore:erodium_brick_small_slab",
+  "envirocore:erodium_brick_small_stairs",
+  "envirocore:erodium_brick_small_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_cobbled_grimstone",
+ "name": "Cobbled grimstone (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:cobbled_grimstone",
+  "eternal_starlight:cobbled_grimstone_slab",
+  "eternal_starlight:cobbled_grimstone_stairs",
+  "eternal_starlight:cobbled_grimstone_wall"
+ ]
+}

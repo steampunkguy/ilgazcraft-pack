@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_alexscaves_smooth_limestone",
+ "name": "Smooth limestone (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:smooth_limestone_slab",
+  "alexscaves:smooth_limestone_stairs",
+  "alexscaves:smooth_limestone_wall"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_botania_metamorphic_mesa_bricks",
+ "name": "Metamorphic mesa bricks (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:chiseled_metamorphic_mesa_bricks",
+  "botania:metamorphic_mesa_bricks",
+  "botania:metamorphic_mesa_bricks_slab",
+  "botania:metamorphic_mesa_bricks_stairs",
+  "botania:metamorphic_mesa_bricks_wall"
+ ]
+}

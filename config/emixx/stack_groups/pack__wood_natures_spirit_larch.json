@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_natures_spirit_larch",
+ "name": "Larch wood (natures_spirit)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "natures_spirit:larch_boat",
+  "natures_spirit:larch_button",
+  "natures_spirit:larch_chest_boat",
+  "natures_spirit:larch_door",
+  "natures_spirit:larch_fence",
+  "natures_spirit:larch_fence_gate",
+  "natures_spirit:larch_hanging_sign",
+  "natures_spirit:larch_leaves",
+  "natures_spirit:larch_log",
+  "natures_spirit:larch_planks",
+  "natures_spirit:larch_pressure_plate",
+  "natures_spirit:larch_sapling",
+  "natures_spirit:larch_sign",
+  "natures_spirit:larch_slab",
+  "natures_spirit:larch_stairs",
+  "natures_spirit:larch_trapdoor",
+  "natures_spirit:larch_wood",
+  "natures_spirit:stripped_larch_log",
+  "natures_spirit:stripped_larch_wood"
+ ]
+}

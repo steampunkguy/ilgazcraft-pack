@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_waxed_copper_block",
+ "name": "Waxed copper block (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:ancient_waxed_copper_block",
+  "chipped:chipped_waxed_copper_block",
+  "chipped:embossed_waxed_copper_block",
+  "chipped:engraved_waxed_copper_block",
+  "chipped:layered_waxed_copper_block",
+  "chipped:plated_waxed_copper_block",
+  "chipped:pressed_waxed_copper_block",
+  "chipped:reinforced_waxed_copper_block",
+  "chipped:sheet_waxed_copper_block",
+  "chipped:shuttered_waxed_copper_block",
+  "chipped:stacked_waxed_copper_block"
+ ]
+}

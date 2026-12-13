@@ -1,0 +1,22 @@
+{
+ "id": "pack:set_eternal_starlight_grimstone",
+ "name": "Grimstone (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:chiseled_grimstone",
+  "eternal_starlight:grimstone",
+  "eternal_starlight:grimstone_brick_slab",
+  "eternal_starlight:grimstone_brick_stairs",
+  "eternal_starlight:grimstone_brick_wall",
+  "eternal_starlight:grimstone_bricks",
+  "eternal_starlight:grimstone_slab",
+  "eternal_starlight:grimstone_stairs",
+  "eternal_starlight:grimstone_tile_slab",
+  "eternal_starlight:grimstone_tile_stairs",
+  "eternal_starlight:grimstone_tile_wall",
+  "eternal_starlight:grimstone_tiles",
+  "eternal_starlight:grimstone_wall",
+  "eternal_starlight:polished_grimstone"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_antarchy_hoverboard_x",
+ "name": "Hoverboard (antarchy)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "antarchy:hoverboard_black",
+  "antarchy:hoverboard_blue",
+  "antarchy:hoverboard_brown",
+  "antarchy:hoverboard_cyan",
+  "antarchy:hoverboard_gray",
+  "antarchy:hoverboard_green",
+  "antarchy:hoverboard_light_blue",
+  "antarchy:hoverboard_light_gray",
+  "antarchy:hoverboard_lime",
+  "antarchy:hoverboard_magenta",
+  "antarchy:hoverboard_orange",
+  "antarchy:hoverboard_pink",
+  "antarchy:hoverboard_purple",
+  "antarchy:hoverboard_red",
+  "antarchy:hoverboard_white",
+  "antarchy:hoverboard_yellow"
+ ]
+}

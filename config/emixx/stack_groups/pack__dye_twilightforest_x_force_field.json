@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_twilightforest_x_force_field",
+ "name": "Force field (twilightforest)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "twilightforest:blue_force_field",
+  "twilightforest:green_force_field",
+  "twilightforest:orange_force_field",
+  "twilightforest:pink_force_field"
+ ]
+}

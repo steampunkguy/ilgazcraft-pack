@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goetyhostility_broken_nether_brick_tiles",
+ "name": "Broken nether brick tiles (goetyhostility)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goetyhostility:broken_nether_brick_tiles",
+  "goetyhostility:broken_nether_brick_tiles_slab",
+  "goetyhostility:broken_nether_brick_tiles_stairs",
+  "goetyhostility:broken_nether_brick_tiles_wall"
+ ]
+}

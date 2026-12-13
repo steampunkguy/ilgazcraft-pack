@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_envirocore_aethium_cobble",
+ "name": "Aethium cobble (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:aethium_cobble",
+  "envirocore:aethium_cobble_slab",
+  "envirocore:aethium_cobble_stairs",
+  "envirocore:aethium_cobble_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_supplementaries_ash_bricks",
+ "name": "Ash bricks (supplementaries)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "supplementaries:ash_bricks",
+  "supplementaries:ash_bricks_slab",
+  "supplementaries:ash_bricks_stairs",
+  "supplementaries:ash_bricks_wall"
+ ]
+}

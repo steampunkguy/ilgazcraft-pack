@@ -1,0 +1,15 @@
+{
+ "id": "pack:dye_iceandfire_dragonscale_x",
+ "name": "Dragonscale (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:dragonscale_black",
+  "iceandfire:dragonscale_blue",
+  "iceandfire:dragonscale_gray",
+  "iceandfire:dragonscale_green",
+  "iceandfire:dragonscale_red",
+  "iceandfire:dragonscale_silver",
+  "iceandfire:dragonscale_white"
+ ]
+}

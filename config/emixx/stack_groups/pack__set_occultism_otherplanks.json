@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_occultism_otherplanks",
+ "name": "Otherplanks (occultism)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "occultism:otherplanks",
+  "occultism:otherplanks_button",
+  "occultism:otherplanks_fence",
+  "occultism:otherplanks_fence_gate",
+  "occultism:otherplanks_pressure_plate",
+  "occultism:otherplanks_slab",
+  "occultism:otherplanks_stairs"
+ ]
+}

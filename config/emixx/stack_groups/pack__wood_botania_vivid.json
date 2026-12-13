@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_vivid",
+ "name": "Vivid wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:vivid_leaves",
+  "botania:vivid_log",
+  "botania:vivid_planks",
+  "botania:vivid_slab",
+  "botania:vivid_stairs"
+ ]
+}

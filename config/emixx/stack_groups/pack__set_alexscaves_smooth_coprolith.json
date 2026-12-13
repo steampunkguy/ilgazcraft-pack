@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_alexscaves_smooth_coprolith",
+ "name": "Smooth coprolith (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:smooth_coprolith_slab",
+  "alexscaves:smooth_coprolith_stairs",
+  "alexscaves:smooth_coprolith_wall"
+ ]
+}

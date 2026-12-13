@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_brown_stained_glass_pane",
+ "name": "Brown stained glass pane (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:circular_brown_stained_glass_pane",
+  "chipped:fancy_brown_stained_glass_pane",
+  "chipped:large_diamond_brown_stained_glass_pane",
+  "chipped:ornate_brown_stained_glass_pane",
+  "chipped:raster_brown_stained_glass_pane",
+  "chipped:small_brown_stained_glass_pane",
+  "chipped:square_brown_stained_glass_pane",
+  "chipped:tiled_brown_stained_glass_pane",
+  "chipped:vertical_stiped_brown_stained_glass_pane",
+  "chipped:woven_brown_stained_glass_pane"
+ ]
+}

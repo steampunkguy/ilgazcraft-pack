@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_betternether_cincinnasite",
+ "name": "Cincinnasite (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:cincinnasite",
+  "betternether:cincinnasite_bricks",
+  "betternether:cincinnasite_button",
+  "betternether:cincinnasite_pillar",
+  "betternether:cincinnasite_slab",
+  "betternether:cincinnasite_stairs",
+  "betternether:cincinnasite_wall"
+ ]
+}

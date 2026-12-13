@@ -1,0 +1,15 @@
+{
+ "id": "pack:dye_iceandfire_armor_x_chestplate",
+ "name": "Armor chestplate (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:armor_black_chestplate",
+  "iceandfire:armor_blue_chestplate",
+  "iceandfire:armor_gray_chestplate",
+  "iceandfire:armor_green_chestplate",
+  "iceandfire:armor_red_chestplate",
+  "iceandfire:armor_silver_chestplate",
+  "iceandfire:armor_white_chestplate"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_createdeco_x_placard",
+ "name": "Placard (createdeco)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "createdeco:black_placard",
+  "createdeco:blue_placard",
+  "createdeco:brown_placard",
+  "createdeco:cyan_placard",
+  "createdeco:gray_placard",
+  "createdeco:green_placard",
+  "createdeco:light_blue_placard",
+  "createdeco:light_gray_placard",
+  "createdeco:lime_placard",
+  "createdeco:magenta_placard",
+  "createdeco:orange_placard",
+  "createdeco:pink_placard",
+  "createdeco:purple_placard",
+  "createdeco:red_placard",
+  "createdeco:yellow_placard"
+ ]
+}

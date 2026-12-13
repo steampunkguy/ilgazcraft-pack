@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_undergarden_polished_depthrock",
+ "name": "Polished depthrock (undergarden)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "undergarden:polished_depthrock_slab",
+  "undergarden:polished_depthrock_stairs",
+  "undergarden:polished_depthrock_wall"
+ ]
+}

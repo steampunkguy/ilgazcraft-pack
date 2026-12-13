@@ -1,0 +1,11 @@
+{
+ "id": "pack:eggs_tconstruct",
+ "name": "Spawn eggs (tconstruct)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "tconstruct:ender_slime_spawn_egg",
+  "tconstruct:sky_slime_spawn_egg",
+  "tconstruct:terracube_spawn_egg"
+ ]
+}

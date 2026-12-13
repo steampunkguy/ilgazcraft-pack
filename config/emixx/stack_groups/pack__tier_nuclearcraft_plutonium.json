@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_nuclearcraft_plutonium",
+ "name": "Plutonium (nuclearcraft)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "nuclearcraft:plutonium_238",
+  "nuclearcraft:plutonium_239",
+  "nuclearcraft:plutonium_241",
+  "nuclearcraft:plutonium_242"
+ ]
+}

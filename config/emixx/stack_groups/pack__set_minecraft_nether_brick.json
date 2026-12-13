@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_minecraft_nether_brick",
+ "name": "Nether brick (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:nether_brick",
+  "minecraft:nether_brick_fence",
+  "minecraft:nether_brick_slab",
+  "minecraft:nether_brick_stairs",
+  "minecraft:nether_brick_wall"
+ ]
+}

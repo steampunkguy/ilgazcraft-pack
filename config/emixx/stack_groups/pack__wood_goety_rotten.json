@@ -1,0 +1,29 @@
+{
+ "id": "pack:wood_goety_rotten",
+ "name": "Rotten wood (goety)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "goety:rotten_boat",
+  "goety:rotten_bookshelf",
+  "goety:rotten_button",
+  "goety:rotten_chest",
+  "goety:rotten_chest_boat",
+  "goety:rotten_door",
+  "goety:rotten_fence",
+  "goety:rotten_fence_gate",
+  "goety:rotten_hanging_sign",
+  "goety:rotten_leaves",
+  "goety:rotten_log",
+  "goety:rotten_planks",
+  "goety:rotten_pressure_plate",
+  "goety:rotten_sapling",
+  "goety:rotten_sign",
+  "goety:rotten_slab",
+  "goety:rotten_stairs",
+  "goety:rotten_trapdoor",
+  "goety:rotten_wood",
+  "goety:stripped_rotten_log",
+  "goety:stripped_rotten_wood"
+ ]
+}

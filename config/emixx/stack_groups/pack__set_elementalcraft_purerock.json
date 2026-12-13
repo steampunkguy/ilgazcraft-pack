@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_elementalcraft_purerock",
+ "name": "Purerock (elementalcraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "elementalcraft:purerock",
+  "elementalcraft:purerock_slab",
+  "elementalcraft:purerock_stairs",
+  "elementalcraft:purerock_wall"
+ ]
+}

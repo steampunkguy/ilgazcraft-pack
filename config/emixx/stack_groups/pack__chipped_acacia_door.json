@@ -1,0 +1,27 @@
+{
+ "id": "pack:chipped_acacia_door",
+ "name": "Acacia door (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:beach_acacia_door",
+  "chipped:boarded_acacia_door",
+  "chipped:dual_paneled_acacia_door",
+  "chipped:fortified_acacia_door",
+  "chipped:gated_acacia_door",
+  "chipped:glass_acacia_door",
+  "chipped:heavy_acacia_door",
+  "chipped:overgrown_acacia_door",
+  "chipped:paneled_acacia_door",
+  "chipped:paper_acacia_door",
+  "chipped:pressed_acacia_door",
+  "chipped:screen_acacia_door",
+  "chipped:secret_acacia_door",
+  "chipped:shack_acacia_door",
+  "chipped:sliding_acacia_door",
+  "chipped:supported_acacia_door",
+  "chipped:tile_windowed_acacia_door",
+  "chipped:tiled_acacia_door",
+  "chipped:windowed_acacia_door"
+ ]
+}

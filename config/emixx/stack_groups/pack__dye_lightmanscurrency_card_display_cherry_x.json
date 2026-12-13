@@ -1,0 +1,23 @@
+{
+ "id": "pack:dye_lightmanscurrency_card_display_cherry_x",
+ "name": "Card display cherry (lightmanscurrency)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "lightmanscurrency:card_display_cherry_black",
+  "lightmanscurrency:card_display_cherry_blue",
+  "lightmanscurrency:card_display_cherry_brown",
+  "lightmanscurrency:card_display_cherry_cyan",
+  "lightmanscurrency:card_display_cherry_gray",
+  "lightmanscurrency:card_display_cherry_green",
+  "lightmanscurrency:card_display_cherry_light_blue",
+  "lightmanscurrency:card_display_cherry_light_gray",
+  "lightmanscurrency:card_display_cherry_lime",
+  "lightmanscurrency:card_display_cherry_magenta",
+  "lightmanscurrency:card_display_cherry_orange",
+  "lightmanscurrency:card_display_cherry_pink",
+  "lightmanscurrency:card_display_cherry_purple",
+  "lightmanscurrency:card_display_cherry_white",
+  "lightmanscurrency:card_display_cherry_yellow"
+ ]
+}

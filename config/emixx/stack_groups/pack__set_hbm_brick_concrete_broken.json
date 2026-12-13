@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_hbm_brick_concrete_broken",
+ "name": "Brick concrete broken (hbm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "hbm:brick_concrete_broken",
+  "hbm:brick_concrete_broken_slab",
+  "hbm:brick_concrete_broken_stairs"
+ ]
+}

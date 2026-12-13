@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_nuclearcraft_uranium",
+ "name": "Uranium (nuclearcraft)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "nuclearcraft:uranium_233",
+  "nuclearcraft:uranium_234",
+  "nuclearcraft:uranium_235",
+  "nuclearcraft:uranium_238"
+ ]
+}

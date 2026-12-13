@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_elementalcraft_whiterock",
+ "name": "Whiterock (elementalcraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "elementalcraft:whiterock",
+  "elementalcraft:whiterock_brick_slab",
+  "elementalcraft:whiterock_brick_stairs",
+  "elementalcraft:whiterock_brick_wall",
+  "elementalcraft:whiterock_fence",
+  "elementalcraft:whiterock_mossy",
+  "elementalcraft:whiterock_slab",
+  "elementalcraft:whiterock_stairs",
+  "elementalcraft:whiterock_wall"
+ ]
+}

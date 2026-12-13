@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_eternal_starlight_lunar_mosaic",
+ "name": "Lunar mosaic (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:lunar_mosaic",
+  "eternal_starlight:lunar_mosaic_fence",
+  "eternal_starlight:lunar_mosaic_fence_gate",
+  "eternal_starlight:lunar_mosaic_slab",
+  "eternal_starlight:lunar_mosaic_stairs"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_tconstruct_seared_bricks",
+ "name": "Seared bricks (tconstruct)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tconstruct:seared_bricks",
+  "tconstruct:seared_bricks_slab",
+  "tconstruct:seared_bricks_stairs",
+  "tconstruct:seared_bricks_wall"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_eternal_starlight_molten_stellagmite",
+ "name": "Molten stellagmite (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:molten_stellagmite",
+  "eternal_starlight:molten_stellagmite_slab",
+  "eternal_starlight:molten_stellagmite_stairs",
+  "eternal_starlight:molten_stellagmite_wall"
+ ]
+}

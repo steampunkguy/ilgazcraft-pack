@@ -1,0 +1,26 @@
+{
+ "id": "pack:chipped_crate",
+ "name": "Crate (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:acacia_crate",
+  "chipped:birch_crate",
+  "chipped:crimson_crate",
+  "chipped:dark_oak_crate",
+  "chipped:jungle_crate",
+  "chipped:mangrove_crate",
+  "chipped:oak_crate",
+  "chipped:reinforced_acacia_crate",
+  "chipped:reinforced_birch_crate",
+  "chipped:reinforced_crimson_crate",
+  "chipped:reinforced_dark_oak_crate",
+  "chipped:reinforced_jungle_crate",
+  "chipped:reinforced_mangrove_crate",
+  "chipped:reinforced_oak_crate",
+  "chipped:reinforced_spruce_crate",
+  "chipped:reinforced_warped_crate",
+  "chipped:spruce_crate",
+  "chipped:warped_crate"
+ ]
+}

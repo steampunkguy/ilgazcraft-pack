@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_eidolon_repraised_elder_masonry",
+ "name": "Elder masonry (eidolon_repraised)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eidolon_repraised:elder_masonry",
+  "eidolon_repraised:elder_masonry_slab",
+  "eidolon_repraised:elder_masonry_stairs"
+ ]
+}

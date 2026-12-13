@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_envirocore_kyronite_tile_small",
+ "name": "Kyronite tile small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:kyronite_tile_small",
+  "envirocore:kyronite_tile_small_slab",
+  "envirocore:kyronite_tile_small_stairs"
+ ]
+}

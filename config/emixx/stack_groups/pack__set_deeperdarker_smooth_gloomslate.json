@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_deeperdarker_smooth_gloomslate",
+ "name": "Smooth gloomslate (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:smooth_gloomslate_slab",
+  "deeperdarker:smooth_gloomslate_stairs",
+  "deeperdarker:smooth_gloomslate_wall"
+ ]
+}

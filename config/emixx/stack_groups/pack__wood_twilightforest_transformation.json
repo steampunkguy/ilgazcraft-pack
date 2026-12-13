@@ -1,0 +1,28 @@
+{
+ "id": "pack:wood_twilightforest_transformation",
+ "name": "Transformation wood (twilightforest)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "twilightforest:stripped_transformation_log",
+  "twilightforest:stripped_transformation_wood",
+  "twilightforest:transformation_boat",
+  "twilightforest:transformation_button",
+  "twilightforest:transformation_chest",
+  "twilightforest:transformation_chest_boat",
+  "twilightforest:transformation_door",
+  "twilightforest:transformation_fence",
+  "twilightforest:transformation_fence_gate",
+  "twilightforest:transformation_hanging_sign",
+  "twilightforest:transformation_leaves",
+  "twilightforest:transformation_log",
+  "twilightforest:transformation_planks",
+  "twilightforest:transformation_pressure_plate",
+  "twilightforest:transformation_sapling",
+  "twilightforest:transformation_sign",
+  "twilightforest:transformation_slab",
+  "twilightforest:transformation_stairs",
+  "twilightforest:transformation_trapdoor",
+  "twilightforest:transformation_wood"
+ ]
+}

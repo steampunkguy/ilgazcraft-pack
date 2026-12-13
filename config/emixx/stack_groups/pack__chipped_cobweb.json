@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_cobweb",
+ "name": "Cobweb (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:broken_cobweb",
+  "chipped:dense_cobweb",
+  "chipped:hanging_broken_cobweb",
+  "chipped:hanging_cobweb",
+  "chipped:scattered_cobweb",
+  "chipped:stretched_cobweb",
+  "chipped:stringy_cobweb"
+ ]
+}

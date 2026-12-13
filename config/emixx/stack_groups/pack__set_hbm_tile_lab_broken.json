@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_hbm_tile_lab_broken",
+ "name": "Tile lab broken (hbm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "hbm:tile_lab_broken",
+  "hbm:tile_lab_broken_slab",
+  "hbm:tile_lab_broken_stairs"
+ ]
+}

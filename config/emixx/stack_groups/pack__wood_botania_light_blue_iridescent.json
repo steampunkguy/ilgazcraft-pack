@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_light_blue_iridescent",
+ "name": "Light blue iridescent wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:light_blue_iridescent_leaves",
+  "botania:light_blue_iridescent_log",
+  "botania:light_blue_iridescent_planks",
+  "botania:light_blue_iridescent_slab",
+  "botania:light_blue_iridescent_stairs"
+ ]
+}

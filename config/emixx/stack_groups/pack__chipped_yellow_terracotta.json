@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_yellow_terracotta",
+ "name": "Yellow terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:chiseled_yellow_terracotta",
+  "chipped:circular_yellow_terracotta",
+  "chipped:crossed_yellow_terracotta",
+  "chipped:curled_yellow_terracotta",
+  "chipped:cut_yellow_terracotta",
+  "chipped:decorated_yellow_terracotta",
+  "chipped:hexagonical_yellow_terracotta",
+  "chipped:inscribed_yellow_terracotta",
+  "chipped:layered_yellow_terracotta",
+  "chipped:starry_yellow_terracotta",
+  "chipped:triangular_yellow_terracotta"
+ ]
+}

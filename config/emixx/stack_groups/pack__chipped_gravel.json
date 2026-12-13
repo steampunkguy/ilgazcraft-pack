@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_gravel",
+ "name": "Gravel (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:andesite_gravel",
+  "chipped:dirty_gravel",
+  "chipped:dusty_gravel",
+  "chipped:orange_gravel",
+  "chipped:rought_gravel",
+  "chipped:sandy_gravel",
+  "chipped:sifted_gravel"
+ ]
+}

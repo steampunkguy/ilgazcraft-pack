@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_environmental_x_wisteria_leaf_pile",
+ "name": "Wisteria leaf pile (environmental)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "environmental:blue_wisteria_leaf_pile",
+  "environmental:pink_wisteria_leaf_pile",
+  "environmental:purple_wisteria_leaf_pile",
+  "environmental:white_wisteria_leaf_pile"
+ ]
+}

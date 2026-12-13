@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_malum_polished_twisted_rock",
+ "name": "Polished twisted rock (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:polished_twisted_rock",
+  "malum:polished_twisted_rock_slab",
+  "malum:polished_twisted_rock_stairs",
+  "malum:polished_twisted_rock_wall"
+ ]
+}

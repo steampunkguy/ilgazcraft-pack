@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_alexscaves_limestone",
+ "name": "Limestone (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:limestone",
+  "alexscaves:limestone_chiseled",
+  "alexscaves:limestone_pillar",
+  "alexscaves:limestone_slab",
+  "alexscaves:limestone_stairs",
+  "alexscaves:limestone_wall",
+  "alexscaves:smooth_limestone"
+ ]
+}

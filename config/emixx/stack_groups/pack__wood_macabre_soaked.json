@@ -1,0 +1,18 @@
+{
+ "id": "pack:wood_macabre_soaked",
+ "name": "Soaked wood (macabre)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "macabre:soaked_button",
+  "macabre:soaked_fence",
+  "macabre:soaked_leaves",
+  "macabre:soaked_log",
+  "macabre:soaked_planks",
+  "macabre:soaked_pressure_plate",
+  "macabre:soaked_slab",
+  "macabre:soaked_stairs",
+  "macabre:soaked_trapdoor",
+  "macabre:soaked_wood"
+ ]
+}

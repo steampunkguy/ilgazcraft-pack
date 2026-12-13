@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_aether_icestone",
+ "name": "Icestone (aether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "aether:icestone",
+  "aether:icestone_slab",
+  "aether:icestone_stairs",
+  "aether:icestone_wall"
+ ]
+}

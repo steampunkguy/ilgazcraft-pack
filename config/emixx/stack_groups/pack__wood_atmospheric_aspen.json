@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_atmospheric_aspen",
+ "name": "Aspen wood (atmospheric)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "atmospheric:aspen_boat",
+  "atmospheric:aspen_bookshelf",
+  "atmospheric:aspen_button",
+  "atmospheric:aspen_chest",
+  "atmospheric:aspen_chest_boat",
+  "atmospheric:aspen_door",
+  "atmospheric:aspen_fence",
+  "atmospheric:aspen_fence_gate",
+  "atmospheric:aspen_hanging_sign",
+  "atmospheric:aspen_ladder",
+  "atmospheric:aspen_leaves",
+  "atmospheric:aspen_log",
+  "atmospheric:aspen_planks",
+  "atmospheric:aspen_pressure_plate",
+  "atmospheric:aspen_sapling",
+  "atmospheric:aspen_sign",
+  "atmospheric:aspen_slab",
+  "atmospheric:aspen_stairs",
+  "atmospheric:aspen_trapdoor",
+  "atmospheric:aspen_wood",
+  "atmospheric:stripped_aspen_log",
+  "atmospheric:stripped_aspen_wood"
+ ]
+}

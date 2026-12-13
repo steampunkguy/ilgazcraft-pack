@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_iceandfire_tide_x_chestplate",
+ "name": "Tide chestplate (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:tide_blue_chestplate",
+  "iceandfire:tide_green_chestplate",
+  "iceandfire:tide_purple_chestplate",
+  "iceandfire:tide_red_chestplate"
+ ]
+}

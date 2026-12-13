@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_thaumaturge_banner_x",
+ "name": "Banner (thaumaturge)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "thaumaturge:banner_black",
+  "thaumaturge:banner_blue",
+  "thaumaturge:banner_brown",
+  "thaumaturge:banner_cyan",
+  "thaumaturge:banner_gray",
+  "thaumaturge:banner_green",
+  "thaumaturge:banner_light_blue",
+  "thaumaturge:banner_light_gray",
+  "thaumaturge:banner_lime",
+  "thaumaturge:banner_magenta",
+  "thaumaturge:banner_orange",
+  "thaumaturge:banner_pink",
+  "thaumaturge:banner_purple",
+  "thaumaturge:banner_red",
+  "thaumaturge:banner_white",
+  "thaumaturge:banner_yellow"
+ ]
+}

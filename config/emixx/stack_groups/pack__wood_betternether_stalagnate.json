@@ -1,0 +1,25 @@
+{
+ "id": "pack:wood_betternether_stalagnate",
+ "name": "Stalagnate wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:stalagnate_barrel",
+  "betternether:stalagnate_boat",
+  "betternether:stalagnate_bookshelf",
+  "betternether:stalagnate_button",
+  "betternether:stalagnate_chest",
+  "betternether:stalagnate_chest_boat",
+  "betternether:stalagnate_door",
+  "betternether:stalagnate_fence",
+  "betternether:stalagnate_hanging_sign",
+  "betternether:stalagnate_ladder",
+  "betternether:stalagnate_log",
+  "betternether:stalagnate_planks",
+  "betternether:stalagnate_sign",
+  "betternether:stalagnate_slab",
+  "betternether:stalagnate_stairs",
+  "betternether:stalagnate_stem",
+  "betternether:stalagnate_trapdoor"
+ ]
+}

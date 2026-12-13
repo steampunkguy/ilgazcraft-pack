@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_neovitae_dungeon_polished",
+ "name": "Dungeon polished (neovitae)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "neovitae:dungeon_polished",
+  "neovitae:dungeon_polished_slab",
+  "neovitae:dungeon_polished_stairs",
+  "neovitae:dungeon_polished_wall"
+ ]
+}

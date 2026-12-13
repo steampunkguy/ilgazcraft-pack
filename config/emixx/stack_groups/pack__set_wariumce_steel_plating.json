@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_wariumce_steel_plating",
+ "name": "Steel plating (wariumce)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "wariumce:steel_plating",
+  "wariumce:steel_plating_slab",
+  "wariumce:steel_plating_stairs"
+ ]
+}

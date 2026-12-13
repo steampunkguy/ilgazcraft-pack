@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_iceandfire_sea_serpent_scale_block_x",
+ "name": "Sea serpent scale block (iceandfire)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "iceandfire:sea_serpent_scale_block_blue",
+  "iceandfire:sea_serpent_scale_block_green",
+  "iceandfire:sea_serpent_scale_block_purple",
+  "iceandfire:sea_serpent_scale_block_red"
+ ]
+}

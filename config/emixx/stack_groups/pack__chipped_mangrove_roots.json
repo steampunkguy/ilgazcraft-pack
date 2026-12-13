@@ -1,0 +1,14 @@
+{
+ "id": "pack:chipped_mangrove_roots",
+ "name": "Mangrove roots (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:blue_mangrove_roots",
+  "chipped:crimson_mangrove_roots",
+  "chipped:flowery_mangrove_roots",
+  "chipped:leafy_mangrove_roots",
+  "chipped:lush_mangrove_roots",
+  "chipped:thin_mangrove_roots"
+ ]
+}

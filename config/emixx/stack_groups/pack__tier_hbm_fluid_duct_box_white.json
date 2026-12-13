@@ -1,0 +1,13 @@
+{
+ "id": "pack:tier_hbm_fluid_duct_box_white",
+ "name": "Fluid duct box white (hbm)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "hbm:fluid_duct_box_white_0",
+  "hbm:fluid_duct_box_white_1",
+  "hbm:fluid_duct_box_white_2",
+  "hbm:fluid_duct_box_white_3",
+  "hbm:fluid_duct_box_white_4"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_eternal_starlight_toxite",
+ "name": "Toxite (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:chiseled_toxite",
+  "eternal_starlight:toxite",
+  "eternal_starlight:toxite_brick_slab",
+  "eternal_starlight:toxite_brick_stairs",
+  "eternal_starlight:toxite_brick_wall",
+  "eternal_starlight:toxite_bricks",
+  "eternal_starlight:toxite_slab",
+  "eternal_starlight:toxite_stairs",
+  "eternal_starlight:toxite_wall"
+ ]
+}

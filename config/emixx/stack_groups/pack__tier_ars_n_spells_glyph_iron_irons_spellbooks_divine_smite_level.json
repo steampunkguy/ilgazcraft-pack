@@ -1,0 +1,18 @@
+{
+ "id": "pack:tier_ars_n_spells_glyph_iron_irons_spellbooks_divine_smite_level",
+ "name": "Glyph iron irons spellbooks divine smite level (ars_n_spells)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_1",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_10",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_2",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_3",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_4",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_5",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_6",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_7",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_8",
+  "ars_n_spells:glyph_iron/irons_spellbooks/divine_smite/level_9"
+ ]
+}

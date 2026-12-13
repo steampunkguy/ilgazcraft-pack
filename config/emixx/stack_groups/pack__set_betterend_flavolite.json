@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_betterend_flavolite",
+ "name": "Flavolite (betterend)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betterend:flavolite",
+  "betterend:flavolite_bricks",
+  "betterend:flavolite_button",
+  "betterend:flavolite_pillar",
+  "betterend:flavolite_polished",
+  "betterend:flavolite_slab",
+  "betterend:flavolite_stairs",
+  "betterend:flavolite_tiles",
+  "betterend:flavolite_wall"
+ ]
+}

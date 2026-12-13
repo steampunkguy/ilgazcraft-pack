@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_dndecor_cut_amethyst",
+ "name": "Cut amethyst (dndecor)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "dndecor:cut_amethyst",
+  "dndecor:cut_amethyst_brick_slab",
+  "dndecor:cut_amethyst_brick_stairs",
+  "dndecor:cut_amethyst_brick_wall",
+  "dndecor:cut_amethyst_bricks",
+  "dndecor:cut_amethyst_slab",
+  "dndecor:cut_amethyst_stairs",
+  "dndecor:cut_amethyst_wall",
+  "dndecor:polished_cut_amethyst"
+ ]
+}

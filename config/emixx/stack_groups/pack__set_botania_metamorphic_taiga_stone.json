@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_metamorphic_taiga_stone",
+ "name": "Metamorphic taiga stone (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:metamorphic_taiga_stone",
+  "botania:metamorphic_taiga_stone_slab",
+  "botania:metamorphic_taiga_stone_stairs",
+  "botania:metamorphic_taiga_stone_wall"
+ ]
+}

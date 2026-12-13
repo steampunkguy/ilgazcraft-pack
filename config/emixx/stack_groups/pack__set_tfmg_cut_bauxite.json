@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_tfmg_cut_bauxite",
+ "name": "Cut bauxite (tfmg)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "tfmg:cut_bauxite",
+  "tfmg:cut_bauxite_brick_slab",
+  "tfmg:cut_bauxite_brick_stairs",
+  "tfmg:cut_bauxite_brick_wall",
+  "tfmg:cut_bauxite_bricks",
+  "tfmg:cut_bauxite_slab",
+  "tfmg:cut_bauxite_stairs",
+  "tfmg:cut_bauxite_wall",
+  "tfmg:polished_cut_bauxite"
+ ]
+}

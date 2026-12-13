@@ -1,0 +1,13 @@
+{
+ "id": "pack:dye_aces_spell_utils_example_impact_frame_x",
+ "name": "Example impact frame (aces_spell_utils)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "aces_spell_utils:example_impact_frame_blue",
+  "aces_spell_utils:example_impact_frame_green",
+  "aces_spell_utils:example_impact_frame_purple",
+  "aces_spell_utils:example_impact_frame_red",
+  "aces_spell_utils:example_impact_frame_white"
+ ]
+}

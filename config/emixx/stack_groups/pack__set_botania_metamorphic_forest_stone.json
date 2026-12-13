@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_metamorphic_forest_stone",
+ "name": "Metamorphic forest stone (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:metamorphic_forest_stone",
+  "botania:metamorphic_forest_stone_slab",
+  "botania:metamorphic_forest_stone_stairs",
+  "botania:metamorphic_forest_stone_wall"
+ ]
+}

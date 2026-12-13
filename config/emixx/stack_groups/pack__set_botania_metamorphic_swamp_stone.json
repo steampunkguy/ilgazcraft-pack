@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_botania_metamorphic_swamp_stone",
+ "name": "Metamorphic swamp stone (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:metamorphic_swamp_stone",
+  "botania:metamorphic_swamp_stone_slab",
+  "botania:metamorphic_swamp_stone_stairs",
+  "botania:metamorphic_swamp_stone_wall"
+ ]
+}

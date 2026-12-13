@@ -1,0 +1,17 @@
+{
+ "id": "pack:set_minecraft_tuff",
+ "name": "Tuff (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:chiseled_tuff",
+  "minecraft:tuff",
+  "minecraft:tuff_brick_slab",
+  "minecraft:tuff_brick_stairs",
+  "minecraft:tuff_brick_wall",
+  "minecraft:tuff_bricks",
+  "minecraft:tuff_slab",
+  "minecraft:tuff_stairs",
+  "minecraft:tuff_wall"
+ ]
+}

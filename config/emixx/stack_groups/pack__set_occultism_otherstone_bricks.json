@@ -1,0 +1,13 @@
+{
+ "id": "pack:set_occultism_otherstone_bricks",
+ "name": "Otherstone bricks (occultism)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "occultism:chiseled_otherstone_bricks",
+  "occultism:cracked_otherstone_bricks",
+  "occultism:otherstone_bricks_slab",
+  "occultism:otherstone_bricks_stairs",
+  "occultism:otherstone_bricks_wall"
+ ]
+}

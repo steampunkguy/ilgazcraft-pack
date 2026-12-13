@@ -1,0 +1,26 @@
+{
+ "id": "pack:chipped_barrel",
+ "name": "Barrel (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:acacia_barrel",
+  "chipped:bamboo_barrel",
+  "chipped:birch_barrel",
+  "chipped:coal_barrel",
+  "chipped:copper_barrel",
+  "chipped:crimson_barrel",
+  "chipped:fish_barrel",
+  "chipped:fruit_barrel",
+  "chipped:gilded_barrel",
+  "chipped:gold_barrel",
+  "chipped:iron_barrel",
+  "chipped:mangrove_brick_barrel",
+  "chipped:mangrove_tile_barrel",
+  "chipped:metal_barrel",
+  "chipped:mushroom_barrel",
+  "chipped:oak_barrel",
+  "chipped:spruce_barrel",
+  "chipped:varnished_barrel"
+ ]
+}

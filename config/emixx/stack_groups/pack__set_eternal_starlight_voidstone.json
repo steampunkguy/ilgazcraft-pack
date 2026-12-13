@@ -1,0 +1,21 @@
+{
+ "id": "pack:set_eternal_starlight_voidstone",
+ "name": "Voidstone (eternal_starlight)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "eternal_starlight:chiseled_voidstone",
+  "eternal_starlight:voidstone",
+  "eternal_starlight:voidstone_brick_slab",
+  "eternal_starlight:voidstone_brick_stairs",
+  "eternal_starlight:voidstone_brick_wall",
+  "eternal_starlight:voidstone_bricks",
+  "eternal_starlight:voidstone_slab",
+  "eternal_starlight:voidstone_stairs",
+  "eternal_starlight:voidstone_tile_slab",
+  "eternal_starlight:voidstone_tile_stairs",
+  "eternal_starlight:voidstone_tile_wall",
+  "eternal_starlight:voidstone_tiles",
+  "eternal_starlight:voidstone_wall"
+ ]
+}

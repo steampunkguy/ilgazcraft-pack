@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betternether_willow",
+ "name": "Willow wood (betternether)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betternether:willow_barrel",
+  "betternether:willow_boat",
+  "betternether:willow_bookshelf",
+  "betternether:willow_button",
+  "betternether:willow_chest",
+  "betternether:willow_chest_boat",
+  "betternether:willow_door",
+  "betternether:willow_fence",
+  "betternether:willow_hanging_sign",
+  "betternether:willow_ladder",
+  "betternether:willow_leaves",
+  "betternether:willow_log",
+  "betternether:willow_planks",
+  "betternether:willow_sapling",
+  "betternether:willow_sign",
+  "betternether:willow_slab",
+  "betternether:willow_stairs",
+  "betternether:willow_trapdoor"
+ ]
+}

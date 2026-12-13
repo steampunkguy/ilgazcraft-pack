@@ -1,0 +1,24 @@
+{
+ "id": "pack:chipped_magenta_concrete",
+ "name": "Magenta concrete (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bolted_magenta_concrete",
+  "chipped:creeper_magenta_concrete",
+  "chipped:grid_magenta_concrete",
+  "chipped:grill_magenta_concrete",
+  "chipped:hazard_magenta_concrete",
+  "chipped:mosaic_magenta_concrete",
+  "chipped:pegged_magenta_concrete",
+  "chipped:railed_magenta_concrete",
+  "chipped:reinforced_magenta_concrete",
+  "chipped:rusted_magenta_concrete",
+  "chipped:smooth_magenta_concrete",
+  "chipped:stacked_magenta_concrete",
+  "chipped:stop_magenta_concrete",
+  "chipped:striped_magenta_concrete",
+  "chipped:warning_magenta_concrete",
+  "chipped:wired_magenta_concrete"
+ ]
+}

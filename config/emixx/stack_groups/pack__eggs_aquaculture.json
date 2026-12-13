@@ -1,0 +1,11 @@
+{
+ "id": "pack:eggs_aquaculture",
+ "name": "Spawn eggs (aquaculture)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "aquaculture:arrau_turtle_spawn_egg",
+  "aquaculture:box_turtle_spawn_egg",
+  "aquaculture:starshell_turtle_spawn_egg"
+ ]
+}

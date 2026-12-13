@@ -1,0 +1,10 @@
+{
+ "id": "pack:eggs_atmospheric",
+ "name": "Spawn eggs (atmospheric)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "atmospheric:cochineal_spawn_egg",
+  "atmospheric:tetra_spawn_egg"
+ ]
+}

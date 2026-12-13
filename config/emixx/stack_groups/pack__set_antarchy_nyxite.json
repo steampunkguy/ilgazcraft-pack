@@ -1,0 +1,19 @@
+{
+ "id": "pack:set_antarchy_nyxite",
+ "name": "Nyxite (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:chiseled_nyxite",
+  "antarchy:nyxite",
+  "antarchy:nyxite_brick_slab",
+  "antarchy:nyxite_brick_stairs",
+  "antarchy:nyxite_brick_wall",
+  "antarchy:nyxite_bricks",
+  "antarchy:nyxite_pillar",
+  "antarchy:nyxite_slab",
+  "antarchy:nyxite_stairs",
+  "antarchy:nyxite_wall",
+  "antarchy:polished_nyxite"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "pack:chipped_pink_glazed_terracotta",
+ "name": "Pink glazed terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:decorated_pink_glazed_terracotta",
+  "chipped:hexagonical_pink_glazed_terracotta",
+  "chipped:minimized_pink_glazed_terracotta",
+  "chipped:paved_pink_glazed_terracotta",
+  "chipped:shrunken_pink_glazed_terracotta",
+  "chipped:starry_pink_glazed_terracotta",
+  "chipped:waved_pink_glazed_terracotta"
+ ]
+}

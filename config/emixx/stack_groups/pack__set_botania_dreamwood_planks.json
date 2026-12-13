@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_botania_dreamwood_planks",
+ "name": "Dreamwood planks (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:dreamwood_planks_slab",
+  "botania:dreamwood_planks_stairs",
+  "botania:mossy_dreamwood_planks"
+ ]
+}

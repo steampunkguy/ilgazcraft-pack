@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_botania_polished_livingrock",
+ "name": "Polished livingrock (botania)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "botania:polished_livingrock_slab",
+  "botania:polished_livingrock_stairs",
+  "botania:polished_livingrock_wall"
+ ]
+}

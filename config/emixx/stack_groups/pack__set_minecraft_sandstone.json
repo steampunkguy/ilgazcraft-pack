@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_minecraft_sandstone",
+ "name": "Sandstone (minecraft)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "minecraft:chiseled_sandstone",
+  "minecraft:cut_sandstone",
+  "minecraft:sandstone",
+  "minecraft:sandstone_slab",
+  "minecraft:sandstone_stairs",
+  "minecraft:sandstone_wall",
+  "minecraft:smooth_sandstone"
+ ]
+}

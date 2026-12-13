@@ -1,0 +1,26 @@
+{
+ "id": "pack:wood_betterend_lacugrove",
+ "name": "Lacugrove wood (betterend)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "betterend:lacugrove_barrel",
+  "betterend:lacugrove_boat",
+  "betterend:lacugrove_bookshelf",
+  "betterend:lacugrove_button",
+  "betterend:lacugrove_chest",
+  "betterend:lacugrove_chest_boat",
+  "betterend:lacugrove_door",
+  "betterend:lacugrove_fence",
+  "betterend:lacugrove_hanging_sign",
+  "betterend:lacugrove_ladder",
+  "betterend:lacugrove_leaves",
+  "betterend:lacugrove_log",
+  "betterend:lacugrove_planks",
+  "betterend:lacugrove_sapling",
+  "betterend:lacugrove_sign",
+  "betterend:lacugrove_slab",
+  "betterend:lacugrove_stairs",
+  "betterend:lacugrove_trapdoor"
+ ]
+}

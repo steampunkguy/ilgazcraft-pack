@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_deeperdarker_polished_sculk_stone",
+ "name": "Polished sculk stone (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:polished_sculk_stone",
+  "deeperdarker:polished_sculk_stone_slab",
+  "deeperdarker:polished_sculk_stone_stairs",
+  "deeperdarker:polished_sculk_stone_wall"
+ ]
+}

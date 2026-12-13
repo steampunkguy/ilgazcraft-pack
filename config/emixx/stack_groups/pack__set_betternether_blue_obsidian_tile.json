@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_betternether_blue_obsidian_tile",
+ "name": "Blue obsidian tile (betternether)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "betternether:blue_obsidian_tile",
+  "betternether:blue_obsidian_tile_slab",
+  "betternether:blue_obsidian_tile_stairs"
+ ]
+}

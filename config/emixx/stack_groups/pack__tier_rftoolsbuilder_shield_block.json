@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_rftoolsbuilder_shield_block",
+ "name": "Shield block (rftoolsbuilder)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "rftoolsbuilder:shield_block1",
+  "rftoolsbuilder:shield_block2",
+  "rftoolsbuilder:shield_block3",
+  "rftoolsbuilder:shield_block4"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_goety_ominous_stone_pavement",
+ "name": "Ominous stone pavement (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:ominous_stone_pavement",
+  "goety:ominous_stone_pavement_slab",
+  "goety:ominous_stone_pavement_stairs"
+ ]
+}

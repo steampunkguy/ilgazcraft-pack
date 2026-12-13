@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_natures_spirit_part_x_wisteria_leaves",
+ "name": "Part wisteria leaves (natures_spirit)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "natures_spirit:part_blue_wisteria_leaves",
+  "natures_spirit:part_pink_wisteria_leaves",
+  "natures_spirit:part_purple_wisteria_leaves",
+  "natures_spirit:part_white_wisteria_leaves"
+ ]
+}

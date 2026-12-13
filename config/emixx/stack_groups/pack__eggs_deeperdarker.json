@@ -1,0 +1,19 @@
+{
+ "id": "pack:eggs_deeperdarker",
+ "name": "Spawn eggs (deeperdarker)",
+ "description": "Spawn eggs",
+ "color": "#F0D0A0",
+ "includes": [
+  "deeperdarker:anger_pot_spawn_egg",
+  "deeperdarker:angler_fish_spawn_egg",
+  "deeperdarker:fear_pot_spawn_egg",
+  "deeperdarker:sculk_centipede_spawn_egg",
+  "deeperdarker:sculk_leech_spawn_egg",
+  "deeperdarker:sculk_snapper_spawn_egg",
+  "deeperdarker:shattered_spawn_egg",
+  "deeperdarker:shriek_worm_spawn_egg",
+  "deeperdarker:sludge_spawn_egg",
+  "deeperdarker:sorrow_pot_spawn_egg",
+  "deeperdarker:stalker_spawn_egg"
+ ]
+}

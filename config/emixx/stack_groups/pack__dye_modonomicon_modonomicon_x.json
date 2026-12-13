@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_modonomicon_modonomicon_x",
+ "name": "Modonomicon (modonomicon)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "modonomicon:modonomicon_blue",
+  "modonomicon:modonomicon_green",
+  "modonomicon:modonomicon_purple",
+  "modonomicon:modonomicon_red"
+ ]
+}

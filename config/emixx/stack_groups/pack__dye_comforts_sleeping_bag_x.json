@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_comforts_sleeping_bag_x",
+ "name": "Sleeping bag (comforts)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "comforts:sleeping_bag_black",
+  "comforts:sleeping_bag_blue",
+  "comforts:sleeping_bag_brown",
+  "comforts:sleeping_bag_cyan",
+  "comforts:sleeping_bag_gray",
+  "comforts:sleeping_bag_green",
+  "comforts:sleeping_bag_light_blue",
+  "comforts:sleeping_bag_light_gray",
+  "comforts:sleeping_bag_lime",
+  "comforts:sleeping_bag_magenta",
+  "comforts:sleeping_bag_orange",
+  "comforts:sleeping_bag_pink",
+  "comforts:sleeping_bag_purple",
+  "comforts:sleeping_bag_red",
+  "comforts:sleeping_bag_white",
+  "comforts:sleeping_bag_yellow"
+ ]
+}

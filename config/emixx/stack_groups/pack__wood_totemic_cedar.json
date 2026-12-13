@@ -1,0 +1,25 @@
+{
+ "id": "pack:wood_totemic_cedar",
+ "name": "Cedar wood (totemic)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "totemic:cedar_button",
+  "totemic:cedar_door",
+  "totemic:cedar_fence",
+  "totemic:cedar_fence_gate",
+  "totemic:cedar_hanging_sign",
+  "totemic:cedar_leaves",
+  "totemic:cedar_log",
+  "totemic:cedar_planks",
+  "totemic:cedar_pressure_plate",
+  "totemic:cedar_sapling",
+  "totemic:cedar_sign",
+  "totemic:cedar_slab",
+  "totemic:cedar_stairs",
+  "totemic:cedar_trapdoor",
+  "totemic:cedar_wood",
+  "totemic:stripped_cedar_log",
+  "totemic:stripped_cedar_wood"
+ ]
+}

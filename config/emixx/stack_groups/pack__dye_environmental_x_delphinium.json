@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_environmental_x_delphinium",
+ "name": "Delphinium (environmental)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "environmental:blue_delphinium",
+  "environmental:pink_delphinium",
+  "environmental:purple_delphinium",
+  "environmental:white_delphinium"
+ ]
+}

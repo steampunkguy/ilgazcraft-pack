@@ -1,0 +1,14 @@
+{
+ "id": "pack:set_atmospheric_peach_travertine",
+ "name": "Peach travertine (atmospheric)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "atmospheric:chiseled_peach_travertine",
+  "atmospheric:cut_peach_travertine",
+  "atmospheric:peach_travertine",
+  "atmospheric:peach_travertine_slab",
+  "atmospheric:peach_travertine_stairs",
+  "atmospheric:peach_travertine_wall"
+ ]
+}

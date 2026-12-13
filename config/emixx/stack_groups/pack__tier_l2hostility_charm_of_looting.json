@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_l2hostility_charm_of_looting",
+ "name": "Charm of looting (l2hostility)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "l2hostility:charm_of_looting_1",
+  "l2hostility:charm_of_looting_2",
+  "l2hostility:charm_of_looting_3",
+  "l2hostility:charm_of_looting_4"
+ ]
+}

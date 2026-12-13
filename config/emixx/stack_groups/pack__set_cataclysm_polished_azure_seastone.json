@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_cataclysm_polished_azure_seastone",
+ "name": "Polished azure seastone (cataclysm)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "cataclysm:polished_azure_seastone_slab",
+  "cataclysm:polished_azure_seastone_stairs",
+  "cataclysm:polished_azure_seastone_wall"
+ ]
+}

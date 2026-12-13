@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_antarchy_antimetal",
+ "name": "Antimetal (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:antimetal",
+  "antarchy:antimetal_slab",
+  "antarchy:antimetal_stairs",
+  "antarchy:polished_antimetal"
+ ]
+}

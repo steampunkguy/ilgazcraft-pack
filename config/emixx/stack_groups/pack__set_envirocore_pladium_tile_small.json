@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_envirocore_pladium_tile_small",
+ "name": "Pladium tile small (envirocore)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "envirocore:pladium_tile_small",
+  "envirocore:pladium_tile_small_slab",
+  "envirocore:pladium_tile_small_stairs"
+ ]
+}

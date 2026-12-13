@@ -1,0 +1,12 @@
+{
+ "id": "pack:dye_natures_spirit_x_wisteria_sapling",
+ "name": "Wisteria sapling (natures_spirit)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "natures_spirit:blue_wisteria_sapling",
+  "natures_spirit:pink_wisteria_sapling",
+  "natures_spirit:purple_wisteria_sapling",
+  "natures_spirit:white_wisteria_sapling"
+ ]
+}

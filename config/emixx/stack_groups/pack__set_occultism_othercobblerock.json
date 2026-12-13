@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_occultism_othercobblerock",
+ "name": "Othercobblerock (occultism)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "occultism:othercobblerock",
+  "occultism:othercobblerock_slab",
+  "occultism:othercobblerock_stairs",
+  "occultism:othercobblerock_wall"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_dndecor_x_large_metal_girder",
+ "name": "Large metal girder (dndecor)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "dndecor:black_large_metal_girder",
+  "dndecor:blue_large_metal_girder",
+  "dndecor:brown_large_metal_girder",
+  "dndecor:cyan_large_metal_girder",
+  "dndecor:gray_large_metal_girder",
+  "dndecor:green_large_metal_girder",
+  "dndecor:light_blue_large_metal_girder",
+  "dndecor:light_gray_large_metal_girder",
+  "dndecor:lime_large_metal_girder",
+  "dndecor:magenta_large_metal_girder",
+  "dndecor:orange_large_metal_girder",
+  "dndecor:pink_large_metal_girder",
+  "dndecor:purple_large_metal_girder",
+  "dndecor:red_large_metal_girder",
+  "dndecor:white_large_metal_girder",
+  "dndecor:yellow_large_metal_girder"
+ ]
+}

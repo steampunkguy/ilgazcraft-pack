@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_environmental_pine",
+ "name": "Pine wood (environmental)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "environmental:pine_boat",
+  "environmental:pine_bookshelf",
+  "environmental:pine_button",
+  "environmental:pine_chest",
+  "environmental:pine_chest_boat",
+  "environmental:pine_door",
+  "environmental:pine_fence",
+  "environmental:pine_fence_gate",
+  "environmental:pine_hanging_sign",
+  "environmental:pine_ladder",
+  "environmental:pine_leaves",
+  "environmental:pine_log",
+  "environmental:pine_planks",
+  "environmental:pine_pressure_plate",
+  "environmental:pine_sapling",
+  "environmental:pine_sign",
+  "environmental:pine_slab",
+  "environmental:pine_stairs",
+  "environmental:pine_trapdoor",
+  "environmental:pine_wood",
+  "environmental:stripped_pine_log",
+  "environmental:stripped_pine_wood"
+ ]
+}

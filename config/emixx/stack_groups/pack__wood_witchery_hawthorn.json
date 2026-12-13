@@ -1,0 +1,27 @@
+{
+ "id": "pack:wood_witchery_hawthorn",
+ "name": "Hawthorn wood (witchery)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "witchery:hawthorn_boat",
+  "witchery:hawthorn_button",
+  "witchery:hawthorn_chest_boat",
+  "witchery:hawthorn_door",
+  "witchery:hawthorn_fence",
+  "witchery:hawthorn_fence_gate",
+  "witchery:hawthorn_hanging_sign",
+  "witchery:hawthorn_leaves",
+  "witchery:hawthorn_log",
+  "witchery:hawthorn_planks",
+  "witchery:hawthorn_pressure_plate",
+  "witchery:hawthorn_sapling",
+  "witchery:hawthorn_sign",
+  "witchery:hawthorn_slab",
+  "witchery:hawthorn_stairs",
+  "witchery:hawthorn_trapdoor",
+  "witchery:hawthorn_wood",
+  "witchery:stripped_hawthorn_log",
+  "witchery:stripped_hawthorn_wood"
+ ]
+}

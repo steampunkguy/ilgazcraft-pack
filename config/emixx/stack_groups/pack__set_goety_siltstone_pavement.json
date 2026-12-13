@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goety_siltstone_pavement",
+ "name": "Siltstone pavement (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:siltstone_pavement",
+  "goety:siltstone_pavement_slab",
+  "goety:siltstone_pavement_stairs",
+  "goety:siltstone_pavement_wall"
+ ]
+}

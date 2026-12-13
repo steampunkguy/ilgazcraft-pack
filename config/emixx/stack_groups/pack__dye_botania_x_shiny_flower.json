@@ -1,0 +1,24 @@
+{
+ "id": "pack:dye_botania_x_shiny_flower",
+ "name": "Shiny flower (botania)",
+ "description": "Colour variants",
+ "color": "#E070A0",
+ "includes": [
+  "botania:black_shiny_flower",
+  "botania:blue_shiny_flower",
+  "botania:brown_shiny_flower",
+  "botania:cyan_shiny_flower",
+  "botania:gray_shiny_flower",
+  "botania:green_shiny_flower",
+  "botania:light_blue_shiny_flower",
+  "botania:light_gray_shiny_flower",
+  "botania:lime_shiny_flower",
+  "botania:magenta_shiny_flower",
+  "botania:orange_shiny_flower",
+  "botania:pink_shiny_flower",
+  "botania:purple_shiny_flower",
+  "botania:red_shiny_flower",
+  "botania:white_shiny_flower",
+  "botania:yellow_shiny_flower"
+ ]
+}

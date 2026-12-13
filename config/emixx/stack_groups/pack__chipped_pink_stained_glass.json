@@ -1,0 +1,18 @@
+{
+ "id": "pack:chipped_pink_stained_glass",
+ "name": "Pink stained glass (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:circular_pink_stained_glass",
+  "chipped:fancy_pink_stained_glass",
+  "chipped:large_diamond_pink_stained_glass",
+  "chipped:ornate_pink_stained_glass",
+  "chipped:raster_pink_stained_glass",
+  "chipped:small_pink_stained_glass",
+  "chipped:square_pink_stained_glass",
+  "chipped:tiled_pink_stained_glass",
+  "chipped:vertical_stiped_pink_stained_glass",
+  "chipped:woven_pink_stained_glass"
+ ]
+}

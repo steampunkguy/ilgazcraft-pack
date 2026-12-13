@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_botania_sealing",
+ "name": "Sealing wood (botania)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "botania:sealing_leaves",
+  "botania:sealing_log",
+  "botania:sealing_planks",
+  "botania:sealing_slab",
+  "botania:sealing_stairs"
+ ]
+}

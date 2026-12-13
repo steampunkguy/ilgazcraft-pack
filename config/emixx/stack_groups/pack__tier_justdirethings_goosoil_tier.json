@@ -1,0 +1,12 @@
+{
+ "id": "pack:tier_justdirethings_goosoil_tier",
+ "name": "Goosoil tier (justdirethings)",
+ "description": "Numbered tiers",
+ "color": "#C0C0C0",
+ "includes": [
+  "justdirethings:goosoil_tier1",
+  "justdirethings:goosoil_tier2",
+  "justdirethings:goosoil_tier3",
+  "justdirethings:goosoil_tier4"
+ ]
+}

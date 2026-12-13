@@ -1,0 +1,29 @@
+{
+ "id": "pack:wood_goety_marsh",
+ "name": "Marsh wood (goety)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "goety:marsh_boat",
+  "goety:marsh_bookshelf",
+  "goety:marsh_button",
+  "goety:marsh_chest",
+  "goety:marsh_chest_boat",
+  "goety:marsh_door",
+  "goety:marsh_fence",
+  "goety:marsh_fence_gate",
+  "goety:marsh_hanging_sign",
+  "goety:marsh_leaves",
+  "goety:marsh_log",
+  "goety:marsh_planks",
+  "goety:marsh_pressure_plate",
+  "goety:marsh_sapling",
+  "goety:marsh_sign",
+  "goety:marsh_slab",
+  "goety:marsh_stairs",
+  "goety:marsh_trapdoor",
+  "goety:marsh_wood",
+  "goety:stripped_marsh_log",
+  "goety:stripped_marsh_wood"
+ ]
+}

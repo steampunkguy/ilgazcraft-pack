@@ -1,0 +1,30 @@
+{
+ "id": "pack:wood_environmental_willow",
+ "name": "Willow wood (environmental)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "environmental:stripped_willow_log",
+  "environmental:stripped_willow_wood",
+  "environmental:willow_boat",
+  "environmental:willow_bookshelf",
+  "environmental:willow_button",
+  "environmental:willow_chest",
+  "environmental:willow_chest_boat",
+  "environmental:willow_door",
+  "environmental:willow_fence",
+  "environmental:willow_fence_gate",
+  "environmental:willow_hanging_sign",
+  "environmental:willow_ladder",
+  "environmental:willow_leaves",
+  "environmental:willow_log",
+  "environmental:willow_planks",
+  "environmental:willow_pressure_plate",
+  "environmental:willow_sapling",
+  "environmental:willow_sign",
+  "environmental:willow_slab",
+  "environmental:willow_stairs",
+  "environmental:willow_trapdoor",
+  "environmental:willow_wood"
+ ]
+}

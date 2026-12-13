@@ -1,0 +1,13 @@
+{
+ "id": "pack:wood_born_in_chaos_v1_scorched",
+ "name": "Scorched wood (born_in_chaos_v1)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "born_in_chaos_v1:scorched_log",
+  "born_in_chaos_v1:scorched_planks",
+  "born_in_chaos_v1:scorched_wood",
+  "born_in_chaos_v1:stripped_scorched_log",
+  "born_in_chaos_v1:stripped_scorched_wood"
+ ]
+}

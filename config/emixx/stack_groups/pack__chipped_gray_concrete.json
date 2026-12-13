@@ -1,0 +1,24 @@
+{
+ "id": "pack:chipped_gray_concrete",
+ "name": "Gray concrete (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:bolted_gray_concrete",
+  "chipped:creeper_gray_concrete",
+  "chipped:grid_gray_concrete",
+  "chipped:grill_gray_concrete",
+  "chipped:hazard_gray_concrete",
+  "chipped:mosaic_gray_concrete",
+  "chipped:pegged_gray_concrete",
+  "chipped:railed_gray_concrete",
+  "chipped:reinforced_gray_concrete",
+  "chipped:rusted_gray_concrete",
+  "chipped:smooth_gray_concrete",
+  "chipped:stacked_gray_concrete",
+  "chipped:stop_gray_concrete",
+  "chipped:striped_gray_concrete",
+  "chipped:warning_gray_concrete",
+  "chipped:wired_gray_concrete"
+ ]
+}

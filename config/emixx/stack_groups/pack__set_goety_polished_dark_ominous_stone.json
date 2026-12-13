@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_goety_polished_dark_ominous_stone",
+ "name": "Polished dark ominous stone (goety)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "goety:polished_dark_ominous_stone",
+  "goety:polished_dark_ominous_stone_slab",
+  "goety:polished_dark_ominous_stone_stairs",
+  "goety:polished_dark_ominous_stone_wall"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_blue_terracotta",
+ "name": "Blue terracotta (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:chiseled_blue_terracotta",
+  "chipped:circular_blue_terracotta",
+  "chipped:crossed_blue_terracotta",
+  "chipped:curled_blue_terracotta",
+  "chipped:cut_blue_terracotta",
+  "chipped:decorated_blue_terracotta",
+  "chipped:hexagonical_blue_terracotta",
+  "chipped:inscribed_blue_terracotta",
+  "chipped:layered_blue_terracotta",
+  "chipped:starry_blue_terracotta",
+  "chipped:triangular_blue_terracotta"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_malum_rustic_soulwood_tiles",
+ "name": "Rustic soulwood tiles (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:rustic_soulwood_tiles",
+  "malum:rustic_soulwood_tiles_slab",
+  "malum:rustic_soulwood_tiles_stairs"
+ ]
+}

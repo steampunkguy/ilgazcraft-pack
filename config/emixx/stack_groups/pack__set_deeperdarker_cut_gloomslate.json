@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_deeperdarker_cut_gloomslate",
+ "name": "Cut gloomslate (deeperdarker)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "deeperdarker:cut_gloomslate",
+  "deeperdarker:cut_gloomslate_slab",
+  "deeperdarker:cut_gloomslate_stairs",
+  "deeperdarker:cut_gloomslate_wall"
+ ]
+}

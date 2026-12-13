@@ -1,0 +1,12 @@
+{
+ "id": "pack:set_alexscaves_cinder_block",
+ "name": "Cinder block (alexscaves)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "alexscaves:cinder_block",
+  "alexscaves:cinder_block_slab",
+  "alexscaves:cinder_block_stairs",
+  "alexscaves:cinder_block_wall"
+ ]
+}

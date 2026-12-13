@@ -1,0 +1,15 @@
+{
+ "id": "pack:set_malum_soulwood_planks",
+ "name": "Soulwood planks (malum)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "malum:cut_soulwood_planks",
+  "malum:soulwood_planks_button",
+  "malum:soulwood_planks_fence",
+  "malum:soulwood_planks_fence_gate",
+  "malum:soulwood_planks_pressure_plate",
+  "malum:soulwood_planks_slab",
+  "malum:soulwood_planks_stairs"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "pack:set_antarchy_polished_broodstone",
+ "name": "Polished broodstone (antarchy)",
+ "description": "Block set",
+ "color": "#909090",
+ "includes": [
+  "antarchy:polished_broodstone_slab",
+  "antarchy:polished_broodstone_stairs",
+  "antarchy:polished_broodstone_wall"
+ ]
+}

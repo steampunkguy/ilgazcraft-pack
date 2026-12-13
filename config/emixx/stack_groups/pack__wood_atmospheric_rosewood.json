@@ -1,0 +1,28 @@
+{
+ "id": "pack:wood_atmospheric_rosewood",
+ "name": "Rosewood wood (atmospheric)",
+ "description": "Wood set",
+ "color": "#A07850",
+ "includes": [
+  "atmospheric:rosewood_boat",
+  "atmospheric:rosewood_bookshelf",
+  "atmospheric:rosewood_button",
+  "atmospheric:rosewood_chest",
+  "atmospheric:rosewood_chest_boat",
+  "atmospheric:rosewood_door",
+  "atmospheric:rosewood_fence",
+  "atmospheric:rosewood_fence_gate",
+  "atmospheric:rosewood_hanging_sign",
+  "atmospheric:rosewood_ladder",
+  "atmospheric:rosewood_leaves",
+  "atmospheric:rosewood_log",
+  "atmospheric:rosewood_planks",
+  "atmospheric:rosewood_pressure_plate",
+  "atmospheric:rosewood_sapling",
+  "atmospheric:rosewood_sign",
+  "atmospheric:rosewood_slab",
+  "atmospheric:rosewood_stairs",
+  "atmospheric:rosewood_trapdoor",
+  "atmospheric:stripped_rosewood_log"
+ ]
+}

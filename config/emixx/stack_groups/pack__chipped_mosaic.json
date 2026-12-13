@@ -1,0 +1,19 @@
+{
+ "id": "pack:chipped_mosaic",
+ "name": "Mosaic (Chipped)",
+ "description": "Chipped variants",
+ "color": "#80A0D0",
+ "includes": [
+  "chipped:acacia_planks_mosaic",
+  "chipped:bamboo_planks_fine_mosaic",
+  "chipped:birch_planks_mosaic",
+  "chipped:cherry_planks_mosaic",
+  "chipped:crimson_planks_mosaic",
+  "chipped:dark_oak_planks_mosaic",
+  "chipped:jungle_planks_mosaic",
+  "chipped:mangrove_planks_mosaic",
+  "chipped:oak_planks_mosaic",
+  "chipped:spruce_planks_mosaic",
+  "chipped:warped_planks_mosaic"
+ ]
+}
