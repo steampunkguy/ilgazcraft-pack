@@ -157,7 +157,7 @@ config_schema_version = 3
 	#(250 casts at defaults).
 	# Default: 0.25
 	# Range: 0.0 ~ 2.0
-	progression_bonus_cap = 0.25
+	progression_bonus_cap = 0.1
 
 ["Affinity System"]
 	#Affinity system tracks spell school preferences and grants bonuses.
@@ -220,7 +220,7 @@ config_schema_version = 3
 	#Prevents stacking from exceeding this value. Set higher to allow more scaling.
 	# Default: 3.0
 	# Range: 1.0 ~ 10.0
-	spell_power_cap = 3.0
+	spell_power_cap = 2.0
 	#Master switch for both directions of cross-mod spell damage scaling:
 	#Iron's spell power scaling Ars spell damage, and Ars' Spell Damage Bonus
 	#perk adding to Iron's spell damage.

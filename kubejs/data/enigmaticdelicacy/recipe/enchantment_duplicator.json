@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": {
+      "item": "enigmaticdelicacy:glistening_bark"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "P": {
+      "item": "astralsorcery:resonating_gem"
+    },
+    "V": {
+      "item": "enigmaticdelicacy:glistening_heart"
+    },
+    "X": {
+      "item": "enigmaticlegacyplus:enchantment_transposer"
+    }
+  },
+  "pattern": [
+    "LGL",
+    "PXP",
+    "LVL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "enigmaticdelicacy:enchantment_duplicator"
+  }
+}

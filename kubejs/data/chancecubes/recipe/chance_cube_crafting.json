@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/lapis"
+    },
+    "L": {
+      "tag": "c:gems/lapis"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "D": {
+      "item": "embers:dawnstone_ingot"
+    }
+  },
+  "pattern": [
+    "LSL",
+    "LBL",
+    "LDL"
+  ],
+  "result": {
+    "count": 1,
+    "id": "chancecubes:chance_cube"
+  }
+}

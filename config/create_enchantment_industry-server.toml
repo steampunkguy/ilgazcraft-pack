@@ -171,10 +171,10 @@
 		#Max enchantment level in Super Enchanting will be extended by this value
 		# Default: 1
 		# Range: 0 ~ 255
-		enchantmentMaxLevelExtension = 1
+		enchantmentMaxLevelExtension = 0
 		#.
 		#If Super Enchanting and Super Forging ignores enchantment compatibility
-		ignoreEnchantmentCompatibility = true
+		ignoreEnchantmentCompatibility = false
 		#.
 		#If Enchantment splitting respects over-capped level
 		splitEnchantmentRespectLevelExtension = false
