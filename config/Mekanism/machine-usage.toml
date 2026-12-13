@@ -1,7 +1,7 @@
 #Energy per operation in Joules of: Enrichment Chamber
 # Default: 50
 # Range: 0 ~ 9223372036854775807
-enrichmentChamber = 50
+enrichmentChamber = 150
 #Energy per operation in Joules of: Osmium Compressor
 # Default: 100
 # Range: 0 ~ 9223372036854775807
@@ -13,7 +13,7 @@ combiner = 50
 #Energy per operation in Joules of: Crusher
 # Default: 50
 # Range: 0 ~ 9223372036854775807
-crusher = 50
+crusher = 150
 #Energy per operation in Joules of: Metallurgic Infuser
 # Default: 50
 # Range: 0 ~ 9223372036854775807
@@ -21,15 +21,15 @@ metallurgicInfuser = 50
 #Energy per operation in Joules of: Purification Chamber
 # Default: 200
 # Range: 0 ~ 9223372036854775807
-purificationChamber = 200
+purificationChamber = 1000
 #Energy per operation in Joules of: Energized Smelter
 # Default: 50
 # Range: 0 ~ 9223372036854775807
-energizedSmelter = 50
+energizedSmelter = 150
 #Energy per operation in Joules of: Digital Miner
 # Default: 1000
 # Range: 0 ~ 9223372036854775807
-digitalMiner = 1000
+digitalMiner = 10000
 #Energy per operation in Joules of: Electric Pump
 # Default: 100
 # Range: 0 ~ 9223372036854775807
@@ -53,7 +53,7 @@ chemicalInfuser = 200
 #Energy per operation in Joules of: Chemical Injection Chamber
 # Default: 400
 # Range: 0 ~ 9223372036854775807
-chemicalInjectionChamber = 400
+chemicalInjectionChamber = 2000
 #Energy per operation in Joules of: Precision Sawmill
 # Default: 50
 # Range: 0 ~ 9223372036854775807
@@ -61,15 +61,15 @@ precisionSawmill = 50
 #Energy per operation in Joules of: Chemical Dissolution Chamber
 # Default: 400
 # Range: 0 ~ 9223372036854775807
-chemicalDissolutionChamber = 400
+chemicalDissolutionChamber = 4000
 #Energy per operation in Joules of: Chemical Washer
 # Default: 200
 # Range: 0 ~ 9223372036854775807
-chemicalWasher = 200
+chemicalWasher = 2000
 #Energy per operation in Joules of: Chemical Crystallizer
 # Default: 400
 # Range: 0 ~ 9223372036854775807
-chemicalCrystallizer = 400
+chemicalCrystallizer = 4000
 #Energy per operation in Joules of: Seismic Vibrator
 # Default: 50
 # Range: 0 ~ 9223372036854775807

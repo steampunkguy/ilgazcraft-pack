@@ -278,7 +278,7 @@
 		#RF consumed per work step
 		# Default: 1024
 		# Range: > 0
-		energyPerStep = 1024
+		energyPerStep = 8192
 
 	[machineSettings.destroyerConfig]
 		# Default: 15

@@ -20,7 +20,7 @@
 	#Attack damage of the Ultimate Sword.
 	# Default: 30.0
 	# Range: 0.0 ~ 1024.0
-	swordAttackDamage = 30.0
+	swordAttackDamage = 10.0
 	#Attack speed of the Ultimate Sword.
 	# Default: -2.4
 	# Range: -10.0 ~ 10.0
@@ -28,7 +28,7 @@
 	#Attack damage of the Ultimate Pickaxe.
 	# Default: 22.0
 	# Range: 0.0 ~ 1024.0
-	pickaxeAttackDamage = 22.0
+	pickaxeAttackDamage = 5.0
 	#Attack speed of the Ultimate Pickaxe.
 	# Default: -2.8
 	# Range: -10.0 ~ 10.0
@@ -36,7 +36,7 @@
 	#Attack damage of the Ultimate Axe.
 	# Default: 38.0
 	# Range: 0.0 ~ 1024.0
-	axeAttackDamage = 38.0
+	axeAttackDamage = 11.0
 	#Attack speed of the Ultimate Axe.
 	# Default: -3.0
 	# Range: -10.0 ~ 10.0
@@ -44,7 +44,7 @@
 	#Attack damage of the Ultimate Shovel.
 	# Default: 24.0
 	# Range: 0.0 ~ 1024.0
-	shovelAttackDamage = 24.0
+	shovelAttackDamage = 5.0
 	#Attack speed of the Ultimate Shovel.
 	# Default: -3.0
 	# Range: -10.0 ~ 10.0
@@ -171,7 +171,7 @@
 	comesEnchanted = true
 	# Default: 10
 	# Range: 0 ~ 100
-	protectionLevel = 10
+	protectionLevel = 6
 	# Default: 30
 	# Range: 0 ~ 100
 	enchantability = 30
@@ -243,10 +243,10 @@
 	assailantBootsDoubleDamageChance = 0.05
 	# Default: 111.0
 	# Range: 0.0 ~ 4096.0
-	guardianSwordAttackDamage = 111.0
+	guardianSwordAttackDamage = 20.0
 	# Default: 50.0
 	# Range: 0.0 ~ 4096.0
-	giantFryingPanAttackDamage = 50.0
+	giantFryingPanAttackDamage = 11.0
 	# Default: 200
 	# Range: 1 ~ 72000
 	giantFryingPanCookTimeTicks = 200
@@ -279,7 +279,7 @@
 	guardianSwordStormJumpRange = 9.0
 	# Default: 151.0
 	# Range: 0.0 ~ 4096.0
-	assailantBattleAxeAttackDamage = 151.0
+	assailantBattleAxeAttackDamage = 22.0
 	# Default: -2.9
 	# Range: -10.0 ~ 10.0
 	assailantBattleAxeAttackSpeed = -2.9
@@ -348,7 +348,7 @@
 	#Attack damage of the Battle Axe.
 	# Default: 46.0
 	# Range: 0.0 ~ 4096.0
-	attackDamage = 46.0
+	attackDamage = 11.0
 	#Attack speed of the Battle Axe.
 	# Default: -3.1
 	# Range: -10.0 ~ 10.0
@@ -358,7 +358,7 @@
 	#Attack damage of Big Bertha.
 	# Default: 55.0
 	# Range: 0.0 ~ 4096.0
-	attackDamage = 55.0
+	attackDamage = 15.0
 	#Extra attack range in blocks while held in main hand.
 	# Default: 3.0
 	# Range: 0.0 ~ 32.0
@@ -400,7 +400,7 @@
 	#Base attack damage of the Attitude Adjuster.
 	# Default: 61.0
 	# Range: 0.0 ~ 4096.0
-	baseDamage = 47.0
+	baseDamage = 12.0
 	#If true, player ground slams can break a small patch of blocks on impact.
 	breaksBlocks = true
 
@@ -567,7 +567,7 @@
 	#Formula: damage = baseDamage * (1 + missingHealthFraction * scalingFactor)
 	# Default: 15.0
 	# Range: 0.0 ~ 1024.0
-	baseDamage = 15.0
+	baseDamage = 10.0
 	#Attack speed of the Nightmare Sword.
 	# Default: -2.4
 	# Range: -10.0 ~ 10.0

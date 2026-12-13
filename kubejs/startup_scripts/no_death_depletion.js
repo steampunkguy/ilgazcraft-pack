@@ -15,6 +15,15 @@ function ndIsDepletion(holder) {
   try { return holder != null && holder.is(ND_RL) } catch (e) { return false }
 }
 
+// a respawn makes a new player object (new entity id), so key by account: KubeJS hides getUUID() on ServerPlayer
+// ("Cannot find function getUUID", 2026-12-13), so try its own names first, then the player name
+function ndKey(p) {
+  try { return String(p.getUuid()) } catch (e) {}
+  try { if (p.uuid != null) return String(p.uuid) } catch (e) {}
+  try { return String(p.getScoreboardName()) } catch (e) {}
+  return String(p.getName().getString())
+}
+
 function ndWarn(e) {
   if (!ND_FAILED) { ND_FAILED = true; console.error('[packtweaks] no_death_depletion error (now silent): ' + e) }
 }
@@ -23,7 +32,7 @@ try {
   NativeEvents.onEvent('net.neoforged.neoforge.event.entity.player.PlayerEvent$PlayerRespawnEvent', function (event) {
     try {
       var p = event.getEntity()
-      ND_respawnedAt[String(p.getUUID())] = Date.now()
+      ND_respawnedAt[ndKey(p)] = Date.now()
       var h = ND_BuiltInRegistries.MOB_EFFECT.getHolder(ND_RL)
       if (h.isPresent()) p.removeEffect(h.get())
     } catch (e) { ndWarn(e) }
@@ -33,7 +42,7 @@ try {
       var p = event.getEntity()
       if (!p || !p.isPlayer()) return
       if (!ndIsDepletion(event.getEffectInstance().getEffect())) return
-      var t = ND_respawnedAt[String(p.getUUID())]
+      var t = ND_respawnedAt[ndKey(p)]
       if (t == null || Date.now() - t > ND_RESPAWN_GRACE_MS) return
       event.setResult(Java.loadClass('net.neoforged.neoforge.event.entity.living.MobEffectEvent$Applicable$Result').DO_NOT_APPLY)
     } catch (e) { ndWarn(e) }

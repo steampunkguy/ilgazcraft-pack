@@ -45,6 +45,7 @@ var AG_POWER_PER_LEVEL = 0.08   // Power V = +40% gun damage; Apothic Enchanting
 var AG_PUNCH_PER_LEVEL = 0.5    // the strength a Knockback sword adds per level
 var AG_FLAME_SECONDS = 5        // what a flame arrow does
 var AG_MENDING_WEAR_PER_XP = 2
+var AG_DEBUG_HITS = 0         // logs the first N gun hits after a start (for bug hunts); 0 = off
 
 var AG_EventPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
 var AG_LivingEntity = Java.loadClass('net.minecraft.world.entity.LivingEntity')
@@ -73,6 +74,10 @@ var AG_Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 var AG_ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
 var AG_ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 var AG_TagKey = Java.loadClass('net.minecraft.tags.TagKey')
+var AG_DataComponents = Java.loadClass('net.minecraft.core.component.DataComponents')
+var AG_BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+var AG_debugLeft = 0
+function agDebug(msg) { if (AG_debugLeft > 0) console.info('[packtweaks] gun debug: ' + msg) }
 var AG_GUN_TAG = AG_TagKey.create(AG_Registries.ITEM, AG_ResourceLocation.parse('packtweaks:apotheosis_guns'))
 var AG_HbmGun = null
 try { AG_HbmGun = Java.loadClass('com.hbm.items.weapon.sedna.ItemGunBaseNT') } catch (e) {}
@@ -152,17 +157,52 @@ function agEnchLevel(entity, id, stack) {
     }
     // getHolderOrThrow has a single signature, so Rhino cannot pick the wrong overload.
     var holder = lvl.registryAccess().registryOrThrow(AG_Registries.ENCHANTMENT).getHolderOrThrow(key)
-    return Number(AG_EnchantmentHelper.getItemEnchantmentLevel(holder, stack))
-  } catch (x) { return 0 } // also: enchantment missing from the registry
+    var n = Number(AG_EnchantmentHelper.getItemEnchantmentLevel(holder, stack))
+    if (n > 0) return n
+  } catch (x) { agDebug('enchant lookup failed for ' + id + ': ' + x) }
+  // Fallback (2026-12-13): read the gun's own enchantments directly, matching by id text.
+  try {
+    var ench = stack.getTagEnchantments ? stack.getTagEnchantments() : stack.get(AG_DataComponents.ENCHANTMENTS)
+    var it = ench.entrySet().iterator()
+    while (it.hasNext()) {
+      var e = it.next()
+      var k = e.getKey().unwrapKey()
+      if (k.isPresent() && String(k.get().location()) === id) return Number(e.getIntValue())
+    }
+  } catch (x2) { agDebug('enchant fallback failed for ' + id + ': ' + x2) }
+  return 0
+}
+// Item ids in the gun tag. (2026-12-13: stack.is(AG_GUN_TAG) answered false for every gun under KubeJS, so no
+// gun enchantment ever applied; getTagOrEmpty has one signature, so Rhino can't pick a wrong overload.)
+// Rebuilt every 5 minutes, so a /reload that changes the tag is picked up.
+var AG_GUN_IDS = null
+var AG_GUN_IDS_AT = 0
+function agGunIds() {
+  var now = Date.now()
+  if (AG_GUN_IDS && now - AG_GUN_IDS_AT < 300000) return AG_GUN_IDS
+  var ids = {}, n = 0
+  try {
+    var it = AG_BuiltInRegistries.ITEM.getTagOrEmpty(AG_GUN_TAG).iterator()
+    while (it.hasNext()) {
+      var k = it.next().unwrapKey()
+      if (k.isPresent()) { ids[String(k.get().location())] = true; n++ }
+    }
+  } catch (x) { agDebug('gun tag read failed: ' + x) }
+  if (n > 0) { AG_GUN_IDS = ids; AG_GUN_IDS_AT = now }   // tags not loaded yet: try again next hit
+  return ids
+}
+function agIsGun(stack) {
+  if (!stack || stack.isEmpty()) return false
+  return agGunIds()[String(AG_BuiltInRegistries.ITEM.getKey(stack.getItem()))] === true
 }
 // The gun the shooter holds: main hand first, then off hand.
 function agHeldGun(shooter) {
   try {
     var main = shooter.getMainHandItem()
-    if (!main.isEmpty() && main.is(AG_GUN_TAG)) return main
+    if (agIsGun(main)) return main
     var off = shooter.getOffhandItem()
-    if (!off.isEmpty() && off.is(AG_GUN_TAG)) return off
-  } catch (x) {}
+    if (agIsGun(off)) return off
+  } catch (x) { agDebug('held gun check failed: ' + x) }
   return null
 }
 function agPowerMult(shooter) {
@@ -232,8 +272,34 @@ function agOnDamage(event) {
   var source = event.getSource()
   var victim = event.getEntity()
   var hit = agGunHit(source, victim)
-  if (!hit) return
+  if (AG_DEBUG_HITS > 0 && hit && !hit.warium && AG_debugLeft === 0 && AG_DEBUG_HITS-- > 0) AG_debugLeft = 1
+  if (!hit) {
+    // debug: a player holding a gun did damage the script didn't count as a gun hit (another damage type?)
+    if (AG_DEBUG_HITS > 0) {
+      try {
+        var who = agActual(source)
+        if (who instanceof AG_Player && agHeldGun(who) && AG_DEBUG_HITS-- > 0) {
+          AG_debugLeft = 1
+          agDebug('NOT counted as a gun hit: by ' + who.getName().getString() + ' type=' + agTypeId(source) +
+            ' direct=' + (agImmediate(source) ? agEntityId(agImmediate(source)) : 'none') + ' amount=' + event.getAmount())
+          AG_debugLeft = 0
+        }
+      } catch (xn) {}
+    }
+    return
+  }
   var mult = agArrowDamage(hit.shooter) * agPowerMult(hit.shooter)
+  if (AG_debugLeft > 0) {
+    try {
+      var g = agHeldGun(hit.shooter)
+      var raw = ''
+      try { raw = g ? String(g.get(AG_DataComponents.ENCHANTMENTS)) : '' } catch (xr) { raw = 'unreadable: ' + xr }
+      agDebug('hit by ' + hit.shooter.getName().getString() + ' type=' + agTypeId(source) + ' held=' + hit.shooter.getMainHandItem() +
+        ' inGunTag=' + (g != null) + ' power=' + (g ? agEnchLevel(hit.shooter, 'minecraft:power', g) : -1) +
+        ' ench=' + raw + ' arrowDmg=' + agArrowDamage(hit.shooter) + ' mult=' + mult + ' amount=' + event.getAmount())
+    } catch (xd) { agDebug('debug line failed: ' + xd) }
+    AG_debugLeft = 0
+  }
   if (!hit.warium) {
     if (mult !== 1) event.setAmount(event.getAmount() * mult)
     return

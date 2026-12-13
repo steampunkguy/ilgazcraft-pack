@@ -222,7 +222,7 @@
 		#How much FE the Overclocked Generator burns for each tick tha the item would have burned in a Furnace.
 		# Default: 40
 		# Range: > 1
-		overclockedGeneratorFePerBurnTick = 40
+		overclockedGeneratorFePerBurnTick = 20
 		#The radius in blocks that the Nether Star Generator applies the Withering II effect while active.
 		# Default: 10.0
 		# Range: 0.0 ~ 1.7976931348623157E308
@@ -268,7 +268,7 @@
 		#The amount of FE the Ender Quarry will use per block mined.
 		# Default: 10.0
 		# Range: 0.0 ~ 1.7976931348623157E308
-		enderQuarryFePerBlock = 10.0
+		enderQuarryFePerBlock = 100.0
 		#The maximum number of blocks the Ender Quarry will mine per tick.
 		# Default: 0.5
 		# Range: 0.0 ~ 1.7976931348623157E308

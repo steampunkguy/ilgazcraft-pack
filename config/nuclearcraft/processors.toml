@@ -6,7 +6,7 @@
 	#Multiplier applied to the energy per tick of every processor recipe
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
-	energy_multiplier = 1.0
+	energy_multiplier = 10.0
 
 [alloy_smelter]
 	#Process time multiplier, stacks with the common multiplier

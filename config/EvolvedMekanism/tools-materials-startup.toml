@@ -58,7 +58,7 @@
 		#Base armor toughness value of Better Gold armor.
 		# Default: 5.0
 		# Range: 0.0 ~ 3.4028234663852886E38
-		better_goldToughness = 5.0
+		better_goldToughness = 3.5
 		#Base armor knockback resistance value of Better Gold armor.
 		# Default: 0.20000000298023224
 		# Range: 0.0 ~ 3.4028234663852886E38
@@ -70,7 +70,7 @@
 		#Protection value of Better Gold boots.
 		# Default: 7
 		# Range: > 0
-		better_goldBootArmor = 7
+		better_goldBootArmor = 4
 		#Maximum durability of Better Gold leggings.
 		# Default: 2250
 		# Range: > 1
@@ -78,7 +78,7 @@
 		#Protection value of Better Gold leggings.
 		# Default: 10
 		# Range: > 0
-		better_goldLeggingArmor = 10
+		better_goldLeggingArmor = 7
 		#Maximum durability of Better Gold chestplates.
 		# Default: 2400
 		# Range: > 1
@@ -86,7 +86,7 @@
 		#Protection value of Better Gold chestplates.
 		# Default: 12
 		# Range: > 0
-		better_goldChestplateArmor = 12
+		better_goldChestplateArmor = 9
 		#Maximum durability of Better Gold helmets.
 		# Default: 1950
 		# Range: > 1
@@ -94,7 +94,7 @@
 		#Protection value of Better Gold helmets.
 		# Default: 8
 		# Range: > 0
-		better_goldHelmetArmor = 8
+		better_goldHelmetArmor = 4
 
 	#Material Settings for Plaslitherite
 	[materials.plaslitherite]
@@ -153,7 +153,7 @@
 		#Base armor toughness value of Plaslitherite armor.
 		# Default: 5.0
 		# Range: 0.0 ~ 3.4028234663852886E38
-		plaslitheriteToughness = 5.0
+		plaslitheriteToughness = 4.0
 		#Base armor knockback resistance value of Plaslitherite armor.
 		# Default: 0.25
 		# Range: 0.0 ~ 3.4028234663852886E38
@@ -165,7 +165,7 @@
 		#Protection value of Plaslitherite boots.
 		# Default: 9
 		# Range: > 0
-		plaslitheriteBootArmor = 9
+		plaslitheriteBootArmor = 5
 		#Maximum durability of Plaslitherite leggings.
 		# Default: 4500
 		# Range: > 1
@@ -173,7 +173,7 @@
 		#Protection value of Plaslitherite leggings.
 		# Default: 12
 		# Range: > 0
-		plaslitheriteLeggingArmor = 12
+		plaslitheriteLeggingArmor = 8
 		#Maximum durability of Plaslitherite chestplates.
 		# Default: 4800
 		# Range: > 1
@@ -181,7 +181,7 @@
 		#Protection value of Plaslitherite chestplates.
 		# Default: 14
 		# Range: > 0
-		plaslitheriteChestplateArmor = 14
+		plaslitheriteChestplateArmor = 10
 		#Maximum durability of Plaslitherite helmets.
 		# Default: 3900
 		# Range: > 1
@@ -189,7 +189,7 @@
 		#Protection value of Plaslitherite helmets.
 		# Default: 10
 		# Range: > 0
-		plaslitheriteHelmetArmor = 10
+		plaslitheriteHelmetArmor = 5
 
 	#Material Settings for Refined Redstone
 	[materials.refined_redstone]

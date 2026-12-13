@@ -470,7 +470,7 @@
 			# Armor toughness
 			# Default: 6.0
 			# Range: 0.10000000149011612 ~ 99.0
-			toughness = 6.0
+			toughness = 2.5
 			# Weapon damage
 			# Default: 10.5
 			# Range: 0.10000000149011612 ~ 99.0
@@ -478,19 +478,19 @@
 			# Damage Reduction
 			# Default: 7
 			# Range: 1 ~ 99
-			boots = 7
+			boots = 4
 			# Damage Reduction
 			# Default: 7
 			# Range: 1 ~ 99
-			helm = 7
+			helm = 4
 			# Damage Reduction
 			# Default: 11
 			# Range: 1 ~ 99
-			chest = 11
+			chest = 9
 			# Damage Reduction
 			# Default: 10
 			# Range: 1 ~ 99
-			leg = 10
+			leg = 7
 
 		[cyclic.items.spawner_seeker]
 			# Range in all directions to search for spawner
@@ -868,7 +868,7 @@
 			# Power per use miner
 			# Default: 10
 			# Range: > 0
-			energy_cost = 10
+			energy_cost = 100
 
 		[cyclic.blocks.uncraft]
 			# Power per use uncraft

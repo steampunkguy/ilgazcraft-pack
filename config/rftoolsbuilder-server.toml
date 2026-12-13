@@ -19,7 +19,7 @@
 	#Base RF per block operation for the builder when used as a quarry or voider (actual cost depends on hardness of block)
 	# Default: 300
 	# Range: > 0
-	builderRfPerQuarry = 300
+	builderRfPerQuarry = 1500
 	#RF per block that is skipped (used when a filter is added to the builder)
 	# Default: 50
 	# Range: > 0

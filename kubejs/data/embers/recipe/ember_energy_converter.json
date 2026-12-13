@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {"item": "embers:dawnstone_ingot"},
+    "R": {"item": "embers:ember_receiver"},
+    "S": {"tag": "c:plates/steel"}
+  },
+  "pattern": [" D ", "SRS", " D "],
+  "result": {"count": 1, "id": "embers:ember_energy_converter"}
+}

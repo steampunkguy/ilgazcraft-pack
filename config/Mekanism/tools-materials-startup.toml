@@ -635,7 +635,7 @@
 		#Base armor toughness value of Refined Obsidian armor.
 		# Default: 5.0
 		# Range: 0.0 ~ 3.4028234663852886E38
-		refined_obsidianToughness = 5.0
+		refined_obsidianToughness = 2.5
 		#Base armor knockback resistance value of Refined Obsidian armor.
 		# Default: 0.20000000298023224
 		# Range: 0.0 ~ 3.4028234663852886E38
@@ -647,7 +647,7 @@
 		#Protection value of Refined Obsidian boots.
 		# Default: 5
 		# Range: > 0
-		refined_obsidianBootArmor = 5
+		refined_obsidianBootArmor = 4
 		#Maximum durability of Refined Obsidian leggings.
 		# Default: 1125
 		# Range: > 1
@@ -655,7 +655,7 @@
 		#Protection value of Refined Obsidian leggings.
 		# Default: 8
 		# Range: > 0
-		refined_obsidianLeggingArmor = 8
+		refined_obsidianLeggingArmor = 7
 		#Maximum durability of Refined Obsidian chestplates.
 		# Default: 1200
 		# Range: > 1
@@ -663,7 +663,7 @@
 		#Protection value of Refined Obsidian chestplates.
 		# Default: 12
 		# Range: > 0
-		refined_obsidianChestplateArmor = 12
+		refined_obsidianChestplateArmor = 9
 		#Maximum durability of Refined Obsidian helmets.
 		# Default: 825
 		# Range: > 1
@@ -671,4 +671,4 @@
 		#Protection value of Refined Obsidian helmets.
 		# Default: 6
 		# Range: > 0
-		refined_obsidianHelmetArmor = 6
+		refined_obsidianHelmetArmor = 4

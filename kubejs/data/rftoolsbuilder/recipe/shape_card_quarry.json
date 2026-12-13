@@ -1,0 +1,16 @@
+{
+  "type": "mcjtylib:copy_components",
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+      "M": {"item": "rftoolsbuilder:shape_card_def"},
+      "P": {"item": "minecraft:diamond_pickaxe"},
+      "Q": {"item": "advanced_ae:quantum_alloy"},
+      "X": {"item": "advanced_ae:quantum_processor"},
+      "r": {"item": "minecraft:redstone"}
+    },
+    "pattern": ["rPr", "QMQ", "rXr"],
+    "result": {"count": 1, "id": "rftoolsbuilder:shape_card_quarry"}
+  }
+}

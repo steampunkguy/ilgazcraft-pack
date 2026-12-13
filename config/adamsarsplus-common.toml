@@ -247,7 +247,7 @@
 			#Armor points from this piece (2 points = one armor icon).
 			# Default: 11
 			# Range: 0 ~ 30
-			chestplate_armor = 11
+			chestplate_armor = 10
 			#Armor points from this piece (2 points = one armor icon).
 			# Default: 8
 			# Range: 0 ~ 30
@@ -255,11 +255,11 @@
 			#Armor points from this piece (2 points = one armor icon).
 			# Default: 5
 			# Range: 0 ~ 30
-			boots_armor = 5
+			boots_armor = 4
 			#Armor toughness per equipped piece.
 			# Default: 5.0
 			# Range: 0.0 ~ 20.0
-			armor_toughness = 5.0
+			armor_toughness = 4.0
 			#Knockback resistance per equipped piece. 0.1 = 10%; four pieces grant 40%.
 			# Default: 0.10000000149011612
 			# Range: 0.0 ~ 1.0
@@ -269,23 +269,23 @@
 			#Armor points from this piece (2 points = one armor icon).
 			# Default: 7
 			# Range: 0 ~ 30
-			helmet_armor = 7
+			helmet_armor = 6
 			#Armor points from this piece (2 points = one armor icon).
 			# Default: 12
 			# Range: 0 ~ 30
-			chestplate_armor = 12
+			chestplate_armor = 11
 			#Armor points from this piece (2 points = one armor icon).
 			# Default: 9
 			# Range: 0 ~ 30
-			leggings_armor = 9
+			leggings_armor = 8
 			#Armor points from this piece (2 points = one armor icon).
 			# Default: 6
 			# Range: 0 ~ 30
-			boots_armor = 6
+			boots_armor = 5
 			#Armor toughness per equipped piece.
 			# Default: 6.0
 			# Range: 0.0 ~ 20.0
-			armor_toughness = 6.0
+			armor_toughness = 5.0
 			#Knockback resistance per equipped piece. 0.1 = 10%; four pieces grant 40%.
 			# Default: 0.10000000149011612
 			# Range: 0.0 ~ 1.0

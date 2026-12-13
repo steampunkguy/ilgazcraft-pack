@@ -1,7 +1,7 @@
 #Base energy storage in Joules of: Enrichment Chamber
 # Default: 20000
 # Range: 1 ~ 9223372036854775807
-enrichmentChamber = 20000
+enrichmentChamber = 60000
 #Base energy storage in Joules of: Osmium Compressor
 # Default: 80000
 # Range: 1 ~ 9223372036854775807
@@ -13,7 +13,7 @@ combiner = 40000
 #Base energy storage in Joules of: Crusher
 # Default: 20000
 # Range: 1 ~ 9223372036854775807
-crusher = 20000
+crusher = 60000
 #Base energy storage in Joules of: Metallurgic Infuser
 # Default: 20000
 # Range: 1 ~ 9223372036854775807
@@ -21,15 +21,15 @@ metallurgicInfuser = 20000
 #Base energy storage in Joules of: Purification Chamber
 # Default: 80000
 # Range: 1 ~ 9223372036854775807
-purificationChamber = 80000
+purificationChamber = 400000
 #Base energy storage in Joules of: Energized Smelter
 # Default: 20000
 # Range: 1 ~ 9223372036854775807
-energizedSmelter = 20000
+energizedSmelter = 60000
 #Base energy storage in Joules of: Digital Miner
 # Default: 50000
 # Range: 1 ~ 9223372036854775807
-digitalMiner = 50000
+digitalMiner = 500000
 #Base energy storage in Joules of: Electric Pump
 # Default: 40000
 # Range: 1 ~ 9223372036854775807
@@ -53,7 +53,7 @@ chemicalInfuser = 80000
 #Base energy storage in Joules of: Chemical Injection Chamber
 # Default: 160000
 # Range: 1 ~ 9223372036854775807
-chemicalInjectionChamber = 160000
+chemicalInjectionChamber = 800000
 #Base energy storage in Joules of: Electrolytic Separator
 # Default: 160000
 # Range: 1 ~ 9223372036854775807
@@ -65,15 +65,15 @@ precisionSawmill = 20000
 #Base energy storage in Joules of: Chemical Dissolution Chamber
 # Default: 160000
 # Range: 1 ~ 9223372036854775807
-chemicalDissolutionChamber = 160000
+chemicalDissolutionChamber = 1600000
 #Base energy storage in Joules of: Chemical Washer
 # Default: 80000
 # Range: 1 ~ 9223372036854775807
-chemicalWasher = 80000
+chemicalWasher = 800000
 #Base energy storage in Joules of: Chemical Crystallizer
 # Default: 160000
 # Range: 1 ~ 9223372036854775807
-chemicalCrystallizer = 160000
+chemicalCrystallizer = 1600000
 #Base energy storage in Joules of: Seismic Vibrator
 # Default: 20000
 # Range: 1 ~ 9223372036854775807

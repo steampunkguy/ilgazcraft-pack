@@ -50,7 +50,7 @@
 	#Default: 200 FE
 	# Default: 200
 	# Range: > 0
-	energyPerTick = 200
+	energyPerTick = 2000
 	#Ticks per operation when using the Combiner.
 	#Default: 50 ticks
 	# Default: 50
@@ -68,7 +68,7 @@
 	#Default: 100 FE
 	# Default: 100
 	# Range: > 0
-	energyPerTick = 100
+	energyPerTick = 2000
 	#Ticks per operation when using the Dissolver.
 	#Default: 50 ticks
 	# Default: 50
@@ -109,7 +109,7 @@
 	#Default: 300 FE
 	# Default: 300
 	# Range: > 0
-	energyPerTick = 300
+	energyPerTick = 5000
 	#Ticks per operation when using the Fission multiblock
 	#Default: 50 ticks
 	# Default: 50
@@ -127,7 +127,7 @@
 	#Default: 300 FE
 	# Default: 300
 	# Range: > 0
-	energyPerTick = 300
+	energyPerTick = 5000
 	#Ticks per operation when using the Fusion multiblock
 	#Default: 50 ticks
 	# Default: 50
