@@ -4310,7 +4310,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "bdc69cd030fa07a89d1e0e3f35c5646b976f3a9b19e3dee3ed60a1ee20e27373"
+hash = "e5479b91063cac56878bd5b14298a616c30a03c5e99e4740dc74fefdea61af6e"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4322,7 +4322,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "4b6a03045c0a7c4cd50ee7c49b579b1d51b6935515cb71cc706392455cc2618f"
+hash = "80988c5f6437d002ce6d276d6d72696f0e7f9a7079bafb6e14922cbc5c9973cc"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -6170,7 +6170,7 @@ hash = "0eb35dca70dcf2a8b9184fe378be5b129ff3ee1fd755edb48e133aa9cfabd794"
 
 [[files]]
 file = "config/irons_spellbooks-server.toml"
-hash = "d03bccc6ba88c41354e7050111dd029f315ce42873b48c5a811218b06e4c5717"
+hash = "67a44510b88d393789b73c9f2cb44b47ad8bdb04732605b911708f4abef3dc59"
 
 [[files]]
 file = "config/irons_spellbooks_spell_config/global_config.json"
@@ -8134,7 +8134,7 @@ hash = "8d715edc08e41415590d9008717fdef828fa8688d7ae97b3d1902e8abe368151"
 
 [[files]]
 file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
-hash = "cdc40682d19d62798e8f2c2b198e90ee5e07ee0de094dbb87aa4c67c3b9c63de"
+hash = "7238a060ea41d164df396c35b8593fd7a3955f5d5a020cabd493b28a35875156"
 
 [[files]]
 file = "kubejs/assets/hbm/lang/en_us.json"
@@ -8147,6 +8147,10 @@ hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/quests/parchment.png"
 hash = "b0f9b23f795a4c820294fde18bf50dc296fc07ddd85056645d44b12a78c3718e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/steel_plate.png"
+hash = "6496dd04ef8380290b77c7327d25aca2cf520776ca4f116b39a40279e69435f5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
@@ -35017,6 +35021,10 @@ file = "kubejs/server_scripts/planet_hazards.js"
 hash = "9a829f8871faddcb49548dc43ae1d6f08ded2303cf26e9a860c2f1a6072ab4a5"
 
 [[files]]
+file = "kubejs/server_scripts/starting_bank_card.js"
+hash = "345b84a6c57a486b3225ffc7ef0bca1ac9fcb52285522143333bea2c38359620"
+
+[[files]]
 file = "kubejs/server_scripts/tier_locks.js"
 hash = "5bba9b8a65619643eb59674e1745f783d2658045188de67602e42f97b496f591"
 
@@ -36477,7 +36485,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "3a45de4a3f68e7416b85ff72842501af50efc2f8f14111a40d9fb3eb72a39459"
+hash = "0a38fd2ec6a212b6ad7d4c6601696ceeaf3bdf469f3f01f4839e4761d6731b7a"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
