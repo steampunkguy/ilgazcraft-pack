@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "71014d56c49fbb48bf04a1f70e361936fa7be1f05b9c5131868afa7b5f77edf2"
+hash = "767b294ef4ec776618d666cda5870a88879211a07e5e78a81e5094dace5951f8"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "24e027b254d0d3f503761c91ac701760699131f3ebab4fb9ee38208ae709f5e5"
+hash = "d069a2c34a38d94dda8eb9848e8f008dec279df1b33571e15dfc111708b59dcf"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -10317,6 +10317,14 @@ file = "kubejs/data/botania/recipe/gaia_pylon.json"
 hash = "84266c16298ef7b458050d0870131850c70883841c7539e48f5d16200f7c4d5d"
 
 [[files]]
+file = "kubejs/data/botania/recipe/mana_infusion/manasteel.json"
+hash = "d365b329d4154022940dbee5ddcc8fd3cbf4490a8a1ba0abf9cfa65a21360adc"
+
+[[files]]
+file = "kubejs/data/botania/recipe/mana_infusion/manasteel_block.json"
+hash = "90073a8aa043d9401f258ca2c803de576d3c365f3896b582cbcf91d0839080ac"
+
+[[files]]
 file = "kubejs/data/botania/recipe/runic_altar.json"
 hash = "4aa328eabe15b505836a49fcde06dd187c356b5ddd1e452f2af7c48e6b210207"
 
@@ -10333,12 +10341,20 @@ file = "kubejs/data/botania/recipe/runic_altar/fire.json"
 hash = "2aa6ee20c4e7a74bcf4b5bde87fc7285f23e44068ae1c503d0459f01dae4c376"
 
 [[files]]
+file = "kubejs/data/botania/recipe/runic_altar/mana.json"
+hash = "342e5df400ef3ee4bcc675fad70ffac5915543483ca24d96fb8b323650f8c6ea"
+
+[[files]]
 file = "kubejs/data/botania/recipe/runic_altar/water.json"
 hash = "655c0e68b457811b0a36727e38c08e80716a0e411289c3c06da5ecda75ce11cf"
 
 [[files]]
 file = "kubejs/data/botania/recipe/runic_altar_alt.json"
 hash = "21403731d8469bc896d845a1637eb612360fb4e5b2f54865a0a9147afb8b1fd7"
+
+[[files]]
+file = "kubejs/data/botania/recipe/terra_plate/terrasteel_ingot.json"
+hash = "80cfde3d221bfca95052dd0463c5564a5ec8c06670b54aae153f014068bee91a"
 
 [[files]]
 file = "kubejs/data/botania/tags/worldgen/biome/has_structure/exploration.json"
@@ -17513,6 +17529,10 @@ file = "kubejs/data/irons_spellbooks/recipe/arcane_anvil.json"
 hash = "890606f58129651113ac41489a5e2a09b57ad3746e5208cbced69e184fe71c97"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/blood_upgrade_orb.json"
+hash = "b6db56c9892547489448aa0b7315559b743feed77049680f23e4f01d375f97c8"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/cast_time_ring.json"
 hash = "0bbd3663fabb2326a4a595b2395d722fb3ab24c94b85878b3f0e80268a42123d"
 
@@ -17537,8 +17557,20 @@ file = "kubejs/data/irons_spellbooks/recipe/emerald_stoneplate_ring.json"
 hash = "11e6ea4c0e2dfb1ecdbfc8513ac608406eed05ab1eb6a18bbd270089ded63f9b"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/ender_upgrade_orb.json"
+hash = "7c5c89d6037488c53c2bae6630d96228cc36a62ae5b42884bcd5554a1e9a73a7"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/evocation_upgrade_orb.json"
+hash = "61d9efc1dc6d054cc3b915cc8d8aaa768ea044a191872c950d0294db1bdbcf19"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/expulsion_ring.json"
 hash = "f28bdce414887b55504c75d204ca4ce007df40ed329ba72cfea09cf3cf5764db"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/fire_upgrade_orb.json"
+hash = "a84d9551183e43641b03f1cfbf64d4b707fd94e3b3889a75a380fa3ec51876e6"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/recipe/fireward_ring.json"
@@ -17549,12 +17581,36 @@ file = "kubejs/data/irons_spellbooks/recipe/frostward_ring.json"
 hash = "5cc7d1ea64910f437189dded58cca3ebe4be9618667962cc33628fd58a94782c"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/holy_upgrade_orb.json"
+hash = "51e22de3b9a66b7165ed4a8ed50b04593053e40ccc130f5784b323335546ec8c"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/ice_upgrade_orb.json"
+hash = "5d5b15e198d147e477a2a4fa5bdac93028a5d5011c9617b7d355739caed31b57"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/inscription_table.json"
 hash = "c178719167f7c880e593595028cc5fbcafbaf9335c41084f64651bdd65a3c439"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/lightning_upgrade_orb.json"
+hash = "3a040f5e299f7e5080a359da219846aab619f50c091d5da7104dee7b884554f0"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/mana_ring.json"
 hash = "be9d2bcc2e29165219ea2df2c926e826195b36330a132131598cbc44f4b7d6e6"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mana_upgrade_orb.json"
+hash = "e4c812338562f4fb2fc04e3e78ef3f8bd52bc05f3cced54da6e07b8f26c5cbb7"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/blood_upgrade_orb.json"
+hash = "4c1edf07c7857067adfb45a08f1666863b53ad980fbf16cc917fc6516ccceaa1"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/ender_upgrade_orb.json"
+hash = "4cbdc9c4a906dc6d4a3c4b3ad1cc81c0ba56794d841f78bbb53cca677235d97f"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/recipe/mixing/epic_ink.json"
@@ -17565,6 +17621,22 @@ file = "kubejs/data/irons_spellbooks/recipe/mixing/epic_ink_mana_recipe.json"
 hash = "5e426bfdcbbf6b7b3513794cc22028e5ce2c6d673d0b547192d1fe57ee9c2f9b"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/evocation_upgrade_orb.json"
+hash = "d088d78c24a2fa7d5df0aeb189780956810bb5c0a4d0aa641756ae5037335b81"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/fire_upgrade_orb.json"
+hash = "44b66857f6358a0fd4ac0f7703a3383edf3c533fa0b2b6e2ba7679424de44269"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/holy_upgrade_orb.json"
+hash = "8641b5f68df3ffa0bdec7f5b56d1eeedf82e969ce49b9dd807a08851458c2f34"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/ice_upgrade_orb.json"
+hash = "ce3e846c818546c3b9e4c7e3dc6646cbc23378bda9057851422c2c42e3139670"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/mixing/legendary_ink.json"
 hash = "5e426bfdcbbf6b7b3513794cc22028e5ce2c6d673d0b547192d1fe57ee9c2f9b"
 
@@ -17573,12 +17645,28 @@ file = "kubejs/data/irons_spellbooks/recipe/mixing/legendary_ink_mana_recipe.jso
 hash = "5e426bfdcbbf6b7b3513794cc22028e5ce2c6d673d0b547192d1fe57ee9c2f9b"
 
 [[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/lightning_upgrade_orb.json"
+hash = "9fbd02f1ab81be2f484c673cd632347d8a95d6613581b03a5a9d4359fcdb7c35"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/mana_upgrade_orb.json"
+hash = "5d2c28ff8d15194ce0710aa3cc6ca41da339f6ecc23dd3d7e786effa887d8c9f"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/mixing/nature_upgrade_orb.json"
+hash = "b2a4af4bc11a46e78132dfb34020638c2c076bad6f73ccfd89f9754dfc75ce53"
+
+[[files]]
 file = "kubejs/data/irons_spellbooks/recipe/mixing/rare_ink.json"
 hash = "5e426bfdcbbf6b7b3513794cc22028e5ce2c6d673d0b547192d1fe57ee9c2f9b"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/recipe/mixing/rare_ink_mana_recipe.json"
 hash = "5e426bfdcbbf6b7b3513794cc22028e5ce2c6d673d0b547192d1fe57ee9c2f9b"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/recipe/nature_upgrade_orb.json"
+hash = "763e1431fd92d714a1c1893bbab137b4207f9305f7800f4410893e0a4715d298"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/recipe/poisonward_ring.json"
@@ -19335,6 +19423,10 @@ hash = "f95fe92ab0bae80616fcb9363891704ae3cf047e70959514e8ddd7701180a137"
 [[files]]
 file = "kubejs/data/neovitae/recipe/rune_acceleration.json"
 hash = "f27b4539898e6e54c53a9d681e827dd3ad339cddb1d488958219c240eda5984f"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/rune_blank.json"
+hash = "73e1cd33719efb8910946cd3457629a14c810903d6ba907929e00c22bc80ce83"
 
 [[files]]
 file = "kubejs/data/neovitae/recipe/rune_capacity_augmented.json"
@@ -24718,7 +24810,7 @@ hash = "0bfd776f1a985d8dc7f3b0cce7d34d5db90b7c33434be752d1e362a88f142e45"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/deorum/mana_infusion.json"
-hash = "26087c0094ef15e0a618596b13f2238ead391a39dab62e437e1658bd8ab345b6"
+hash = "994e08066ce9851ea9010cfb6b80d47a54469f69efc0ac842e266f73d84e32ed"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/deorum/ritual.json"

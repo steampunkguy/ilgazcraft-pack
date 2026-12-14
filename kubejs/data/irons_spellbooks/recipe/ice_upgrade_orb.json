@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "item": "irons_spellbooks:upgrade_orb"
+    },
+    "R": {
+      "item": "irons_spellbooks:ice_rune"
+    },
+    "S": {
+      "item": "elementalcraft:swift_alloy_ingot"
+    }
+  },
+  "pattern": [
+    "RSR",
+    "ROR",
+    "RSR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "irons_spellbooks:ice_upgrade_orb"
+  }
+}

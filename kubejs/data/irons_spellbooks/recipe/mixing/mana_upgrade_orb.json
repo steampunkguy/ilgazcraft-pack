@@ -1,0 +1,31 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:arcane_rune"
+    },
+    {
+      "item": "irons_spellbooks:arcane_rune"
+    },
+    {
+      "item": "irons_spellbooks:arcane_rune"
+    },
+    {
+      "item": "irons_spellbooks:arcane_rune"
+    },
+    {
+      "item": "elementalcraft:swift_alloy_ingot"
+    },
+    {
+      "item": "elementalcraft:swift_alloy_ingot"
+    }
+  ],
+  "results": [
+    {
+      "id": "irons_spellbooks:mana_upgrade_orb"
+    }
+  ]
+}
