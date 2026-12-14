@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "c61977a24e3334da3e8241103bf70ca7f7b9e1a4abc6e896a6a0278b53122c35"
+hash = "44c4a56f4519595b19db21d30e2218ba166c4acc077feaafed4a8aeda932b7f0"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "8bdeb4f8200b9fd4bcc7494793ce35fd04a022a41e04a83835383f48df485120"
+hash = "7fa594a22603e641a47c58ca74a0ae37e79f35fa4bb8204b818a73b513858807"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4338,7 +4338,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/lidgazcraft_title.txt"
-hash = "b1e276c6349118b57c7183b21db87010b5b8603899a5cff76f8555d6b18bffd7"
+hash = "ad11a5c0c8b4d141eddbe4a2af52234385fee483cb8e6d58fe72302ca8951660"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -7710,7 +7710,7 @@ hash = "cb30f5301d2c4306fe9516f95f88fa0922f2b6ade07a8982db5644e7d0da2360"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "39f6ea3f053a8a8b7afc0fda4267716ff376ddd0ca48e1df6d0115cc804a6979"
+hash = "6855a70a677d30713f4f1d56cd026e9c5dfbae4dde3ac7bbef4c55ac57aa60fd"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -9414,11 +9414,15 @@ hash = "3643f15176d1dfd2e298cfc837f4e926a25bf7bfc8378df8f0ac194de1849cd4"
 
 [[files]]
 file = "kubejs/data/apothic_enchanting/enchantment/knowledge_of_the_ages.json"
-hash = "7605d1231fd3b6cf82e2b7ebf8c28834615ac3a6b0476e03721739b883ae81e6"
+hash = "fd03bf0bc8a3da612e687da1dd00ae5e2957df8e7f6708d6ba4ab63e8bfeef8c"
 
 [[files]]
 file = "kubejs/data/apothic_enchanting/enchantment/miners_fervor.json"
 hash = "7a900aebdb1f9d70d2d595151f2e4137d445e609f7f5c627e427bbfda3e625e6"
+
+[[files]]
+file = "kubejs/data/apothic_enchanting/enchantment/scavenger.json"
+hash = "07f2393e06c0dafa1c7005fa9224ce57c27d728c9810b2d613b559fce1413309"
 
 [[files]]
 file = "kubejs/data/apothic_enchanting/loot_table/boon_netherrack_drops.json"
@@ -9450,7 +9454,7 @@ hash = "6a4bf18cb85500169c6e143bdd04ab1d25553f5881e5c07e75f0c7afa64fe2e3"
 
 [[files]]
 file = "kubejs/data/apothic_spawners/enchantment/capturing.json"
-hash = "cb5da2a42eda16e3a67c5a2640f31f1d1c453a91cbd333bd2acb88e66c47e740"
+hash = "82cc5129200964ec65c00d312ca92a17afb5044074d10fad5ba8b2a3ae9b26e3"
 
 [[files]]
 file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/max_delay.json"
@@ -10733,6 +10737,10 @@ file = "kubejs/data/cataclysm/weapon_attributes/ancient_spear.json"
 hash = "9241e582904b7efffed0c4e197b792033447ad015fd6980e91dbf1dbbab9b7d5"
 
 [[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/brontes.json"
+hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
 file = "kubejs/data/cataclysm/weapon_attributes/coral_bardiche.json"
 hash = "0a6023bdd97fd82ae544a44d27e93c0139b8fea542e6debef764e0acce1a9c1b"
 
@@ -10755,6 +10763,14 @@ hash = "7bf4953412c6a3a6bfa084f04765ed7fcf862719765da04a621df25c1686c9d0"
 [[files]]
 file = "kubejs/data/cataclysm/weapon_attributes/khopesh.json"
 hash = "2a7a6dd310b94f5cd90fe0d0b4d7f2a93b197f97ebd5e7999e77bfed0ac08328"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/soul_render.json"
+hash = "c10603841e3958d11166eec6c1b8742bcf240b35fd164cbfd982b6eb63fc17bf"
+
+[[files]]
+file = "kubejs/data/cataclysm/weapon_attributes/the_annihilator.json"
+hash = "21da7f10e30e20de0b9a727cad10b43e5be55c0aeb39c06573a382e65dc2d7f5"
 
 [[files]]
 file = "kubejs/data/cataclysm/weapon_attributes/tidal_claws.json"
@@ -11933,8 +11949,16 @@ file = "kubejs/data/cyclic/enchantment/excavate.json"
 hash = "252efd51ad94f40fc4713f308272aa7290d5d3c6e063f10c106221ca174b842b"
 
 [[files]]
+file = "kubejs/data/cyclic/enchantment/life_leech.json"
+hash = "8d7b21ea532d2c6e883d27d33dfff15f0c393f6bad1808f20ff0a04af1d9ee37"
+
+[[files]]
 file = "kubejs/data/cyclic/enchantment/reach.json"
 hash = "2a6349de217b63a2ea68149a0876b8fd6d47c7b6b409a5b0e2bddacf8654bc47"
+
+[[files]]
+file = "kubejs/data/cyclic/enchantment/venom.json"
+hash = "7f39a4763d75a42976a56abbde34b998a49679edc04ea820694eb4ac2f902b7e"
 
 [[files]]
 file = "kubejs/data/cyclic/recipe/anvil_magma.json"
@@ -14079,6 +14103,10 @@ hash = "44b05578e108b5dfaa7feb972561d63100742a59e99864f4b88e2387f94f52ca"
 [[files]]
 file = "kubejs/data/goety_mastery_of_magic/recipe/time_stop_focus_recipe.json"
 hash = "deffadfb8b10cb99f6e79f367cb1e3ae84e619d3bb31a960a39b57e90226db04"
+
+[[files]]
+file = "kubejs/data/goetydelight/enchantment/frost_aspect.json"
+hash = "07b06387e62ebfcb98fa7b5bb1fd5cd6ccdfa0d31bb9714c6a269846449709f8"
 
 [[files]]
 file = "kubejs/data/goetydelight/tags/worldgen/biome/has_structure/ectoplasmic_melon_field.json"
@@ -20095,6 +20123,10 @@ hash = "721612094f3c6f1748dc99b1bcae6c0ad0e5735ac73b63888d80e67913a50e4e"
 [[files]]
 file = "kubejs/data/occultism/loot_modifiers/datura_seed_from_tall_grass.json"
 hash = "ca2f425fd2901121a024e6b2fda56a00a4a66e2acdd40575144969828ea27699"
+
+[[files]]
+file = "kubejs/data/occultism/neoforge/biome_modifier/add_grove_underground.json"
+hash = "eec1a441beb8dece2534dfa22a3da4b79c78bb108bcf6547e19af1ce8ee439ad"
 
 [[files]]
 file = "kubejs/data/occultism/neoforge/biome_modifier/add_ore_silver.json"
@@ -31545,6 +31577,10 @@ file = "kubejs/data/packtweaks/tags/item/enchantable/gun_kill_credit.json"
 hash = "8b608409683bd1580ae11f10c8c1e30f9fa78bb373b2ba97ebef3f785fb644ec"
 
 [[files]]
+file = "kubejs/data/packtweaks/tags/item/enchantable/sharp_weapon_and_guns.json"
+hash = "eefa0f34996255bf1f0ca0e5410774270fb1d52bf787c8d0aa68916766ebf638"
+
+[[files]]
 file = "kubejs/data/packtweaks/tags/item/enchantable/sword_and_guns.json"
 hash = "ae3ba9ae019d1048f6779a2a9cc129c6f8ccb5909075ff0629e86b674fde20ff"
 
@@ -31659,6 +31695,10 @@ hash = "41e662fca00e46f2a400c7ac87299959c84a4193e1ca483bbf14f29aeaceeabf"
 [[files]]
 file = "kubejs/data/packtweaks/tags/item/veil_key_metals.json"
 hash = "5efa255f48e588ff1022e61213ad9fe809f2f2b57c95b1ca4b3c466542db6ba7"
+
+[[files]]
+file = "kubejs/data/packtweaks/tags/worldgen/biome/has_occultism_grove.json"
+hash = "b7095e10394a78e7394b00246103c5160cdc8d4d81caf6470e237647301b5def"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/worldgen/biome/has_structure/remnants.json"
@@ -35082,7 +35122,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/mob_scaling.js"
-hash = "d27ef55d3f5820b26c90f7b9faf2fe52397dfeefdbda7dcc2db8ccc9552d92aa"
+hash = "010ecf01469246addaa99273b9e3af7995719c129a62d5374fe3457cd3ad5e13"
 
 [[files]]
 file = "kubejs/server_scripts/perf_log.js"
@@ -35130,11 +35170,11 @@ hash = "7f85f865c6a6c86fa21837f44720cab4af0f73fda88a05245a66b2512cdeb2c1"
 
 [[files]]
 file = "kubejs/startup_scripts/apotheosis_guns.js"
-hash = "e8bd851449d48c45f2df639e0f50ddae6674ef2d927186af24731b44969a3bd0"
+hash = "0375927daf3307eeb5a32e6f2896096a29fd849f3ce895d97fbabe09a3de5c12"
 
 [[files]]
 file = "kubejs/startup_scripts/combat_rules.js"
-hash = "24fb1e7e6658f796394630aa6b5cd860913ad9beca090513615c70658ef043cd"
+hash = "2bb6004ed59da06c2c52d72d3455134ddc39d7bde7c87af241b93f1540dcd0a3"
 
 [[files]]
 file = "kubejs/startup_scripts/gear_rebalance.js"
@@ -36580,7 +36620,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "a551441fbce6cba7667a082e3a86fa2b4b9792645df997c45163949df5bb8c61"
+hash = "329f495bddf2e342095871115d083f268161382ff80a44386b2a39fdfab5a9fc"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
@@ -37147,6 +37187,11 @@ metafile = true
 [[files]]
 file = "mods/starbunclemania.pw.toml"
 hash = "7ebe5af7ed4244ccfa81926b3159f23a20f825327c3c05ee33705a1d75ee3dda"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "2d5de9e24368af66ac7753c725a86f30128eab7a7fdd2a10fc8800ab2cdbfb1d"
 metafile = true
 
 [[files]]

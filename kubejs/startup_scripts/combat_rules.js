@@ -1,13 +1,15 @@
 // Combat rules borrowed from Linggango's ideas (2026-12-05): no one-shots either way.
 // 1. Players: at least DAMAGE_FLOOR of every hit gets through armor and resistances,
-//    and no single hit can take more than ONE_HIT_CAP of max health.
+//    and a hit that would kill a player at full health leaves them on half a heart instead (2026-12-14, user; it was
+//    "no hit takes more than half your max health", which also capped every PvP hit at ~10). Any other hit lands in full.
+//    Mobs, hostile or not, can be one-hit (only bosses are limited, rule 2).
 // 2. Bosses (entity tag packtweaks:bosses): lose at most 1/MIN_FIGHT_SECONDS of max health
 //    per second, with BURST_SECONDS of saved-up budget. The limit is lifted for players
 //    who have already beaten that boss (stage set in server_scripts/boss_extras.js).
 // Uses NeoForge's LivingDamageEvent.Pre (damage after armor, just before it hits health).
 
 var DAMAGE_FLOOR = 0.13
-var ONE_HIT_CAP = 0.5
+var ONE_HIT_LEFT = 1 // health a full-health player is left on after a would-be one-shot (half a heart)
 var MIN_FIGHT_SECONDS = 30
 var BURST_SECONDS = 3
 
@@ -151,8 +153,10 @@ function crOnDamage(event) {
       if (Reduction) { try { absorbed = c.getReduction(Reduction.ABSORPTION) } catch (e) {} }
       var floor = Math.max(0, c.getOriginalDamage() * DAMAGE_FLOOR - absorbed)
       if (dmg < floor) dmg = floor
-      // cap: no single hit takes more than half your health (falls stay vanilla)
-      if (!source.is(DamageTypeTags.IS_FALL) && dmg > max * ONE_HIT_CAP) dmg = max * ONE_HIT_CAP
+      // one-shot guard: from full health, a lethal hit leaves half a heart (falls stay vanilla)
+      var hp = entity.getHealth() // absorption is already taken off by this point (LivingDamageEvent.Pre)
+      if (!source.is(DamageTypeTags.IS_FALL) && entity.getHealth() >= max - 0.01 && dmg >= hp)
+        dmg = Math.max(0, hp - ONE_HIT_LEFT)
       if (dmg !== c.getNewDamage()) c.setNewDamage(dmg)
       return
     }

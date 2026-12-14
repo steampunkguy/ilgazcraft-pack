@@ -35,6 +35,14 @@
 //           the same average as vanilla Unbreaking on a tool.
 //   Mending on HBM guns: XP from orbs that vanilla Mending did not spend repairs wear,
 //           AG_MENDING_WEAR_PER_XP per point (vanilla repairs 2 durability per point).
+// Modded enchantments on guns (2026-12-14, user: "allow more enchants on guns, modded ones"). Their
+// kubejs/data/<mod>/enchantment/*.json copies point supported_items at packtweaks:enchantable/{sword,sharp_weapon}_and_guns
+// (enchanting table offers unchanged; anvil and books accept guns). Their own code only looks at melee hits, so:
+//   Venom (cyclic):        poison AG_VENOM_SECONDS, amplifier level - 1.
+//   Frost Aspect (goetydelight): slowness II for AG_FROST_SECONDS x level, and the target freezes.
+//   Life Leech (cyclic):   the shooter heals AG_LEECH_PER_LEVEL x level of the damage dealt, at most AG_LEECH_CAP a hit.
+// Kill rewards that read the killer's main hand, like Looting: Scavenger and Knowledge of the Ages (Apothic
+// Enchanting), Capturing (Apothic Spawners).
 // These need no script: Looting on HBM and Iron's Artifice kills (the loot table reads the killer's
 // main hand), and Unbreaking and Mending on the Warium Musket (the one gun with vanilla durability).
 
@@ -44,6 +52,12 @@ var AG_ENCHANTS = true          // switch for everything in "Enchantments on gun
 var AG_POWER_PER_LEVEL = 0.08   // Power V = +40% gun damage; Apothic Enchanting lets Power reach IX (+72%)
 var AG_PUNCH_PER_LEVEL = 0.5    // the strength a Knockback sword adds per level
 var AG_FLAME_SECONDS = 5        // what a flame arrow does
+var AG_VENOM_SECONDS = 4
+var AG_FROST_SECONDS = 2
+var AG_LEECH_PER_LEVEL = 0.05   // 5% of the hit per level
+var AG_LEECH_CAP = 4            // health a single hit can give back
+var AG_MobEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
+var AG_EffectInstance = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')
 var AG_MENDING_WEAR_PER_XP = 2
 var AG_DEBUG_HITS = 0         // logs the first N gun hits after a start (for bug hunts); 0 = off
 
@@ -319,6 +333,18 @@ function agOnDamagePost(event) {
   var gun = agHeldGun(hit.shooter)
   if (!gun) return
   if (agEnchLevel(hit.shooter, 'minecraft:flame', gun) > 0) victim.igniteForSeconds(AG_FLAME_SECONDS)
+  try {
+    var venom = agEnchLevel(hit.shooter, 'cyclic:venom', gun)
+    if (venom > 0) victim.addEffect(new AG_EffectInstance(AG_MobEffects.POISON, AG_VENOM_SECONDS * 20, venom - 1))
+    var frost = agEnchLevel(hit.shooter, 'goetydelight:frost_aspect', gun)
+    if (frost > 0) {
+      victim.addEffect(new AG_EffectInstance(AG_MobEffects.MOVEMENT_SLOWDOWN, AG_FROST_SECONDS * 20 * frost, 1))
+      victim.setTicksFrozen(Math.max(victim.getTicksFrozen(), victim.getTicksRequiredToFreeze() + 40 * frost))
+    }
+    var leech = agEnchLevel(hit.shooter, 'cyclic:life_leech', gun)
+    if (leech > 0 && hit.shooter.isAlive())
+      hit.shooter.heal(Math.min(AG_LEECH_CAP, event.getNewDamage() * AG_LEECH_PER_LEVEL * leech))
+  } catch (x) { agFail(x) }
   var punch = agEnchLevel(hit.shooter, 'minecraft:punch', gun)
   if (punch > 0) {
     var old = AG_knock[victim.getId()]

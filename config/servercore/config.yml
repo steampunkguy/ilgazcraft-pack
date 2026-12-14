@@ -33,8 +33,8 @@ dynamic:
   default-values:
     MOBCAP_PERCENTAGE: 100
     CHUNK_TICK_DISTANCE: 6
-    SIMULATION_DISTANCE: 6
-    VIEW_DISTANCE: 8
+    SIMULATION_DISTANCE: 16
+    VIEW_DISTANCE: 16
 
   # The settings that will be decreased when the server is overloaded, in the specified order.
   # You can remove settings from the list that you don't want to be dynamically adjusted.
@@ -42,7 +42,9 @@ dynamic:
   # ► min = The minimum value the server will decrease the setting to.
   # ► increment = The amount the setting will be increased or decreased by.
   # ► interval = The amount of seconds between each check to increase or decrease.
-  # Pack: normal play is simulation 6 / view 8 (chosen 2026-12-10, Realms-like); these only ever go lower, under load.
+  # Pack: 2026-12-14 (user): start at simulation 16 / view 16 and let ServerCore cut back as players join and MSPT
+  # passes the target (was 6 / 8, chosen 2026-12-10). Both drop 2 per step so a busy server recovers in about a minute;
+  # random ticks (CHUNK_TICK_DISTANCE: crops, ores, leaves) stay at 6.
   dynamic-settings:
     - setting: 'MOBCAP_PERCENTAGE'
       max: 100
@@ -57,9 +59,9 @@ dynamic:
       interval: 15
 
     - setting: 'SIMULATION_DISTANCE'
-      max: 6
+      max: 16
       min: 5
-      increment: 1
+      increment: 2
       interval: 15
 
     - setting: 'CHUNK_TICK_DISTANCE'
@@ -75,10 +77,10 @@ dynamic:
       interval: 15
 
     - setting: 'VIEW_DISTANCE'
-      max: 8
-      min: 5
-      increment: 1
-      interval: 150
+      max: 16
+      min: 6
+      increment: 2
+      interval: 30
 
 # A special mobcap that only affects the breeding of animals and villagers.
 breeding-cap:

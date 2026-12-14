@@ -1,0 +1,9 @@
+{
+  "values": ["#minecraft:is_overworld"],
+  "remove": [
+    "#minecraft:is_ocean",
+    "#minecraft:is_deep_ocean",
+    {"id": "#c:is_ocean", "required": false},
+    {"id": "#c:is_deep_ocean", "required": false}
+  ]
+}

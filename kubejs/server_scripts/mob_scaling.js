@@ -17,6 +17,21 @@
 // The modifier is saved with the mob, so it is applied once (reloaded chunks keep it, no double scaling).
 
 var MS_PER_TIER = 0.3
+// Exponential weapons (2026-12-14, user: strongest tools ~200 damage): weapon damage now grows ~1.47x a tier
+// (lidgazcraft DamageCurve.java: T3 29, T5 62, T8 200). Health grows by the same extra factor on top of the old
+// x(1 + 0.3 per tier), as a second modifier (packtweaks:tier_health_exp, multiplies the total), so fights keep their
+// length. Copy of DamageCurve.RATIO: new curve / old curve per tier.
+var MS_EXP_RATIO = [1, 1.4, 1.92, 2.62, 3.26, 4.17, 5.42, 6.96, 9.09]
+// Weapon damage back on the old scale for the gear score (DamageCurve.inverse), or one T5 sword would read as T8.
+var MS_OLD_CURVE = [9, 9.5, 10.2, 11, 13, 15, 17, 19.5, 22]
+var MS_CURVE_R = Math.pow(200 / 9, 1 / 8)
+function msOldDamage(d) {
+  if (d <= 9) return d
+  var t = Math.log(d / 9) / Math.log(MS_CURVE_R)
+  if (t >= 8) return 22 + (t - 8) * 2.5
+  var i = Math.floor(t)
+  return MS_OLD_CURVE[i] + (t - i) * (MS_OLD_CURVE[i + 1] - MS_OLD_CURVE[i])
+}
 var MS_DMG_PER_TIER = 0.2
 var MS_RANGE = 64
 var MS_DIM_TIERS = {
@@ -39,6 +54,7 @@ var MS_TagKey = Java.loadClass('net.minecraft.tags.TagKey')
 var MS_Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 var MS_ID = MS_RL.parse('packtweaks:tier_health')
 var MS_DMG_ID = MS_RL.parse('packtweaks:tier_damage')
+var MS_EXP_ID = MS_RL.parse('packtweaks:tier_health_exp')
 var MS_BOSSES = MS_TagKey.create(MS_Registries.ENTITY_TYPE, MS_RL.parse('packtweaks:bosses'))
 var MS_C_BOSSES = MS_TagKey.create(MS_Registries.ENTITY_TYPE, MS_RL.parse('c:bosses'))
 
@@ -65,7 +81,7 @@ var MS_MAP = { x0: -69952 - 6000, x1: 70080 + 6000, z0: -10656 - 6000, z1: 58560
 function msGearTier(player) {
   try {
     var score = player.getAttributeValue(MS_Attributes.ARMOR) + player.getAttributeValue(MS_Attributes.ARMOR_TOUGHNESS)
-      + player.getAttributeValue(MS_Attributes.ATTACK_DAMAGE)
+      + msOldDamage(player.getAttributeValue(MS_Attributes.ATTACK_DAMAGE))
     // extra max health (Spice of Life, heart canisters, set bonuses, class stats) counts at half weight (2026-12-12):
     // every 2 health above the normal 20 adds 1 point, so +20 hearts of food variety is about one or two tiers
     score += Math.max(0, player.getAttributeValue(MS_Attributes.MAX_HEALTH) - 20) / 2
@@ -167,6 +183,9 @@ EntityEvents.spawned(function (event) {
     var attr = entity.getAttribute(MS_Attributes.MAX_HEALTH)
     if (attr == null || attr.getModifier(MS_ID) != null) return
     attr.addPermanentModifier(new MS_Modifier(MS_ID, MS_PER_TIER * (tier - 1), MS_Op.ADD_MULTIPLIED_BASE))
+    var exp = MS_EXP_RATIO[Math.min(8, tier)]
+    if (exp > 1 && attr.getModifier(MS_EXP_ID) == null)
+      attr.addPermanentModifier(new MS_Modifier(MS_EXP_ID, exp - 1, MS_Op.ADD_MULTIPLIED_TOTAL))
     entity.setHealth(entity.getMaxHealth())
   } catch (e) { msWarn('apply', e) }
   try {

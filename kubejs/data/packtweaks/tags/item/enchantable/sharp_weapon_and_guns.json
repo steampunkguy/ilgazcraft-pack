@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:enchantable/sharp_weapon",
+    {
+      "id": "#packtweaks:enchantable/gun_kill_credit",
+      "required": false
+    }
+  ]
+}
