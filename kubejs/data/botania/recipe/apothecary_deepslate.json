@@ -9,15 +9,18 @@
       "tag": "botania:petals"
     },
     "I": {
-      "item": "naturesaura:infused_iron"
+      "item": "naturesaura:infused_iron_block"
     },
     "A": {
-      "tag": "c:ingots/arcane_gold"
+      "tag": "c:storage_blocks/arcane_gold"
+    },
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "pattern": [
     "CPC",
-    " I ",
+    "ZIZ",
     "CAC"
   ],
   "result": {

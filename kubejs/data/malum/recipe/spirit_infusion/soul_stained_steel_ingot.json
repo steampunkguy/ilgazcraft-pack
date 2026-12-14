@@ -2,12 +2,12 @@
   "type": "malum:spirit_infusion",
   "extraInputs": [
     {
-      "count": 8,
+      "count": 12,
       "item": "malum:refined_soulstone"
     }
   ],
   "input": {
-    "count": 2,
+    "count": 3,
     "item": "minecraft:iron_ingot"
   },
   "result": {
@@ -17,15 +17,15 @@
   "spirits": [
     {
       "type": "malum:wicked",
-      "count": 6
+      "count": 9
     },
     {
       "type": "malum:earthen",
-      "count": 2
+      "count": 3
     },
     {
       "type": "malum:arcane",
-      "count": 2
+      "count": 3
     }
   ]
 }

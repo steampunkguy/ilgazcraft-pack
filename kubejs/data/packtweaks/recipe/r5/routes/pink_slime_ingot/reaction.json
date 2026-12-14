@@ -10,22 +10,22 @@
     }
   ],
   "type": "advanced_ae:reaction",
-  "input_energy": 200000,
+  "input_energy": 300000,
   "input_fluid": {
-    "amount": 2000,
+    "amount": 3000,
     "ingredient": {
       "fluid": "industrialforegoing:pink_slime"
     }
   },
   "input_items": [
     {
-      "amount": 4,
+      "amount": 6,
       "ingredient": {
         "tag": "c:ingots/iron"
       }
     },
     {
-      "amount": 4,
+      "amount": 6,
       "ingredient": {
         "tag": "c:ingots/gold"
       }

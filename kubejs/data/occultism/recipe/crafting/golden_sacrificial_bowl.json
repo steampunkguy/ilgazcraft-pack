@@ -6,19 +6,22 @@
       "tag": "c:ingots/gold"
     },
     "A": {
-      "tag": "c:ingots/arcane_gold"
+      "tag": "c:storage_blocks/arcane_gold"
     },
     "b": {
       "item": "occultism:sacrificial_bowl"
     },
     "S": {
       "item": "eidolon_repraised:lesser_soul_gem"
+    },
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "pattern": [
     "gAg",
     "gbg",
-    "gSg"
+    "ZSZ"
   ],
   "result": {
     "count": 1,

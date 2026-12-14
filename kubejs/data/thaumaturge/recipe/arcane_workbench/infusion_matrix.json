@@ -32,12 +32,15 @@
     },
     "N": {
       "tag": "thaumaturge:nitors"
+    },
+    "W": {
+      "tag": "c:storage_blocks/ironwood"
     }
   },
   "pattern": [
     "SRS",
     "MNM",
-    "S S"
+    "W W"
   ],
   "research": {
     "entry": "thaumaturge:infusion",

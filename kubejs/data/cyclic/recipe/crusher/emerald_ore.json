@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "cyclic",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "item": "cyclic:crusher",
+      "type": "neoforge:item_exists"
+    }
+  ],
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/emerald"
+  },
+  "energy": {
+    "ticks": 600,
+    "rfpertick": 20
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:emerald"
+  },
+  "bonus": {
+    "percent": 25,
+    "bonus": {
+      "id": "minecraft:emerald",
+      "count": 1
+    }
+  }
+}

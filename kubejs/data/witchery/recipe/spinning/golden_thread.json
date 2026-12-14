@@ -1,14 +1,14 @@
 {
   "type": "witchery:spinning_wheel",
-  "altar_power": 10,
+  "altar_power": 15,
   "cooking_time": 100,
   "input_items": [
     {
-      "count": 2,
+      "count": 3,
       "id": "minecraft:hay_block"
     },
     {
-      "count": 2,
+      "count": 3,
       "id": "witchery:whiff_of_magic"
     }
   ],

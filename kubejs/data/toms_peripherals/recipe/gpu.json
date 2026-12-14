@@ -1,7 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "IbI",
+    "WbW",
     "AcT",
     "ICI"
   ],
@@ -23,6 +23,9 @@
     },
     "C": {
       "tag": "c:ingots/copper"
+    },
+    "W": {
+      "item": "twilightforest:ironwood_ingot"
     }
   },
   "result": {

@@ -4,7 +4,7 @@
   "group": "apotheosis",
   "key": {
     "A": {
-      "tag": "c:ingots/arcane_gold"
+      "tag": "c:storage_blocks/arcane_gold"
     },
     "G": {
       "item": "apotheosis:gem_dust"
@@ -13,16 +13,16 @@
       "item": "minecraft:enchanting_table"
     },
     "S": {
-      "tag": "c:ingots/steel"
+      "tag": "c:storage_blocks/steel"
     },
-    "P": {
-      "item": "minecraft:smooth_stone"
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "pattern": [
     " A ",
     "GEG",
-    "SPS"
+    "SZS"
   ],
   "result": {
     "count": 1,

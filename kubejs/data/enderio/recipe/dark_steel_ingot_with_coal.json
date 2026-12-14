@@ -1,18 +1,18 @@
 {
   "type": "enderio:alloy_smelting",
-  "energy": 6400,
+  "energy": 9600,
   "experience": 0.3,
   "inputs": [
     {
-      "count": 2,
+      "count": 3,
       "tag": "c:ingots/iron"
     },
     {
-      "count": 4,
+      "count": 6,
       "item": "minecraft:coal"
     },
     {
-      "count": 2,
+      "count": 3,
       "tag": "c:obsidians"
     }
   ],

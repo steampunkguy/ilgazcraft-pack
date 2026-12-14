@@ -2,10 +2,6 @@
   "type": "modern_industrialization:assembler",
   "item_inputs": [
     {
-      "amount": 4,
-      "tag": "c:ingots/iron"
-    },
-    {
       "amount": 1,
       "item": "minecraft:furnace"
     },
@@ -20,6 +16,14 @@
     {
       "amount": 1,
       "item": "modern_industrialization:motor"
+    },
+    {
+      "amount": 2,
+      "tag": "c:ingots/iron"
+    },
+    {
+      "amount": 2,
+      "item": "twilightforest:ironwood_ingot"
     }
   ],
   "eu": 8,

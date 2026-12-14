@@ -3,7 +3,7 @@
   "pattern": [
     "AcA",
     "BCB",
-    "ppp"
+    "pWp"
   ],
   "key": {
     "A": {
@@ -20,6 +20,9 @@
     },
     "p": {
       "item": "modern_industrialization:electrum_cable"
+    },
+    "W": {
+      "item": "twilightforest:ironwood_ingot"
     }
   },
   "result": {

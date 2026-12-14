@@ -3,7 +3,7 @@
   "pattern": [
     "tAt",
     "scs",
-    " D "
+    "NDN"
   ],
   "key": {
     "t": {
@@ -20,6 +20,9 @@
     },
     "D": {
       "tag": "c:storage_blocks/deorum"
+    },
+    "N": {
+      "item": "twilightforest:naga_scale"
     }
   },
   "result": {

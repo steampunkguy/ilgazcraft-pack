@@ -5,19 +5,19 @@
     "D": {
       "tag": "c:storage_blocks/deorum"
     },
-    "I": {
-      "item": "minecraft:copper_ingot"
-    },
     "A": {
       "item": "occultism:afrit_essence"
     },
     "C": {
       "item": "minecraft:campfire"
+    },
+    "W": {
+      "item": "twilightforest:ironwood_ingot"
     }
   },
   "pattern": [
     "D D",
-    "IAI",
+    "WAW",
     " C "
   ],
   "result": {

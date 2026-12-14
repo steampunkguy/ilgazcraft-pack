@@ -2,21 +2,21 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "S": {
-      "tag": "minecraft:wooden_slabs"
-    },
     "A": {
-      "tag": "c:ingots/arcane_gold"
+      "tag": "c:storage_blocks/arcane_gold"
     },
     "W": {
       "tag": "minecraft:planks"
     },
     "I": {
-      "item": "naturesaura:infused_iron"
+      "item": "naturesaura:infused_iron_block"
+    },
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "pattern": [
-    "SAS",
+    "ZAZ",
     "WIW"
   ],
   "result": {

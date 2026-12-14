@@ -11,20 +11,20 @@
   ],
   "type": "malum:spirit_infusion",
   "input": {
-    "count": 2,
+    "count": 3,
     "item": "neovitae:spiritus_gem_petty"
   },
   "extraInputs": [
     {
-      "count": 2,
+      "count": 3,
       "tag": "c:gems/diamond"
     },
     {
-      "count": 2,
+      "count": 3,
       "tag": "c:storage_blocks/redstone"
     },
     {
-      "count": 2,
+      "count": 3,
       "tag": "c:storage_blocks/lapis"
     }
   ],
@@ -35,11 +35,11 @@
   "spirits": [
     {
       "type": "malum:wicked",
-      "count": 4
+      "count": 6
     },
     {
       "type": "malum:arcane",
-      "count": 4
+      "count": 6
     }
   ]
 }

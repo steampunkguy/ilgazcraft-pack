@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "cyclic",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "item": "cyclic:crusher",
+      "type": "neoforge:item_exists"
+    }
+  ],
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/iron"
+  },
+  "energy": {
+    "ticks": 600,
+    "rfpertick": 60
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:raw_iron"
+  },
+  "bonus": {
+    "percent": 10,
+    "bonus": {
+      "id": "minecraft:iron_nugget",
+      "count": 3
+    }
+  }
+}

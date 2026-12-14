@@ -16,10 +16,13 @@
     },
     "M": {
       "item": "modern_industrialization:motor"
+    },
+    "W": {
+      "item": "twilightforest:ironwood_ingot"
     }
   },
   "pattern": [
-    "aba",
+    "WbW",
     "cTM",
     "aba"
   ],

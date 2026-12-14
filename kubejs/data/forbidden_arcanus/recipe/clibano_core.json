@@ -9,15 +9,18 @@
       "item": "minecraft:blast_furnace"
     },
     "A": {
-      "tag": "c:ingots/arcane_gold"
+      "tag": "c:storage_blocks/arcane_gold"
     },
     "I": {
-      "item": "naturesaura:infused_iron"
+      "item": "naturesaura:infused_iron_block"
+    },
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "pattern": [
     "DAD",
-    "DXD",
+    "ZXZ",
     "DID"
   ],
   "result": {

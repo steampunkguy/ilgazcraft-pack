@@ -27,13 +27,13 @@
     "I": {
       "item": "naturesaura:infused_iron"
     },
-    "P": {
-      "tag": "c:glass_panes"
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "pattern": [
     " A ",
-    "IPI",
+    "IZI",
     " A "
   ],
   "research": {

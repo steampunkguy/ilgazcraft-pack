@@ -13,10 +13,13 @@
     },
     "G": {
       "tag": "c:glass_panes"
+    },
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "pattern": [
-    "SSS",
+    "SZS",
     "SES",
     "BGB"
   ],

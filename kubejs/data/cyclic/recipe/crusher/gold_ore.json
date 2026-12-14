@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "cyclic",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "item": "cyclic:crusher",
+      "type": "neoforge:item_exists"
+    }
+  ],
+  "type": "cyclic:crusher",
+  "ingredient": {
+    "tag": "c:ores/gold"
+  },
+  "energy": {
+    "ticks": 200,
+    "rfpertick": 40
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:raw_gold"
+  },
+  "bonus": {
+    "percent": 10,
+    "bonus": {
+      "id": "minecraft:gold_nugget",
+      "count": 3
+    }
+  }
+}

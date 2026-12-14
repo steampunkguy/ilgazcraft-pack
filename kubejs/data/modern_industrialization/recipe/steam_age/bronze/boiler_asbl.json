@@ -3,7 +3,7 @@
   "pattern": [
     "PTP",
     "SFS",
-    "BMB"
+    "ZMZ"
   ],
   "key": {
     "P": {
@@ -18,11 +18,11 @@
     "F": {
       "item": "minecraft:furnace"
     },
-    "B": {
-      "item": "modern_industrialization:fire_clay_bricks"
-    },
     "M": {
       "item": "tfmg:steel_mechanism"
+    },
+    "Z": {
+      "item": "aether:zanite_gemstone"
     }
   },
   "result": {
