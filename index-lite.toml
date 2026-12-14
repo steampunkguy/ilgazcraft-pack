@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "1071625ee6856dd6c74afaeafb3cdffbb156aee37be250f6dd89fdfc4fe22682"
+hash = "71014d56c49fbb48bf04a1f70e361936fa7be1f05b9c5131868afa7b5f77edf2"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "73ca8f40e11aab7db0489aecaca22f831ee00adedacb99b695ab16e5cde87669"
+hash = "24e027b254d0d3f503761c91ac701760699131f3ebab4fb9ee38208ae709f5e5"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -8983,6 +8983,10 @@ hash = "9793f03656bf8fa67889076b958d3bce4ff0c6f465a8577fc73c1517f7cb74d8"
 [[files]]
 file = "kubejs/data/advanced_ae/recipe/quantum_processor_eae.json"
 hash = "d0cdc53e419acc81e7cdd16f1e6aed4ead82d75dac577e65f383d7f560abae4f"
+
+[[files]]
+file = "kubejs/data/advanced_ae/recipe/quantumstructure.json"
+hash = "f0337ed55c8985a1b778d6eb13c27e10243558d50ea471df5ada009d52ec3fab"
 
 [[files]]
 file = "kubejs/data/advanced_ae/recipe/singularity.json"
@@ -15373,6 +15377,10 @@ file = "kubejs/data/hbm/recipe/assembly_machine/platesteel.json"
 hash = "65522c91d693d217b1945054b707e36cf1011284c7a41120f5f661d3273ba1c4"
 
 [[files]]
+file = "kubejs/data/hbm/recipe/assembly_machine/pwrcasing.json"
+hash = "2e6bf4d660c358154613d3a317156cee7cbbad6d090dc2dfb40ea1f8e3ead16d"
+
+[[files]]
 file = "kubejs/data/hbm/recipe/assembly_machine/solinium.json"
 hash = "94738a95a687d45b9b62677c35b381f29ae54a900cf30a485e401db254b7c19b"
 
@@ -15839,6 +15847,10 @@ hash = "827f5267194fc033810caa9d802330ddfe1557909f2b10fa8c8750c5e02233dc"
 [[files]]
 file = "kubejs/data/hbm/recipe/purex/watzlead.json"
 hash = "4b5e5747908919a2a6bdd16895dfa0ded11d275f3a4a9c0e74656a30d41502d8"
+
+[[files]]
+file = "kubejs/data/hbm/recipe/rbmk_lid.json"
+hash = "28c87544c4889c5b9c915394be6ab7191bc56c4a8503d87fd44ce03a6392cf00"
 
 [[files]]
 file = "kubejs/data/hbm/recipe/rock_mill/basalt.json"
@@ -16829,8 +16841,16 @@ file = "kubejs/data/immersiveengineering/recipe/crafting/raw_hammercrushing_uran
 hash = "f517afa0c1330d5bf2bbc05b841161834daa650f669216338049ed86268a0aa3"
 
 [[files]]
+file = "kubejs/data/immersiveengineering/recipe/crafting/sheetmetal_steel.json"
+hash = "abf594d9b8a5e4e2a333c40658efd181a87d46064be74472a1c1774ec99a1f28"
+
+[[files]]
 file = "kubejs/data/immersiveengineering/recipe/crafting/skyhook.json"
 hash = "e3965afed60fdc9e95be77b2c41e7eba1ac3b14578a707459d327d768d36549e"
+
+[[files]]
+file = "kubejs/data/immersiveengineering/recipe/crafting/steel_scaffolding_standard.json"
+hash = "a1367dece917357fb3fe5bc14745015555127e49a4c9ef1640624c5a274aec44"
 
 [[files]]
 file = "kubejs/data/immersiveengineering/recipe/crafting/thermoelectric_generator.json"
@@ -19594,7 +19614,7 @@ hash = "3938834c1e0baa264ae7f56f5a6e7fa1bfde0f7cdcd07299902d577bac1df24b"
 
 [[files]]
 file = "kubejs/data/nuclearcraft/recipe/empty_cooler.json"
-hash = "4092204938ed1af2bc1976ae0fda1c34397b46e7de5a29833e3d3fe537adebf1"
+hash = "3dfcba2b86223c67fa0339eb9bc4d991984e8f94c95ca6208b1733ff53d1cadc"
 
 [[files]]
 file = "kubejs/data/nuclearcraft/recipe/empty_heat_sink.json"
@@ -19655,6 +19675,10 @@ hash = "7850d4f2329fb95957918827c358a24cdd2cf49889e0b7a4f05e64c57f1e4f2e"
 [[files]]
 file = "kubejs/data/nuclearcraft/recipe/neutronium_frame.json"
 hash = "8fa77ac3665c3248a4a521a1cd11976c9070f071058f0caeb77fcec323715da8"
+
+[[files]]
+file = "kubejs/data/nuclearcraft/recipe/particle_beam.json"
+hash = "aabc938233d345cd338b360bdeeb8a9e0295c6063d742eb757ee843b439ea444"
 
 [[files]]
 file = "kubejs/data/nuclearcraft/recipe/plate_advanced.json"
@@ -19897,6 +19921,10 @@ file = "kubejs/data/nuclearcraft/recipe/turbine_aluminum_coil.json"
 hash = "7f66fbf335d6d292cdf514dc2175b1deee30ce0cb6656d558e1591e17216223f"
 
 [[files]]
+file = "kubejs/data/nuclearcraft/recipe/turbine_basic_rotor_blade.json"
+hash = "bf1c142f69483f9faf967eb34147f74f94d6918984d2deb4fe29c59f5137ca27"
+
+[[files]]
 file = "kubejs/data/nuclearcraft/recipe/turbine_beryllium_coil.json"
 hash = "7a4bd8b8770b2241fbed9c49b8c8dc02fcd362926099d5b39fc4f87f0093b820"
 
@@ -19919,6 +19947,10 @@ hash = "fab30f91f68037fd27bc21c19cfeeab8debf53fc20cc4a0415ba253f9f311432"
 [[files]]
 file = "kubejs/data/nuclearcraft/recipe/turbine_silver_coil.json"
 hash = "c8201ad0a2c4f1c9495aae2fb0bce84339539b8f975c0b6984fa11cb0aac0e15"
+
+[[files]]
+file = "kubejs/data/nuclearcraft/recipe/turbine_steel_rotor_blade.json"
+hash = "a87b7230725a2fff43be29653e1f9a09876130e0c8a35b079c32184f2bbaba51"
 
 [[files]]
 file = "kubejs/data/nuclearcraft/worldgen/structure_set/wasteland_village.json"
@@ -20470,7 +20502,7 @@ hash = "5f4e56c0c20bf667aa55e8728c494caebecbf1288c21715a424721d0ece1ae3e"
 
 [[files]]
 file = "kubejs/data/oritech/recipe/crafting/frame.json"
-hash = "2162728774d8a03022adb7353c7696d15ad1a91c8dc68dba632f5da821ebfc72"
+hash = "77161f176b244155ae73664ab904b7c89f832d23d808c74933dcc9afd66ab811"
 
 [[files]]
 file = "kubejs/data/oritech/recipe/crafting/iron.json"

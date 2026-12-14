@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "tag": "c:plates/steel"
+    },
+    "B": {
+      "tag": "c:storage_blocks/steel"
+    }
+  },
+  "pattern": [
+    " p ",
+    "pBp",
+    " p "
+  ],
+  "result": {
+    "count": 6,
+    "id": "immersiveengineering:sheetmetal_steel"
+  }
+}

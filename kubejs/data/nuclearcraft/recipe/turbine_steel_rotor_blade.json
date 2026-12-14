@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nuclearcraft_turbine",
+  "key": {
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "tag": "c:plates/tough_alloy"
+    }
+  },
+  "pattern": [
+    " P ",
+    " T ",
+    " P "
+  ],
+  "result": {
+    "count": 2,
+    "id": "nuclearcraft:turbine_steel_rotor_blade"
+  }
+}

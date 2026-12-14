@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "nuclearcraft_accelerator",
+  "key": {
+    "B": {
+      "item": "minecraft:glass"
+    },
+    "S": {
+      "tag": "c:ingots/steel"
+    },
+    "T": {
+      "tag": "c:ingots/tough_alloy"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "BTB",
+    "SSS"
+  ],
+  "result": {
+    "count": 3,
+    "id": "nuclearcraft:particle_beam"
+  }
+}
