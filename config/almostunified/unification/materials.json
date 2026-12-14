@@ -155,7 +155,8 @@
     "c:storage_blocks/zinc": "create",
     "c:wires/aluminum": "immersiveengineering",
     "c:wires/steel": "immersiveengineering",
-    "c:wires/tungsten": "hbm"
+    "c:wires/tungsten": "hbm",
+    "packtweaks:unify/rice": "farmersdelight"
   },
   "stone_variants": [
     "stone",
@@ -183,7 +184,12 @@
     "c:storage_blocks/coal_coke",
     "c:dusts/coal_coke",
     "c:silicon",
-    "c:slag"
+    "c:slag",
+    "c:clumps/{material}",
+    "c:dirty_dusts/{material}",
+    "c:flours/{material}",
+    "c:foods/dough/{material}",
+    "packtweaks:unify/rice"
   ],
   "ignored_tags": [
     "c:plates/obsidian",

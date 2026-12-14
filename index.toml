@@ -802,7 +802,7 @@ hash = "d6a38dc1b524e3c13964f060d2ec19c6f04fdd944c4e821e3c4791f854ab198c"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "32337bff7cc31905d0ce76a4783bad65e4b22c4e3617230807a56df8179e2d88"
+hash = "aa79dede2df7235e03db191a2e7e144fce6b619f3b537b1f3e50b959bf82a737"
 
 [[files]]
 file = "config/antarchy/.config_generation"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "767b294ef4ec776618d666cda5870a88879211a07e5e78a81e5094dace5951f8"
+hash = "0f97160bbce49273e4dfb6ac19e68072222856c0aef501178d4901e54cb09f7e"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "d069a2c34a38d94dda8eb9848e8f008dec279df1b33571e15dfc111708b59dcf"
+hash = "56563d4d830855f4ae16718dae41f3d983548e1c2945f90f17fe7b95d6f5174e"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -10417,6 +10417,34 @@ file = "kubejs/data/c/tags/item/buckets/crude_oil.json"
 hash = "96410001cc05b11f3f8f0b7e1d244045c208c49815a110051dfc306639cd057f"
 
 [[files]]
+file = "kubejs/data/c/tags/item/clumps/copper.json"
+hash = "d8afc7d7a548bb53ca1f0124062b337a1a6777b697d83d8f475a5590afb67931"
+
+[[files]]
+file = "kubejs/data/c/tags/item/clumps/gold.json"
+hash = "d8c0432149f971f0168698ef8d87c226e5413ddb960b64c71429e4bfe91f10d1"
+
+[[files]]
+file = "kubejs/data/c/tags/item/clumps/iron.json"
+hash = "bf741fc56c7e43be1e298764a8abb07ca44057178b586d78a663ea41b3d1d78c"
+
+[[files]]
+file = "kubejs/data/c/tags/item/clumps/nickel.json"
+hash = "3a260d979de71fcb8db525d45b5e8131f7a479dd744bbde76aceea7f91591572"
+
+[[files]]
+file = "kubejs/data/c/tags/item/clumps/osmium.json"
+hash = "09c11462c0f0b08ae1d9f2167c21f70906b92acade960ed7e31977f9234965f6"
+
+[[files]]
+file = "kubejs/data/c/tags/item/clumps/platinum.json"
+hash = "aceaf0400798c8c6b79c0380ef03831f85eccb2b9c133081948b623b276473f3"
+
+[[files]]
+file = "kubejs/data/c/tags/item/clumps/uranium.json"
+hash = "4ece2badd4a1f3fd20618753d407a0001f3a826f46a299c721e461dff5bbb712"
+
+[[files]]
 file = "kubejs/data/c/tags/item/dirty_dusts/aethersent.json"
 hash = "6f7297ec30011bd3aec5588aacac7868ac230c50153813c9b52464c98ac044e1"
 
@@ -10573,6 +10601,10 @@ file = "kubejs/data/c/tags/item/dusts/quartz.json"
 hash = "904a26afde9707d0fb6dfaac0ef535ccdf556c7e0f638ae32e4d16a4262af204"
 
 [[files]]
+file = "kubejs/data/c/tags/item/dusts/salt.json"
+hash = "8bbbb5e856ce5906d7e68f2567bb2cf449b67599337cc1ce57ec1a0e3ed3d9bb"
+
+[[files]]
 file = "kubejs/data/c/tags/item/dusts/silicon.json"
 hash = "ce12c9553ee4ed36ab9a52dbc4ee02ee35f37d19ed4cf69e1158a371f1959ba3"
 
@@ -10603,6 +10635,14 @@ hash = "82ae56699fdb28608813a34450d9badfb08d8d7cb286d655d44cf7e9c2816a58"
 [[files]]
 file = "kubejs/data/c/tags/item/dusts/zinc.json"
 hash = "7f59e1c3b0b35f6032145b5099fc5b19fba48726c6a6ea5caac80cfb9eb85dc7"
+
+[[files]]
+file = "kubejs/data/c/tags/item/flours/wheat.json"
+hash = "4615ad3d689ca2de90f9cf1a9a1ff16b47f659517dbe9f4198d87d287de35860"
+
+[[files]]
+file = "kubejs/data/c/tags/item/foods/dough/wheat.json"
+hash = "2b486a40fb18cb818878909c8b0cbfe0b9dc078ae47cd9c1f26145e1c52f34f8"
 
 [[files]]
 file = "kubejs/data/c/tags/item/ingots/aluminum.json"
@@ -31611,6 +31651,10 @@ hash = "f36651cb91795b0b46c1e40ebd2641a1d1f8c21d1d8ce180c225a6f36eb9c1ce"
 [[files]]
 file = "kubejs/data/packtweaks/tags/item/tinkers_slots/tech_3.json"
 hash = "64d9f8866ae23d8fcd084163fcaed0cc007da310d2bf213a9b6628edce23a21d"
+
+[[files]]
+file = "kubejs/data/packtweaks/tags/item/unify/rice.json"
+hash = "41e662fca00e46f2a400c7ac87299959c84a4193e1ca483bbf14f29aeaceeabf"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/item/veil_key_metals.json"
