@@ -6,7 +6,7 @@
 	id: "7C5D5DEE6EE5D3C3"
 	images: [
 		{ id: "42DA04D0CF4270E5", x: 0d, y: -5.6d, width: 7.6d, height: 0.75d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "548A0CB2D8F7393F", x: 0d, y: -4.8d, width: 8.22d, height: 0.36d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "548A0CB2D8F7393F", x: 0d, y: -4.8d, width: 7.98d, height: 0.36d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "06D7F2246FD1D241", x: -11.244d, y: -1.65d, width: 10.489d, height: 0.55d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "14D8819B7764D6AD", x: -23.801d, y: 0.225d, width: 3.398d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
 		{ id: "07D11B81BA906699", x: -23.801d, y: -0.94d, width: 3.398d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
@@ -81,9 +81,6 @@
 		{ id: "787A71B73A7CCFF1", x: 17.533d, y: 0.225d, width: 3.933d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
 		{ id: "4B726F3231F23BB6", x: 17.533d, y: -0.94d, width: 3.933d, height: 0.12d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 200, order: -9 }
 		{ id: "2B3F3C88EA9815D4", x: 17.533d, y: -0.38d, width: 2.278d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "299D4C6D373EFF3C", x: 8.8d, y: 4.225d, width: 5.6d, height: 4.65d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "53A5DB0F8F366CC0", x: 8.8d, y: 1.96d, width: 5.6d, height: 0.12d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 200, order: -9 }
-		{ id: "39C7BF35164EA230", x: 8.8d, y: 2.32d, width: 2.144d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "191DDBB2B8CA901B", x: -3.6d, y: 4.7d, width: 3.2d, height: 8.3d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 55, order: -10 }
 		{ id: "66857B40EAD31B1E", x: -3.651d, y: 1d, width: 1.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "58CD6F2628E0FC5F", x: 0d, y: 4.7d, width: 3.2d, height: 8.3d, rotation: 0.0d, image: "#B03A3A", color: 11549242, alpha: 55, order: -10 }
@@ -580,106 +577,6 @@
 			tasks: [{ id: "0B60CA2462E6CF97", item: { count: 1, id: "forbidden_arcanus:quantum_core" }, type: "item" }]
 			x: 17.533d
 			y: 0.75d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "0E9C96CDC5ED89B5"
-			rewards: [{ id: "7EECCB88A2F06A92", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "718E6AF96B75882C", item: { count: 1, id: "neovitae:rune_2_acceleration" }, type: "item" }]
-			x: 6.85d
-			y: 3.25d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "3FBEFA3A1B7CB073"
-			rewards: [{ id: "6C7122015962E98C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "63BA106A6511BFD2", item: { count: 1, id: "neovitae:rune_2_capacity" }, type: "item" }]
-			x: 8.15d
-			y: 3.25d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "3BC1622A617F0334"
-			rewards: [{ id: "16B5F8790942CE0D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "623355D5D51406D3", item: { count: 1, id: "neovitae:rune_2_capacity_augmented" }, type: "item" }]
-			x: 9.45d
-			y: 3.25d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "5567A058ABDB58EF"
-			rewards: [{ id: "029802959C655EC3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "1BED6F0A1494E35D", item: { count: 1, id: "neovitae:rune_2_charging" }, type: "item" }]
-			x: 10.75d
-			y: 3.25d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "4B6AD51CB558A1BF"
-			rewards: [{ id: "1FF4BECB1BF5C43D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "03882A8FE144B9CA", item: { count: 1, id: "neovitae:rune_2_dislocation" }, type: "item" }]
-			x: 6.85d
-			y: 4.55d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "6B4DC1822B82FB57"
-			rewards: [{ id: "4E18515345D1A892", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "3703B7DB44046E19", item: { count: 1, id: "neovitae:rune_2_efficiency" }, type: "item" }]
-			x: 8.15d
-			y: 4.55d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "27AD04A361521ABF"
-			rewards: [{ id: "326814FA401EB959", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "41D4F81F2270EFD1", item: { count: 1, id: "neovitae:rune_2_orb" }, type: "item" }]
-			x: 9.45d
-			y: 4.55d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "35A940A8EF105A8B"
-			rewards: [{ id: "0FCFAA6C27BB9778", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "74BEDCEFEA395B13", item: { count: 1, id: "neovitae:rune_2_sacrifice" }, type: "item" }]
-			x: 10.75d
-			y: 4.55d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "026E3746EF8F4196"
-			rewards: [{ id: "24F00F6F8FD3F341", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "465E12E70CB66DAF", item: { count: 1, id: "neovitae:rune_2_sacrifice_self" }, type: "item" }]
-			x: 6.85d
-			y: 5.85d
-		}
-		{
-			dependencies: ["6F0530C76D61AAF0"]
-			hide_dependency_lines: true
-			id: "72D286FE9060DEB1"
-			rewards: [{ id: "2B977963B23F8BCE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "circle"
-			tasks: [{ id: "16E26BF888C27CBD", item: { count: 1, id: "neovitae:rune_2_speed" }, type: "item" }]
-			x: 8.15d
-			y: 5.85d
 		}
 		{
 			dependencies: ["6F0530C76D61AAF0"]

@@ -149,8 +149,6 @@
 	quest.3E6B2A13E9CD69E3.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
 	image.30DA14CF329EBA84.title: "&fImmersive\\n&fPaintings"
 	quest.2F2BE2BC47EAD183.quest_subtitle: "Immersive Paintings"
-	image.577CEC0A0E52B32A.title: "&fL2Complements"
-	quest.3C92952C20E61A44.quest_subtitle: "L2Complements"
 	image.20C3CE462170B259.title: "&fLightman's Currency"
 	quest.147AF97B731CEEFB.quest_subtitle: "Lightman's Currency"
 	quest.5D93A54F830612F5.quest_subtitle: "Lightman's Currency"
@@ -212,6 +210,8 @@
 	quest.07B06B36A25BFE67.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
 	quest.012F388102F0611E.quest_subtitle: "Ratatouille"
 	quest.012F388102F0611E.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
+	image.1DEF0DFB37948FC4.title: "&fRFToolsBuilder"
+	quest.33AA177F75AED5F4.quest_subtitle: "RFToolsBuilder"
 	image.5C0CD8D5ECAC38B5.title: "&fRFToolsDimensions"
 	quest.5808F3D0F9E638E4.quest_subtitle: "RFToolsDimensions"
 	quest.5808F3D0F9E638E4.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
@@ -1105,12 +1105,12 @@
 	quest.37AB864344FF929C.quest_desc: ["Eight arcane runes around an upgrade orb (or the orb and four runes in a Create mixer). Every school's upgrade orb is a &6Tier 6 material&r. So are Mahoutsukai's mana circuit and Neo Vitae's tabula aetherea. The mana orb and a tabula aetherea also make the orb of prophecy, Eternal Starlight's portal key."]
 	image.76CF98A5F80968D0.title: "&d&lMAGIC"
 	chapter.285E914927816CF6.title: "The Path: Tier 6, Space"
-	chapter.285E914927816CF6.chapter_subtitle: ["Unlocks 19 tech and 2 magic machines."]
+	chapter.285E914927816CF6.chapter_subtitle: ["Unlocks 19 tech and 12 magic machines."]
 	image.498FC8C7C527FBAB.title: "&6&lTIER 6&r  &eSpace"
 	quest.5F66EE8DC4228ABB.title: "Reach Tier 6"
 	quest.5F66EE8DC4228ABB.quest_subtitle: "Hold any Tier 6 material"
 	quest.5F66EE8DC4228ABB.quest_desc: ["Hold any &6Tier 6 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 6 materials&r (their tooltips say so too):", "&bTech:&r Solid Fuel (Rocket Propellant), Military Grade Circuit Board, Desh Compound Plate, Plate Advanced, Tough Alloy Ingot, Polonium Pellet", "&dMagic:&r Fire Upgrade Orb, Ice Upgrade Orb, Lightning Upgrade Orb, Holy Upgrade Orb, Ender Upgrade Orb, Blood Upgrade Orb, Evocation Upgrade Orb, Nature Upgrade Orb, Mana Upgrade Orb, Mana Circuit, Tabula Aetherea", "&cExplore:&r Ignitium Ingot, Monstrous Horn", "", "Under this quest, three lines lead to &6Tier 7 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 11 movement or teleport items (see their tooltips)."]
-	image.78D8D5FDF9B10FCA.title: "&7Unlocks 19 tech and 2 magic machines."
+	image.78D8D5FDF9B10FCA.title: "&7Unlocks 19 tech and 12 magic machines."
 	image.6CCB8C3217D4149E.title: "&fNew places"
 	quest.3F1A127AE1E13306.title: "Land on Duna"
 	quest.3F1A127AE1E13306.quest_desc: ["Unlocked at Tier 6. The red planet, with its moon Ike. Moho, by the sun, opens at Tier 6 too. Same trip as the Mun, with a Duna drive."]
@@ -1166,6 +1166,27 @@
 	image.5A21F0C17F2DC41A.title: "&fApothic\\n&fEnchanting"
 	quest.17A04ED1058B25E5.quest_subtitle: "Apothic Enchanting"
 	quest.17A04ED1058B25E5.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
+	image.35EB569F6DC1AB84.title: "&fNeo Vitae"
+	quest.0E9C96CDC5ED89B5.quest_subtitle: "Neo Vitae"
+	quest.0E9C96CDC5ED89B5.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.3FBEFA3A1B7CB073.quest_subtitle: "Neo Vitae"
+	quest.3FBEFA3A1B7CB073.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.3BC1622A617F0334.quest_subtitle: "Neo Vitae"
+	quest.3BC1622A617F0334.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.5567A058ABDB58EF.quest_subtitle: "Neo Vitae"
+	quest.5567A058ABDB58EF.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.4B6AD51CB558A1BF.quest_subtitle: "Neo Vitae"
+	quest.4B6AD51CB558A1BF.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.6B4DC1822B82FB57.quest_subtitle: "Neo Vitae"
+	quest.6B4DC1822B82FB57.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.27AD04A361521ABF.quest_subtitle: "Neo Vitae"
+	quest.27AD04A361521ABF.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.35A940A8EF105A8B.quest_subtitle: "Neo Vitae"
+	quest.35A940A8EF105A8B.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.026E3746EF8F4196.quest_subtitle: "Neo Vitae"
+	quest.026E3746EF8F4196.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
+	quest.72D286FE9060DEB1.quest_subtitle: "Neo Vitae"
+	quest.72D286FE9060DEB1.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
 	quest.44B866CB8AB7DE91.quest_desc: ["Create Propulsion: steerable ion thrust, the strongest ship engine. Built on the ion thruster."]
 	quest.0BC1F0DFF48096AA.title: "Tech route"
 	quest.0BC1F0DFF48096AA.quest_desc: ["Alloy tough alloy dust with hard carbon dust in NuclearCraft's Alloy Furnace. Extreme alloy is a &6Tier 7 material&r. So are thermoconducting alloy (extreme alloy and boron arsenide), NuclearCraft's basic processor and Evolved Mekanism's quantum control circuit."]
@@ -1183,12 +1204,12 @@
 	quest.01BEC083FA6CB2BC.quest_desc: ["Mine thermal springstone in Eternal Starlight. It is a &6Tier 7 material&r. So are aethersent (from aethersent golems and creteors), starcore and golem steel."]
 	image.7D1494E88ABCC427.title: "&d&lMAGIC"
 	chapter.7C5D5DEE6EE5D3C3.title: "The Path: Tier 7, Endgame"
-	chapter.7C5D5DEE6EE5D3C3.chapter_subtitle: ["Unlocks 45 tech and 14 magic machines."]
+	chapter.7C5D5DEE6EE5D3C3.chapter_subtitle: ["Unlocks 45 tech and 4 magic machines."]
 	image.42DA04D0CF4270E5.title: "&6&lTIER 7&r  &eEndgame"
 	quest.6F0530C76D61AAF0.title: "Reach Tier 7"
 	quest.6F0530C76D61AAF0.quest_subtitle: "Hold any Tier 7 material"
 	quest.6F0530C76D61AAF0.quest_desc: ["Hold any &6Tier 7 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 7 materials&r (their tooltips say so too):", "&bTech:&r Extreme Ingot, Thermoconducting Ingot, Quantum Control Circuit, Basic Processor", "&dMagic:&r Golem Steel Ingot, Aethersent Ingot, Thermal Springstone, Starcore, Tenacious Petal", "&cExplore:&r Raw Australium", "", "Under this quest, three lines lead to &6Tier 8 materials&r: &btech&r, &cexplore&r and &dmagic&r. Any one reaches Tier 8; the capstone needs the end of all three.", "", "Also unlocked: 13 movement or teleport items (see their tooltips).", "", "Also unlocked: 17 nuclear explosives (see their tooltips)."]
-	image.548A0CB2D8F7393F.title: "&7Unlocks 45 tech and 14 magic machines."
+	image.548A0CB2D8F7393F.title: "&7Unlocks 45 tech and 4 magic machines."
 	image.06D7F2246FD1D241.title: "&b&lTECH&r &7made from Tier 7 materials"
 	image.143CA5944249151E.title: "&fAdams\\n&fArs Plus"
 	quest.2990542F5FB4C3AE.quest_subtitle: "Adams Ars Plus"
@@ -1305,27 +1326,6 @@
 	image.2B3F3C88EA9815D4.title: "&fForbidden\\n&fArcanus"
 	quest.4846FA0E8C132EA5.quest_subtitle: "Forbidden Arcanus"
 	quest.4846FA0E8C132EA5.quest_desc: ["&7Its questline: the &eForbidden Arcanus&7 chapter under Magic: Dark Arts."]
-	image.39C7BF35164EA230.title: "&fNeo Vitae"
-	quest.0E9C96CDC5ED89B5.quest_subtitle: "Neo Vitae"
-	quest.0E9C96CDC5ED89B5.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.3FBEFA3A1B7CB073.quest_subtitle: "Neo Vitae"
-	quest.3FBEFA3A1B7CB073.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.3BC1622A617F0334.quest_subtitle: "Neo Vitae"
-	quest.3BC1622A617F0334.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.5567A058ABDB58EF.quest_subtitle: "Neo Vitae"
-	quest.5567A058ABDB58EF.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.4B6AD51CB558A1BF.quest_subtitle: "Neo Vitae"
-	quest.4B6AD51CB558A1BF.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.6B4DC1822B82FB57.quest_subtitle: "Neo Vitae"
-	quest.6B4DC1822B82FB57.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.27AD04A361521ABF.quest_subtitle: "Neo Vitae"
-	quest.27AD04A361521ABF.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.35A940A8EF105A8B.quest_subtitle: "Neo Vitae"
-	quest.35A940A8EF105A8B.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.026E3746EF8F4196.quest_subtitle: "Neo Vitae"
-	quest.026E3746EF8F4196.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	quest.72D286FE9060DEB1.quest_subtitle: "Neo Vitae"
-	quest.72D286FE9060DEB1.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
 	quest.7972510E19EC0F07.quest_desc: ["Draconic Evolution: draconium ore (Overworld deepslate, the Nether, the End) gives dust. Smelt it.", "", "&7Its questline: the &eDraconic Evolution&7 chapter under Tech: Nuclear and Endgame."]
 	quest.03FCF826CA2A6736.quest_subtitle: "Draconic Evolution"
 	quest.03FCF826CA2A6736.quest_desc: ["Draconic Evolution's base part: draconium around a diamond, with calorite and ostrum.", "", "&7Its questline: the &eDraconic Evolution&7 chapter under Tech: Nuclear and Endgame."]
@@ -1840,8 +1840,6 @@
 	quest.45A0E81304726019.quest_desc: ["&6Tier 3&r: Made with the Cursed Infuser."]
 	image.1895F52D5F20F21A.title: "&lIndustrial Foregoing"
 	quest.791C1FA2E3631E5E.quest_desc: ["&6Tier 4&r: Crafted."]
-	image.44D4A8311D9A23AD.title: "&lL2Hostility"
-	quest.31BDE798CBEDFE6A.quest_desc: ["&6Tier 4&r: Crafted."]
 	image.1043BE907DFC94E5.title: "&lReliquary Reincarnations"
 	quest.7236F837A9C7E9B2.quest_desc: ["&6Tier 4&r: Crafted."]
 	image.11C212D8C98071E4.title: "&lEnigmaticLegacy+"
@@ -1849,6 +1847,8 @@
 	quest.1938CC9F4FAFD105.quest_desc: ["&6Tier 6&r: Crafted."]
 	image.3000E09BF1FE09FC.title: "&lThaumaturge"
 	quest.0260144E873F7350.quest_desc: ["&6Tier 5&r: Made in the Runic Matrix."]
+	image.44D4A8311D9A23AD.title: "&lL2Hostility"
+	quest.31BDE798CBEDFE6A.quest_desc: ["&6Tier 6&r: Crafted."]
 	image.7F63A9C22E7685FE.title: "&lIron Jetpacks"
 	quest.273C19F7E997D04D.quest_desc: ["&6Found in the world&r: Comes from somewhere the recipe scan can't see: a special recipe, or a drop or chest added in code."]
 	image.07178851A133BAA2.title: "&lMore Relics"
@@ -2045,6 +2045,7 @@
 	image.42E1C9374C8A847C.title: "&l&6Tier 4"
 	image.57D95B09E42D55D0.title: "&l&6Tier 5"
 	image.2C2ADFA3F9E5DE31.title: "&l&6Tier 6"
+	image.6DC79561D3C4963B.title: "&l&6Tier 7"
 	image.7E65B852E1C59123.title: "&l&6Found in the world"
 	image.5BA35E65720CA1B2.title: "&lArs Elemancy"
 	quest.79198252C4C5FD86.quest_desc: ["&6Tier 0&r: Made with the Enchanting Apparatus."]
@@ -2082,9 +2083,9 @@
 	quest.1801FF0DFF7E9BF4.quest_desc: ["&6Tier 3&r: Made with the Alchemytable."]
 	image.6147BC0C584B59FF.title: "&lL2Hostility"
 	quest.6A8C20D92D6BE406.quest_desc: ["&6Tier 4&r: Crafted."]
-	quest.633E21161C02508E.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.3DD403BA1CBDAB1C.quest_desc: ["&6Tier 5&r: Found in loot (chests or mob drops)."]
 	quest.1136D392EFD31EEB.quest_desc: ["&6Tier 6&r: Crafted."]
+	quest.633E21161C02508E.quest_desc: ["&6Tier 7&r: Crafted."]
 	image.4F2D34927A81DCBC.title: "&lArtifacts"
 	quest.3C2E09471AA0EDF2.quest_desc: ["&6Found in the world&r: Found in loot (chests or mob drops)."]
 	quest.6A22E1BDF93D0450.quest_desc: ["&6Found in the world&r: Found in loot (chests or mob drops)."]
@@ -2219,12 +2220,12 @@
 	quest.23E94E2A25D6AA0E.quest_desc: ["&6Tier 4&r: Made in the Spirit Altar."]
 	image.72CD3754A9E5D6AF.title: "&lL2Hostility"
 	quest.2DF164834134EA14.quest_desc: ["&6Tier 4&r: Crafted."]
-	quest.5B979663A3E29F95.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.529A43BFF1594534.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.2B8BC2C6FEF67559.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.37FF458EB2072DEE.quest_desc: ["&6Tier 5&r: Crafted."]
 	quest.7120AAE12CB9E6EE.quest_desc: ["&6Tier 5&r: Crafted."]
 	quest.7659261AB7230D31.quest_desc: ["&6Tier 6&r: Crafted."]
+	quest.5B979663A3E29F95.quest_desc: ["&6Tier 6&r: Crafted."]
 	image.1013F07628A1066A.title: "&lMalum"
 	quest.4A39A4AFBF71B6BB.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.3BE4C5CFA969E3CA.quest_desc: ["&6Tier 4&r: Crafted."]
@@ -2360,8 +2361,8 @@
 	quest.4AEC647F88B464BE.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.320B246D5708A062.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.4024DA5ADCECE051.quest_desc: ["&6Tier 4&r: Crafted."]
-	quest.2333B159FB6A92E5.quest_desc: ["&6Tier 4&r: Crafted."]
 	quest.18FC415AC84BF9AE.quest_desc: ["&6Tier 4&r: Crafted."]
+	quest.2333B159FB6A92E5.quest_desc: ["&6Tier 5&r: Crafted."]
 	quest.38D0658264E91FCA.quest_desc: ["&6Tier 5&r: Crafted."]
 	quest.690CE00A31111D78.quest_desc: ["&6Tier 5&r: Crafted."]
 	quest.5EE39F545B567335.quest_desc: ["&6Tier 5&r: Crafted."]
