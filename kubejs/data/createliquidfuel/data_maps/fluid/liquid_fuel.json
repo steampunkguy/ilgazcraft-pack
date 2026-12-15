@@ -64,6 +64,26 @@
       "burnTime": 30,
       "superHeat": true,
       "amountConsumedPerTick": 10
+    },
+    "oritech:still_fuel": {
+      "burnTime": 35,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:high_power_biodiesel": {
+      "burnTime": 30,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "oritech:still_biofuel": {
+      "burnTime": 25,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "industrialforegoing:biofuel": {
+      "burnTime": 20,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
     }
   }
 }

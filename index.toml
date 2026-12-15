@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "97e47a3c80401f9ae99fc6c1977d6507ed12d7cf3842a0598d4bb222cfd0e739"
+hash = "26d728f1ad63270777e8552d6ceb12d1a9878f938183e8e844a165b04aa5cf24"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "f0af99a57208d1dd8d69c46d74957e52aa22b7d88f9a1029ce88b9a56a68d3d8"
+hash = "f9b64dbe028471b96993a13534f24b8ad03de906be9c11e293fc7ec7571ff838"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -11061,12 +11061,8 @@ file = "kubejs/data/createdeco/recipe/placard.json"
 hash = "10fd28aa56c39faf83f1d015399ec98a4ea906f2161545c6e42376a57ff0a5b2"
 
 [[files]]
-file = "kubejs/data/createliquidfuel/data_maps/fluid/blaze_burner_fuel.json"
-hash = "45ac642add7160f474ca9b96b0a17db2b368c1cc1090df407031417770c1fc0e"
-
-[[files]]
 file = "kubejs/data/createliquidfuel/data_maps/fluid/liquid_fuel.json"
-hash = "8291063a4d778a28f72c631547e3b6831e2222c1b22ee0bfb2a2c1965bb575b8"
+hash = "d86d720b03969934ed8d68a22ecaaeda3971dd083f8bdc4abcf50ee033293931"
 
 [[files]]
 file = "kubejs/data/createmetallurgy/recipe/melting/aluminum/raw_crushed.json"
