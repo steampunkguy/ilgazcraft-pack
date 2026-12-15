@@ -355,8 +355,19 @@ function mlIsMachine(player) {
   var server = null
   try { server = player.getServer() } catch (x) {}
   if (!server) return false  // client side: always the real local player
-  var listed = server.getPlayerList().getPlayer(player.getUUID())
-  return !listed || !listed.equals(player)
+  // KubeJS hides getUUID() on ServerPlayer ("Cannot find function getUUID", 2026-12-15): this threw on
+  // every check, so mining levels were never enforced. Look for the same object among connected players.
+  var list = server.getPlayerList().getPlayers()
+  for (var i = 0; i < list.size(); i++) if (list.get(i).equals(player)) return false
+  return true
+}
+
+// a stable per-account key for the message cooldown (KubeJS renames the UUID getters)
+function mlPlayerKey(p) {
+  try { return String(p.getStringUuid()) } catch (x) {}
+  try { if (p.uuid != null) return String(p.uuid) } catch (x) {}
+  try { return String(p.getScoreboardName()) } catch (x) {}
+  return String(p.getName().getString())
 }
 
 function mlPlayerDim(player) {
@@ -388,7 +399,7 @@ function miningLevelCheck(event) {
   var server = null
   try { server = player.getServer() } catch (x) {}
   if (!server) return  // the client runs this check too (for mining speed); only the server sends the message
-  var who = String(player.getUUID()), now = Date.now()
+  var who = mlPlayerKey(player), now = Date.now()
   if (ML_LAST_MSG[who] && now - ML_LAST_MSG[who] < 3000) return
   ML_LAST_MSG[who] = now
   try {

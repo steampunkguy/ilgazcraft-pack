@@ -90,7 +90,9 @@ function beTeam(player) {
     var t = BE_FTBTeams.api().getManager().getTeamForPlayer(player)
     if (t.isPresent()) return { id: String(t.get().getId()), name: String(t.get().getName().getString()) }
   } catch (x) {}
-  return { id: String(player.getUUID()), name: String(player.getDisplayName().getString()) }
+  var id = ''
+  try { id = String(player.getStringUuid()) } catch (y) { id = String(player.getUUID()) }  // KubeJS renames the vanilla names
+  return { id: id, name: String(player.getDisplayName().getString()) }
 }
 
 function beAnnounce(entity, source) {
