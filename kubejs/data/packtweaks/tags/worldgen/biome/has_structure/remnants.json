@@ -6,7 +6,15 @@
       "required": false
     },
     {
+      "id": "atmospheric:dunes",
+      "required": false
+    },
+    {
       "id": "atmospheric:flourishing_dunes",
+      "required": false
+    },
+    {
+      "id": "atmospheric:grimwoods",
       "required": false
     },
     {
@@ -14,7 +22,15 @@
       "required": false
     },
     {
+      "id": "atmospheric:laurel_forest",
+      "required": false
+    },
+    {
       "id": "atmospheric:petrified_dunes",
+      "required": false
+    },
+    {
+      "id": "atmospheric:rainforest",
       "required": false
     },
     {
@@ -23,6 +39,10 @@
     },
     {
       "id": "atmospheric:rocky_dunes",
+      "required": false
+    },
+    {
+      "id": "atmospheric:scrubland",
       "required": false
     },
     {
@@ -38,7 +58,19 @@
       "required": false
     },
     {
+      "id": "environmental:blossom_valleys",
+      "required": false
+    },
+    {
+      "id": "environmental:marsh",
+      "required": false
+    },
+    {
       "id": "environmental:pine_barrens",
+      "required": false
+    },
+    {
+      "id": "environmental:pine_slopes",
       "required": false
     },
     {
@@ -66,7 +98,19 @@
       "required": false
     },
     {
+      "id": "minecraft:desert",
+      "required": false
+    },
+    {
+      "id": "minecraft:eroded_badlands",
+      "required": false
+    },
+    {
       "id": "minecraft:flower_forest",
+      "required": false
+    },
+    {
+      "id": "minecraft:forest",
       "required": false
     },
     {
@@ -82,7 +126,19 @@
       "required": false
     },
     {
+      "id": "minecraft:jagged_peaks",
+      "required": false
+    },
+    {
+      "id": "minecraft:jungle",
+      "required": false
+    },
+    {
       "id": "minecraft:mangrove_swamp",
+      "required": false
+    },
+    {
+      "id": "minecraft:meadow",
       "required": false
     },
     {
@@ -102,6 +158,10 @@
       "required": false
     },
     {
+      "id": "minecraft:savanna",
+      "required": false
+    },
+    {
       "id": "minecraft:savanna_plateau",
       "required": false
     },
@@ -118,6 +178,10 @@
       "required": false
     },
     {
+      "id": "minecraft:sparse_jungle",
+      "required": false
+    },
+    {
       "id": "minecraft:stony_peaks",
       "required": false
     },
@@ -126,11 +190,31 @@
       "required": false
     },
     {
+      "id": "minecraft:swamp",
+      "required": false
+    },
+    {
       "id": "minecraft:taiga",
       "required": false
     },
     {
+      "id": "minecraft:windswept_gravelly_hills",
+      "required": false
+    },
+    {
       "id": "minecraft:windswept_hills",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooded_badlands",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:alpine_clearings",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:alpine_highlands",
       "required": false
     },
     {
@@ -154,7 +238,19 @@
       "required": false
     },
     {
+      "id": "natures_spirit:carnation_fields",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:chaparral",
+      "required": false
+    },
+    {
       "id": "natures_spirit:coniferous_covert",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:cypress_fields",
       "required": false
     },
     {
@@ -170,7 +266,19 @@
       "required": false
     },
     {
+      "id": "natures_spirit:flowering_shrubland",
+      "required": false
+    },
+    {
       "id": "natures_spirit:golden_wilds",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:heather_fields",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:lavender_fields",
       "required": false
     },
     {
@@ -178,7 +286,15 @@
       "required": false
     },
     {
+      "id": "natures_spirit:marigold_meadows",
+      "required": false
+    },
+    {
       "id": "natures_spirit:marsh",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:oak_savanna",
       "required": false
     },
     {
@@ -198,6 +314,14 @@
       "required": false
     },
     {
+      "id": "natures_spirit:shrubby_highlands",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:shrubland",
+      "required": false
+    },
+    {
       "id": "natures_spirit:sleeted_slopes",
       "required": false
     },
@@ -207,6 +331,14 @@
     },
     {
       "id": "natures_spirit:sparse_tropical_woods",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:stratified_desert",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:tropical_basin",
       "required": false
     },
     {
