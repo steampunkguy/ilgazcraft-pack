@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "9c3617148f87ded684a03bb871b38f8177c3d25b117a2402b9d4be38c0941620"
+hash = "97e47a3c80401f9ae99fc6c1977d6507ed12d7cf3842a0598d4bb222cfd0e739"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "84ff178a4984035a63f0e9b23789882421e9e426325f4c1ce27b0b71b2f968e9"
+hash = "f0af99a57208d1dd8d69c46d74957e52aa22b7d88f9a1029ce88b9a56a68d3d8"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -11063,6 +11063,10 @@ hash = "10fd28aa56c39faf83f1d015399ec98a4ea906f2161545c6e42376a57ff0a5b2"
 [[files]]
 file = "kubejs/data/createliquidfuel/data_maps/fluid/blaze_burner_fuel.json"
 hash = "45ac642add7160f474ca9b96b0a17db2b368c1cc1090df407031417770c1fc0e"
+
+[[files]]
+file = "kubejs/data/createliquidfuel/data_maps/fluid/liquid_fuel.json"
+hash = "8291063a4d778a28f72c631547e3b6831e2222c1b22ee0bfb2a2c1965bb575b8"
 
 [[files]]
 file = "kubejs/data/createmetallurgy/recipe/melting/aluminum/raw_crushed.json"
@@ -35935,6 +35939,11 @@ metafile = true
 [[files]]
 file = "mods/create-lazytick.pw.toml"
 hash = "45c7141cb5320523881427e03584632768f937a6cdfe22ce119c3d31031a2f44"
+metafile = true
+
+[[files]]
+file = "mods/create-liquid-fuel.pw.toml"
+hash = "24d1225c7a18a0563411900b98cfea118e41f46f57ff2be567cee0038f38edf8"
 metafile = true
 
 [[files]]

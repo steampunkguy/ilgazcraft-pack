@@ -1,0 +1,69 @@
+{
+  "values": {
+    "#c:diesel": {
+      "burnTime": 30,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:gasoline": {
+      "burnTime": 20,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:heavy_oil": {
+      "burnTime": 10,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:kerosene": {
+      "burnTime": 25,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:naphtha": {
+      "burnTime": 35,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:biodiesel": {
+      "burnTime": 25,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:ethanol": {
+      "burnTime": 20,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:bioethanol": {
+      "burnTime": 20,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:light_fuel": {
+      "burnTime": 25,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:heavy_fuel": {
+      "burnTime": 15,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "#c:creosote": {
+      "burnTime": 8,
+      "superHeat": false,
+      "amountConsumedPerTick": 1
+    },
+    "tfmg:napalm": {
+      "burnTime": 30,
+      "superHeat": true,
+      "amountConsumedPerTick": 10
+    },
+    "#c:boosted_diesel": {
+      "burnTime": 30,
+      "superHeat": true,
+      "amountConsumedPerTick": 10
+    }
+  }
+}
