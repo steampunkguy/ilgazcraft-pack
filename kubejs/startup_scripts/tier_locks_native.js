@@ -39,7 +39,13 @@ function tierFor(dimId) {
   return DIM_NAMESPACE_TIERS[dimId.split(':')[0]] || 0
 }
 
+var WARN_LAST = {} // player|thing -> ms; holding right-click repeated the message every 4 ticks (bot test 2026-12-15)
 function warnLocked(player, what, tier) {
+  try {
+    var key = String(player.getScoreboardName()) + '|' + String(what), now = Date.now()
+    if (WARN_LAST[key] && now - WARN_LAST[key] < 2000) return
+    WARN_LAST[key] = now
+  } catch (e) {}
   try { player.tell('§c' + what + ' needs Tier ' + tier + '. Hold any Tier ' + tier + ' material once to unlock it (its tooltip says "Tier ' + tier + ' material").') } catch (e) {}
 }
 

@@ -210,7 +210,13 @@ function hasTier(player, tier) {
   return player.stages.has('tier_' + tier)
 }
 
+var LOCK_MSG_LAST = {} // player|thing -> ms: one message per 2 s, not one per use tick (2026-12-15)
 function lockMessage(player, what, tier) {
+  try {
+    var key = String(player.getScoreboardName()) + '|' + String(what), now = Date.now()
+    if (LOCK_MSG_LAST[key] && now - LOCK_MSG_LAST[key] < 2000) return
+    LOCK_MSG_LAST[key] = now
+  } catch (e) {}
   player.tell('§c' + what + ' needs Tier ' + tier + '. Hold any Tier ' + tier + ' material once to unlock it (its tooltip says "Tier ' + tier + ' material").')
 }
 
