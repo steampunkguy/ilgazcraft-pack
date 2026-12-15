@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "eidolon_repraised",
+  "ingredients": [
+    {
+      "tag": "c:ingots/lead"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "item": "embers:ember_shard"
+    }
+  ],
+  "result": {
+    "id": "eidolon_repraised:pewter_blend",
+    "count": 2
+  }
+}

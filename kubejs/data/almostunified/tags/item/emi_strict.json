@@ -1,0 +1,2737 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "alexscaves:sulfur_dust",
+   "required": false
+  },
+  {
+   "id": "antarchy:titanium_block",
+   "required": false
+  },
+  {
+   "id": "antarchy:titanium_ingot",
+   "required": false
+  },
+  {
+   "id": "antarchy:titanium_nugget",
+   "required": false
+  },
+  {
+   "id": "antarchy:uranium_block",
+   "required": false
+  },
+  {
+   "id": "antarchy:uranium_ingot",
+   "required": false
+  },
+  {
+   "id": "antarchy:uranium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:actinium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:actinium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:actinium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:actinium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:aluminum_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:aluminum_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:aluminum_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:aluminum_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:aluminum_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:antimony_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:arsenic_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:astatine_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:barium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:barium_nitrate_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:beryllium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:beryllium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:beryllium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:beryllium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:bismuth_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:bismuth_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:bismuth_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:bismuth_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:bismuth_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:boron_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:cadmium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:cadmium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:cadmium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:cadmium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:cadmium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:calcium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:calcium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:calcium_sulfate_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:carbon_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:cerium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:cerium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:cesium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:cesium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:chromium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:chromium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:chromium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:chromium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:chromium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:cobalt_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:cobalt_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:cobalt_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:cobalt_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:cobalt_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:copper_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:copper_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:erbium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:gadolinium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:gallium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:gallium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:gallium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:germanium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:gold_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:gold_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:graphite_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:hafnium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:hafnium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:hafnium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:iodine_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:iridium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:iridium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:iridium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:iridium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:iridium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:iron_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:iron_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:lanthanum_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:lanthanum_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:lanthanum_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:lead_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:lead_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:lead_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:lithium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:lithium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:lithium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:lithium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:lithium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:magnesium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:magnesium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:magnesium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:magnesium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:magnesium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:manganese_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:manganese_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:manganese_oxide_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:manganese_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:molybdenum_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:neodymium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:neodymium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:neodymium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:nickel_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:nickel_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:nickel_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:nickel_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:niobium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:niobium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:niobium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:niobium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:osmium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:osmium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:osmium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:osmium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:palladium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:palladium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:palladium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:platinum_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:platinum_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:platinum_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:platinum_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:platinum_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:polonium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:polonium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:polonium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:polonium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:potassium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:potassium_hydroxide_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:potassium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:potassium_nitrate_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:radium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:samarium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:silicon_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:silver_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:silver_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:silver_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:sodium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:sodium_hydroxide_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:sodium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:sodium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:sodium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:strontium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:strontium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:strontium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:sulfur_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:terbium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:thallium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:thorium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:thorium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:thorium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:thorium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:thorium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:tin_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:tin_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:tin_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:tin_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:tin_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:titanium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:titanium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:titanium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:titanium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:titanium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:tungsten_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:tungsten_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:tungsten_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:tungsten_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:tungsten_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:uranium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:uranium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:uranium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:uranium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:uranium_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:ytterbium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:yttrium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:yttrium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:yttrium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:zinc_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:zinc_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:zinc_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:zinc_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:zinc_plate",
+   "required": false
+  },
+  {
+   "id": "chemlib:zirconium_dust",
+   "required": false
+  },
+  {
+   "id": "chemlib:zirconium_ingot",
+   "required": false
+  },
+  {
+   "id": "chemlib:zirconium_metal_block",
+   "required": false
+  },
+  {
+   "id": "chemlib:zirconium_nugget",
+   "required": false
+  },
+  {
+   "id": "chemlib:zirconium_plate",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:bronze_block",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:bronze_ingot",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:bronze_scrap",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:cast_iron_block",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:cast_iron_ingot",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:cast_iron_nugget",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:steel_block",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:steel_ingot",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:steel_scrap",
+   "required": false
+  },
+  {
+   "id": "createdeco:netherite_nugget",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:aluminum_dust",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:nickel_dust",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:platinum_dust",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:silver_dust",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:tungsten_dust",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:platinum_block",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:platinum_ingot",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:platinum_nugget",
+   "required": false
+  },
+  {
+   "id": "createpropulsion:platinum_sheet",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:salt",
+   "required": false
+  },
+  {
+   "id": "cyclic:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "cyclic:netherite_nugget",
+   "required": false
+  },
+  {
+   "id": "dndesires:coal_piece",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:lead_block",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:silver_block",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "eidolon_repraised:sulfur",
+   "required": false
+  },
+  {
+   "id": "embers:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "embers:copper_plate",
+   "required": false
+  },
+  {
+   "id": "embers:iron_plate",
+   "required": false
+  },
+  {
+   "id": "embers:lead_block",
+   "required": false
+  },
+  {
+   "id": "embers:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "embers:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "embers:lead_plate",
+   "required": false
+  },
+  {
+   "id": "embers:silver_block",
+   "required": false
+  },
+  {
+   "id": "embers:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "embers:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "embers:silver_plate",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_coal",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_copper",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_ender_pearl",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_gold",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_iron",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_lapis_lazuli",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_obsidian",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_quartz",
+   "required": false
+  },
+  {
+   "id": "enderio:powdered_tin",
+   "required": false
+  },
+  {
+   "id": "envirocore:carbon_powder",
+   "required": false
+  },
+  {
+   "id": "envirocore:charcoal_powder",
+   "required": false
+  },
+  {
+   "id": "envirocore:quartz_powder",
+   "required": false
+  },
+  {
+   "id": "envirocore:silicon_powder",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:saltpeter_block",
+   "required": false
+  },
+  {
+   "id": "eternal_starlight:saltpeter_powder",
+   "required": false
+  },
+  {
+   "id": "expandeddelight:salt",
+   "required": false
+  },
+  {
+   "id": "extended_industrialization:netherite_dust",
+   "required": false
+  },
+  {
+   "id": "extendedae:silicon_block",
+   "required": false
+  },
+  {
+   "id": "hbm:block_aluminium",
+   "required": false
+  },
+  {
+   "id": "hbm:block_boron",
+   "required": false
+  },
+  {
+   "id": "hbm:block_cobalt",
+   "required": false
+  },
+  {
+   "id": "hbm:block_coke_coal",
+   "required": false
+  },
+  {
+   "id": "hbm:block_fluorite",
+   "required": false
+  },
+  {
+   "id": "hbm:block_lead",
+   "required": false
+  },
+  {
+   "id": "hbm:block_lithium",
+   "required": false
+  },
+  {
+   "id": "hbm:block_plutonium",
+   "required": false
+  },
+  {
+   "id": "hbm:block_steel",
+   "required": false
+  },
+  {
+   "id": "hbm:block_uranium",
+   "required": false
+  },
+  {
+   "id": "hbm:block_zirconium",
+   "required": false
+  },
+  {
+   "id": "hbm:coke_coal",
+   "required": false
+  },
+  {
+   "id": "hbm:fluorite",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_aluminium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_boron",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_cadmium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_calcium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_cobalt",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_graphite",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_lead",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_niobium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_plutonium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_raw_sodium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_raw_strontium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_silicon",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_steel",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_uranium",
+   "required": false
+  },
+  {
+   "id": "hbm:ingot_zirconium",
+   "required": false
+  },
+  {
+   "id": "hbm:lithium",
+   "required": false
+  },
+  {
+   "id": "hbm:niter",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_cobalt",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_lead",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_plutonium",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_raw_boron",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_raw_copper",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_raw_lithium",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_silicon",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_strontium",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_uranium",
+   "required": false
+  },
+  {
+   "id": "hbm:nugget_zirconium",
+   "required": false
+  },
+  {
+   "id": "hbm:plate_aluminium",
+   "required": false
+  },
+  {
+   "id": "hbm:plate_copper",
+   "required": false
+  },
+  {
+   "id": "hbm:plate_gold",
+   "required": false
+  },
+  {
+   "id": "hbm:plate_iron",
+   "required": false
+  },
+  {
+   "id": "hbm:plate_lead",
+   "required": false
+  },
+  {
+   "id": "hbm:plate_steel",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_aluminium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_bismuth",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_borax",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_boron",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_cadmium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_calcium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_coal",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_cobalt",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_copper",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_diamond",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_emerald",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_gold",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_iodine",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_iron",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_lapis",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_lead",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_lithium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_neodymium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_niobium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_plutonium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_polonium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_quartz",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_sawdust",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_sodium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_steel",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_strontium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_uranium",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_yellowcake",
+   "required": false
+  },
+  {
+   "id": "hbm:powder_zirconium",
+   "required": false
+  },
+  {
+   "id": "hbm:sulfur",
+   "required": false
+  },
+  {
+   "id": "hbm:wire_fine_aluminium",
+   "required": false
+  },
+  {
+   "id": "hbm:wire_fine_copper",
+   "required": false
+  },
+  {
+   "id": "hbm:wire_fine_lead",
+   "required": false
+  },
+  {
+   "id": "hbm:wire_fine_steel",
+   "required": false
+  },
+  {
+   "id": "iceandfire:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "iceandfire:silver_block",
+   "required": false
+  },
+  {
+   "id": "iceandfire:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "iceandfire:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:dust_lead",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:dust_uranium",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:ingot_lead",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:ingot_uranium",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:nugget_copper",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:nugget_lead",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:nugget_uranium",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:plate_copper",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:plate_gold",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:plate_iron",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:storage_lead",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:storage_uranium",
+   "required": false
+  },
+  {
+   "id": "immersivetechnology:salt",
+   "required": false
+  },
+  {
+   "id": "industrialforegoing:iron_gear",
+   "required": false
+  },
+  {
+   "id": "inventorypets:nugget_coal",
+   "required": false
+  },
+  {
+   "id": "justdirethings:charcoal",
+   "required": false
+  },
+  {
+   "id": "malum:charcoal_fragment",
+   "required": false
+  },
+  {
+   "id": "malum:coal_fragment",
+   "required": false
+  },
+  {
+   "id": "mekanism:block_steel",
+   "required": false
+  },
+  {
+   "id": "mekanism:dust_copper",
+   "required": false
+  },
+  {
+   "id": "mekanism:dust_gold",
+   "required": false
+  },
+  {
+   "id": "mekanism:dust_iron",
+   "required": false
+  },
+  {
+   "id": "mekanism:dust_obsidian",
+   "required": false
+  },
+  {
+   "id": "mekanism:dust_steel",
+   "required": false
+  },
+  {
+   "id": "mekanism:dust_sulfur",
+   "required": false
+  },
+  {
+   "id": "mekanism:ingot_steel",
+   "required": false
+  },
+  {
+   "id": "mekanism:nugget_steel",
+   "required": false
+  },
+  {
+   "id": "mekanism:sawdust",
+   "required": false
+  },
+  {
+   "id": "mffs:steel_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:aluminum_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:aluminum_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:aluminum_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:aluminum_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:aluminum_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:aluminum_rod",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:bauxite_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:beryllium_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:beryllium_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:beryllium_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:bronze_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:bronze_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:bronze_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:bronze_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:chromium_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:chromium_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:chromium_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:coal_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:coke",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:coke_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:coke_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:copper_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:copper_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:diamond_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:electrum_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:electrum_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:electrum_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:electrum_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:electrum_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:emerald_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:gold_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:gold_gear",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:gold_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:iron_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:iron_gear",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:iron_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:iron_rod",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:lapis_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:lead_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:lead_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:lead_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:nickel_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:nickel_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:nickel_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:nickel_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:platinum_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:platinum_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:platinum_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:platinum_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:plutonium_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:plutonium_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:quartz_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:salt_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:silicon_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:silicon_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:silver_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:silver_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:silver_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:stainless_steel_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:stainless_steel_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:stainless_steel_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:stainless_steel_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:stainless_steel_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:stainless_steel_rod",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:steel_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:steel_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:steel_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:steel_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:steel_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:steel_rod",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:sulfur_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:sulfur_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tin_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tin_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tin_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tin_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:titanium_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:titanium_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:titanium_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:titanium_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:titanium_plate",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tungsten_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tungsten_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tungsten_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:tungsten_nugget",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:uranium_block",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:uranium_dust",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:uranium_ingot",
+   "required": false
+  },
+  {
+   "id": "modern_industrialization:uranium_nugget",
+   "required": false
+  },
+  {
+   "id": "neovitae:coal_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:cobalt_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:copper_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:diamond_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:emerald_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:gold_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:iron_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:lapis_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:lead_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:lithium_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:nickel_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:platinum_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:quartz_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:saltpeter",
+   "required": false
+  },
+  {
+   "id": "neovitae:silver_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:sulfur",
+   "required": false
+  },
+  {
+   "id": "neovitae:titanium_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:uranium_dust",
+   "required": false
+  },
+  {
+   "id": "neovitae:zinc_dust",
+   "required": false
+  },
+  {
+   "id": "ntmspace:block_nickel",
+   "required": false
+  },
+  {
+   "id": "ntmspace:ingot_hafnium",
+   "required": false
+  },
+  {
+   "id": "ntmspace:ingot_iridium",
+   "required": false
+  },
+  {
+   "id": "ntmspace:ingot_nickel",
+   "required": false
+  },
+  {
+   "id": "ntmspace:ingot_stainless",
+   "required": false
+  },
+  {
+   "id": "ntmspace:ingot_zinc",
+   "required": false
+  },
+  {
+   "id": "ntmspace:nugget_nickel",
+   "required": false
+  },
+  {
+   "id": "ntmspace:nugget_zinc",
+   "required": false
+  },
+  {
+   "id": "ntmspace:plate_nickel",
+   "required": false
+  },
+  {
+   "id": "ntmspace:plate_stainless",
+   "required": false
+  },
+  {
+   "id": "ntmspace:powder_coke_coal",
+   "required": false
+  },
+  {
+   "id": "ntmspace:powder_nickel",
+   "required": false
+  },
+  {
+   "id": "ntmspace:powder_zinc",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:aluminum_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:aluminum_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:aluminum_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:aluminum_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:aluminum_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:beryllium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:beryllium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:beryllium_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:beryllium_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:bronze_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:bronze_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:bronze_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:bronze_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:bronze_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:charcoal_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:chromium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:chromium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:coal_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:cobalt_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:cobalt_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:cobalt_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:copper_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:copper_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:diamond_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:electrum_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:electrum_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:electrum_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:electrum_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:electrum_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:emerald_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:end_stone_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:fluorite_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:gold_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:iridium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:iridium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:iron_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:iron_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lapis_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lead_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lead_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lead_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lithium_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lithium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lithium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:lithium_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:magnesium_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:magnesium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:magnesium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:manganese_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:neodymium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:netherite_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:nickel_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:obsidian_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:osmium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:osmium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:platinum_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:platinum_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:platinum_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:platinum_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:platinum_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:quartz_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:salt",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:silver_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:silver_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:silver_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:sodium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:stainless_steel_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:steel_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:steel_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:steel_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:steel_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:steel_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:sulfur_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:thorium_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:thorium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:thorium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:thorium_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:tin_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:tin_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:tin_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:tin_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:tin_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:titanium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:titanium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:tungsten_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:tungsten_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:uranium_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:uranium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:uranium_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:uranium_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:uranium_plate",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:yttrium_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:zinc_block",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:zinc_dust",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:zinc_ingot",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:zinc_nugget",
+   "required": false
+  },
+  {
+   "id": "nuclearcraft:zinc_plate",
+   "required": false
+  },
+  {
+   "id": "occultengineering:zinc_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:copper_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:emerald_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:gold_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:iron_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:lapis_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:netherite_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:obsidian_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:silver_block",
+   "required": false
+  },
+  {
+   "id": "occultism:silver_dust",
+   "required": false
+  },
+  {
+   "id": "occultism:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "occultism:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "oritech:coal_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:copper_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "oritech:electrum_block",
+   "required": false
+  },
+  {
+   "id": "oritech:electrum_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:electrum_ingot",
+   "required": false
+  },
+  {
+   "id": "oritech:gold_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:iron_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:nickel_block",
+   "required": false
+  },
+  {
+   "id": "oritech:nickel_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "oritech:nickel_nugget",
+   "required": false
+  },
+  {
+   "id": "oritech:quartz_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:steel_block",
+   "required": false
+  },
+  {
+   "id": "oritech:steel_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:steel_ingot",
+   "required": false
+  },
+  {
+   "id": "oritech:uranium_dust",
+   "required": false
+  },
+  {
+   "id": "powergrid:zinc_sheet",
+   "required": false
+  },
+  {
+   "id": "ratatouille:salt",
+   "required": false
+  },
+  {
+   "id": "tconstruct:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "tconstruct:knightmetal_block",
+   "required": false
+  },
+  {
+   "id": "tconstruct:knightmetal_ingot",
+   "required": false
+  },
+  {
+   "id": "tconstruct:netherite_nugget",
+   "required": false
+  },
+  {
+   "id": "tconstruct:steel_block",
+   "required": false
+  },
+  {
+   "id": "tconstruct:steel_ingot",
+   "required": false
+  },
+  {
+   "id": "tconstruct:steel_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_wire",
+   "required": false
+  },
+  {
+   "id": "tfmg:coal_coke",
+   "required": false
+  },
+  {
+   "id": "tfmg:coal_coke_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:coal_coke_dust",
+   "required": false
+  },
+  {
+   "id": "tfmg:constantan_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:constantan_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:constantan_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:copper_wire",
+   "required": false
+  },
+  {
+   "id": "tfmg:heavy_plate",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:nitrate_dust",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:sulfur_dust",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:ingot_brass",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:metal_brass",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:nugget_brass",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:plate_iron",
+   "required": false
+  },
+  {
+   "id": "twilightforest:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "wariumce:aluminum_block",
+   "required": false
+  },
+  {
+   "id": "wariumce:aluminum_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:aluminum_ingot",
+   "required": false
+  },
+  {
+   "id": "wariumce:aluminum_plate",
+   "required": false
+  },
+  {
+   "id": "wariumce:beryllium_ingot",
+   "required": false
+  },
+  {
+   "id": "wariumce:copper_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:copper_plate",
+   "required": false
+  },
+  {
+   "id": "wariumce:gold_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:iron_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:lead_block",
+   "required": false
+  },
+  {
+   "id": "wariumce:lead_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "wariumce:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "wariumce:lithium_ingot",
+   "required": false
+  },
+  {
+   "id": "wariumce:nickel_block",
+   "required": false
+  },
+  {
+   "id": "wariumce:nickel_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "wariumce:niobium_block",
+   "required": false
+  },
+  {
+   "id": "wariumce:niobium_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:niobium_ingot",
+   "required": false
+  },
+  {
+   "id": "wariumce:sulfur",
+   "required": false
+  },
+  {
+   "id": "wariumce:zinc_block",
+   "required": false
+  },
+  {
+   "id": "wariumce:zinc_dust",
+   "required": false
+  },
+  {
+   "id": "wariumce:zinc_ingot",
+   "required": false
+  }
+ ]
+}

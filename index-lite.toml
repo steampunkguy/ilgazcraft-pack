@@ -826,7 +826,7 @@ hash = "43890edabf2e0eb7b4a3e1677127a7561545e497a1c489bce80cd15d8b70d522"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
-hash = "ea5fc67fefb159e19bcd5b4e6a811a98be20ec7c8dd58bcac9b60840ac1ec298"
+hash = "62a170b22f9a05bc3cfed63efc534772288db7e9fe17a5df04e1ea6c0c8f8fac"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "09ac8611e0bd60be43b5637e386fa4509bcae10cab3415e6870c5b48866dde02"
+hash = "df221fc6125e5debf24a3ed047104df82c3cf2301e1c325e3d8ae50cf08d8ac2"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "df75a7eef092955cc377a52985da330de3ed21a577549465a17c75c05b2df64a"
+hash = "43b7088c71b8375f4a2dd68984a18834f88e5b4c77cba70798ca4a2c2d4a6143"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -9161,6 +9161,10 @@ file = "kubejs/data/alexsmobs/weapon_attributes/tendon_whip.json"
 hash = "85b903eb799b6e1708874c83389229ad2c7bdff05ef9af767657aeb6e2746594"
 
 [[files]]
+file = "kubejs/data/almostunified/tags/item/emi_strict.json"
+hash = "42494db36ec38949e64abde3863891a2b5c5eadd2e01c1097a9fd8efce446776"
+
+[[files]]
 file = "kubejs/data/antarchy/loot_table/chests/fallen_kingdom_castle/treasure.json"
 hash = "48e1849c96a1941e1a27835eee03f428a9d3402cea8a338e0575f27d9d79dd44"
 
@@ -11045,6 +11049,10 @@ file = "kubejs/data/createbigcannons/recipe/fixed_cannon_mount.json"
 hash = "ec93b3d7681cf1b78fff11df84adaf44c10d2ef62baea995b87ec4c02021dc56"
 
 [[files]]
+file = "kubejs/data/createbigcannons/recipe/mixing/alloy_steel.json"
+hash = "b34229d3b023ae7b028e1f22fc5990475fb47fa73ff5de8318a7622ce5884bd3"
+
+[[files]]
 file = "kubejs/data/createbigcannons/recipe/steel_sliding_breechblock.json"
 hash = "dde8aebde1a6b26071ca7ca2be32dc74b101fed6c9fb64282d573fb9285a0ad7"
 
@@ -11390,23 +11398,23 @@ hash = "aaf31fc4261e876438261cd0c975923a5257fbc93c612af7922a4fe569cb2ce3"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/alloying/molten_steel_from_molten_iron.json"
-hash = "9bf6054c8333290ecbc58363bc1560fcc5c00923bd18760bd83df8d92c7e7a6f"
+hash = "517274a8a2e9485e38069c697eaabbcbee543a78bd3d1427272c703d17f479aa"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/alloying/molten_steel_from_molten_iron_from_alltheores.json"
-hash = "8f82703c2198bca49535accfedb12eef19c09f0ae25e7cdefdf5bb02be8f889b"
+hash = "94a3c3bdb7a52586590f9726e13364cddad7cf49fa341b8e82f957f5f2b702b3"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/alloying/molten_steel_from_molten_iron_from_createbigcannons.json"
-hash = "4fe0c20931ba6829fb650c10c583e365edfb6ecea595d03c53ca11197fd6e5b5"
+hash = "4ead96c6f1ee72aa4a204637e80f1b39aff0aa867581f2926bd9d3d77de748ef"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/alloying/molten_steel_from_molten_iron_from_createmetallurgy.json"
-hash = "6e5d264e7e56a6b1f381ceae515dd6547fc4dbc120186846afff61b5132cbc76"
+hash = "58f301044044d8d50323478e775f3c50bcf378e21bfc1818f8eb8e2073ef934c"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/alloying/molten_steel_from_molten_iron_from_tfmg.json"
-hash = "9abe708a663427d15c16f3d7fce8eb82f03a79694bffc2d271d075776dce47b7"
+hash = "702379e3b29c811707d8f0a278e7c046bf142710f0d96e5d4c2bd763c23e167d"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_aluminum_from_crushed_raw_from_createmetallurgy.json"
@@ -11686,63 +11694,63 @@ hash = "578212b70cdbec16ad32c11ee40aee8c3660ffc6e6b069febf7017ad99274d93"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/cast_iron/molten_steel_from_molten_iron.json"
-hash = "88404744323637a9bba4823e49196240d5a93e180595e00b8b8405f4d5605eec"
+hash = "393981be8897543bb71fde6614b0d498ce731e7d8f637e90d92c81bf0a2faffd"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/cast_iron/molten_steel_from_molten_iron_from_alltheores.json"
-hash = "b0c39a50d08749ecf9605e85c41ab2d3cb35b0e0d21f884655ee9ca290750aec"
+hash = "abadd0e4c85551e8274ba5e3050fbf1291d47ce5fd7ad4d48d101b175812946e"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/cast_iron/molten_steel_from_molten_iron_from_createbigcannons.json"
-hash = "01499e225c3faeee99c5c4da9bd40920839173e611268c2afc2c84693bfdfebc"
+hash = "68aeca31998ce71428455d6d144b560f200af3fecb30e10c34911967c0617f2f"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/cast_iron/molten_steel_from_molten_iron_from_createmetallurgy.json"
-hash = "268e06ba12e579c4a9427aa6944a34af746620ae5a872bf602aa6f941d42ecbd"
+hash = "1eecb5fff43f374b78ced0c20952063d02ac6e5349fed7da7a957d6e8e6688a9"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/cast_iron/molten_steel_from_molten_iron_from_tfmg.json"
-hash = "ab1defac382e3b9e6dce031026f721a8aafaa5d986908860024cc442a1f510fe"
+hash = "425746c496bc5cd2d8ce1f1706781e3e28c1cab5d66e82516332d32512ad5bdd"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/fireproof/molten_steel_from_molten_iron.json"
-hash = "5f678762fefdf6d1225d837e3b6f86934c35807c7bb63226821ad6230feec27d"
+hash = "ddc2d7c9a629f8dbcf6ca72eb215baff9d3914a563c54bd4bfb1388fda8b88c5"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/fireproof/molten_steel_from_molten_iron_from_alltheores.json"
-hash = "87f6cf0a5540ffb41d01ee179198892965c4bbbf965c530e11d3386583fca0a3"
+hash = "d3a611316c7707ed5fcb985a50fa1107368899d32b81f14259e670883ff243b4"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/fireproof/molten_steel_from_molten_iron_from_createbigcannons.json"
-hash = "9084daa35b7f387b4abfadd5332379924249c206fba7a74032284013e48ee365"
+hash = "2e99d573914e3fda08751d95903f30e490202bb40bbd052f116661b250cd8af7"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/fireproof/molten_steel_from_molten_iron_from_createmetallurgy.json"
-hash = "a58c776bdd3ff07f914d26eed2303e7cbd3bdefbf9e5b03fb469192b931f4dc5"
+hash = "8ced0b57437f5ab3a3694d92ccdaa7928b127e205336a17ee55a0508adac9b36"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/fireproof/molten_steel_from_molten_iron_from_tfmg.json"
-hash = "465e902123630ef4f2de13cbfcde89aab0c92789bccda892fab3a5ea930aa922"
+hash = "3dece3f8216626a6abfeb10e81d07a69aa54f0084d59f1c13c3de5586cf9fd23"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/steel/molten_steel_from_molten_iron.json"
-hash = "4d6072df3a19e9dc6ed77af42d342612ec43f6d8b3acb99d717c3ab14fe3f59c"
+hash = "51c3d7f5ab970fb085d0474437c8bf1c25dcf1fa3578a96f313c7e1893db7080"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/steel/molten_steel_from_molten_iron_from_alltheores.json"
-hash = "dca4bedfb7a5d1705af1b05101394534986b107581428767633ebb1a397f2c0b"
+hash = "37eb14698e30cf167fe917d1eedbe1fd40e02ec3978365afc516690619530689"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/steel/molten_steel_from_molten_iron_from_createbigcannons.json"
-hash = "0e50ac39dc9f404a822db844bbe83158724f22eb3b65aa5bedcebcc2857f84ab"
+hash = "9ac6a796cf2d7ecd1c33f7154f1f0f7cf367e309fc4596e5505e3b62a107b8ee"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/steel/molten_steel_from_molten_iron_from_createmetallurgy.json"
-hash = "db9b1598df1ea6c6025372d8f8da5967b66255751583172e936a234554e5f16a"
+hash = "d93650a36d7b2568d126c0ce4b79a2dc8d3f7d515b908b2712dda6981dcbbc24"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/steel/molten_steel_from_molten_iron_from_tfmg.json"
-hash = "830200cb9f505b809ca1b4e091a5e6440686b201c54ad86f1a319203397f0c68"
+hash = "aae8969b73e9b93c85ffa6df8291e82ceb6213895fc30cc431fe3cf65deb39f7"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/cast_iron/aluminum_from_createmetallurgy.json"
@@ -12271,6 +12279,10 @@ hash = "30c5a3860ee3ff87fd73c6536cc3c8b870faeec1be81af136d80203681c8ea63"
 [[files]]
 file = "kubejs/data/eidolon_repraised/recipe/necrotic_focus.json"
 hash = "d6e33711dad7c4acc1dfbfe53b0fcdb0c61675a7be240a62e90ef33cb0a3a14e"
+
+[[files]]
+file = "kubejs/data/eidolon_repraised/recipe/pewter_blend.json"
+hash = "c3ae382f06178ff59ad13432ece1efcc7312e2b0b08c31529e4e95f963cdf8c3"
 
 [[files]]
 file = "kubejs/data/eidolon_repraised/recipe/raven_cloak.json"
@@ -20729,6 +20741,10 @@ file = "kubejs/data/oritech/recipe/mixing/compat/create/platinumgem.json"
 hash = "4f31ed8de1256f2b46a9c7681b42439f6cc5aa9cdde09f54704d7eadccefa43e"
 
 [[files]]
+file = "kubejs/data/oritech/recipe/mixing/compat/create/steel.json"
+hash = "d638df8914b86ef68a224d7660ed0a4a5d9a295adcdf717c440e8f7e676a1b92"
+
+[[files]]
 file = "kubejs/data/oritech/recipe/mixing/compat/create/turbofuel.json"
 hash = "0a24c2596c9c26399a24c4fd65cd8f53c71910dd7f56130f47e677cd3e678fa0"
 
@@ -21183,6 +21199,42 @@ hash = "9690e2732272a8f3ceeca72a01c29f73fc354acc8806c84fad9fff430b7427bb"
 [[files]]
 file = "kubejs/data/packtweaks/apothic_invaders/irons_artifice/illificer.json"
 hash = "8b10272ed013532ba9e7e814f9a16c24707e70fda99bbbee780f272c10ff0faa"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/archevoker.json"
+hash = "a284cfdf83c2e63fc958287946aee1aba8d9127146e3543386dc9fc6b3d72449"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/citadel_keeper.json"
+hash = "28719ff46cb352dd87ee56c64a981dfe8fa2ff061354855e6148b46a37eec3d7"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/cryomancer.json"
+hash = "cfed1268a036e346991999d64dba41f2112c01df1d0185206be68eab1e74bf96"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/magehunter_vindicator.json"
+hash = "416478c6376b97125f5459ae3f166b64734e0134b57d18c10c6f086d9d12e961"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/magehunter_vindicator_the_end.json"
+hash = "13b2e669b138b24b3eaafbc46c2215603404399cbbc33a5e91e750a8fbd57711"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/necromancer.json"
+hash = "d56d93e596f498f89d114ec0fa01c6e4ffead8d287b482e893f7cf62e2d221d5"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/necromancer_the_nether.json"
+hash = "281674f6c6249c03ca5a478ce569e0b6441198186a856a4513834ac3a39c4ec2"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/priest.json"
+hash = "2db6b404bc4ee53477e5690e82e97fbc18f096c77dd80e962d97e861f5f91a35"
+
+[[files]]
+file = "kubejs/data/packtweaks/apothic_invaders/irons_spellbooks/pyromancer.json"
+hash = "8683afbae91fdc27af7082c5fe885a0b00b5fddf0d7c6f50d404dfedabea15ac"
 
 [[files]]
 file = "kubejs/data/packtweaks/apothic_invaders/mowziesmobs/naga.json"
@@ -31529,6 +31581,10 @@ file = "kubejs/data/packtweaks/recipe/veil_key.json"
 hash = "1a99c508f449041f33235fea503adbd42a724856d7b428a8a0367993cdf4aa47"
 
 [[files]]
+file = "kubejs/data/packtweaks/structure/test/ash_shrine.nbt"
+hash = "e0bef5b8ff89a8cc3b7c92e22c2654f18708ec8eb740aed4bdf11253497ca190"
+
+[[files]]
 file = "kubejs/data/packtweaks/tags/block/mining_level/4.json"
 hash = "1e13dd4314d326780436f2aa3c47fab664b817d6faa3b171667af460cd677d2c"
 
@@ -33429,6 +33485,10 @@ file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_washington
 hash = "c67fdd5a7d042fdb03f64be2b41c8baf23f4f8927d7d1683fbf55e1cb2974e1f"
 
 [[files]]
+file = "kubejs/data/packtweaks/worldgen/structure/test/ash_shrine.json"
+hash = "9dcc6999d8de53cdb9bf4278609942d70a7c7ff86a168c822fb6e5c866c637d0"
+
+[[files]]
 file = "kubejs/data/packtweaks/worldgen/structure_set/bosgoety_water_idol.json"
 hash = "fa5641457c61bc65b87751e78f1bd05cbc1943737a94c10592a081133e1b32a5"
 
@@ -33755,6 +33815,10 @@ hash = "9b81533c4c9507af6879af05a372022af38d2c5c385162c9fc774309a2c5719f"
 [[files]]
 file = "kubejs/data/packtweaks/worldgen/template_pool/remnants/roadside/truck.json"
 hash = "6af35c6aba5901cf778f7ec4e98e19cde1c0c534864da90cf46f226b4f6dcd9e"
+
+[[files]]
+file = "kubejs/data/packtweaks/worldgen/template_pool/test/ash_shrine.json"
+hash = "70d771cb1f19e771738bd3f8b98b49383fa58a39546c04e2449b1e1d6a038312"
 
 [[files]]
 file = "kubejs/data/powergrid/recipe/item_application/conductive_casing.json"
@@ -35329,6 +35393,11 @@ hash = "de9d29d406809f38d9a56be5c2a9add0322ac70a56bcb5bf10d13336cdf73d8c"
 metafile = true
 
 [[files]]
+file = "mods/ao-apotheotic-port-prototype.pw.toml"
+hash = "f700022a8029e8f13b840e5b15e585b22e5ca05371d9f01e0c5eb5521ebedf1b"
+metafile = true
+
+[[files]]
 file = "mods/apotheosis-x-irons-spellbooks-compat.pw.toml"
 hash = "a5a2151bb0cf37bd5c60d88d2dda56ae8bc6ee9a1571b623a0121b9af1b5c18f"
 metafile = true
@@ -35341,6 +35410,11 @@ metafile = true
 [[files]]
 file = "mods/apothic-attributes.pw.toml"
 hash = "64c2f01884edef80511ba4778be7a8f99a2c3db3a987690b063f8b82a0c18097"
+metafile = true
+
+[[files]]
+file = "mods/apothic-category-compat.pw.toml"
+hash = "a19511f9e524b7ba069ec38230cca5bf71147ea09b365c38e9ce52c8ef645620"
 metafile = true
 
 [[files]]
@@ -36620,7 +36694,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "8e419d46ffcf045034f309214c609d223e326ae78495e7cf17a0e704df7051cd"
+hash = "b20300ec83835c73285c61e3bd11f6f3b4b682a2ab082ef8cea2b62d438936e7"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
