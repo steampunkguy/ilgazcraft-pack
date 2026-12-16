@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/garnet"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/garnet"
+  },
+  "material": "packtweaks:garnet",
+  "needed": 1,
+  "value": 1
+}

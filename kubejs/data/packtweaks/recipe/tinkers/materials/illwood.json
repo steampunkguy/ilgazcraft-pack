@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eidolon_repraised"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "eidolon_repraised:illwood_planks"
+  },
+  "material": "packtweaks:illwood",
+  "needed": 1,
+  "value": 1
+}

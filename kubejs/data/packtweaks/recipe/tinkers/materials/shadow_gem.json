@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/shadow_gem"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/shadow_gem"
+  },
+  "material": "packtweaks:shadow_gem",
+  "needed": 1,
+  "value": 1
+}

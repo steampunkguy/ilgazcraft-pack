@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apothic_enchanting",
+  "key": {
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "I": {
+      "item": "apothic_enchanting:infused_hellshelf"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    }
+  },
+  "pattern": [
+    " A ",
+    " I ",
+    "G G"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apothic_enchanting:glowing_hellshelf"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/alexandrite"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/alexandrite"
+  },
+  "material": "packtweaks:alexandrite",
+  "needed": 1,
+  "value": 1
+}

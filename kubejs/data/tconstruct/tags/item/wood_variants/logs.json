@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "botania:livingwood_log",
+      "required": false
+    },
+    {
+      "id": "malum:runewood_log",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:edelwood_log",
+      "required": false
+    },
+    {
+      "id": "integrateddynamics:menril_log",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:illwood_log",
+      "required": false
+    },
+    {
+      "id": "botania:dreamwood_log",
+      "required": false
+    },
+    {
+      "id": "malum:soulwood_log",
+      "required": false
+    },
+    {
+      "id": "evilcraft:undead_log",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dreadwood_log",
+      "required": false
+    }
+  ]
+}

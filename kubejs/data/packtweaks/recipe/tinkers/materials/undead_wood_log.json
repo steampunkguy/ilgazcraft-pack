@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "evilcraft:undead_log"
+  },
+  "material": "packtweaks:undead_wood",
+  "needed": 1,
+  "value": 4
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/dark_gem"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/dark_gem"
+  },
+  "material": "packtweaks:dark_gem",
+  "needed": 1,
+  "value": 1
+}

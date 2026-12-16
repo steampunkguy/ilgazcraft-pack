@@ -4,5 +4,27 @@
       "level": 1,
       "name": "tconstruct:ductile"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:ductile"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_2"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:ductile"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:light_head"
+      }
+    ]
+  }
 }

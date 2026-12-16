@@ -1,0 +1,20 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "tconstruct:invariant"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:invariant"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:light_head"
+      }
+    ]
+  }
+}

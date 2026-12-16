@@ -4,5 +4,23 @@
       "level": 1,
       "name": "tconstruct:necrotic"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:necrotic"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_3"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "tconstruct:necrotic"
+      }
+    ]
+  }
 }

@@ -1,0 +1,20 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "tconstruct:frosttouch"
+    }
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:frosttouch"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_4"
+      }
+    ]
+  }
+}

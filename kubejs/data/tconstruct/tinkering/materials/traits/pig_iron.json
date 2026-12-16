@@ -1,0 +1,30 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "tconstruct:tasty"
+    }
+  ],
+  "perStat": {
+    "tconstruct:skull": [
+      {
+        "level": 1,
+        "name": "tconstruct:vital_protection_skull"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:zombified_piglin_disguise"
+      }
+    ],
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:tasty"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "craftable": true,
+  "hidden": false,
+  "sortOrder": 0,
+  "tier": 2,
+  "condition": {
+    "type": "neoforge:mod_loaded",
+    "modid": "integrateddynamics"
+  }
+}

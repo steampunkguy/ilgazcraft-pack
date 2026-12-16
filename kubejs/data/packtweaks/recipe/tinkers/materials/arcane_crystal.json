@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/arcane_crystal"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/arcane_crystal"
+  },
+  "material": "packtweaks:arcane_crystal",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,11 @@
+{
+  "level_display": "tconstruct:no_levels",
+  "modules": [
+    {
+      "type": "tconstruct:stat_boost",
+      "operation": "add",
+      "stat": "tconstruct:projectile_damage",
+      "flat": 2.9
+    }
+  ]
+}

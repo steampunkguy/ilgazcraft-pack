@@ -32,7 +32,7 @@
 		{ id: "3AE08CA4684C685F", x: 19.633d, y: 10.65d, width: 2.767d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "02342D0F9D989A36", x: 2.672d, y: -4.7d, width: 11.744d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
-	order_index: 5
+	order_index: 9
 	quest_links: [
 		{ id: "1DC9D5B8F22BE46B", linked_quest: "7C255D1904D02873", x: 10.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
 		{ id: "6A6F541F59243271", linked_quest: "71F00B0E1D9AA8CE", x: 12.05d, y: 10.6d, shape: "hexagon", size: 0.75d }

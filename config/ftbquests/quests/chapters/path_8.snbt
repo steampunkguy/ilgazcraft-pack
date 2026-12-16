@@ -11,9 +11,9 @@
 		{ id: "7955B2AFE4478C4B", x: -15.551d, y: 1.525d, width: 7.897d, height: 5.05d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
 		{ id: "64CF402789A3F22B", x: -15.551d, y: -0.94d, width: 7.897d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
 		{ id: "255DA0F7953ED331", x: -15.551d, y: -0.38d, width: 3.478d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "309B87FBE464B446", x: -8.576d, y: 1.525d, width: 5.153d, height: 5.05d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "309B87FBE464B446", x: -8.576d, y: 1.525d, width: 5.153d, height: 5.05d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, click: "#4C5050EE279DB6D4", order: -10 }
 		{ id: "4D2B0DEEC6BA769C", x: -8.576d, y: -0.94d, width: 5.153d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "6ACD939D3AA199F2", x: -8.576d, y: -0.38d, width: 3.656d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6ACD939D3AA199F2", x: -8.576d, y: -0.38d, width: 3.656d, height: 0.8d, rotation: 0.0d, image: "", click: "#4C5050EE279DB6D4", text_on_image: true, text_shadow: true }
 		{ id: "1B0363E7C59DABBD", x: 0d, y: 2.575d, width: 3.2d, height: 4.05d, rotation: 0.0d, image: "#B08A2F", color: 11569711, alpha: 55, order: -10 }
 		{ id: "1DC38740B166BED5", x: 0d, y: 1d, width: 2.178d, height: 0.34d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "035234DD4788E8D0", x: 12.558d, y: -1.65d, width: 13.117d, height: 0.55d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }

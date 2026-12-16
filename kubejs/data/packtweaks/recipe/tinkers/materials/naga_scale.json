@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "twilightforest:naga_scale"
+  },
+  "material": "packtweaks:naga_scale",
+  "needed": 1,
+  "value": 1
+}

@@ -7,6 +7,7 @@
 // Each rule scales the ADD_VALUE modifiers of the listed attributes on items whose id starts with the prefix.
 
 var GR_RULES = [
+  ['cataclysm:monstrous_helm', { 'generic.armor': 2.0, 'generic.armor_toughness': 1.67 }, 'T6 boss helm (user 2026-12-16 "super weak"): 3/3 -> 6/5'],
   // [id prefix, {attribute path: factor}, why]
   ['l2complements:eternium_', { 'generic.armor_toughness': 0.3 }, 'T1-2, unbreakable: 20/40 -> 20/12'],
   ['l2complements:sculkium_', { 'generic.armor': 0.8, 'generic.armor_toughness': 0.75 }, 'T3 Warden: 30/16 -> 24/12'],
@@ -35,7 +36,24 @@ var GR_RULES = [
   ['irons_spellbooks:legionnaire_flamberge', { 'generic.attack_damage': 0.8 }, 'craftable at T0: 11 -> 9'],
   ['irons_spellbooks:hellrazor', { 'generic.attack_damage': 0.75 }, 'craftable at T0: 13 -> 10'],
   ['irons_spellbooks:twilight_gale', { 'generic.attack_damage': 0.75 }, 'craftable at T0: 13 -> 10'],
-  ['twilightforest:glass_sword', { 'generic.attack_damage': 0.25 }, 'Aurora Palace chest (T2), one use: 40 (a 260-cap hit) -> 10']
+  ['twilightforest:glass_sword', { 'generic.attack_damage': 0.25 }, 'Aurora Palace chest (T2), one use: 40 (a 260-cap hit) -> 10'],
+  // Twilight Forest buff (user 2026-12-16 "buff twilight gear"): its gear is boss-chain loot but sat at vanilla iron/diamond
+  // numbers. Swords and axes go to the old-curve total of their tier (DamageCurve then maps them), armour to the set curve.
+  // Tiers: Steeleaf T2, Naga/Lich/Ironwood/Knightmetal/Arctic T3, Fiery/Yeti/Phantom T4 (boss order, gate materials).
+  ['twilightforest:steeleaf_sword', { 'generic.attack_damage': 1.53 }, 'T2: 7 -> 10.2'],
+  ['twilightforest:steeleaf_axe', { 'generic.attack_damage': 1.17 }, 'T2: 10 -> 11.5'],
+  ['twilightforest:ironwood_sword', { 'generic.attack_damage': 2.0 }, 'T3: 6 -> 11'],
+  ['twilightforest:ironwood_axe', { 'generic.attack_damage': 1.4 }, 'T3: 9 -> 12.2'],
+  ['twilightforest:knightmetal_sword', { 'generic.attack_damage': 1.67 }, 'T3: 7 -> 11'],
+  ['twilightforest:fiery_sword', { 'generic.attack_damage': 1.71 }, 'T4: 8 -> 13'],
+  ['twilightforest:steeleaf_', { 'generic.armor': 1.65 }, 'T2 set: 20/0 -> 33/0'],
+  ['twilightforest:ironwood_', { 'generic.armor': 2.0 }, 'T3 set: 16/0 -> 32/0'],
+  ['twilightforest:knightmetal_', { 'generic.armor': 1.3, 'generic.armor_toughness': 2.0 }, 'T3 set: 20/4 -> 26/8'],
+  ['twilightforest:arctic_', { 'generic.armor': 1.4, 'generic.armor_toughness': 1.3 }, 'T3 set: 16/8 -> 22/10'],
+  ['twilightforest:naga_', { 'generic.armor': 1.25, 'generic.armor_toughness': 2.0 }, 'T3 half set: 13/1 -> 16/2'],
+  ['twilightforest:phantom_', { 'generic.armor': 1.2 }, 'T4 half set: 11/5 -> 13/5'],
+  ['twilightforest:yeti_', { 'generic.armor': 1.2 }, 'T4 set: 20/12 -> 24/12'],
+  ['twilightforest:fiery_', { 'generic.armor': 1.25 }, 'T4 set: 24/6 -> 30/6']
 ]
 
 var GR_ITEMS = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM

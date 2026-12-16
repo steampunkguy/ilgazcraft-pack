@@ -1,1 +1,42 @@
-{"default":[{"level":2,"name":"packtweaks:blood_attuned"},{"level":1,"name":"packtweaks:bloodbound"}]}
+{
+  "default": [
+    {
+      "level": 2,
+      "name": "packtweaks:blood_attuned"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:bloodbound"
+    }
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 2,
+        "name": "packtweaks:blood_attuned"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bloodbound"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_2"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "packtweaks:blood_attuned"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bloodbound"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:heavy_head"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/topaz"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/topaz"
+  },
+  "material": "packtweaks:topaz",
+  "needed": 1,
+  "value": 1
+}

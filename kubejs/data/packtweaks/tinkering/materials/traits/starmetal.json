@@ -1,1 +1,28 @@
-{"default":[{"level":1,"name":"packtweaks:empowered"},{"level":1,"name":"packtweaks:starlit"}]}
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:empowered"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:starlit"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:empowered"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:starlit"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:reach"
+      }
+    ]
+  }
+}

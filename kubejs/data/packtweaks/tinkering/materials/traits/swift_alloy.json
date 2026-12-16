@@ -4,5 +4,27 @@
       "level": 2,
       "name": "tconstruct:swiftstrike"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 2,
+        "name": "tconstruct:swiftstrike"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_5"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "tconstruct:swiftstrike"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:light_head"
+      }
+    ]
+  }
 }

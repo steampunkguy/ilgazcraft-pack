@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "ars_nouveau:archwood_planks"
+  },
+  "material": "packtweaks:archwood",
+  "needed": 1,
+  "value": 1
+}

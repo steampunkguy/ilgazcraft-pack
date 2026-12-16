@@ -1,21 +1,17 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:not",
-      "value": {
-        "type": "neoforge:tag_empty",
-        "tag": "c:plates/desh"
-      }
+      "type": "neoforge:false"
     }
   ],
   "type": "evolvedmekanism:solidifying",
   "duration": 60,
   "extra_input": {
-    "amount": 270,
+    "amount": 90,
     "fluid": "mekanism:oxygen"
   },
   "fluid_input": {
-    "amount": 270,
+    "amount": 90,
     "tag": "c:molten_desh"
   },
   "item_input": {

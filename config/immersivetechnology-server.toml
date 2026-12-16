@@ -33,7 +33,7 @@
 		alternator_friction = 0.0
 		# Default: 12288
 		# Range: > 0
-		alternator_max_output = 4096
+		alternator_max_output = 12288
 
 	[multiblocks.boiler_liquid]
 		# Default: 24000

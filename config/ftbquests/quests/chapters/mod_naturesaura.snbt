@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_naturesaura"
+	group: "324393B388EDD8EA"
+	icon: { count: 1, id: "naturesaura:nature_altar" }
+	id: "6F079DE57E404D34"
+	images: [
+		{ id: "49829C6CE8A7E6C8", x: 0.539d, y: -8.514d, width: 7.478d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "451138AD637A421B", x: 1.8d, y: -0.664d, width: 5.7d, height: 12.5d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "26A598C0B206AC91", x: 1.8d, y: -6.464d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "45A5EF70382F9642", x: 9.5d, y: -0.664d, width: 7.5d, height: 12.5d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 40, order: -10 }
+		{ id: "2D5D98BE7CFFCE0F", x: 9.95d, y: -6.464d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "03612269E033CCEB", x: 15.4d, y: -0.664d, width: 2.1d, height: 12.5d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 40, order: -10 }
+		{ id: "5EEAD55AF2E33AD9", x: 15.85d, y: -6.464d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 4
+	quest_links: [
+		{ id: "191F6DC1B78CB92D", linked_quest: "7C255D1904D02873", x: 8.55d, y: -6.464d, shape: "hexagon", size: 0.75d }
+		{ id: "3705B1D17A4A0C37", linked_quest: "7CA9D2CF72D74CB4", x: 14.45d, y: -6.464d, shape: "hexagon", size: 0.75d }
+		{ id: "781E1AA1F57BE97E", linked_quest: "43BC113E3F168B2D", x: 3.6d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "43A785AF577F54D7", linked_quest: "4D8E42CC54ABD8A1", x: 15.4d, y: 0d, shape: "diamond", size: 1.2d }
+		{ id: "415BAF1A685621F1", linked_quest: "691D33C1E8DF2434", x: 12.2d, y: 0.75d, shape: "diamond", size: 1.2d }
+	]
+	quests: [
+		{
+			id: "4685D67DFF219E03"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "522E028CC341DD37", type: "checkmark" }]
+			x: -3d
+			y: -1.264d
+		}
+		{
+			dependencies: ["0A41E0CE0FA00FB3", "420A7CA0B32CF48F"]
+			id: "116C6343B3B00297"
+			rewards: [{ id: "59269E06C2B465A9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "7F6A46888066537E", item: { count: 1, id: "naturesaura:offering_table" }, type: "item" }]
+			x: 8.6d
+			y: 0d
+		}
+		{
+			dependencies: ["0A41E0CE0FA00FB3", "2A80216CACEFF273"]
+			id: "1FAA8FF3C21AE048"
+			rewards: [{ id: "5989AE257A386FD1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "69825A44C234D8E7", item: { count: 1, id: "naturesaura:furnace_heater" }, type: "item" }]
+			x: 8.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["116C6343B3B00297"]
+			id: "620073D39F76EB48"
+			rewards: [{ id: "1A97F38464B09FF0", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "698F19B2CFC7D9A1", item: { count: 1, id: "naturesaura:animal_spawner" }, type: "item" }]
+			x: 10.4d
+			y: -3.214d
+		}
+		{
+			dependencies: ["116C6343B3B00297"]
+			id: "5B6A07C8731F7CC6"
+			rewards: [{ id: "04876D9F22C32760", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "493E6D50FAFAA022", item: { count: 1, id: "naturesaura:auto_crafter" }, type: "item" }]
+			x: 10.4d
+			y: -1.714d
+		}
+		{
+			dependencies: ["1FAA8FF3C21AE048"]
+			id: "13A2CA2A0D7E9A1B"
+			rewards: [{ id: "24C039C461D60801", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "04FA6707D6200183", item: { count: 1, id: "naturesaura:blast_furnace_booster" }, type: "item" }]
+			x: 10.4d
+			y: -4.714d
+		}
+		{
+			dependencies: ["116C6343B3B00297"]
+			id: "148A98863C5E03D4"
+			rewards: [{ id: "5B909A07F35D3575", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "1AA4C63275AE28EE", item: { count: 1, id: "naturesaura:chorus_generator" }, type: "item" }]
+			x: 10.4d
+			y: -0.214d
+		}
+		{
+			dependencies: ["116C6343B3B00297"]
+			id: "180630922D1638EB"
+			rewards: [{ id: "268550B29C39F7F1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "1171DD53F14D5109", item: { count: 1, id: "naturesaura:firework_generator" }, type: "item" }]
+			x: 10.4d
+			y: 1.286d
+		}
+		{
+			id: "37BCA840909FA899"
+			rewards: [{ id: "16B9865A560A0A8C", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6B6C46AFCA296F3D", item: { count: 1, id: "naturesaura:gold_leaf" }, type: "item" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["37BCA840909FA899"]
+			id: "637BE72E59E54AC9"
+			rewards: [{ id: "0BA450D4D22950F7", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "11382233BBA735EE", item: { count: 1, id: "naturesaura:token_joy" }, type: "item" }]
+			x: 1.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["43BC113E3F168B2D"]
+			id: "0A41E0CE0FA00FB3"
+			rewards: [{ id: "1ACE7F494ED429D7", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6C5E4FCEA3197318", item: { count: 1, id: "naturesaura:infused_iron" }, type: "item" }]
+			x: 6.8d
+			y: -2.25d
+		}
+		{
+			dependencies: ["43BC113E3F168B2D"]
+			id: "187A0651BCEAB8E5"
+			rewards: [{ id: "6950538972450F2C", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "40449367849BFB5C", item: { count: 1, id: "naturesaura:tainted_gold" }, type: "item" }]
+			x: 6.8d
+			y: -0.75d
+		}
+		{
+			dependencies: ["37BCA840909FA899"]
+			id: "2A80216CACEFF273"
+			rewards: [{ id: "0B8691876768B436", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "37651C299D8A9FAE", item: { count: 1, id: "naturesaura:token_fear" }, type: "item" }]
+			x: 1.8d
+			y: 0d
+		}
+		{
+			dependencies: ["116C6343B3B00297"]
+			id: "0E676588E1DF28E3"
+			rewards: [{ id: "21B117043D4F9D21", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "7D6639E2570B51A5", item: { count: 1, id: "naturesaura:light_staff" }, type: "item" }]
+			x: 10.4d
+			y: 2.786d
+		}
+		{
+			dependencies: ["116C6343B3B00297"]
+			id: "5E9E37FB390D4B3D"
+			rewards: [{ id: "22B4FF8AB9346927", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "490FF0050B01A9F6", item: { count: 1, id: "naturesaura:depth_helmet" }, type: "item" }, { id: "0FB55C0C58007DAF", item: { count: 1, id: "naturesaura:depth_chest" }, type: "item" }, { id: "17FA6833418AF6FD", item: { count: 1, id: "naturesaura:depth_pants" }, type: "item" }, { id: "7F13E3A5B6D0A56A", item: { count: 1, id: "naturesaura:depth_shoes" }, type: "item" }]
+			x: 10.4d
+			y: 4.286d
+		}
+		{
+			dependencies: ["116C6343B3B00297"]
+			id: "2551DA4AC0522FBC"
+			rewards: [{ id: "0A7E9E90301EF2F6", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "32DE5804F166AD2F", item: { count: 1, id: "naturesaura:sky_helmet" }, type: "item" }, { id: "3D2B9E25C58A4C3C", item: { count: 1, id: "naturesaura:sky_chest" }, type: "item" }, { id: "446E30850FD9484C", item: { count: 1, id: "naturesaura:sky_pants" }, type: "item" }, { id: "58EA9400C0732E6C", item: { count: 1, id: "naturesaura:sky_shoes" }, type: "item" }]
+			x: 12.2d
+			y: -0.75d
+		}
+		{
+			dependencies: ["37BCA840909FA899"]
+			id: "420A7CA0B32CF48F"
+			rewards: [{ id: "30BB14DD9109E05B", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "0ACB1E9CD4EBFC7C", item: { count: 1, id: "naturesaura:token_sorrow" }, type: "item" }]
+			x: 1.8d
+			y: 1.5d
+		}
+	]
+}

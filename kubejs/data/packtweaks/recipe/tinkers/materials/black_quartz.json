@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/black_quartz"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/black_quartz"
+  },
+  "material": "packtweaks:black_quartz",
+  "needed": 1,
+  "value": 1
+}

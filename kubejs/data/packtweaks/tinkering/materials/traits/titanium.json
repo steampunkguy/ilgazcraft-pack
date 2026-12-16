@@ -4,5 +4,27 @@
       "level": 1,
       "name": "tconstruct:lightweight"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:lightweight"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_3"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:lightweight"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:light_head"
+      }
+    ]
+  }
 }

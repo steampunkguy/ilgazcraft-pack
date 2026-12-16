@@ -1,0 +1,175 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_sophisticated"
+	group: "7CBB50AB2FEC3FBF"
+	icon: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }
+	id: "6B11EDF5A83A1370"
+	images: [
+		{ id: "5AFA25B432ECC13A", x: 6.85d, y: -10.1d, width: 20.1d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "65DAA5C66245750C", x: 2.7d, y: -1.35d, width: 7.5d, height: 14.3d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "0130D56272C389FF", x: 2.7d, y: -8.05d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "017191CE1126C3E4", x: 8.6d, y: -1.35d, width: 2.1d, height: 14.3d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 40, order: -10 }
+		{ id: "1C6C034E90929ADE", x: 9.05d, y: -8.05d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5041A1C319CEE0E2", x: 11.8d, y: -1.35d, width: 2.1d, height: 14.3d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 40, order: -10 }
+		{ id: "54E7FF4A1CAFA141", x: 12.25d, y: -8.05d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "27C3568E0AC13529", x: 15d, y: -1.35d, width: 2.1d, height: 14.3d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 40, order: -10 }
+		{ id: "08C22B34F9DA877D", x: 15.45d, y: -8.05d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "08E776C2C23C0342", x: 18.2d, y: -1.35d, width: 2.1d, height: 14.3d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 40, order: -10 }
+		{ id: "1A2788ED658A36AC", x: 18.65d, y: -8.05d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 2
+	quest_links: [
+		{ id: "355C34EE90E85037", linked_quest: "7C255D1904D02873", x: 7.65d, y: -8.05d, shape: "hexagon", size: 0.75d }
+		{ id: "432A1FACFFD073D1", linked_quest: "1E87624A1242B58D", x: 10.85d, y: -8.05d, shape: "hexagon", size: 0.75d }
+		{ id: "5BAECAA88CA0E55E", linked_quest: "7CA9D2CF72D74CB4", x: 14.05d, y: -8.05d, shape: "hexagon", size: 0.75d }
+		{ id: "35E5B1BB6BC0DEAE", linked_quest: "71F00B0E1D9AA8CE", x: 17.25d, y: -8.05d, shape: "hexagon", size: 0.75d }
+		{ id: "35E88AFFD6B3AD37", linked_quest: "50DCDB9B903C14A7", x: 0d, y: -3d, shape: "rsquare", size: 1.35d }
+		{ id: "4574CFCFE60056B1", linked_quest: "1A7A40D17890930C", x: 8.6d, y: -6d, size: 1d }
+		{ id: "3E53DB69E467AB13", linked_quest: "78516F7D756E508F", x: 8.6d, y: -3d, shape: "rsquare", size: 1.35d }
+		{ id: "7806FC6D20726A25", linked_quest: "42E43AF16C6FF6F1", x: 8.6d, y: -4.5d, size: 1d }
+		{ id: "22049CF9478334F0", linked_quest: "2F0AE2B4F2020F3C", x: 11.8d, y: -4.5d, size: 1d }
+		{ id: "186E963D3067566B", linked_quest: "25B259A2D3F4FB58", x: 15d, y: -4.5d, size: 1d }
+		{ id: "18F14F06C2505440", linked_quest: "1657D161769F43BC", x: 18.2d, y: -6d, size: 1d }
+		{ id: "26FDB298B2498FD5", linked_quest: "5C7DE800063E47CA", x: 0d, y: -1.5d, size: 1d }
+		{ id: "2525C0568CED887F", linked_quest: "7BE083B6E7A779AD", x: 0d, y: 0d, size: 1d }
+		{ id: "330672473CFA20E7", linked_quest: "0C626B108D89C8B6", x: 5.4d, y: -0.3d, size: 1d }
+		{ id: "012A941095F94485", linked_quest: "6634B53DBB3955A0", x: 5.4d, y: -1.8d, size: 1d }
+	]
+	quests: [
+		{
+			id: "58718CA6D027BB42"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "65A55F70F246AFFC", type: "checkmark" }]
+			x: -3d
+			y: -1.95d
+		}
+		{
+			id: "1C207E2EA4A8ED15"
+			rewards: [{ id: "728F86137B08A5D5", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "13A33D6BACFF8B01", item: { count: 1, id: "sophisticatedstorage:decoration_table" }, type: "item" }]
+			x: 0d
+			y: 4.5d
+		}
+		{
+			id: "7F75A72FF5D00F8D"
+			rewards: [{ id: "6DA750113CA689F7", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6A2DAE8635B10057", item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }, type: "item" }]
+			x: 0d
+			y: -4.5d
+		}
+		{
+			id: "4D0FF28CE6A48416"
+			rewards: [{ id: "442EAB3D2A6FA0BD", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "69FFA322F4C5C13F", item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }, type: "item" }]
+			x: 1.8d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7F75A72FF5D00F8D"]
+			id: "532EDF69D537ACFA"
+			rewards: [{ id: "07AF0568A66AB0D6", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "7C86D1AA56814B8F", item: { count: 1, id: "sophisticatedbackpacks:smelting_upgrade" }, type: "item" }]
+			x: 5.4d
+			y: -6.3d
+		}
+		{
+			id: "1772EC177B90EEDE"
+			rewards: [{ id: "70D031DBA0643988", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6ED1EA177E8C1641", item: { count: 1, id: "sophisticatedstorage:limited_barrel_1" }, type: "item" }]
+			x: 0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F75A72FF5D00F8D"]
+			id: "30C68D7C92A009D3"
+			rewards: [{ id: "053227A580F4C259", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "773FB9BA492FE2D8", item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }, type: "item" }]
+			x: 5.4d
+			y: -3.3d
+		}
+		{
+			id: "70B5288FD1AE88A0"
+			rewards: [{ id: "6CCDB325D089FB02", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "499D2EDB5336BD47", item: { count: 1, id: "sophisticatedstorage:storage_tool" }, type: "item" }]
+			x: 1.8d
+			y: 4.5d
+		}
+		{
+			id: "21763418900216C4"
+			rewards: [{ id: "1672AD66AEB529F5", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "2AA31787BDA2DCC6", item: { count: 1, id: "sophisticatedstorage:limited_barrel_2" }, type: "item" }]
+			x: 1.8d
+			y: -3d
+		}
+		{
+			id: "3736F0A452538C71"
+			rewards: [{ id: "33E4C2C20F4EB513", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "70BC6E7CA7F8F839", item: { count: 1, id: "sophisticatedstorage:limited_barrel_3" }, type: "item" }]
+			x: 1.8d
+			y: -1.5d
+		}
+		{
+			id: "3784758C27B45D3C"
+			rewards: [{ id: "6C920448B33D549F", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "413A1D8105C31BDE", item: { count: 1, id: "sophisticatedstorage:limited_barrel_4" }, type: "item" }]
+			x: 1.8d
+			y: 0d
+		}
+		{
+			id: "396EA1B457FA4294"
+			rewards: [{ id: "57FF08C7F85E3812", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "4898EB2A09AEC7C8", item: { count: 1, id: "sophisticatedstorage:shulker_box" }, type: "item" }]
+			x: 1.8d
+			y: 1.5d
+		}
+		{
+			id: "68BC9F1FC986B3C0"
+			rewards: [{ id: "7A0DA64EE4A642A8", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "79090C633E9E6D63", item: { count: 1, id: "sophisticatedstorage:tank" }, type: "item" }]
+			x: 3.6d
+			y: 0d
+		}
+		{
+			id: "2A61662A1F6DCF2D"
+			rewards: [{ id: "43FB35963AFD8079", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6747D2784159F3EE", item: { count: 1, id: "sophisticatedstorage:basic_to_copper_tier_upgrade" }, type: "item" }]
+			x: 0d
+			y: 3d
+		}
+		{
+			id: "1F7C4A4F1F766272"
+			rewards: [{ id: "48739BFC6CE636E3", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "1B8E4EAFCDE4620E", item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion" }, type: "item" }]
+			x: 1.8d
+			y: 3d
+		}
+		{
+			dependencies: ["7F75A72FF5D00F8D"]
+			id: "75AB799386182223"
+			rewards: [{ id: "7EF4AE6E16FF78EA", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "21A1F845B9331C31", item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }, type: "item" }]
+			x: 5.4d
+			y: -4.8d
+		}
+	]
+}

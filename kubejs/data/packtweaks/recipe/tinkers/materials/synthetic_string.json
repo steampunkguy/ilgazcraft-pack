@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfmg"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "tfmg:synthetic_string"
+  },
+  "material": "packtweaks:synthetic_string",
+  "needed": 1,
+  "value": 1
+}

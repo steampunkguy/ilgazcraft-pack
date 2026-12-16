@@ -1,1 +1,30 @@
-{"default":[{"level":2,"name":"packtweaks:ender_attuned"}]}
+{
+  "default": [
+    {
+      "level": 2,
+      "name": "packtweaks:ender_attuned"
+    }
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 2,
+        "name": "packtweaks:ender_attuned"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_2"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "packtweaks:ender_attuned"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:reach"
+      }
+    ]
+  }
+}

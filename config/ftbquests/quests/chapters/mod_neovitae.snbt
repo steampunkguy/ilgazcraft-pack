@@ -35,7 +35,7 @@
 		{ id: "4FC65F2E70C6153F", x: 5.45d, y: 10.65d, width: 1.2d, height: 0.3d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "44B64327B7D0C95C", x: -0.706d, y: -4.7d, width: 4.989d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
-	order_index: 5
+	order_index: 6
 	quest_links: [
 		{ id: "511720FDA1B6E0D6", linked_quest: "1E87624A1242B58D", x: -0.45d, y: -2.8d, shape: "hexagon", size: 0.75d }
 		{ id: "09A20103BAC6FC3A", linked_quest: "7CA9D2CF72D74CB4", x: -0.45d, y: 3.9d, shape: "hexagon", size: 0.75d }

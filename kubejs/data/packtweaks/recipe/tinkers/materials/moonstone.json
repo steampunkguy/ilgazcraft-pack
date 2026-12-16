@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/moonstone"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/moonstone"
+  },
+  "material": "packtweaks:moonstone",
+  "needed": 1,
+  "value": 1
+}

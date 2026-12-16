@@ -4,5 +4,27 @@
       "level": 1,
       "name": "tconstruct:enderference"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:enderference"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_4"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:enderference"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:light_head"
+      }
+    ]
+  }
 }

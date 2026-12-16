@@ -1,23 +1,23 @@
 {
 	chapter_group.42E6813E585CDC54.title: "The Path"
 	chapter.0BE46B88103A60A3.title: "The Path: Start (Tiers 0-1)"
-	chapter.0BE46B88103A60A3.chapter_subtitle: ["Three routes to Tier 2, and 98 tech and 41 magic things free to make."]
+	chapter.0BE46B88103A60A3.chapter_subtitle: ["Three routes to Tier 2, and 61 tech and 37 magic things free to make."]
 	image.429542ABBC670858.title: "&6&lTHE PATH&r  &7Tiers 0 and 1"
 	quest.60DA7D6B50802F29.title: "How the Path works"
-	quest.60DA7D6B50802F29.quest_desc: ["Each Path chapter is one tier. Hold any Tier N &6material&r once to unlock that tier; each chapter shows &btech&r, &cexplore&r and &dmagic&r lines to the next tier's materials.", "", "The full rules are in the guide book (&6Tiers & Progression&r). Tiers 0 and 1 are free: the cards either side are what each mod lets you make now.", "", "Tick this quest to start the Path. Anything you did before still counts."]
-	image.346E993315EDC1B7.title: "&7Three routes to Tier 2, and 98 tech and 41 magic things free to make."
+	quest.60DA7D6B50802F29.quest_desc: ["Each Path chapter is one tier. Hold any Tier N &6material&r once to unlock that tier; each chapter shows &btech&r, &cexplore&r and &dmagic&r lines to the next tier's materials.", "", "The full rules are in the guide book (&6Tiers \\& Progression&r). Tiers 0 and 1 are free: the cards either side are what each mod lets you make now.", "", "Tick this quest to start the Path. Anything you did before still counts."]
+	image.346E993315EDC1B7.title: "&7Three routes to Tier 2, and 61 tech and 37 magic things free to make."
 	image.4B1B2CCD8E3AE572.title: "&b&lTECH&r &7free: no tier material needed"
-	image.34BC9BDC1CA47E32.title: "&fActually\\n&fAdditions"
+	image.34BC9BDC1CA47E32.title: "&eActually\\n&eAdditions"
 	quest.7832B8B0A511BF51.quest_subtitle: "Actually Additions"
 	quest.7832B8B0A511BF51.quest_desc: ["&7Its questline: the &eActually Additions&7 chapter under Tech: Machines and Power."]
 	quest.07292469B8CA7A0B.quest_subtitle: "Actually Additions"
 	quest.07292469B8CA7A0B.quest_desc: ["&7Its questline: the &eActually Additions&7 chapter under Tech: Machines and Power."]
-	image.4EC41542496857D2.title: "&fAlchemistry"
+	image.4EC41542496857D2.title: "&eAlchemistry"
 	quest.7AA5DE9E6B0B11D0.quest_subtitle: "Alchemistry"
 	quest.7AA5DE9E6B0B11D0.quest_desc: ["&7Its questline: the &eAlchemistry&7 chapter under Tech: Nuclear and Endgame."]
 	quest.0548725670626761.quest_subtitle: "Alchemistry"
 	quest.0548725670626761.quest_desc: ["&7Its questline: the &eAlchemistry&7 chapter under Tech: Nuclear and Endgame."]
-	image.5403849C2624337B.title: "&fAlex's Caves"
+	image.5403849C2624337B.title: "&eAlex's Caves"
 	quest.76A4FC972351864F.quest_subtitle: "Alex's Caves"
 	quest.76A4FC972351864F.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
 	quest.52D301F6F900F04D.quest_subtitle: "Alex's Caves"
@@ -26,85 +26,59 @@
 	quest.723B635BE09E8E10.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
 	quest.691E8D4660329F2A.quest_subtitle: "Alex's Caves"
 	quest.691E8D4660329F2A.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
-	image.6CB12CEEE72A7BFA.title: "&fApplied\\n&fEnergistics 2"
+	image.6CB12CEEE72A7BFA.title: "&eApplied\\n&eEnergistics 2"
 	quest.689D6A4EECF69EBF.quest_subtitle: "Applied Energistics 2"
 	quest.689D6A4EECF69EBF.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.3EECA00366CE295D.title: "&fClick Machine"
-	quest.74F95625656B692C.quest_subtitle: "Click Machine"
-	image.463BD845EBF6B804.title: "&fCreate"
+	image.463BD845EBF6B804.title: "&eCreate"
 	quest.40E0917B335E8933.quest_subtitle: "Create"
 	quest.40E0917B335E8933.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
 	quest.53E3167F5FAEEC34.quest_subtitle: "Create"
 	quest.53E3167F5FAEEC34.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
 	quest.3952F852F7D173B5.quest_subtitle: "Create"
 	quest.3952F852F7D173B5.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
-	quest.5C5B27D49CF72D68.quest_subtitle: "Create"
-	quest.5C5B27D49CF72D68.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
-	quest.664EA71FB8DD4D9A.quest_subtitle: "Create"
-	quest.664EA71FB8DD4D9A.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
 	quest.390A49E9A1C66FD1.quest_subtitle: "Create"
 	quest.390A49E9A1C66FD1.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
-	image.4BD132F82605969A.title: "&fCreate Big\\n&fCannons"
-	quest.78AAD45988DBC30D.quest_subtitle: "Create Big Cannons"
-	quest.78AAD45988DBC30D.quest_desc: ["&7Its questline: the &eCreate Big Cannons&7 chapter under Tech: Create and Engineering."]
-	quest.3F1982FF21EC15A9.quest_subtitle: "Create Big Cannons"
-	quest.3F1982FF21EC15A9.quest_desc: ["&7Its questline: the &eCreate Big Cannons&7 chapter under Tech: Create and Engineering."]
-	image.5E4452778C1B9657.title: "&fCreate\\n&fDeep Seas"
-	quest.259D458DA6DD9D72.quest_subtitle: "Create Deep Seas"
-	image.0A166E0BC9BF8A14.title: "&fCreate\\n&fExpeditions"
+	image.0A166E0BC9BF8A14.title: "&eCreate\\n&eExpeditions"
 	quest.346300AC22170406.quest_subtitle: "Create Expeditions"
-	quest.6DFE78C92360CC29.quest_subtitle: "Create Expeditions"
-	image.29D3CE9D9F612F4F.title: "&fCreate\\n&fHigh Seas"
+	quest.346300AC22170406.quest_desc: ["&7Its questline: the &eSmall Create Addons&7 chapter under Tech: Create and Engineering."]
+	image.29D3CE9D9F612F4F.title: "&eCreate\\n&eHigh Seas"
 	quest.260D619295E7FA4B.quest_subtitle: "Create High Seas"
-	image.50BFF843BAE8B1B7.title: "&fCreate: Dreams\\n&fn' Desires"
-	quest.603F2A7A84DCEBC9.quest_subtitle: "Create: Dreams n' Desires"
+	quest.260D619295E7FA4B.quest_desc: ["&7Its questline: the &eSmall Create Addons&7 chapter under Tech: Create and Engineering."]
+	image.50BFF843BAE8B1B7.title: "&eCreate: Dreams\\n&en' Desires"
 	quest.6B8FF3BDB9C61B70.quest_subtitle: "Create: Dreams n' Desires"
+	quest.6B8FF3BDB9C61B70.quest_desc: ["&7Its questline: the &eCreate: Dreams n' Desires&7 chapter under Tech: Create and Engineering."]
 	quest.4E9FE8F71813260D.quest_subtitle: "Create: Dreams n' Desires"
-	image.7E2A6A3DC3E7F6E8.title: "&fCreate: Enchantment\\n&fIndustry"
+	quest.4E9FE8F71813260D.quest_desc: ["&7Its questline: the &eCreate: Dreams n' Desires&7 chapter under Tech: Create and Engineering."]
+	image.7E2A6A3DC3E7F6E8.title: "&eCreate: Enchantment\\n&eIndustry"
 	quest.43CA46364FBA820F.quest_subtitle: "Create: Enchantment Industry"
 	quest.43CA46364FBA820F.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
-	image.53AAE8441CA6FBEE.title: "&fCreate: The\\n&fFactory Must Grow"
+	image.53AAE8441CA6FBEE.title: "&eCreate: The\\n&eFactory Must Grow"
 	quest.053094085DDAFB5D.quest_subtitle: "Create: The Factory Must Grow"
+	quest.053094085DDAFB5D.quest_desc: ["&7Its questline: the &eCreate: The Factory Must Grow&7 chapter under Tech: Create and Engineering."]
 	quest.543CE1E57787960A.quest_subtitle: "Create: The Factory Must Grow"
+	quest.543CE1E57787960A.quest_desc: ["&7Its questline: the &eCreate: The Factory Must Grow&7 chapter under Tech: Create and Engineering."]
 	quest.0C196253E164F5C4.quest_subtitle: "Create: The Factory Must Grow"
-	image.4FC8CB3E1DAB8C10.title: "&fCreate:\\n&fWizardry"
-	quest.3240FED807F3D4DB.quest_subtitle: "Create: Wizardry"
-	quest.3240FED807F3D4DB.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
-	image.18721C9D521F8753.title: "&fCultural\\n&fDelights"
+	quest.0C196253E164F5C4.quest_desc: ["&7Its questline: the &eCreate: The Factory Must Grow&7 chapter under Tech: Create and Engineering."]
+	image.18721C9D521F8753.title: "&eCultural\\n&eDelights"
 	quest.0090E008C86EB037.quest_subtitle: "Cultural Delights"
+	quest.0090E008C86EB037.quest_desc: ["&7Its questline: the &eCooking and Fishing&7 chapter under Food and Farming."]
 	quest.156D2C92D163C843.quest_subtitle: "Cultural Delights"
-	image.71E91629CA62A791.title: "&fCyclic"
-	quest.1856EDD2671FFA55.quest_subtitle: "Cyclic"
-	quest.1856EDD2671FFA55.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
-	quest.27AE21770B5431BD.quest_subtitle: "Cyclic"
-	quest.27AE21770B5431BD.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
-	quest.792880920D1878F9.quest_subtitle: "Cyclic"
-	quest.792880920D1878F9.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
-	image.503EBE66D5736BA2.title: "&fEasy Villagers"
-	quest.0994F6D49427531C.quest_subtitle: "Easy Villagers"
-	image.3ADE4974306E53EB.title: "&fEidolon:Repraised"
-	quest.626FFC17928B13EE.quest_subtitle: "Eidolon:Repraised"
-	image.29BEAF149175700C.title: "&fEnvironmental Core"
+	quest.156D2C92D163C843.quest_desc: ["&7Its questline: the &eCooking and Fishing&7 chapter under Food and Farming."]
+	image.29BEAF149175700C.title: "&eEnvironmental\\n&eCore"
 	quest.55D115C762363CC2.quest_subtitle: "Environmental Core"
 	quest.55D115C762363CC2.quest_desc: ["&7Its questline: the &eEnviroTech&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.56C8F35D46C99957.quest_subtitle: "Environmental Core"
 	quest.56C8F35D46C99957.quest_desc: ["&7Its questline: the &eEnviroTech&7 chapter under Tech: Storage, Mining and Mobs."]
-	quest.24D16CE2B11DD4BB.quest_subtitle: "Environmental Core"
-	quest.24D16CE2B11DD4BB.quest_desc: ["&7Its questline: the &eEnviroTech&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.3F744E2CC9F80904.title: "&fExcessive Utilities"
-	quest.1E07D3C16ECFD491.quest_subtitle: "Excessive Utilities"
-	quest.1E07D3C16ECFD491.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
+	image.3F744E2CC9F80904.title: "&eExcessive Utilities"
 	quest.0C88DD128B638111.quest_subtitle: "Excessive Utilities"
 	quest.0C88DD128B638111.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.5BB764FD3924EBDE.quest_subtitle: "Excessive Utilities"
 	quest.5BB764FD3924EBDE.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
-	quest.76BC3E587F1003F9.quest_subtitle: "Excessive Utilities"
-	quest.76BC3E587F1003F9.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.7E7778F04D1D84F4.quest_subtitle: "Excessive Utilities"
 	quest.7E7778F04D1D84F4.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.57B3EFCDA5437361.quest_subtitle: "Excessive Utilities"
 	quest.57B3EFCDA5437361.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
-	image.51524018FD5F206C.title: "&fExtended Crafting"
+	image.51524018FD5F206C.title: "&eExtended Crafting"
 	quest.749CC563CC45F916.quest_subtitle: "Extended Crafting"
 	quest.749CC563CC45F916.quest_desc: ["&7Its questline: the &eExtended Crafting&7 chapter under Tech: Nuclear and Endgame."]
 	quest.4EEFD7C2B7CE1A9F.quest_subtitle: "Extended Crafting"
@@ -113,11 +87,7 @@
 	quest.405AC68F29EB9999.quest_desc: ["&7Its questline: the &eExtended Crafting&7 chapter under Tech: Nuclear and Endgame."]
 	quest.7EF71B24D165F4D3.quest_subtitle: "Extended Crafting"
 	quest.7EF71B24D165F4D3.quest_desc: ["&7Its questline: the &eExtended Crafting&7 chapter under Tech: Nuclear and Endgame."]
-	quest.3EA5378E39EE5BEA.quest_subtitle: "Extended Crafting"
-	quest.3EA5378E39EE5BEA.quest_desc: ["&7Its questline: the &eExtended Crafting&7 chapter under Tech: Nuclear and Endgame."]
-	quest.542AC5CA8D3CCD2F.quest_subtitle: "Extended Crafting"
-	quest.542AC5CA8D3CCD2F.quest_desc: ["&7Its questline: the &eExtended Crafting&7 chapter under Tech: Nuclear and Endgame."]
-	image.5A870C87DB057A5E.title: "&fExtended Industrialization"
+	image.5A870C87DB057A5E.title: "&eExtended Industrialization"
 	quest.3E2BBD429B6B7856.quest_subtitle: "Extended Industrialization"
 	quest.3E2BBD429B6B7856.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.164127BF554B4CD0.quest_subtitle: "Extended Industrialization"
@@ -126,41 +96,28 @@
 	quest.45E01C8E682B8925.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.21C243CB797B4AFA.quest_subtitle: "Extended Industrialization"
 	quest.21C243CB797B4AFA.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	image.29A1392F70ED8BA6.title: "&fIllager\\n&fInvasion"
-	quest.5FF8793279F0FD22.quest_subtitle: "Illager Invasion"
-	image.5D3C2EFEA0983A4C.title: "&fImmersive Engineering"
+	image.5D3C2EFEA0983A4C.title: "&eImmersive Engineering"
 	quest.3537E151B52E1FBD.quest_subtitle: "Immersive Engineering"
 	quest.3537E151B52E1FBD.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
 	quest.5447B6B4A7E46BCB.quest_subtitle: "Immersive Engineering"
 	quest.5447B6B4A7E46BCB.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
 	quest.1C6E697941B5FE1B.quest_subtitle: "Immersive Engineering"
 	quest.1C6E697941B5FE1B.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
-	quest.09C81FB1127D2089.quest_subtitle: "Immersive Engineering"
-	quest.09C81FB1127D2089.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
 	quest.03966C5708F1BC92.quest_subtitle: "Immersive Engineering"
 	quest.03966C5708F1BC92.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
-	quest.3E6B2A13E9CD69E3.quest_subtitle: "Immersive Engineering"
-	quest.3E6B2A13E9CD69E3.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
-	image.712A8518C261D3B4.title: "&fMekanism:\\n&fGenerators"
+	image.712A8518C261D3B4.title: "&eMekanism:\\n&eGenerators"
 	quest.363979D4FB19E279.quest_subtitle: "Mekanism: Generators"
 	quest.363979D4FB19E279.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.762A2E00ED325757.title: "&fMob Grinding\\n&fUtils"
-	quest.153F3E956737B5DF.quest_subtitle: "Mob Grinding Utils"
-	quest.153F3E956737B5DF.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.27F6F1143120A77B.title: "&fModern Industrialization"
+	image.27F6F1143120A77B.title: "&eModern Industrialization"
 	quest.1ED9A7746C93E490.quest_subtitle: "Modern Industrialization"
 	quest.1ED9A7746C93E490.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.49B6B6ACDE9546BA.quest_subtitle: "Modern Industrialization"
 	quest.49B6B6ACDE9546BA.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	quest.46F259FD690A81D6.quest_subtitle: "Modern Industrialization"
-	quest.46F259FD690A81D6.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	quest.48F13355C0D06893.quest_subtitle: "Modern Industrialization"
-	quest.48F13355C0D06893.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.03C5C6FDD121C8BA.quest_subtitle: "Modern Industrialization"
 	quest.03C5C6FDD121C8BA.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.244AA3AED13E1AE5.quest_subtitle: "Modern Industrialization"
 	quest.244AA3AED13E1AE5.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	image.1C0A87275EC4A888.title: "&fNeo Tinkers'"
+	image.1C0A87275EC4A888.title: "&eNeo Tinkers'"
 	quest.0150C53901FC4FCA.quest_subtitle: "Neo Tinkers'"
 	quest.0150C53901FC4FCA.quest_desc: ["&7Its questline: the &eTinkers' Construct&7 chapter under Gear."]
 	quest.3800E7C061142355.quest_subtitle: "Neo Tinkers'"
@@ -169,50 +126,27 @@
 	quest.192A92BC165CF89A.quest_desc: ["&7Its questline: the &eTinkers' Construct&7 chapter under Gear."]
 	quest.6FF3F553BC539EEB.quest_subtitle: "Neo Tinkers'"
 	quest.6FF3F553BC539EEB.quest_desc: ["&7Its questline: the &eTinkers' Construct&7 chapter under Gear."]
-	quest.4196B379E7DFC9BD.quest_subtitle: "Neo Tinkers'"
-	quest.4196B379E7DFC9BD.quest_desc: ["&7Its questline: the &eTinkers' Construct&7 chapter under Gear."]
-	quest.27225E9F62791055.quest_subtitle: "Neo Tinkers'"
-	quest.27225E9F62791055.quest_desc: ["&7Its questline: the &eTinkers' Construct&7 chapter under Gear."]
-	image.2B9E9185C8CE1C34.title: "&fNTM - Continuum"
-	quest.36B83036948B43CF.quest_subtitle: "NTM - Continuum"
-	quest.36B83036948B43CF.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
+	image.2B9E9185C8CE1C34.title: "&eNTM - Continuum"
 	quest.08CE8FEA11ADEC7A.quest_subtitle: "NTM - Continuum"
 	quest.08CE8FEA11ADEC7A.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
 	quest.410CE1F8E8713C2C.quest_subtitle: "NTM - Continuum"
 	quest.410CE1F8E8713C2C.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
 	quest.6223413636AAFAE3.quest_subtitle: "NTM - Continuum"
 	quest.6223413636AAFAE3.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
-	image.579F62142AEEFA2C.title: "&fPlushie\\n&fBuddies"
-	quest.12D03409088EAE03.quest_subtitle: "Plushie Buddies"
-	image.27A63DE329CB2AC6.title: "&fQuarryPlus"
-	quest.6734122B2E19C5A4.quest_subtitle: "QuarryPlus"
-	quest.6734122B2E19C5A4.quest_desc: ["&7Its questline: the &eQuarryPlus&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.76207779D41F0493.title: "&fRatatouille"
+	image.76207779D41F0493.title: "&eRatatouille"
 	quest.2F5240E96A6D14A8.quest_subtitle: "Ratatouille"
 	quest.2F5240E96A6D14A8.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
 	quest.07B06B36A25BFE67.quest_subtitle: "Ratatouille"
 	quest.07B06B36A25BFE67.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
 	quest.012F388102F0611E.quest_subtitle: "Ratatouille"
 	quest.012F388102F0611E.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
-	image.1DEF0DFB37948FC4.title: "&fRFToolsBuilder"
-	quest.33AA177F75AED5F4.quest_subtitle: "RFToolsBuilder"
-	image.5C0CD8D5ECAC38B5.title: "&fRFToolsDimensions"
-	quest.5808F3D0F9E638E4.quest_subtitle: "RFToolsDimensions"
-	quest.5808F3D0F9E638E4.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.6F6E84A7B4B5A533.title: "&fRunes"
-	quest.1A5DE1B73B4669B3.quest_subtitle: "Runes"
-	image.2E3D71DC980789BF.title: "&fSimulated"
+	image.2E3D71DC980789BF.title: "&eSimulated"
 	quest.63F61DEDD4581B7C.quest_subtitle: "Simulated"
-	quest.19864931E281E1ED.quest_subtitle: "Simulated"
-	image.68589CDD4F7CDBFF.title: "&fSophisticated\\n&fBackpacks"
+	quest.63F61DEDD4581B7C.quest_desc: ["&7Its questline: the &eSmall Create Addons&7 chapter under Tech: Create and Engineering."]
+	image.68589CDD4F7CDBFF.title: "&eSophisticated\\n&eBackpacks"
 	quest.50DCDB9B903C14A7.quest_subtitle: "Sophisticated Backpacks"
-	image.526AB2750964DA23.title: "&fSophisticated\\n&fStorage"
-	quest.24ACC6EBED55201F.quest_subtitle: "Sophisticated Storage"
-	quest.4416A43B9914D3E6.quest_subtitle: "Sophisticated Storage"
-	image.31ACC0F51465EA95.title: "&fThe Aether"
-	quest.4F05D225F615D692.quest_subtitle: "The Aether"
-	quest.4F05D225F615D692.quest_desc: ["&7Its questline: the &eThe Aether&7 chapter under Exploration."]
-	image.2AD5E9FC5F95DC45.title: "&fWariumCE"
+	quest.50DCDB9B903C14A7.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.2AD5E9FC5F95DC45.title: "&eWariumCE"
 	quest.76EC618163950BC5.quest_subtitle: "WariumCE"
 	quest.76EC618163950BC5.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	quest.4883F2D49767331E.quest_subtitle: "WariumCE"
@@ -220,96 +154,95 @@
 	quest.09F6B6C022FF8F02.quest_subtitle: "WariumCE"
 	quest.09F6B6C022FF8F02.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	image.30E5C3C28C911CBB.title: "&d&lMAGIC&r &7free: no tier material needed"
-	image.10759B9074231943.title: "&fApothic\\n&fEnchanting"
+	image.10759B9074231943.title: "&eApothic\\n&eEnchanting"
 	quest.5EDC8F23BA11E977.quest_subtitle: "Apothic Enchanting"
 	quest.5EDC8F23BA11E977.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
-	quest.04B4038CDD022045.quest_subtitle: "Apothic Enchanting"
-	quest.04B4038CDD022045.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
 	image.6437088B3FCA7E31.title: "&fArs 'n' Spells"
 	quest.20C487C6651E22D6.quest_subtitle: "Ars 'n' Spells"
 	quest.0AAFB5E6BF2FA80B.quest_subtitle: "Ars 'n' Spells"
 	quest.611754A2DD7060CD.quest_subtitle: "Ars 'n' Spells"
-	image.47F92F40DBE6138E.title: "&fArs Nouveau"
+	image.47F92F40DBE6138E.title: "&eArs Nouveau"
 	quest.4F4603A6698D2438.quest_subtitle: "Ars Nouveau"
 	quest.4F4603A6698D2438.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.502CFF8D1D2F8473.quest_subtitle: "Ars Nouveau"
 	quest.502CFF8D1D2F8473.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
-	quest.2C34347BB5C9200A.quest_subtitle: "Ars Nouveau"
-	quest.2C34347BB5C9200A.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.3F2F9BC9ED0BE78D.quest_subtitle: "Ars Nouveau"
 	quest.3F2F9BC9ED0BE78D.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
-	quest.378078EE24D2C1A2.quest_subtitle: "Ars Nouveau"
-	quest.378078EE24D2C1A2.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.7E83A4460412FDF2.quest_subtitle: "Ars Nouveau"
 	quest.7E83A4460412FDF2.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
-	image.6568DBBA92D8F99C.title: "&fBotania\\n&fRevived"
+	image.6568DBBA92D8F99C.title: "&eBotania\\n&eRevived"
 	quest.5A5959AC05512314.quest_subtitle: "Botania Revived"
 	quest.5A5959AC05512314.quest_desc: ["&7Its questline: the &eBotania&7 chapter under Magic: Nature, Mana and Stars."]
-	image.6EA91F4E7EE67453.title: "&fEmbers Re-Ignited"
+	image.4FC8CB3E1DAB8C10.title: "&eCreate:\\n&eWizardry"
+	quest.3240FED807F3D4DB.quest_subtitle: "Create: Wizardry"
+	quest.3240FED807F3D4DB.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
+	image.3ADE4974306E53EB.title: "&eEidolon:Repraised"
+	quest.626FFC17928B13EE.quest_subtitle: "Eidolon:Repraised"
+	quest.626FFC17928B13EE.quest_desc: ["&7Its questline: the &eEidolon: Repraised&7 chapter under Magic: Dark Arts."]
+	image.6EA91F4E7EE67453.title: "&eEmbers Re-Ignited"
 	quest.587183D0359A091C.quest_subtitle: "Embers Re-Ignited"
 	quest.587183D0359A091C.quest_desc: ["&7Its questline: the &eEmbers&7 chapter under Magic: Nature, Mana and Stars."]
-	quest.653A31FD6D7AA1CE.quest_subtitle: "Embers Re-Ignited"
-	quest.653A31FD6D7AA1CE.quest_desc: ["&7Its questline: the &eEmbers&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.598FEBB474875B36.quest_subtitle: "Embers Re-Ignited"
 	quest.598FEBB474875B36.quest_desc: ["&7Its questline: the &eEmbers&7 chapter under Magic: Nature, Mana and Stars."]
-	quest.59A3E7EDEFEEC191.quest_subtitle: "Embers Re-Ignited"
-	quest.59A3E7EDEFEEC191.quest_desc: ["&7Its questline: the &eEmbers&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.4C4FC2D740675D81.quest_subtitle: "Embers Re-Ignited"
 	quest.4C4FC2D740675D81.quest_desc: ["&7Its questline: the &eEmbers&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.534FB1BCAF039AE9.quest_subtitle: "Embers Re-Ignited"
 	quest.534FB1BCAF039AE9.quest_desc: ["&7Its questline: the &eEmbers&7 chapter under Magic: Nature, Mana and Stars."]
-	image.0EF579A194A6F4E8.title: "&fEvilCraft"
+	image.0EF579A194A6F4E8.title: "&eEvilCraft"
 	quest.29F0ABC595499F11.quest_subtitle: "EvilCraft"
 	quest.29F0ABC595499F11.quest_desc: ["&7Its questline: the &eEvilCraft&7 chapter under Magic: Dark Arts."]
-	image.702819339ABFEB9B.title: "&fGoety"
+	image.702819339ABFEB9B.title: "&eGoety"
 	quest.4DC043EC7CD3BF3A.quest_subtitle: "Goety"
 	quest.4DC043EC7CD3BF3A.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
-	quest.4A6FAF24EAB448F3.quest_subtitle: "Goety"
-	quest.4A6FAF24EAB448F3.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
 	quest.6F17B04D12D27EE5.quest_subtitle: "Goety"
 	quest.6F17B04D12D27EE5.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
-	image.521AB6DCE1A4747F.title: "&fIron's Spells 'n Spellbooks"
+	image.521AB6DCE1A4747F.title: "&eIron's Spells 'n Spellbooks"
 	quest.5E1E3763EEE139E8.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.5E1E3763EEE139E8.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
 	quest.2BBB34D307B15A56.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.2BBB34D307B15A56.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
-	quest.3F186A45D8B3CC70.quest_subtitle: "Iron's Spells 'n Spellbooks"
-	quest.3F186A45D8B3CC70.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
 	quest.765C2B766CF72C3B.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.765C2B766CF72C3B.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
-	quest.115220CDB0FF5977.quest_subtitle: "Iron's Spells 'n Spellbooks"
-	quest.115220CDB0FF5977.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
 	quest.18AFDA31CFFC7636.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.18AFDA31CFFC7636.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
-	image.25E893DAFE991552.title: "&fMalum"
+	image.25E893DAFE991552.title: "&eMalum"
 	quest.3A614B683FA91022.quest_subtitle: "Malum"
 	quest.3A614B683FA91022.quest_desc: ["&7Its questline: the &eMalum&7 chapter under Magic: Dark Arts."]
-	image.43B77E74A9FD88EC.title: "&fNaturesAura"
+	image.43B77E74A9FD88EC.title: "&eNaturesAura"
 	quest.43BC113E3F168B2D.quest_subtitle: "NaturesAura"
-	image.0DC4EAC5C7A42A5D.title: "&fNeo Vitae"
+	quest.43BC113E3F168B2D.quest_desc: ["&7Its questline: the &eNature's Aura&7 chapter under Magic: Nature, Mana and Stars."]
+	image.0DC4EAC5C7A42A5D.title: "&eNeo Vitae"
 	quest.474118C9F0FB0B82.quest_subtitle: "Neo Vitae"
 	quest.474118C9F0FB0B82.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	image.73560AB53F94FC12.title: "&fOccultism"
+	image.73560AB53F94FC12.title: "&eOccultism"
 	quest.7AFA29FB4788B306.quest_subtitle: "Occultism"
 	quest.7AFA29FB4788B306.quest_desc: ["&7Its questline: the &eOccultism&7 chapter under Magic: Dark Arts."]
-	image.40D35A330475346B.title: "&fReliquary\\n&fReincarnations"
+	image.40D35A330475346B.title: "&eReliquary\\n&eReincarnations"
 	quest.2BDCD83302CFA790.quest_subtitle: "Reliquary Reincarnations"
 	quest.2BDCD83302CFA790.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
 	quest.78AE928DA28CC051.quest_subtitle: "Reliquary Reincarnations"
 	quest.78AE928DA28CC051.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
-	image.23E8F1B0D2F636F8.title: "&fRoots Classic"
+	image.23E8F1B0D2F636F8.title: "&eRoots Classic"
 	quest.6DA840146581C02A.quest_subtitle: "Roots Classic"
+	quest.6DA840146581C02A.quest_desc: ["&7Its questline: the &eRoots Classic&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.1691EB3184198381.quest_subtitle: "Roots Classic"
+	quest.1691EB3184198381.quest_desc: ["&7Its questline: the &eRoots Classic&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.16F3D2CD46AE1EBF.quest_subtitle: "Roots Classic"
-	image.1E35EB3BC326ECD1.title: "&fThaumaturge"
+	quest.16F3D2CD46AE1EBF.quest_desc: ["&7Its questline: the &eRoots Classic&7 chapter under Magic: Nature, Mana and Stars."]
+	image.6F6E84A7B4B5A533.title: "&fRunes"
+	quest.1A5DE1B73B4669B3.quest_subtitle: "Runes"
+	image.1E35EB3BC326ECD1.title: "&eThaumaturge"
 	quest.17120756B1E4DC25.quest_subtitle: "Thaumaturge"
 	quest.17120756B1E4DC25.quest_desc: ["&7Its questline: the &eThaumaturge&7 chapter under Magic: Spells and Alchemy."]
-	image.0DAEBCE59D1D6A9F.title: "&fTheurgy"
+	image.31ACC0F51465EA95.title: "&eThe Aether"
+	quest.4F05D225F615D692.quest_subtitle: "The Aether"
+	quest.4F05D225F615D692.quest_desc: ["&7Its questline: the &eThe Aether&7 chapter under Exploration."]
+	image.0DAEBCE59D1D6A9F.title: "&eTheurgy"
 	quest.58500BD5264AEB2E.quest_subtitle: "Theurgy"
 	quest.58500BD5264AEB2E.quest_desc: ["&7Its questline: the &eTheurgy&7 chapter under Magic: Spells and Alchemy."]
 	quest.761196057CF251E0.quest_subtitle: "Theurgy"
 	quest.761196057CF251E0.quest_desc: ["&7Its questline: the &eTheurgy&7 chapter under Magic: Spells and Alchemy."]
-	image.096E023399789460.title: "&fWitchery"
+	image.096E023399789460.title: "&eWitchery"
 	quest.040A7C037E474F8A.quest_subtitle: "Witchery"
 	quest.040A7C037E474F8A.quest_desc: ["&7Its questline: the &eWitchery&7 chapter under Magic: Spells and Alchemy."]
 	quest.5FFB51402826D490.quest_desc: ["Build an Immersive Engineering &6Coke Oven&r: a 3x3x3 cube of coke bricks, formed with the Engineer's Hammer. It bakes coal into coal coke.", "", "&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
@@ -326,30 +259,25 @@
 	quest.5DF36A50D39143B8.quest_desc: ["Mix molten copper and molten gold in a &6Mixer Centrifuge&r, then stamp the dawnstone into ingots. Dawnstone is a &6Tier 2 material&r. So are Nature's Aura's infused iron and Eidolon's arcane gold, pewter and lesser soul gem."]
 	image.5703094ACA387322.title: "&d&lMAGIC"
 	chapter.286B2B945C3D0F29.title: "The Path: Tier 2, Industry and Research"
-	chapter.286B2B945C3D0F29.chapter_subtitle: ["Unlocks 50 tech and 17 magic machines."]
+	chapter.286B2B945C3D0F29.chapter_subtitle: ["Unlocks 47 tech and 21 magic machines."]
 	image.03B0AB3A88114357.title: "&6&lTIER 2&r  &eIndustry and Research"
 	quest.7C255D1904D02873.title: "Reach Tier 2"
 	quest.7C255D1904D02873.quest_subtitle: "Hold any Tier 2 material"
 	quest.7C255D1904D02873.quest_desc: ["Hold any &6Tier 2 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 2 materials&r (their tooltips say so too):", "&bTech:&r Steel Ingot, Steel Plate, Brass Ingot, Brass Casing, Precision Mechanism, Electron Tube, Sturdy Sheet, Steel Mechanical Component, Steel Mechanism, Empowered Restonia Crystal", "&dMagic:&r Dawnstone Ingot, Infused Iron Ingot, Ingot of the Skies, Pewter Ingot, Arcane Gold Ingot, Lesser Soul Gem", "&cExplore:&r Zanite Gemstone, Enchanted Gravitite", "", "Under this quest, three lines lead to &6Tier 3 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them."]
-	image.58007DBB01392C41.title: "&7Unlocks 50 tech and 17 magic machines."
+	image.58007DBB01392C41.title: "&7Unlocks 47 tech and 21 magic machines."
 	image.58551A07147C04AD.title: "&fNew places"
 	quest.5D498DE1D20CDCA9.title: "The Veil Key"
 	quest.5D498DE1D20CDCA9.quest_desc: ["Amethyst shards in the corners, crying obsidian above and below an eye of ender, and a &6Tier 2 magic metal&r either side: infused iron (Nature's Aura), pewter or arcane gold (Eidolon), or dawnstone (Embers). The key is reusable."]
 	quest.46E0E715C9CE622F.title: "Enter the Veil"
 	quest.46E0E715C9CE622F.quest_desc: ["Unlocked at Tier 2. Right-click the &6Veil Key&r anywhere to cross; right-click it in the Veil to come back to where you left. You arrive on a stone pad in a calm Tier 2 woodland. Every magic forest, magic ruin and old boss lair is in the Veil now, not on the Earth. Danger goes by biome, not distance: archwood and cascading forests, blossom valleys, the flower fields and the seas are Tier 2; flourishing forest, meneglin and the vexing caves Tier 3; blazing and flashing forests Tier 4; blight forest and grimwoods Tier 5; the degraded swamp Tier 6; windswept peaks and tainted lands Tier 7; eerie and the magical forest Tier 8. Mobs there are at least that strong."]
 	image.1524920FCC20F94B.title: "&b&lTECH&r &7made from Tier 2 materials"
-	image.4808A6A305B826A0.title: "&fActually\\n&fAdditions"
+	image.4808A6A305B826A0.title: "&eActually\\n&eAdditions"
 	quest.3F45C89B9434A231.quest_subtitle: "Actually Additions"
 	quest.3F45C89B9434A231.quest_desc: ["&7Its questline: the &eActually Additions&7 chapter under Tech: Machines and Power."]
-	image.5F1DD2B8FB6BE7E9.title: "&fAdvanced\\n&fPeripherals"
+	image.5F1DD2B8FB6BE7E9.title: "&eAdvanced\\n&ePeripherals"
 	quest.02D1EB98F54914C2.quest_subtitle: "Advanced Peripherals"
 	quest.02D1EB98F54914C2.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
-	image.7433FA7096C35526.title: "&fApotheosis"
-	quest.091191A6E0295A97.quest_subtitle: "Apotheosis"
-	quest.091191A6E0295A97.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
-	quest.34055DA059C16582.quest_subtitle: "Apotheosis"
-	quest.34055DA059C16582.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
-	image.62104B71B884A39C.title: "&fCC: Tweaked"
+	image.62104B71B884A39C.title: "&eCC: Tweaked"
 	quest.3AD231D2DB01780B.quest_subtitle: "CC: Tweaked"
 	quest.3AD231D2DB01780B.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
 	quest.1659DCFF92E6DB39.quest_subtitle: "CC: Tweaked"
@@ -358,7 +286,7 @@
 	quest.5A9CF1F6D3B05889.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
 	quest.7D4EEC146A641C22.quest_subtitle: "CC: Tweaked"
 	quest.7D4EEC146A641C22.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
-	image.4D13972C40F2EE70.title: "&fCreate Big Cannons"
+	image.4D13972C40F2EE70.title: "&eCreate Big Cannons"
 	quest.64D333D9F425AAFF.quest_subtitle: "Create Big Cannons"
 	quest.64D333D9F425AAFF.quest_desc: ["&7Its questline: the &eCreate Big Cannons&7 chapter under Tech: Create and Engineering."]
 	quest.36E78438DB92F9E5.quest_subtitle: "Create Big Cannons"
@@ -371,9 +299,10 @@
 	quest.364747D4AC9747C1.quest_desc: ["&7Its questline: the &eCreate Big Cannons&7 chapter under Tech: Create and Engineering."]
 	quest.5C69EB0C96AE82D8.quest_subtitle: "Create Big Cannons"
 	quest.5C69EB0C96AE82D8.quest_desc: ["&7Its questline: the &eCreate Big Cannons&7 chapter under Tech: Create and Engineering."]
-	image.09EC64E1B0A559DB.title: "&fCreate:\\n&fPower Grid"
+	image.09EC64E1B0A559DB.title: "&eCreate:\\n&ePower Grid"
 	quest.7795CB372436FB69.quest_subtitle: "Create: Power Grid"
-	image.00F10DA77B82A84E.title: "&fCyclic"
+	quest.7795CB372436FB69.quest_desc: ["&7Its questline: the &eCreate: Power Grid&7 chapter under Tech: Create and Engineering."]
+	image.00F10DA77B82A84E.title: "&eCyclic"
 	quest.3C9047EE1FC1B5E5.quest_subtitle: "Cyclic"
 	quest.3C9047EE1FC1B5E5.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
 	quest.1951408391D58386.quest_subtitle: "Cyclic"
@@ -398,7 +327,7 @@
 	quest.7426348C96D7BEFA.quest_subtitle: "Easy Villagers"
 	quest.09D4B1BAADEA4BAA.quest_subtitle: "Easy Villagers"
 	quest.3ED60A8AA44C155F.quest_subtitle: "Easy Villagers"
-	image.779BF92FD6421083.title: "&fExcessive Utilities"
+	image.779BF92FD6421083.title: "&eExcessive Utilities"
 	quest.5F2B5B750EBCB6B0.quest_subtitle: "Excessive Utilities"
 	quest.5F2B5B750EBCB6B0.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.266D7E170B4FE126.quest_subtitle: "Excessive Utilities"
@@ -409,30 +338,31 @@
 	quest.75693571F6EDE084.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.5BE0A0965B6F9A3C.quest_subtitle: "Excessive Utilities"
 	quest.5BE0A0965B6F9A3C.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
-	image.6707C6D6C35ED847.title: "&fJust Dire Things"
+	image.6707C6D6C35ED847.title: "&eJust Dire Things"
 	quest.72E3F03066392AA0.quest_subtitle: "Just Dire Things"
 	quest.72E3F03066392AA0.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
 	quest.0CDC8A297BA9BBE4.quest_subtitle: "Just Dire Things"
 	quest.0CDC8A297BA9BBE4.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
 	quest.14532B31260A9E10.quest_subtitle: "Just Dire Things"
 	quest.14532B31260A9E10.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
-	image.186274FA3739167D.title: "&fMob Grinding Utils"
+	image.186274FA3739167D.title: "&eMob Grinding Utils"
 	quest.0B8D7FEF31FFF8C0.quest_subtitle: "Mob Grinding Utils"
 	quest.0B8D7FEF31FFF8C0.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.1C01B175482B934B.quest_subtitle: "Mob Grinding Utils"
 	quest.1C01B175482B934B.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.64F138E7B1FF7C9D.quest_subtitle: "Mob Grinding Utils"
 	quest.64F138E7B1FF7C9D.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.16F4F5EFE47F5B81.title: "&fNameless\\n&fTrinkets"
-	quest.43D8002909787E66.quest_subtitle: "Nameless Trinkets"
-	image.261AD1790A1316BE.title: "&fSophisticated\\n&fBackpacks"
+	image.261AD1790A1316BE.title: "&eSophisticated\\n&eBackpacks"
 	quest.1A7A40D17890930C.quest_subtitle: "Sophisticated Backpacks"
-	image.78A8D1ED0EAC8DCD.title: "&fSophisticated\\n&fStorage"
+	quest.1A7A40D17890930C.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.78A8D1ED0EAC8DCD.title: "&eSophisticated\\n&eStorage"
 	quest.78516F7D756E508F.quest_subtitle: "Sophisticated Storage"
+	quest.78516F7D756E508F.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.42E43AF16C6FF6F1.quest_subtitle: "Sophisticated Storage"
+	quest.42E43AF16C6FF6F1.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
 	image.736CA9B97D8B65ED.title: "&fTom's Simple\\n&fStorage Mod"
 	quest.7E684DCF67702026.quest_subtitle: "Tom's Simple Storage Mod"
-	image.1DF14D36E6523830.title: "&fWariumCE"
+	image.1DF14D36E6523830.title: "&eWariumCE"
 	quest.44DE0BA551C535EE.quest_subtitle: "WariumCE"
 	quest.44DE0BA551C535EE.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	quest.0E5DCA8B910FFA3A.quest_subtitle: "WariumCE"
@@ -442,41 +372,52 @@
 	quest.0DADF15044EEFA69.quest_subtitle: "WariumCE"
 	quest.0DADF15044EEFA69.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	image.0F44090D5D8CA129.title: "&d&lMAGIC&r &7made from Tier 2 materials"
-	image.228BCF1B89CAFF8A.title: "&fApothic\\n&fEnchanting"
+	image.7433FA7096C35526.title: "&eApotheosis"
+	quest.091191A6E0295A97.quest_subtitle: "Apotheosis"
+	quest.091191A6E0295A97.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
+	quest.34055DA059C16582.quest_subtitle: "Apotheosis"
+	quest.34055DA059C16582.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
+	image.228BCF1B89CAFF8A.title: "&eApothic\\n&eEnchanting"
 	quest.69613AB61545A328.quest_subtitle: "Apothic Enchanting"
 	quest.69613AB61545A328.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.5CB85C58C9D71D00.quest_subtitle: "Apothic Enchanting"
 	quest.5CB85C58C9D71D00.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
-	image.1B7AA9ACDD6D24E0.title: "&fArs Nouveau"
+	image.1B7AA9ACDD6D24E0.title: "&eArs Nouveau"
 	quest.61A8AEA33A482C3A.quest_subtitle: "Ars Nouveau"
 	quest.61A8AEA33A482C3A.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.26080C35A8DC86E9.quest_subtitle: "Ars Nouveau"
 	quest.26080C35A8DC86E9.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.5DC53F79CEE5F7AF.quest_subtitle: "Ars Nouveau"
 	quest.5DC53F79CEE5F7AF.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
-	image.08359405BB685F20.title: "&fArs Zero"
+	image.08359405BB685F20.title: "&eArs Zero"
 	quest.33B46315A8441375.quest_subtitle: "Ars Zero"
-	image.12DBC10753C2675A.title: "&fBotania\\n&fRevived"
+	quest.33B46315A8441375.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
+	image.5F527F31B4977DAB.title: "&fBaubley Heart\\n&fCanisters"
+	quest.78CD88AACED169C4.quest_subtitle: "Baubley Heart Canisters"
+	image.12DBC10753C2675A.title: "&eBotania\\n&eRevived"
 	quest.403343A8909DFA15.quest_subtitle: "Botania Revived"
 	quest.403343A8909DFA15.quest_desc: ["&7Its questline: the &eBotania&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.6102B870D1DCCBA4.quest_subtitle: "Botania Revived"
 	quest.6102B870D1DCCBA4.quest_desc: ["&7Its questline: the &eBotania&7 chapter under Magic: Nature, Mana and Stars."]
-	image.00BF784F4CC59E52.title: "&fEnigmaticLegacy+"
+	image.00BF784F4CC59E52.title: "&eEnigmaticLegacy+"
 	quest.654D26D470DC8C17.quest_subtitle: "EnigmaticLegacy+"
-	image.4B82C6652FA7B08B.title: "&fForbidden Arcanus"
+	quest.654D26D470DC8C17.quest_desc: ["&7Its questline: the &eEnigmatic Legacy+&7 chapter under Magic: Spells and Alchemy."]
+	image.4B82C6652FA7B08B.title: "&eForbidden Arcanus"
 	quest.6E4A8E1894CEE8B4.quest_subtitle: "Forbidden Arcanus"
 	quest.6E4A8E1894CEE8B4.quest_desc: ["&7Its questline: the &eForbidden Arcanus&7 chapter under Magic: Dark Arts."]
 	quest.5D6BFFB991134480.quest_subtitle: "Forbidden Arcanus"
 	quest.5D6BFFB991134480.quest_desc: ["&7Its questline: the &eForbidden Arcanus&7 chapter under Magic: Dark Arts."]
 	quest.7CD807DB3CE9E40D.quest_subtitle: "Forbidden Arcanus"
 	quest.7CD807DB3CE9E40D.quest_desc: ["&7Its questline: the &eForbidden Arcanus&7 chapter under Magic: Dark Arts."]
-	image.7506A8C09577806C.title: "&fOccultism"
+	image.16F4F5EFE47F5B81.title: "&fNameless\\n&fTrinkets"
+	quest.43D8002909787E66.quest_subtitle: "Nameless Trinkets"
+	image.7506A8C09577806C.title: "&eOccultism"
 	quest.0784A12ADD95A1ED.quest_subtitle: "Occultism"
 	quest.0784A12ADD95A1ED.quest_desc: ["&7Its questline: the &eOccultism&7 chapter under Magic: Dark Arts."]
 	image.756AE8008ACEC1A5.title: "&fSummoning\\n&fRituals"
 	quest.2681CCA13D35A846.quest_subtitle: "Summoning Rituals"
 	quest.2681CCA13D35A846.quest_desc: ["Summoning Rituals: calls a boss you have beaten (or not) back to fight again. Put the ritual's items in the altar, then its catalyst; some need farm animals nearby, a time of day, weather or a dimension.", "", "Every ritual is in JEI/EMI under the altar (33 bosses), and the Field Guide's Bosses chapter says which bosses have one. Each needs a material of the boss's tier."]
-	image.3EF4B0E2AE6DE0C8.title: "&fThaumaturge"
+	image.3EF4B0E2AE6DE0C8.title: "&eThaumaturge"
 	quest.1C8D41AF676CFB03.quest_subtitle: "Thaumaturge"
 	quest.1C8D41AF676CFB03.quest_desc: ["&7Its questline: the &eThaumaturge&7 chapter under Magic: Spells and Alchemy."]
 	quest.372AF2D36148A887.quest_subtitle: "Thaumaturge"
@@ -504,54 +445,44 @@
 	quest.0BD26D9B78E06A25.quest_desc: ["Drop iron into a Mana Pool full of mana. Manasteel is a &6Tier 3 material&r. So are terrasteel and the Rune of Mana, Thaumaturge's simple arcane mechanism, Occultism's afrit essence and Forbidden Arcanus' deorum."]
 	image.20281554F11331B5.title: "&d&lMAGIC"
 	chapter.1DC95E0F05D696B1.title: "The Path: Tier 3, Electric Age"
-	chapter.1DC95E0F05D696B1.chapter_subtitle: ["Unlocks 86 tech and 31 magic machines."]
+	chapter.1DC95E0F05D696B1.chapter_subtitle: ["Unlocks 80 tech and 38 magic machines."]
 	image.7FC55442EA6978A7.title: "&6&lTIER 3&r  &eElectric Age"
 	quest.1E87624A1242B58D.title: "Reach Tier 3"
 	quest.1E87624A1242B58D.quest_subtitle: "Hold any Tier 3 material"
 	quest.1E87624A1242B58D.quest_desc: ["Hold any &6Tier 3 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 3 materials&r (their tooltips say so too):", "&bTech:&r Transistor, Capacitor, Analog Circuit, Electronic Circuit, Motor", "&dMagic:&r Simple Arcane Mechanism, Manasteel Ingot, Terrasteel Ingot, Rune of Mana, Afrit Essence, Deorum Ingot", "&cExplore:&r Naga Scale, Twilight Lich Trophy, Ironwood Ingot", "", "Under this quest, three lines lead to &6Tier 4 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 1 movement or teleport items (see their tooltips)."]
-	image.5D149120DF877E1A.title: "&7Unlocks 86 tech and 31 magic machines."
+	image.5D149120DF877E1A.title: "&7Unlocks 80 tech and 38 magic machines."
 	image.57F2568B84913A00.title: "&fNew places"
 	quest.3D0400C43BD10459.title: "Enter the Otherside"
 	quest.3D0400C43BD10459.quest_desc: ["Unlocked at Tier 3. Deeper Darker's dimension behind the Deep Dark: a Warden's Heart of the Deep opens the portal. Soul crystals from its temples and Stalkers are a Tier 4 material."]
 	image.594A8396F92CD23B.title: "&b&lTECH&r &7made from Tier 3 materials"
-	image.44C64321B9E631AB.title: "&fActually\\n&fAdditions"
+	image.44C64321B9E631AB.title: "&eActually\\n&eAdditions"
 	quest.6C7E5EF60D0F7BCA.quest_subtitle: "Actually Additions"
 	quest.6C7E5EF60D0F7BCA.quest_desc: ["&7Its questline: the &eActually Additions&7 chapter under Tech: Machines and Power."]
-	image.79E9DB65F564F665.title: "&fAlex's Caves"
+	image.79E9DB65F564F665.title: "&eAlex's Caves"
 	quest.7707578916ACAA7A.quest_subtitle: "Alex's Caves"
 	quest.7707578916ACAA7A.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
 	quest.3E9512B1074B8016.quest_subtitle: "Alex's Caves"
 	quest.3E9512B1074B8016.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
-	image.1E22327048997968.title: "&fAlex's Mobs"
-	quest.60951BD6B8AB1FF3.quest_subtitle: "Alex's Mobs"
-	quest.1E5D746F75978E43.quest_subtitle: "Alex's Mobs"
-	quest.4FB53717D8867304.quest_subtitle: "Alex's Mobs"
-	image.50D2838CF554F7C6.title: "&fAntarchy"
+	image.50D2838CF554F7C6.title: "&eAntarchy"
 	quest.053C9131BBC868A4.quest_subtitle: "Antarchy"
 	quest.053C9131BBC868A4.quest_desc: ["&7Its questline: the &eAntarchy's Worlds&7 chapter under Exploration."]
-	image.5FFAE288BA497B78.title: "&fApotheosis"
-	quest.1AB10F47C0C5D63A.quest_subtitle: "Apotheosis"
-	quest.1AB10F47C0C5D63A.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
-	quest.5A2EFA0088CF41B1.quest_subtitle: "Apotheosis"
-	quest.5A2EFA0088CF41B1.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
-	quest.685DC30547D441CC.quest_subtitle: "Apotheosis"
-	quest.685DC30547D441CC.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
-	image.64AC5A908BAE2A06.title: "&fApplied\\n&fEnergistics 2"
+	image.64AC5A908BAE2A06.title: "&eApplied\\n&eEnergistics 2"
 	quest.21A15506F9286B80.quest_subtitle: "Applied Energistics 2"
 	quest.21A15506F9286B80.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.72FA6F07FFBF66FF.title: "&fCreate Big\\n&fCannons"
+	image.72FA6F07FFBF66FF.title: "&eCreate Big\\n&eCannons"
 	quest.1A7B7A1F9DC680DE.quest_subtitle: "Create Big Cannons"
 	quest.1A7B7A1F9DC680DE.quest_desc: ["&7Its questline: the &eCreate Big Cannons&7 chapter under Tech: Create and Engineering."]
-	image.2BC93DC041D73328.title: "&fCreate\\n&fHigh Seas"
+	image.2BC93DC041D73328.title: "&eCreate\\n&eHigh Seas"
 	quest.20E22D612D4C3674.quest_subtitle: "Create High Seas"
-	image.0ACCF23C4FE01C38.title: "&fCreate: Radars"
+	quest.20E22D612D4C3674.quest_desc: ["&7Its questline: the &eSmall Create Addons&7 chapter under Tech: Create and Engineering."]
+	image.0ACCF23C4FE01C38.title: "&eCreate: Radars"
 	quest.6C19F3428DB1DF70.quest_subtitle: "Create: Radars"
 	quest.6C19F3428DB1DF70.quest_desc: ["&7Its questline: the &eCreate Addons&7 chapter under Tech: Create and Engineering."]
 	quest.272B582A0A9A7634.quest_subtitle: "Create: Radars"
 	quest.272B582A0A9A7634.quest_desc: ["&7Its questline: the &eCreate Addons&7 chapter under Tech: Create and Engineering."]
 	quest.3219DD8E3B0BAF86.quest_subtitle: "Create: Radars"
 	quest.3219DD8E3B0BAF86.quest_desc: ["&7Its questline: the &eCreate Addons&7 chapter under Tech: Create and Engineering."]
-	image.6A01592132295095.title: "&fCyclic"
+	image.6A01592132295095.title: "&eCyclic"
 	quest.07F2DE93F29FD884.quest_subtitle: "Cyclic"
 	quest.07F2DE93F29FD884.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
 	quest.5AC26DED05EEFD60.quest_subtitle: "Cyclic"
@@ -592,25 +523,25 @@
 	quest.1E34F544A018C245.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
 	image.6242151EA6748A04.title: "&fEasy Villagers"
 	quest.7D7D1A32F5792A2A.quest_subtitle: "Easy Villagers"
-	image.70913CDBA9D27220.title: "&fEnder IO"
+	image.70913CDBA9D27220.title: "&eEnder IO"
 	quest.3171C44AAB115021.quest_subtitle: "Ender IO"
 	quest.3171C44AAB115021.quest_desc: ["&7Its questline: the &eEnder IO&7 chapter under Tech: Machines and Power."]
 	quest.0CE3825FEAB69032.quest_subtitle: "Ender IO"
 	quest.0CE3825FEAB69032.quest_desc: ["&7Its questline: the &eEnder IO&7 chapter under Tech: Machines and Power."]
-	image.458A315C3AF628A8.title: "&fExcessive\\n&fUtilities"
+	image.458A315C3AF628A8.title: "&eExcessive\\n&eUtilities"
 	quest.3D364261E4B43264.quest_subtitle: "Excessive Utilities"
 	quest.3D364261E4B43264.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.03BCA339DFF51CDB.quest_subtitle: "Excessive Utilities"
 	quest.03BCA339DFF51CDB.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
-	image.7543CEC7CA576E6B.title: "&fExtended\\n&fCrafting"
+	image.7543CEC7CA576E6B.title: "&eExtended\\n&eCrafting"
 	quest.7A3E8DFFB2603E74.quest_subtitle: "Extended Crafting"
 	quest.7A3E8DFFB2603E74.quest_desc: ["&7Its questline: the &eExtended Crafting&7 chapter under Tech: Nuclear and Endgame."]
-	image.32A436C1197E730D.title: "&fImmersive\\n&fEngineering"
+	image.32A436C1197E730D.title: "&eImmersive\\n&eEngineering"
 	quest.5FA93324C21DBEC0.quest_subtitle: "Immersive Engineering"
 	quest.5FA93324C21DBEC0.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
 	quest.0FD84AF054E156FD.quest_subtitle: "Immersive Engineering"
 	quest.0FD84AF054E156FD.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
-	image.06A57756B5D12DE4.title: "&fImmersive\\n&fPetroleum"
+	image.06A57756B5D12DE4.title: "&eImmersive\\n&ePetroleum"
 	quest.1BF137D568364368.quest_subtitle: "Immersive Petroleum"
 	quest.1BF137D568364368.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
 	image.2C6178CD317E9DA3.title: "&fInventory Pets"
@@ -635,7 +566,7 @@
 	quest.384CB32F408A85A5.quest_subtitle: "Inventory Pets"
 	quest.0D1A2A289283521A.quest_subtitle: "Inventory Pets"
 	quest.4B2DD2F47EE7B279.quest_subtitle: "Inventory Pets"
-	image.4670A5500891B39C.title: "&fJust Dire Things"
+	image.4670A5500891B39C.title: "&eJust Dire Things"
 	quest.32163A05505069F2.quest_subtitle: "Just Dire Things"
 	quest.32163A05505069F2.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
 	quest.2F7B89D4269502CE.quest_subtitle: "Just Dire Things"
@@ -648,31 +579,33 @@
 	quest.3A3F230A3B672E3C.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
 	quest.71926C9A97543EB7.quest_subtitle: "Just Dire Things"
 	quest.71926C9A97543EB7.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
-	image.264B77F0D2B21D6E.title: "&fMob Grinding\\n&fUtils"
+	image.264B77F0D2B21D6E.title: "&eMob Grinding\\n&eUtils"
 	quest.723FB3B9C80DAE2B.quest_subtitle: "Mob Grinding Utils"
 	quest.723FB3B9C80DAE2B.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.19560C0939F32F58.title: "&fModern\\n&fIndustrialization"
+	image.19560C0939F32F58.title: "&eModern\\n&eIndustrialization"
 	quest.095F6555ABCD92C9.quest_subtitle: "Modern Industrialization"
 	quest.095F6555ABCD92C9.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	image.6A3C7EB685E31AA0.title: "&fOritech"
+	image.6A3C7EB685E31AA0.title: "&eOritech"
 	quest.2CD5DDD6F9D46FF5.quest_subtitle: "Oritech"
 	quest.2CD5DDD6F9D46FF5.quest_desc: ["&7Its questline: the &eOritech&7 chapter under Tech: Machines and Power."]
-	image.55C978EA13E9D143.title: "&fRFToolsBase"
+	image.55C978EA13E9D143.title: "&eRFToolsBase"
 	quest.5F304EA1B4F3E25D.quest_subtitle: "RFToolsBase"
 	quest.5F304EA1B4F3E25D.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.2866742AED5FB220.title: "&fRFToolsUtility"
+	image.2866742AED5FB220.title: "&eRFToolsUtility"
 	quest.5B304B0B836A50B6.quest_subtitle: "RFToolsUtility"
 	quest.5B304B0B836A50B6.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.6D39CF3F822D657E.title: "&fSophisticated\\n&fBackpacks"
+	image.6D39CF3F822D657E.title: "&eSophisticated\\n&eBackpacks"
 	quest.2E0C632EEA2CE751.quest_subtitle: "Sophisticated Backpacks"
-	image.03F935E4C58255E1.title: "&fSophisticated\\n&fStorage"
+	quest.2E0C632EEA2CE751.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.03F935E4C58255E1.title: "&eSophisticated\\n&eStorage"
 	quest.2F0AE2B4F2020F3C.quest_subtitle: "Sophisticated Storage"
-	image.50A9C120CBFDCCFA.title: "&fTom's\\n&fPeripherals"
+	quest.2F0AE2B4F2020F3C.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.50A9C120CBFDCCFA.title: "&eTom's\\n&ePeripherals"
 	quest.38D6B66E771417AF.quest_subtitle: "Tom's Peripherals"
 	quest.38D6B66E771417AF.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
 	image.67AB268D577FC387.title: "&fTom's Simple\\n&fStorage Mod"
 	quest.3544BF9BA4F9F600.quest_subtitle: "Tom's Simple Storage Mod"
-	image.05019F233F03B8C0.title: "&fWariumCE"
+	image.05019F233F03B8C0.title: "&eWariumCE"
 	quest.213623D5FC6693B9.quest_subtitle: "WariumCE"
 	quest.213623D5FC6693B9.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	quest.6461AC048A970924.quest_subtitle: "WariumCE"
@@ -684,20 +617,33 @@
 	quest.3C9D6B94EB0B7EE2.quest_subtitle: "WariumCE"
 	quest.3C9D6B94EB0B7EE2.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	image.2931367B47588C0B.title: "&d&lMAGIC&r &7made from Tier 3 materials"
-	image.543DEF04E6E959EF.title: "&fArs Nouveau"
+	image.1E22327048997968.title: "&fAlex's Mobs"
+	quest.60951BD6B8AB1FF3.quest_subtitle: "Alex's Mobs"
+	quest.1E5D746F75978E43.quest_subtitle: "Alex's Mobs"
+	quest.4FB53717D8867304.quest_subtitle: "Alex's Mobs"
+	image.5FFAE288BA497B78.title: "&eApotheosis"
+	quest.1AB10F47C0C5D63A.quest_subtitle: "Apotheosis"
+	quest.1AB10F47C0C5D63A.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
+	quest.5A2EFA0088CF41B1.quest_subtitle: "Apotheosis"
+	quest.5A2EFA0088CF41B1.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
+	quest.685DC30547D441CC.quest_subtitle: "Apotheosis"
+	quest.685DC30547D441CC.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
+	image.543DEF04E6E959EF.title: "&eArs Nouveau"
 	quest.5A3A25F809C5505C.quest_subtitle: "Ars Nouveau"
 	quest.5A3A25F809C5505C.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.090A17F31F97E59A.quest_subtitle: "Ars Nouveau"
 	quest.090A17F31F97E59A.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.79544539E2F537EE.quest_subtitle: "Ars Nouveau"
 	quest.79544539E2F537EE.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
-	image.6EAE3094AC414940.title: "&fAstral\\n&fSorcery"
+	image.6EAE3094AC414940.title: "&eAstral\\n&eSorcery"
 	quest.58FBEBC520DEA033.quest_subtitle: "Astral Sorcery"
 	quest.58FBEBC520DEA033.quest_desc: ["&7Its questline: the &eAstral Sorcery&7 chapter under Magic: Nature, Mana and Stars."]
-	image.7CD4F70E1164B45F.title: "&fEvilCraft"
+	image.0AAD4415ED0E13E4.title: "&fBaubley Heart\\n&fCanisters"
+	quest.742E748A0E385B13.quest_subtitle: "Baubley Heart Canisters"
+	image.7CD4F70E1164B45F.title: "&eEvilCraft"
 	quest.4F3F9783EE0FDD63.quest_subtitle: "EvilCraft"
 	quest.4F3F9783EE0FDD63.quest_desc: ["&7Its questline: the &eEvilCraft&7 chapter under Magic: Dark Arts."]
-	image.067AB5DD4834A3F7.title: "&fGoety"
+	image.067AB5DD4834A3F7.title: "&eGoety"
 	quest.4E37AAB2A6EAB6EB.quest_subtitle: "Goety"
 	quest.4E37AAB2A6EAB6EB.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
 	quest.2BF51EE801A14279.quest_subtitle: "Goety"
@@ -722,25 +668,25 @@
 	quest.30B7210C40ED0333.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
 	quest.762E77B27FD83932.quest_subtitle: "Goety"
 	quest.762E77B27FD83932.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
-	image.08C6E917BC83889A.title: "&fIron's Arms\\n&f'n Artifice"
+	image.08C6E917BC83889A.title: "&eIron's Arms\\n&e'n Artifice"
 	quest.5D2CC7BC81CFAA1C.quest_subtitle: "Iron's Arms 'n Artifice"
 	quest.5D2CC7BC81CFAA1C.quest_desc: ["&7Its questline: the &eIron's Arms 'n Artifice&7 chapter under Tech: Create and Engineering."]
-	image.5EBFF2165842F91B.title: "&fIron's Spells\\n&f'n Spellbooks"
+	image.5EBFF2165842F91B.title: "&eIron's Spells\\n&e'n Spellbooks"
 	quest.3C15DA19F8FC8452.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.3C15DA19F8FC8452.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
-	image.36A9D687361D3FEF.title: "&fMalum"
+	image.36A9D687361D3FEF.title: "&eMalum"
 	quest.1F44AB5F6F0A6F41.quest_subtitle: "Malum"
 	quest.1F44AB5F6F0A6F41.quest_desc: ["&7Its questline: the &eMalum&7 chapter under Magic: Dark Arts."]
-	image.63E791461B371552.title: "&fNeo Vitae"
+	image.63E791461B371552.title: "&eNeo Vitae"
 	quest.77D763FC8BADA9A6.quest_subtitle: "Neo Vitae"
 	quest.77D763FC8BADA9A6.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	image.66E959D261BED69D.title: "&fReliquary\\n&fReincarnations"
+	image.66E959D261BED69D.title: "&eReliquary\\n&eReincarnations"
 	quest.14198DA0452DCF4C.quest_subtitle: "Reliquary Reincarnations"
 	quest.14198DA0452DCF4C.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
-	image.7E37BFA53F1BF84B.title: "&fThaumaturge"
+	image.7E37BFA53F1BF84B.title: "&eThaumaturge"
 	quest.10BA2C7048254BAB.quest_subtitle: "Thaumaturge"
 	quest.10BA2C7048254BAB.quest_desc: ["&7Its questline: the &eThaumaturge&7 chapter under Magic: Spells and Alchemy."]
-	image.49EEB595B67B886C.title: "&fWitchery"
+	image.49EEB595B67B886C.title: "&eWitchery"
 	quest.255B5E04BE6ABED3.quest_subtitle: "Witchery"
 	quest.255B5E04BE6ABED3.quest_desc: ["&7Its questline: the &eWitchery&7 chapter under Magic: Spells and Alchemy."]
 	quest.693C64B9A66F69C0.quest_subtitle: "Witchery"
@@ -773,33 +719,33 @@
 	quest.2B35BEE28FF679B8.quest_desc: ["Starlight Infusion turns aquamarine into a resonating gem (Astral Sorcery starts at a focal point in the Veil). It is a &6Tier 4 material&r. So are Malum's soul-stained steel and hallowed gold, Neo Vitae's tabula animata and lesser spiritus gem, and Witchery's golden thread."]
 	image.457F22C69598B709.title: "&d&lMAGIC"
 	chapter.6389CBE1BCCD6D4F.title: "The Path: Tier 4, Networks and Automation"
-	chapter.6389CBE1BCCD6D4F.chapter_subtitle: ["Unlocks 28 tech and 33 magic machines."]
+	chapter.6389CBE1BCCD6D4F.chapter_subtitle: ["Unlocks 27 tech and 35 magic machines."]
 	image.0869341E2107D2FF.title: "&6&lTIER 4&r  &eNetworks and Automation"
 	quest.7CA9D2CF72D74CB4.title: "Reach Tier 4"
 	quest.7CA9D2CF72D74CB4.quest_subtitle: "Hold any Tier 4 material"
 	quest.7CA9D2CF72D74CB4.quest_desc: ["Hold any &6Tier 4 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 4 materials&r (their tooltips say so too):", "&bTech:&r Infused Alloy, Advanced Control Circuit, HDPE Sheet, Energetic Alloy Ingot, Dark Steel Ingot, Processing Unit, Logic Processor, Engineering Processor, Digital Circuit", "&dMagic:&r Resonating Gem, Tabula Animata, Lesser Spiritus Gem, Soulstained Steel Ingot, Hallowed Gold Ingot, Golden Thread", "&cExplore:&r Forgotten Ingot, Froststeel Ingot, Soul Crystal, Fiery Ingot, Carminite", "", "Under this quest, three lines lead to &6Tier 5 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 8 movement or teleport items (see their tooltips)."]
-	image.668A10B7A77B49F5.title: "&7Unlocks 28 tech and 33 magic machines."
+	image.668A10B7A77B49F5.title: "&7Unlocks 27 tech and 35 magic machines."
 	image.249BA6C509D1F148.title: "&fNew places"
 	quest.7386397DAF06FABE.title: "Enter the Pit"
 	quest.7386397DAF06FABE.quest_desc: ["Unlocked at Tier 4. Macabre's horror world of flesh and bone, where Ice and Fire's dragons nest. Craft a Sacrificial Dirk and use it until it gives you Crystalized Blood, then use the crystal to go there. The cracked crystal you get back takes you to the Overworld. Its bosses are in the Field Guide."]
 	image.4D76B2D55D320A58.title: "&b&lTECH&r &7made from Tier 4 materials"
-	image.03C18376D7748EB5.title: "&fAdvanced\\n&fPeripherals"
+	image.03C18376D7748EB5.title: "&eAdvanced\\n&ePeripherals"
 	quest.014FC60DB18CFF47.quest_subtitle: "Advanced Peripherals"
 	quest.014FC60DB18CFF47.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
-	image.200BA42FF72225FC.title: "&fApplied\\n&fEnergistics 2"
+	image.200BA42FF72225FC.title: "&eApplied\\n&eEnergistics 2"
 	quest.14CCB4A0C0263D7B.quest_subtitle: "Applied Energistics 2"
 	quest.14CCB4A0C0263D7B.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.577A28DB0148B9C2.title: "&fCC: Tweaked"
+	image.577A28DB0148B9C2.title: "&eCC: Tweaked"
 	quest.13B208D83D853841.quest_subtitle: "CC: Tweaked"
 	quest.13B208D83D853841.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
 	quest.7CB494AE7F2A1473.quest_subtitle: "CC: Tweaked"
 	quest.7CB494AE7F2A1473.quest_desc: ["&7Its questline: the &eComputerCraft&7 chapter under Tech: Create and Engineering."]
-	image.7E637EBA0646EFA4.title: "&fCreate: Enchantment\\n&fIndustry"
+	image.7E637EBA0646EFA4.title: "&eCreate: Enchantment\\n&eIndustry"
 	quest.4068BADF51F6E3D3.quest_subtitle: "Create: Enchantment Industry"
 	quest.4068BADF51F6E3D3.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
 	quest.36F8D653C09B3FDB.quest_subtitle: "Create: Enchantment Industry"
 	quest.36F8D653C09B3FDB.quest_desc: ["&7Its questline: the &eCreate&7 chapter under Tech: Create and Engineering."]
-	image.07DD61C0E501EEBA.title: "&fCyclic"
+	image.07DD61C0E501EEBA.title: "&eCyclic"
 	quest.16F503BFA512DBEE.quest_subtitle: "Cyclic"
 	quest.16F503BFA512DBEE.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
 	quest.7291976EABD67FDF.quest_subtitle: "Cyclic"
@@ -810,47 +756,46 @@
 	quest.7FFD22CEF2B278CC.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
 	quest.6966A59AB27F1B57.quest_subtitle: "Cyclic"
 	quest.6966A59AB27F1B57.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
-	image.77EE3D3F27016350.title: "&fEnder IO"
+	image.77EE3D3F27016350.title: "&eEnder IO"
 	quest.7B5B58F7BC5AFFB7.quest_subtitle: "Ender IO"
 	quest.7B5B58F7BC5AFFB7.quest_desc: ["&7Its questline: the &eEnder IO&7 chapter under Tech: Machines and Power."]
-	image.4DD94B6B632AF094.title: "&fExcessive\\n&fUtilities"
+	image.4DD94B6B632AF094.title: "&eExcessive\\n&eUtilities"
 	quest.44ADF67CE5ED536B.quest_subtitle: "Excessive Utilities"
 	quest.44ADF67CE5ED536B.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.57484661F0917B3A.quest_subtitle: "Excessive Utilities"
 	quest.57484661F0917B3A.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
-	image.6E59B0B642E800F2.title: "&fGateways\\n&fTo Eternity"
-	quest.53AE159AE2DA9835.quest_subtitle: "Gateways To Eternity"
-	quest.53AE159AE2DA9835.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.4A9A6A0945D48AC5.title: "&fHostile Neural\\n&fNetworks"
+	image.4A9A6A0945D48AC5.title: "&eHostile Neural\\n&eNetworks"
 	quest.3A52FA0462854119.quest_subtitle: "Hostile Neural Networks"
 	quest.3A52FA0462854119.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.3DECCE4C835EB0F7.quest_subtitle: "Hostile Neural Networks"
 	quest.3DECCE4C835EB0F7.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.1F935E4455137848.title: "&fIndustrial\\n&fForegoing"
+	image.1F935E4455137848.title: "&eIndustrial\\n&eForegoing"
 	quest.375E39004C558293.quest_subtitle: "Industrial Foregoing"
 	quest.375E39004C558293.quest_desc: ["&7Its questline: the &eIndustrial Foregoing&7 chapter under Tech: Machines and Power."]
-	image.74B3DB5895D7A1B2.title: "&fJust Dire\\n&fThings"
+	image.74B3DB5895D7A1B2.title: "&eJust Dire\\n&eThings"
 	quest.399E037808B98A77.quest_subtitle: "Just Dire Things"
 	quest.399E037808B98A77.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
-	image.38A5E4B778AA0FB1.title: "&fMekanism"
+	image.38A5E4B778AA0FB1.title: "&eMekanism"
 	quest.5A3F7D4F6C062252.quest_subtitle: "Mekanism"
 	quest.5A3F7D4F6C062252.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.5BD0F0F8C0DDF29B.title: "&fMob Grinding Utils"
+	image.5BD0F0F8C0DDF29B.title: "&eMob Grinding Utils"
 	quest.56031988B42DF38F.quest_subtitle: "Mob Grinding Utils"
 	quest.56031988B42DF38F.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.4C8992C98B728639.quest_subtitle: "Mob Grinding Utils"
 	quest.4C8992C98B728639.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.45D9E1173D62794D.quest_subtitle: "Mob Grinding Utils"
 	quest.45D9E1173D62794D.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.43B132195B2E5838.title: "&fRFToolsBase"
+	image.43B132195B2E5838.title: "&eRFToolsBase"
 	quest.43216F8838CF6019.quest_subtitle: "RFToolsBase"
 	quest.43216F8838CF6019.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.0D7BA5E4FBD4FB60.title: "&fSophisticated\\n&fBackpacks"
+	image.0D7BA5E4FBD4FB60.title: "&eSophisticated\\n&eBackpacks"
 	quest.6786A2C113E7E34C.quest_subtitle: "Sophisticated Backpacks"
-	image.2C2614A88A4A1CD0.title: "&fSophisticated\\n&fStorage"
+	quest.6786A2C113E7E34C.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.2C2614A88A4A1CD0.title: "&eSophisticated\\n&eStorage"
 	quest.25B259A2D3F4FB58.quest_subtitle: "Sophisticated Storage"
+	quest.25B259A2D3F4FB58.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
 	image.6532846AFF46F738.title: "&d&lMAGIC&r &7made from Tier 4 materials"
-	image.724F2E083AE8D41A.title: "&fApothic Enchanting"
+	image.724F2E083AE8D41A.title: "&eApothic Enchanting"
 	quest.5C7BE14CE7F849FE.quest_subtitle: "Apothic Enchanting"
 	quest.5C7BE14CE7F849FE.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.7886AE4157AAC481.quest_subtitle: "Apothic Enchanting"
@@ -863,27 +808,34 @@
 	quest.4FE8AD4B03FE51B7.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.293BD586D12A5EAA.quest_subtitle: "Apothic Enchanting"
 	quest.293BD586D12A5EAA.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
-	image.59466E5FEF7B64A9.title: "&fArs Nouveau"
+	image.59466E5FEF7B64A9.title: "&eArs Nouveau"
 	quest.048AD9A1B0390876.quest_subtitle: "Ars Nouveau"
 	quest.048AD9A1B0390876.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
-	image.32385CD0FC5A26AF.title: "&fArs Zero"
+	image.32385CD0FC5A26AF.title: "&eArs Zero"
 	quest.3F408010E12F1DC9.quest_subtitle: "Ars Zero"
+	quest.3F408010E12F1DC9.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.34D5FDAD15F5E95F.quest_subtitle: "Ars Zero"
-	image.5133B707F01178AF.title: "&fElementalCraft"
+	quest.34D5FDAD15F5E95F.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
+	image.5F74CD06E7B72BC3.title: "&fBaubley Heart\\n&fCanisters"
+	quest.69E33772CA998D32.quest_subtitle: "Baubley Heart Canisters"
+	image.5133B707F01178AF.title: "&eElementalCraft"
 	quest.3B1982B2779E1853.quest_subtitle: "ElementalCraft"
 	quest.3B1982B2779E1853.quest_desc: ["&7Its questline: the &eElementalCraft&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.68E1EC5FD4A4F6C6.quest_subtitle: "ElementalCraft"
 	quest.68E1EC5FD4A4F6C6.quest_desc: ["&7Its questline: the &eElementalCraft&7 chapter under Magic: Nature, Mana and Stars."]
-	image.785F69B7D5D1DEFB.title: "&fEvilCraft"
+	image.785F69B7D5D1DEFB.title: "&eEvilCraft"
 	quest.5CFC029534E3D447.quest_subtitle: "EvilCraft"
 	quest.5CFC029534E3D447.quest_desc: ["&7Its questline: the &eEvilCraft&7 chapter under Magic: Dark Arts."]
-	image.00D88D853A64EF35.title: "&fIron's Spells\\n&f'n Spellbooks"
+	image.6E59B0B642E800F2.title: "&eGateways\\n&eTo Eternity"
+	quest.53AE159AE2DA9835.quest_subtitle: "Gateways To Eternity"
+	quest.53AE159AE2DA9835.quest_desc: ["&7Its questline: the &eMob Farming&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.00D88D853A64EF35.title: "&eIron's Spells\\n&e'n Spellbooks"
 	quest.165F43C39011D70F.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.165F43C39011D70F.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
-	image.6407A6119CA3DD81.title: "&fNeo Vitae"
+	image.6407A6119CA3DD81.title: "&eNeo Vitae"
 	quest.0C4A2BC0225EA5CE.quest_subtitle: "Neo Vitae"
 	quest.0C4A2BC0225EA5CE.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	image.376388B1E8155A67.title: "&fReliquary Reincarnations"
+	image.376388B1E8155A67.title: "&eReliquary Reincarnations"
 	quest.303961AE8994F1D7.quest_subtitle: "Reliquary Reincarnations"
 	quest.303961AE8994F1D7.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
 	quest.7B90A4D3C203A778.quest_subtitle: "Reliquary Reincarnations"
@@ -908,17 +860,17 @@
 	quest.11BFB2FEC7D67A18.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
 	quest.50955E9E04BD189E.quest_subtitle: "Reliquary Reincarnations"
 	quest.50955E9E04BD189E.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
-	image.015831CF9406645E.title: "&fThaumaturge"
+	image.015831CF9406645E.title: "&eThaumaturge"
 	quest.482FB74CC452EF7D.quest_subtitle: "Thaumaturge"
 	quest.482FB74CC452EF7D.quest_desc: ["&7Its questline: the &eThaumaturge&7 chapter under Magic: Spells and Alchemy."]
-	image.53B137A418B35270.title: "&fTheurgy"
+	image.53B137A418B35270.title: "&eTheurgy"
 	quest.6017809BB6AAAA0B.quest_subtitle: "Theurgy"
 	quest.6017809BB6AAAA0B.quest_desc: ["&7Its questline: the &eTheurgy&7 chapter under Magic: Spells and Alchemy."]
 	quest.530CB28A1BE861CD.quest_subtitle: "Theurgy"
 	quest.530CB28A1BE861CD.quest_desc: ["&7Its questline: the &eTheurgy&7 chapter under Magic: Spells and Alchemy."]
 	quest.63530C03D0651369.quest_subtitle: "Theurgy"
 	quest.63530C03D0651369.quest_desc: ["&7Its questline: the &eTheurgy&7 chapter under Magic: Spells and Alchemy."]
-	image.2E172B198B05FEBB.title: "&fWitchery"
+	image.2E172B198B05FEBB.title: "&eWitchery"
 	quest.66E66463EC2713AB.quest_subtitle: "Witchery"
 	quest.66E66463EC2713AB.quest_desc: ["&7Its questline: the &eWitchery&7 chapter under Magic: Spells and Alchemy."]
 	quest.0A7FD88D08758A51.quest_desc: ["MI's next circuit board: a digital circuit board, platinum plates, cadmium batteries, annealed copper cable, HDPE sheets and PVC in the Assembler. It becomes a processing unit, a Tier 5 material.", "", "&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
@@ -943,45 +895,42 @@
 	quest.6C70AA2063B94946.quest_desc: ["The Gaia Guardian drops Gaia Spirits. A Gaia Spirit is a &6Tier 5 material&r. So are EvilCraft's corrupted tear, ElementalCraft's swift alloy, drenched iron and springaline, and Theurgy's mercury shard."]
 	image.2D36ECFB7AA5A816.title: "&d&lMAGIC"
 	chapter.518982FE68B1D558.title: "The Path: Tier 5, Nuclear"
-	chapter.518982FE68B1D558.chapter_subtitle: ["Unlocks 40 tech and 12 magic machines."]
+	chapter.518982FE68B1D558.chapter_subtitle: ["Unlocks 39 tech and 14 magic machines."]
 	image.5220A1FD3105E59D.title: "&6&lTIER 5&r  &eNuclear"
 	quest.71F00B0E1D9AA8CE.title: "Reach Tier 5"
 	quest.71F00B0E1D9AA8CE.quest_subtitle: "Hold any Tier 5 material"
 	quest.71F00B0E1D9AA8CE.quest_desc: ["Hold any &6Tier 5 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 5 materials&r (their tooltips say so too):", "&bTech:&r Quantum Alloy, Quantum Processor, Singularity, Pink Slime Ingot, Simple Machine Frame, Logic Director, Processing Unit", "&dMagic:&r Gaia Spirit, Corrupted Tear, Swift Alloy Ingot, Drenched Iron Ingot, Springaline Shard, Mercury Shard", "&cExplore:&r Dragon Scales (any dragon), Pit Boss Heart (any Macabre Pit boss)", "", "Under this quest, three lines lead to &6Tier 6 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 13 movement or teleport items (see their tooltips)."]
-	image.61EEA56C943B64AC.title: "&7Unlocks 40 tech and 12 magic machines."
+	image.61EEA56C943B64AC.title: "&7Unlocks 39 tech and 14 magic machines."
 	image.2E561CFA56719CAE.title: "&fNew places"
 	quest.1AB88586A096AA61.title: "Enter the Wasteland"
 	quest.1AB88586A096AA61.quest_desc: ["Unlocked at Tier 5. NuclearCraft's irradiated world and its ghoul boss."]
 	quest.11CA2C315AB1997A.title: "Land on the Mun"
 	quest.11CA2C315AB1997A.quest_desc: ["Unlocked at Tier 5. Put NTM Space's Orbital Station Computer and a Mun planet drive (written by the Stardar, then processed) on an Aeronautics ship and climb past Y=900: the whole ship goes. The Mun and Minmus open at Tier 5, Duna, Ike and Moho at Tier 6, the rest at Tier 7. First team to land wins bragging rights."]
 	image.73EC0CC6C824A111.title: "&b&lTECH&r &7made from Tier 5 materials"
-	image.480CDEC164ABE0C5.title: "&fAlex's Caves"
+	image.480CDEC164ABE0C5.title: "&eAlex's Caves"
 	quest.14584FD94D3B28E9.quest_subtitle: "Alex's Caves"
 	quest.14584FD94D3B28E9.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
-	image.20408AA90FAE208F.title: "&fApotheosis"
-	quest.16871C4D26263C34.quest_subtitle: "Apotheosis"
-	quest.16871C4D26263C34.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
-	image.00BBF6333D6CAC4A.title: "&fApplied\\n&fEnergistics 2"
+	image.00BBF6333D6CAC4A.title: "&eApplied\\n&eEnergistics 2"
 	quest.2FFFE7F897DB948B.quest_subtitle: "Applied Energistics 2"
 	quest.2FFFE7F897DB948B.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.62F38A8B7E7AD184.quest_subtitle: "Applied Energistics 2"
 	quest.62F38A8B7E7AD184.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.543430E5AAC454AA.quest_subtitle: "Applied Energistics 2"
 	quest.543430E5AAC454AA.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.62CB7B675EF18433.title: "&fEvolved Mekanism"
+	image.62CB7B675EF18433.title: "&eEvolved Mekanism"
 	quest.0BB08F8A1DF12554.quest_subtitle: "Evolved Mekanism"
 	quest.0BB08F8A1DF12554.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.4815A7813982C1BE.quest_subtitle: "Evolved Mekanism"
 	quest.4815A7813982C1BE.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.543920D84E211AEA.quest_subtitle: "Evolved Mekanism"
 	quest.543920D84E211AEA.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.6A22D0630FB5727A.title: "&fExtended\\n&fCrafting"
+	image.6A22D0630FB5727A.title: "&eExtended\\n&eCrafting"
 	quest.3AEF85413A2DDC0A.quest_subtitle: "Extended Crafting"
 	quest.3AEF85413A2DDC0A.quest_desc: ["&7Its questline: the &eExtended Crafting&7 chapter under Tech: Nuclear and Endgame."]
-	image.62373E4DE17D9E89.title: "&fImmersive\\n&fTechnology"
+	image.62373E4DE17D9E89.title: "&eImmersive\\n&eTechnology"
 	quest.168E72BF195FB805.quest_subtitle: "Immersive Technology"
 	quest.168E72BF195FB805.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
-	image.66407840AE24BD12.title: "&fIndustrial Foregoing"
+	image.66407840AE24BD12.title: "&eIndustrial Foregoing"
 	quest.1CB06C7B941B7E8C.quest_subtitle: "Industrial Foregoing"
 	quest.1CB06C7B941B7E8C.quest_desc: ["&7Its questline: the &eIndustrial Foregoing&7 chapter under Tech: Machines and Power."]
 	quest.46A9719CC79C01B0.quest_subtitle: "Industrial Foregoing"
@@ -996,80 +945,88 @@
 	quest.60DD51E64CC35DF2.quest_subtitle: "Inventory Pets"
 	quest.560188E3F459DA13.quest_subtitle: "Inventory Pets"
 	quest.1142FB496D5ECD2F.quest_subtitle: "Inventory Pets"
-	image.42F216C0F4F03CDE.title: "&fMekanism"
+	image.42F216C0F4F03CDE.title: "&eMekanism"
 	quest.00E3438205914910.quest_subtitle: "Mekanism"
 	quest.00E3438205914910.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.4E35F25B0A734029.quest_subtitle: "Mekanism"
 	quest.4E35F25B0A734029.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.30219859A151B815.title: "&fMekanism:\\n&fGenerators"
+	image.30219859A151B815.title: "&eMekanism:\\n&eGenerators"
 	quest.6F9D4B4B7C994FBE.quest_subtitle: "Mekanism: Generators"
 	quest.6F9D4B4B7C994FBE.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.315FB51D0F1EB1B3.quest_subtitle: "Mekanism: Generators"
 	quest.315FB51D0F1EB1B3.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.0C2DE8488ABE5FDF.title: "&fModern\\n&fIndustrialization"
+	image.0C2DE8488ABE5FDF.title: "&eModern\\n&eIndustrialization"
 	quest.193F7F09A3A0FD83.quest_subtitle: "Modern Industrialization"
 	quest.193F7F09A3A0FD83.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.7F0008198248EF66.quest_subtitle: "Modern Industrialization"
 	quest.7F0008198248EF66.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	image.46C40996FC5E0BF9.title: "&fNTM -\\n&fContinuum"
+	image.46C40996FC5E0BF9.title: "&eNTM -\\n&eContinuum"
 	quest.6774AA8BD2A10966.quest_subtitle: "NTM - Continuum"
 	quest.6774AA8BD2A10966.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
 	quest.1928D9E2ADE95DD0.quest_subtitle: "NTM - Continuum"
 	quest.1928D9E2ADE95DD0.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
-	image.2E02F513473AEE8F.title: "&fNuclearCraft:\\n&fNeoteric"
+	image.2E02F513473AEE8F.title: "&eNuclearCraft:\\n&eNeoteric"
 	quest.7E017316ED1FBD8D.quest_subtitle: "NuclearCraft: Neoteric"
 	quest.7E017316ED1FBD8D.quest_desc: ["&7Its questline: the &eNuclearCraft&7 chapter under Tech: Nuclear and Endgame."]
 	quest.09D0C9C39702B380.quest_subtitle: "NuclearCraft: Neoteric"
 	quest.09D0C9C39702B380.quest_desc: ["&7Its questline: the &eNuclearCraft&7 chapter under Tech: Nuclear and Endgame."]
-	image.32BC6444150387C0.title: "&fOritech"
+	image.32BC6444150387C0.title: "&eOritech"
 	quest.505658A32AD999C2.quest_subtitle: "Oritech"
 	quest.505658A32AD999C2.quest_desc: ["&7Its questline: the &eOritech&7 chapter under Tech: Machines and Power."]
 	quest.37BCB4A7BC3EE7B1.quest_subtitle: "Oritech"
 	quest.37BCB4A7BC3EE7B1.quest_desc: ["&7Its questline: the &eOritech&7 chapter under Tech: Machines and Power."]
-	image.42215C58B1E4C83C.title: "&fRFToolsUtility"
+	image.42215C58B1E4C83C.title: "&eRFToolsUtility"
 	quest.1AFB00BF985177E5.quest_subtitle: "RFToolsUtility"
 	quest.1AFB00BF985177E5.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.0932EC70EEA51C62.quest_subtitle: "RFToolsUtility"
 	quest.0932EC70EEA51C62.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.4C3A978CCF09DDAE.quest_subtitle: "RFToolsUtility"
 	quest.4C3A978CCF09DDAE.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.0593A7A1B54577DB.title: "&fSophisticated\\n&fBackpacks"
+	image.0593A7A1B54577DB.title: "&eSophisticated\\n&eBackpacks"
 	quest.1657D161769F43BC.quest_subtitle: "Sophisticated Backpacks"
-	image.742C946873F1F21E.title: "&fSophisticated\\n&fStorage"
+	quest.1657D161769F43BC.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.742C946873F1F21E.title: "&eSophisticated\\n&eStorage"
 	quest.16AF9D7866F2EFF4.quest_subtitle: "Sophisticated Storage"
-	image.7B92B3F43C6205AD.title: "&fWariumCE"
+	quest.16AF9D7866F2EFF4.quest_desc: ["&7Its questline: the &eSophisticated Storage and Backpacks&7 chapter under Tech: Storage, Mining and Mobs."]
+	image.7B92B3F43C6205AD.title: "&eWariumCE"
 	quest.30DA49ED8CA13C86.quest_subtitle: "WariumCE"
 	quest.30DA49ED8CA13C86.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	quest.4CF90D9AFEF7054D.quest_subtitle: "WariumCE"
 	quest.4CF90D9AFEF7054D.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	image.63AEDB176184E521.title: "&d&lMAGIC&r &7made from Tier 5 materials"
-	image.7652964E8364F845.title: "&fApothic\\n&fEnchanting"
+	image.20408AA90FAE208F.title: "&eApotheosis"
+	quest.16871C4D26263C34.quest_subtitle: "Apotheosis"
+	quest.16871C4D26263C34.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
+	image.7652964E8364F845.title: "&eApothic\\n&eEnchanting"
 	quest.640DCD494F7C0E50.quest_subtitle: "Apothic Enchanting"
 	quest.640DCD494F7C0E50.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.5A83E7E3482D2F18.quest_subtitle: "Apothic Enchanting"
 	quest.5A83E7E3482D2F18.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
-	image.015E8F0732657076.title: "&fEnigmaticLegacy+"
+	image.7D14F135364787DD.title: "&fBaubley Heart\\n&fCanisters"
+	quest.4C77E097FD0488A6.quest_subtitle: "Baubley Heart Canisters"
+	image.015E8F0732657076.title: "&eEnigmaticLegacy+"
 	quest.04DFF7921E0D19D2.quest_subtitle: "EnigmaticLegacy+"
-	image.6CC3FEDCF694FA39.title: "&fEvilCraft"
+	quest.04DFF7921E0D19D2.quest_desc: ["&7Its questline: the &eEnigmatic Legacy+&7 chapter under Magic: Spells and Alchemy."]
+	image.6CC3FEDCF694FA39.title: "&eEvilCraft"
 	quest.0B7D82157547BEF1.quest_subtitle: "EvilCraft"
 	quest.0B7D82157547BEF1.quest_desc: ["&7Its questline: the &eEvilCraft&7 chapter under Magic: Dark Arts."]
-	image.608B5AC0550BBB5C.title: "&fIron's Arms\\n&f'n Artifice"
+	image.608B5AC0550BBB5C.title: "&eIron's Arms\\n&e'n Artifice"
 	quest.354643D6B39D7C10.quest_subtitle: "Iron's Arms 'n Artifice"
 	quest.354643D6B39D7C10.quest_desc: ["&7Its questline: the &eIron's Arms 'n Artifice&7 chapter under Tech: Create and Engineering."]
-	image.00255B7C061142AC.title: "&fIron's Gems\\n&f'n Jewelry"
+	image.00255B7C061142AC.title: "&eIron's Gems\\n&e'n Jewelry"
 	quest.7F4A779B34552D7E.quest_subtitle: "Iron's Gems 'n Jewelry"
 	quest.7F4A779B34552D7E.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
-	image.215D304087D930E0.title: "&fMahou Tsukai"
+	image.215D304087D930E0.title: "&eMahou Tsukai"
 	quest.3F8C897CC405DD3F.quest_subtitle: "Mahou Tsukai"
 	quest.3F8C897CC405DD3F.quest_desc: ["&7Its questline: the &eMahou Tsukai&7 chapter under Magic: Spells and Alchemy."]
 	quest.0C68AE2BB94B39B2.quest_subtitle: "Mahou Tsukai"
 	quest.0C68AE2BB94B39B2.quest_desc: ["&7Its questline: the &eMahou Tsukai&7 chapter under Magic: Spells and Alchemy."]
-	image.58577245F6CF8E62.title: "&fNeo Vitae"
+	image.58577245F6CF8E62.title: "&eNeo Vitae"
 	quest.0163C0C6BC04B0F8.quest_subtitle: "Neo Vitae"
 	quest.0163C0C6BC04B0F8.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
 	quest.0B6F345D27A67070.quest_subtitle: "Neo Vitae"
 	quest.0B6F345D27A67070.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
-	image.1C58801AB1B524E1.title: "&fReliquary\\n&fReincarnations"
+	image.1C58801AB1B524E1.title: "&eReliquary\\n&eReincarnations"
 	quest.1357C0A20FCA9301.quest_subtitle: "Reliquary Reincarnations"
 	quest.1357C0A20FCA9301.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
 	quest.1934C198A406F40E.quest_subtitle: "Modern Industrialization"
@@ -1101,18 +1058,18 @@
 	quest.59D103E71303195B.title: "Enter the Outer Lands"
 	quest.59D103E71303195B.quest_desc: ["Unlocked at Tier 6. Thaumaturge's eldritch labyrinth, reached through an eldritch obelisk. The obelisks stand in the Veil: in its degraded swamp (Tier 6), and in the tainted lands, eerie and magical forest (Tier 7-8, more dangerous). See the Thaumaturge chapter for the way in."]
 	image.01A57C1C826BF4CC.title: "&b&lTECH&r &7made from Tier 6 materials"
-	image.6B46A11EE399AB3F.title: "&fApplied\\n&fEnergistics 2"
+	image.6B46A11EE399AB3F.title: "&eApplied\\n&eEnergistics 2"
 	quest.15DFCE431B0FDF60.quest_subtitle: "Applied Energistics 2"
 	quest.15DFCE431B0FDF60.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.7584822B1426D434.quest_subtitle: "Applied Energistics 2"
 	quest.7584822B1426D434.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.4247B8F7F59973E5.title: "&fEvolved\\n&fMekanism"
+	image.4247B8F7F59973E5.title: "&eEvolved\\n&eMekanism"
 	quest.6F3409A0043E8774.quest_subtitle: "Evolved Mekanism"
 	quest.6F3409A0043E8774.quest_desc: ["Made here from Tier 6 materials, and itself a &6Tier 7 material&r: holding one unlocks Tier 7.", "", "&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.444A73001F30F72D.title: "&fIndustrial\\n&fForegoing"
+	image.444A73001F30F72D.title: "&eIndustrial\\n&eForegoing"
 	quest.2F0BBD963DA7FBE2.quest_subtitle: "Industrial Foregoing"
 	quest.2F0BBD963DA7FBE2.quest_desc: ["&7Its questline: the &eIndustrial Foregoing&7 chapter under Tech: Machines and Power."]
-	image.325368BD29A47F7A.title: "&fMekanism"
+	image.325368BD29A47F7A.title: "&eMekanism"
 	quest.2B42A12EB7185E91.quest_subtitle: "Mekanism"
 	quest.2B42A12EB7185E91.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.52D20DBA674BB487.quest_subtitle: "Mekanism"
@@ -1129,15 +1086,15 @@
 	quest.045952FD4C8068E2.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.001F58993F0F6267.quest_subtitle: "Mekanism"
 	quest.001F58993F0F6267.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.24C4A9DCBD25992E.title: "&fNTM -\\n&fContinuum"
+	image.24C4A9DCBD25992E.title: "&eNTM -\\n&eContinuum"
 	quest.5EE2FDE2DB4171AF.quest_subtitle: "NTM - Continuum"
 	quest.5EE2FDE2DB4171AF.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
-	image.496D1D6BA10A7C5C.title: "&fNuclearCraft:\\n&fNeoteric"
+	image.496D1D6BA10A7C5C.title: "&eNuclearCraft:\\n&eNeoteric"
 	quest.3954D93F23D39C09.quest_subtitle: "NuclearCraft: Neoteric"
 	quest.3954D93F23D39C09.quest_desc: ["&7Its questline: the &eNuclearCraft&7 chapter under Tech: Nuclear and Endgame."]
 	quest.0AF36311FA09E2B9.quest_subtitle: "NuclearCraft: Neoteric"
 	quest.0AF36311FA09E2B9.quest_desc: ["&7Its questline: the &eNuclearCraft&7 chapter under Tech: Nuclear and Endgame."]
-	image.4C63F58FE33ADAB5.title: "&fWariumCE"
+	image.4C63F58FE33ADAB5.title: "&eWariumCE"
 	quest.535218609FEC0FA6.quest_subtitle: "WariumCE"
 	quest.535218609FEC0FA6.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	quest.3B04E254F509A014.quest_subtitle: "WariumCE"
@@ -1145,12 +1102,13 @@
 	quest.05E38155E04256A6.quest_subtitle: "WariumCE"
 	quest.05E38155E04256A6.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	image.06ED0754156662B9.title: "&d&lMAGIC&r &7made from Tier 6 materials"
-	image.5A21F0C17F2DC41A.title: "&fApothic\\n&fEnchanting"
+	image.5A21F0C17F2DC41A.title: "&eApothic\\n&eEnchanting"
 	quest.17A04ED1058B25E5.quest_subtitle: "Apothic Enchanting"
 	quest.17A04ED1058B25E5.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
-	image.54C02229492584FC.title: "&fArs Additions"
+	image.54C02229492584FC.title: "&eArs Additions"
 	quest.06793FF85096959A.quest_subtitle: "Ars Additions"
-	image.35EB569F6DC1AB84.title: "&fNeo Vitae"
+	quest.06793FF85096959A.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
+	image.35EB569F6DC1AB84.title: "&eNeo Vitae"
 	quest.0E9C96CDC5ED89B5.quest_subtitle: "Neo Vitae"
 	quest.0E9C96CDC5ED89B5.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
 	quest.3FBEFA3A1B7CB073.quest_subtitle: "Neo Vitae"
@@ -1172,7 +1130,7 @@
 	quest.72D286FE9060DEB1.quest_subtitle: "Neo Vitae"
 	quest.72D286FE9060DEB1.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
 	quest.13850D052F4917EA.quest_desc: ["Five of these go into MI's Fusion Reactor at Tier 7.", "", "&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	quest.44B866CB8AB7DE91.quest_desc: ["Create Propulsion: steerable ion thrust, the strongest ship engine. Built on the ion thruster."]
+	quest.44B866CB8AB7DE91.quest_desc: ["Create Propulsion: steerable ion thrust, the strongest ship engine. Built on the ion thruster.", "", "&7Its questline: the &eSmall Create Addons&7 chapter under Tech: Create and Engineering."]
 	quest.0BC1F0DFF48096AA.title: "Tech route"
 	quest.0BC1F0DFF48096AA.quest_desc: ["Alloy tough alloy dust with hard carbon dust in NuclearCraft's Alloy Furnace. Extreme alloy is a &6Tier 7 material&r. So are thermoconducting alloy (extreme alloy and boron arsenide), NuclearCraft's basic processor, Evolved Mekanism's quantum control circuit and MI's quantum circuit (its board takes NuclearCraft's advanced plates)."]
 	image.5A066CBB1D51E251.title: "&b&lTECH"
@@ -1196,59 +1154,59 @@
 	quest.6F0530C76D61AAF0.quest_desc: ["Hold any &6Tier 7 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 7 materials&r (their tooltips say so too):", "&bTech:&r Extreme Ingot, Thermoconducting Ingot, Quantum Control Circuit, Basic Processor, Quantum Circuit", "&dMagic:&r Golem Steel Ingot, Aethersent Ingot, Thermal Springstone, Starcore, Tenacious Petal", "&cExplore:&r Raw Australium", "", "Under this quest, three lines lead to &6Tier 8 materials&r: &btech&r, &cexplore&r and &dmagic&r. Any one reaches Tier 8; the capstone needs the end of all three.", "", "Also unlocked: 13 movement or teleport items (see their tooltips).", "", "Also unlocked: 17 nuclear explosives (see their tooltips)."]
 	image.548A0CB2D8F7393F.title: "&7Unlocks 43 tech and 5 magic machines."
 	image.06D7F2246FD1D241.title: "&b&lTECH&r &7made from Tier 7 materials"
-	image.445ED328FC7A4CF0.title: "&fAlchemistry"
+	image.445ED328FC7A4CF0.title: "&eAlchemistry"
 	quest.3E4902A5FD9322B9.quest_subtitle: "Alchemistry"
 	quest.3E4902A5FD9322B9.quest_desc: ["&7Its questline: the &eAlchemistry&7 chapter under Tech: Nuclear and Endgame."]
 	quest.092175A476F4A6FA.quest_subtitle: "Alchemistry"
 	quest.092175A476F4A6FA.quest_desc: ["&7Its questline: the &eAlchemistry&7 chapter under Tech: Nuclear and Endgame."]
-	image.402D3E47FDD564F1.title: "&fCyclic"
+	image.402D3E47FDD564F1.title: "&eCyclic"
 	quest.510693B44F103C82.quest_subtitle: "Cyclic"
 	quest.510693B44F103C82.quest_desc: ["&7Its questline: the &eCyclic&7 chapter under Tech: Machines and Power."]
-	image.6EC338A9D6D37887.title: "&fDraconic\\n&fEvolution"
+	image.6EC338A9D6D37887.title: "&eDraconic\\n&eEvolution"
 	quest.1219F8A0DCA1FAF8.quest_subtitle: "Draconic Evolution"
 	quest.1219F8A0DCA1FAF8.quest_desc: ["&7Its questline: the &eDraconic Evolution&7 chapter under Tech: Nuclear and Endgame."]
-	image.5F6BA44B195C1035.title: "&fEnvironmental\\n&fLunar Tech"
+	image.5F6BA44B195C1035.title: "&eEnvironmental\\n&eLunar Tech"
 	quest.7652931ADE99E553.quest_subtitle: "Environmental Lunar Tech"
 	quest.7652931ADE99E553.quest_desc: ["&7Its questline: the &eLunar Arrays&7 chapter under Tech: Nuclear and Endgame."]
-	image.5EA43EA4D2B19EED.title: "&fEnvironmental\\n&fTech"
+	image.5EA43EA4D2B19EED.title: "&eEnvironmental\\n&eTech"
 	quest.49EA4E99BDE9C60B.quest_subtitle: "Environmental Tech"
 	quest.49EA4E99BDE9C60B.quest_desc: ["&7Its questline: the &eEnviroTech&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.3BB350FFF0F39F34.title: "&fEvolved\\n&fMekanism"
+	image.3BB350FFF0F39F34.title: "&eEvolved\\n&eMekanism"
 	quest.7CCAFD93E8BBA0A5.quest_subtitle: "Evolved Mekanism"
 	quest.7CCAFD93E8BBA0A5.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.11A2E8DB0E468485.quest_subtitle: "Evolved Mekanism"
 	quest.11A2E8DB0E468485.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.52B49A8C86363E94.title: "&fExcessive\\n&fUtilities"
+	image.52B49A8C86363E94.title: "&eExcessive\\n&eUtilities"
 	quest.5890340C6E068E2B.quest_subtitle: "Excessive Utilities"
 	quest.5890340C6E068E2B.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
 	quest.49CE4F892FCEE000.quest_subtitle: "Excessive Utilities"
 	quest.49CE4F892FCEE000.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
-	image.332D179170069058.title: "&fIndustrialization\\n&fOverdrive"
+	image.332D179170069058.title: "&eIndustrialization\\n&eOverdrive"
 	quest.7A300D489E31A6D3.quest_subtitle: "Industrialization Overdrive"
 	quest.7A300D489E31A6D3.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	image.0CC13E83A686B6BE.title: "&fInventory Pets"
 	quest.3B3CB7A4267EF4DC.quest_subtitle: "Inventory Pets"
 	quest.26E53C92BABA683A.quest_subtitle: "Inventory Pets"
 	quest.012098C9F8993406.quest_subtitle: "Inventory Pets"
-	image.2F021AEC0D1DCC8C.title: "&fMekanism"
+	image.2F021AEC0D1DCC8C.title: "&eMekanism"
 	quest.3B2B175DF7C627E3.quest_subtitle: "Mekanism"
 	quest.3B2B175DF7C627E3.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.18FA41EC53C8E7F1.quest_subtitle: "Mekanism"
 	quest.18FA41EC53C8E7F1.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.30CA2C5CC30CC258.title: "&fMekanism:\\n&fGenerators"
+	image.30CA2C5CC30CC258.title: "&eMekanism:\\n&eGenerators"
 	quest.4423B8C4E00EB7C5.quest_subtitle: "Mekanism: Generators"
 	quest.4423B8C4E00EB7C5.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.2B88E1E4457F9947.title: "&fModern\\n&fIndustrialization"
+	image.2B88E1E4457F9947.title: "&eModern\\n&eIndustrialization"
 	quest.2463DE35F116A00E.quest_subtitle: "Modern Industrialization"
 	quest.2463DE35F116A00E.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.1A4BE3C486E7342E.quest_subtitle: "Modern Industrialization"
 	quest.1A4BE3C486E7342E.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	image.00AF4CC6618D96F3.title: "&fModular Force\\n&fField System"
+	image.00AF4CC6618D96F3.title: "&eModular Force\\n&eField System"
 	quest.40018F927BF178F6.quest_subtitle: "Modular Force Field System"
 	quest.40018F927BF178F6.quest_desc: ["&7Its questline: the &eModular Force Field System&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.56BE61ABA3281613.quest_subtitle: "Modular Force Field System"
 	quest.56BE61ABA3281613.quest_desc: ["&7Its questline: the &eModular Force Field System&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.3FEC0A1DA1158538.title: "&fNTM - Continuum"
+	image.3FEC0A1DA1158538.title: "&eNTM - Continuum"
 	quest.05E45150AAFA3435.quest_subtitle: "NTM - Continuum"
 	quest.05E45150AAFA3435.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
 	quest.5E3788AFEA433414.quest_subtitle: "NTM - Continuum"
@@ -1265,12 +1223,12 @@
 	quest.735DEFDF02FEA96D.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
 	quest.044A35D26F0F14E8.quest_subtitle: "NTM - Continuum"
 	quest.044A35D26F0F14E8.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
-	image.2901A46F1E55B440.title: "&fNTM: Space"
+	image.2901A46F1E55B440.title: "&eNTM: Space"
 	quest.5BBC6B58FBA7492E.quest_subtitle: "NTM: Space"
 	quest.5BBC6B58FBA7492E.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
 	quest.7C8C1767A7171DAC.quest_subtitle: "NTM: Space"
 	quest.7C8C1767A7171DAC.quest_desc: ["&7Its questline: the &eHBM's Nuclear Tech&7 chapter under Tech: Nuclear and Endgame."]
-	image.73246BB06D1980F5.title: "&fNuclearCraft: Neoteric"
+	image.73246BB06D1980F5.title: "&eNuclearCraft: Neoteric"
 	quest.53228BC9FB2D0DE5.quest_subtitle: "NuclearCraft: Neoteric"
 	quest.53228BC9FB2D0DE5.quest_desc: ["&7Its questline: the &eNuclearCraft&7 chapter under Tech: Nuclear and Endgame."]
 	quest.2AC309F34E85FDAA.quest_subtitle: "NuclearCraft: Neoteric"
@@ -1279,32 +1237,33 @@
 	quest.7098BB96E2953818.quest_desc: ["&7Its questline: the &eNuclearCraft&7 chapter under Tech: Nuclear and Endgame."]
 	quest.208B34C0D7440546.quest_subtitle: "NuclearCraft: Neoteric"
 	quest.208B34C0D7440546.quest_desc: ["&7Its questline: the &eNuclearCraft&7 chapter under Tech: Nuclear and Endgame."]
-	image.5B1D21E5AB8528FE.title: "&fOritech"
+	image.5B1D21E5AB8528FE.title: "&eOritech"
 	quest.60E974DAF8535174.quest_subtitle: "Oritech"
 	quest.60E974DAF8535174.quest_desc: ["&7Its questline: the &eOritech&7 chapter under Tech: Machines and Power."]
-	image.309CF7884E4EC683.title: "&fQuarryPlus"
+	image.309CF7884E4EC683.title: "&eQuarryPlus"
 	quest.05338DD29446A3CE.quest_subtitle: "QuarryPlus"
 	quest.05338DD29446A3CE.quest_desc: ["&7Its questline: the &eQuarryPlus&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.462B44C07D69E49C.quest_subtitle: "QuarryPlus"
 	quest.462B44C07D69E49C.quest_desc: ["&7Its questline: the &eQuarryPlus&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.67A189EA3CADB6AF.title: "&fRFToolsDimensions"
+	image.67A189EA3CADB6AF.title: "&eRFToolsDimensions"
 	quest.2038D25779F42880.quest_subtitle: "RFToolsDimensions"
 	quest.2038D25779F42880.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.61E8213267B66EF8.title: "&fWariumCE"
+	image.61E8213267B66EF8.title: "&eWariumCE"
 	quest.4AB2B3DEEF89728B.quest_subtitle: "WariumCE"
 	quest.4AB2B3DEEF89728B.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	quest.35D488FEBA88EC23.quest_subtitle: "WariumCE"
 	quest.35D488FEBA88EC23.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	image.5D8793F1518EC223.title: "&d&lMAGIC&r &7made from Tier 7 materials"
-	image.143CA5944249151E.title: "&fAdams\\n&fArs Plus"
+	image.143CA5944249151E.title: "&eAdams\\n&eArs Plus"
 	quest.2990542F5FB4C3AE.quest_subtitle: "Adams Ars Plus"
-	image.2C2A0437A21C148A.title: "&fElementalCraft"
+	quest.2990542F5FB4C3AE.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
+	image.2C2A0437A21C148A.title: "&eElementalCraft"
 	quest.0786574E6DB9AC69.quest_subtitle: "ElementalCraft"
 	quest.0786574E6DB9AC69.quest_desc: ["&7Its questline: the &eElementalCraft&7 chapter under Magic: Nature, Mana and Stars."]
-	image.5F57EB61FB075192.title: "&fEvilCraft"
+	image.5F57EB61FB075192.title: "&eEvilCraft"
 	quest.094E52200C2480BE.quest_subtitle: "EvilCraft"
 	quest.094E52200C2480BE.quest_desc: ["&7Its questline: the &eEvilCraft&7 chapter under Magic: Dark Arts."]
-	image.2B3F3C88EA9815D4.title: "&fForbidden\\n&fArcanus"
+	image.2B3F3C88EA9815D4.title: "&eForbidden\\n&eArcanus"
 	quest.4846FA0E8C132EA5.quest_subtitle: "Forbidden Arcanus"
 	quest.4846FA0E8C132EA5.quest_desc: ["&7Its questline: the &eForbidden Arcanus&7 chapter under Magic: Dark Arts."]
 	quest.534BBEB05B903B17.quest_subtitle: "Modern Industrialization"
@@ -1347,7 +1306,7 @@
 	quest.27E33E616714AC86.quest_subtitle: "Inventory Pets"
 	quest.2C89002DEF393E8C.quest_subtitle: "Inventory Pets"
 	quest.62F659B9162FBC2E.quest_subtitle: "Inventory Pets"
-	image.6ACD939D3AA199F2.title: "&fModern\\n&fIndustrialization"
+	image.6ACD939D3AA199F2.title: "&eModern\\n&eIndustrialization"
 	quest.1A61D547AB262BCC.quest_subtitle: "Modern Industrialization"
 	quest.1A61D547AB262BCC.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.432765DDE7100B1B.title: "The Capstone"
@@ -3016,6 +2975,54 @@
 	quest.72B2E2A8C955AF2E.quest_desc: ["On a ship it notices enemy radars nearby. Its redstone signal grows as you get closer, and hits 15 when a radar locks on to you."]
 	quest.617BB9508AB634F6.title: "Directional Jammer"
 	quest.617BB9508AB634F6.quest_desc: ["Linked to a warning receiver and fed rotation, it charges for 45 seconds. Then a redstone signal jams the chosen radar for 15 seconds with false contacts."]
+	chapter.1690CA8DFD476D1C.title: "Create: The Factory Must Grow"
+	chapter.1690CA8DFD476D1C.chapter_subtitle: ["Tiers 0-3"]
+	image.04C20012A1FC887D.title: "&lCreate: The Factory Must Grow"
+	quest.710169C6BA21D364.title: "About Create: The Factory Must Grow"
+	quest.710169C6BA21D364.quest_desc: ["Heavy industry on Create: steel from the blast furnace, oil from pumpjacks, distillation, engines, and electricity.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.3C6C8D9BE7ADAC5D.title: "&l&fTiers 0-1"
+	image.755617C96A17585D.title: "&l&fTier 2"
+	image.74EEBFBAB4FE2A11.title: "&l&fTier 3"
+	quest.42FF1D528F5FD248.quest_desc: ["Makes Electromagnetic Coil, Large Coil, Resistor."]
+	quest.43E52D44FEC51C29.quest_desc: ["Makes Magnet."]
+	quest.28AB32200750E34A.quest_desc: ["Made in the &eCart Assembler&r."]
+	quest.6DFB71D7C6DB4C6B.quest_desc: ["Made in the &eMechanical Press&r."]
+	quest.5A6F09E34738510C.title: "Aluminum Tools"
+	chapter.46A795E1A97601C0.title: "Create: Dreams n' Desires"
+	chapter.46A795E1A97601C0.chapter_subtitle: ["Tiers 0-2"]
+	image.6D56AF9D48B0CB95.title: "&lCreate: Dreams n' Desires"
+	quest.3EAA982E9EDB9F5A.title: "About Create: Dreams n' Desires"
+	quest.3EAA982E9EDB9F5A.quest_desc: ["More Create machines: the hydraulic press, fan processing with new catalysts, cogs and gearboxes of every kind.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.33DEB2BBEDE79345.title: "&l&fTiers 0-1"
+	image.72BAF94CEB191376.title: "&l&fTier 2"
+	quest.7ABCE93225719A20.quest_desc: ["Makes Diamond Shard, Lapis Lazuli Shard."]
+	chapter.3466615B605872BE.title: "Create: Power Grid"
+	chapter.3466615B605872BE.chapter_subtitle: ["Tiers 0-2"]
+	image.069DD26E5BD01010.title: "&lCreate: Power Grid"
+	quest.4B07349352C26BF0.title: "About Create: Power Grid"
+	quest.4B07349352C26BF0.quest_desc: ["Electricity on Create: generators driven by rotation, wires, transformers, batteries and electric motors.", "", "Its gated machines, each made from its tier's materials (the Path lists them):", "&6Tier 2&r: Conductive Casing", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.1BCE6A0C3960D310.title: "&l&fTiers 0-1"
+	image.66744103006A5027.title: "&l&fTier 2"
+	quest.74B0ED5D271537B0.quest_desc: ["Made in the &eMechanical Saw&r."]
+	quest.154A1768CBCAF610.quest_desc: ["Made in the &eMechanical Saw&r."]
+	quest.2ACD7A9B219143F0.quest_desc: ["Made in the &eCart Assembler&r."]
+	quest.0642D2BF98C52F6E.quest_desc: ["Made in the &eCart Assembler&r."]
+	quest.7657A53257EE2A8E.quest_desc: ["Made in the &eMechanical Saw&r."]
+	quest.54A3AEF2AD659939.quest_desc: ["Made in the &eMechanical Saw&r."]
+	quest.5D7528E9AF4C2956.quest_desc: ["Made in the &eDeployer&r."]
+	chapter.08C361CDF0286047.title: "Small Create Addons"
+	chapter.08C361CDF0286047.chapter_subtitle: ["Tiers 0-6"]
+	image.0EA75F9686483C49.title: "&lSmall Create Addons"
+	quest.1B275D510CC29D6B.title: "About Small Create Addons"
+	quest.1B275D510CC29D6B.quest_desc: ["The smaller Create addons in one place: Simulated, Propulsion, Copycats+, Bells and Whistles, Submarine, Expeditions, High Seas, Dragons Plus, Let It Walk, Pipe Organs, Offroad, Slice and Dice.", "", "Its gated machines, each made from its tier's materials (the Path lists them):", "&6Tier 3&r: Seaglide", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.2CE33F7B23D9A811.title: "&l&fTiers 0-1"
+	image.4ABC62AC06CAF0D1.title: "&l&fTier 2"
+	image.267D21EA009E73FB.title: "&l&fTier 3"
+	image.73E2CA9B8A2C8CAD.title: "&l&fTier 6"
+	quest.0B36539A8834C228.quest_desc: ["Made in the &eMechanical Press&r."]
+	quest.3C7B8F68F5B234EB.quest_desc: ["Made in the &eMechanical Press&r."]
+	quest.5583FAD701C9AB84.quest_desc: ["Made in the &eCart Assembler&r."]
+	quest.036389EC65525F7A.quest_desc: ["Made in the &eMechanical Saw&r."]
 	chapter.2A36B9652E87C973.title: "Immersive Engineering"
 	chapter.2A36B9652E87C973.chapter_subtitle: ["Tiers 1-5: steel, wires, big machines, oil"]
 	image.0A170B7A7B3B68E1.title: "&l&fFirst Steps"
@@ -5600,6 +5607,16 @@
 	quest.021EE452628E3738.quest_desc: ["The field gives off light; more modules (up to 64) make it brighter, up to glowstone."]
 	quest.786264A9F6FA1518.title: "Reinforcement Module"
 	quest.786264A9F6FA1518.quest_desc: ["Needs a &eNether Star&r. Makes the field immune to the Wither."]
+	chapter.6B11EDF5A83A1370.title: "Sophisticated Storage and Backpacks"
+	chapter.6B11EDF5A83A1370.chapter_subtitle: ["Tiers 0-5"]
+	image.5AFA25B432ECC13A.title: "&lSophisticated Storage and Backpacks"
+	quest.58718CA6D027BB42.title: "About Sophisticated Storage and Backpacks"
+	quest.58718CA6D027BB42.quest_desc: ["Chests, barrels and backpacks that grow with tiered upgrades, and the upgrades that sort, feed, magnet and compact.", "", "Its gated machines, each made from its tier's materials (the Path lists them):", "&6Tier 2&r: Stack Upgrade Tier 2, Storage Controller, Stack Upgrade Tier 3", "&6Tier 3&r: Stack Upgrade Tier 3, Stack Upgrade Tier 4", "&6Tier 4&r: Stack Upgrade Tier 4, Stack Upgrade Tier 5", "&6Tier 5&r: Stack Upgrade Omega Tier, Stack Upgrade Omega Tier", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.0130D56272C389FF.title: "&l&fTiers 0-1"
+	image.1C6C034E90929ADE.title: "&l&fTier 2"
+	image.54E7FF4A1CAFA141.title: "&l&fTier 3"
+	image.08C22B34F9DA877D.title: "&l&fTier 4"
+	image.1A2788ED658A36AC.title: "&l&fTier 5"
 	chapter_group.7B228C1E6A0F7D64.title: "Tech: Nuclear and Endgame"
 	chapter.4DA9D7E5950830A0.title: "HBM's Nuclear Tech"
 	chapter.4DA9D7E5950830A0.chapter_subtitle: ["Tiers 0-7: anvils, oil, reactors, rockets"]
@@ -6622,6 +6639,30 @@
 	quest.7469D764E8909813.quest_desc: ["Minimal delays, redstone control, no AI, ignores spawn conditions and ignores players, all on one spawner."]
 	quest.07D26E29A3BF57D5.title: "Worth a Look"
 	quest.07D26E29A3BF57D5.quest_desc: ["Apotheosis gives the &eWandering Trader&r better trades, including random affix items priced in emeralds plus their repair material. Traders come more often and can spawn underground."]
+	chapter_group.6ACDD12D7C00E75C.title: "Food and Farming"
+	chapter.5BCA246E641D2ABB.title: "Cooking and Fishing"
+	chapter.5BCA246E641D2ABB.chapter_subtitle: ["Tiers 0-3"]
+	image.18F1A9E311CB5D5B.title: "&lCooking and Fishing"
+	quest.58EC9A0850ACBE7C.title: "About Cooking and Fishing"
+	quest.58EC9A0850ACBE7C.quest_desc: ["Farmer's Delight and its add-ons (Cultural, Twilight, Crabber's, My Nether's, Goety, Expanded, Ars, Enigmatic, Alex's and Ender's Delight, Brewin' and Chewin'), and Aquaculture's fishing.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.79AFCA5BC5419503.title: "&l&fTiers 0-1"
+	image.37FB49C6DE64BA0D.title: "&l&fTier 2"
+	image.7FB8FD5B7BCD1190.title: "&l&fTier 3"
+	quest.042281A4A4983391.quest_desc: ["Makes Flaxen Cheese Wedge, Slice of Rustic Loaf, Rice Crops, Cabbage Seeds and more."]
+	quest.6169E4E55DDC36ED.quest_desc: ["Makes Cooked Rice, Tomato Sauce, Sugar scepter, Hot Wings and more."]
+	quest.1BE67BBD9B9271D4.quest_desc: ["Makes Apple Juice, Cranberry Juice, Glow Berry Juice, Melon Juice and more."]
+	quest.02E0ADAA9C452674.quest_desc: ["Made in the &eCutting Board&r."]
+	quest.3ED8A903FFA569E6.quest_desc: ["Made in the &eCutting Board&r."]
+	quest.3094821709CC24E2.quest_desc: ["Made in the &eCutting Board&r."]
+	quest.4592F553FB689433.quest_desc: ["Made in the &eMillstone&r."]
+	quest.5EFB4384D3FCB1CC.quest_desc: ["Made in the &eGarden Cloche&r."]
+	quest.35A5E61A29112474.quest_desc: ["Made in the &eCutting Board&r."]
+	quest.257080D2BF28CBA9.quest_desc: ["Made in the &eCooking Pot&r."]
+	quest.71B936FF2A6148AF.quest_desc: ["Made in the &eCooking Pot&r."]
+	quest.5BCE75C783C82B01.quest_desc: ["Made in the &eMillstone&r."]
+	quest.73F1F97508AE05F5.quest_desc: ["Made in the &eCutting Board&r."]
+	quest.1F6EA40BC86A23F0.quest_desc: ["Made in the &eCooking Pot&r."]
+	quest.79C10BBC5B47E59A.quest_desc: ["Made in the &eCooking Pot&r."]
 	chapter_group.324393B388EDD8EA.title: "Magic: Nature, Mana and Stars"
 	chapter.3576D44C2AB761C5.title: "Botania"
 	chapter.3576D44C2AB761C5.chapter_subtitle: ["Tiers 2-5: flowers, mana, runes, Alfheim and Gaia"]
@@ -7415,6 +7456,38 @@
 	quest.1FE9812BD556849D.quest_desc: ["Craft an &eInert Trident&r (heart of the sea, nautilus shell, iron) and infuse it (&eEterna 40, Quanta 20-50, Arcana 35&r) into a real trident."]
 	quest.2874DAAEF5C0E620.title: "Quantic Stability"
 	quest.2874DAAEF5C0E620.quest_desc: ["Infuse an amethyst block into &ebudding amethyst&r (&eEterna 60, Quanta 30-50, Arcana 50&r), then build the &eGeode-Encased Bookshelf&r. It gives &eQuantic Stability&r: Quanta can only make an enchant stronger."]
+	chapter.6F079DE57E404D34.title: "Nature's Aura"
+	chapter.6F079DE57E404D34.chapter_subtitle: ["Tiers 0-4"]
+	image.49829C6CE8A7E6C8.title: "&lNature's Aura"
+	quest.4685D67DFF219E03.title: "About Nature's Aura"
+	quest.4685D67DFF219E03.quest_desc: ["Magic from the aura of the land: the natural altar, infused iron, and machines that spend or restore aura. Plant trees to keep it healthy.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.26A598C0B206AC91.title: "&l&fTiers 0-1"
+	image.2D5D98BE7CFFCE0F.title: "&l&fTier 2"
+	image.5EEAD55AF2E33AD9.title: "&l&fTier 4"
+	quest.116C6343B3B00297.quest_desc: ["Makes Hand of Time, Ingot of the Skies, Token of Euphoria, Token of Grief and more."]
+	quest.0A41E0CE0FA00FB3.quest_desc: ["Made in the &eNatural Altar&r."]
+	quest.187A0651BCEAB8E5.quest_desc: ["Made in the &eNatural Altar&r."]
+	quest.5E9E37FB390D4B3D.title: "Depth Armor"
+	quest.5E9E37FB390D4B3D.quest_desc: ["The full set: Soulstrider's Headwear, Soulstrider's Chestplate, Soulstrider's Leggings, Soulstrider's Shoes."]
+	quest.2551DA4AC0522FBC.title: "Sky Armor"
+	quest.2551DA4AC0522FBC.quest_desc: ["The full set: Skyseeker's Headwear, Skyseeker's Chestplate, Skyseeker's Leggings, Skyseeker's Shoes."]
+	chapter.60159D1ECD04D94C.title: "Roots Classic"
+	chapter.60159D1ECD04D94C.chapter_subtitle: ["Tiers 0-1"]
+	image.775DE2CA14AE901C.title: "&lRoots Classic"
+	quest.78C6BDAA062AAC33.title: "About Roots Classic"
+	quest.78C6BDAA062AAC33.quest_desc: ["Herbal magic: the mortar and pestle, the altar and brazier rituals, and staffs that cast what you grind.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.3EA57C2F95D395DD.title: "&l&fTiers 0-1"
+	quest.1F44E67DB3770CB6.title: "Sylvan Armor"
+	quest.1F44E67DB3770CB6.quest_desc: ["The full set: Sylvan Hood, Sylvan Robe, Sylvan Boots."]
+	quest.077E55B07FF6EC9B.title: "Wildwood Armor"
+	quest.077E55B07FF6EC9B.quest_desc: ["The full set: Wildwood Mask, Wildwood Leggings, Wildwood Boots."]
+	quest.73FDD88A86A0ADC5.title: "Living Tools"
+	chapter.2CC19124865A364A.title: "Totemic"
+	chapter.2CC19124865A364A.chapter_subtitle: ["Tiers 0-1"]
+	image.1424C083566172A0.title: "&lTotemic"
+	quest.09BB6B774D544CA9.title: "About Totemic"
+	quest.09BB6B774D544CA9.quest_desc: ["Totem poles carved with spirit effects, and music: drums, flutes and rattles that power ceremonies.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.37C65722C71421AB.title: "&l&fTiers 0-1"
 	chapter_group.61CFD38EF28C4831.title: "Magic: Spells and Alchemy"
 	chapter.60F57F368B403186.title: "Iron's Spells 'n Spellbooks"
 	chapter.60F57F368B403186.chapter_subtitle: ["Tiers 0-6: scrolls, spell books, schools, upgrade orbs"]
@@ -8190,6 +8263,20 @@
 	quest.6ABC80D377AE59D4.quest_desc: ["Stone, Wolfsbane and Tongue of Dog. The start of lycanthropy: the Guidebook's Lycanthropy pages go on from here."]
 	quest.05220471F42954AB.title: "Brazier"
 	quest.05220471F42954AB.quest_desc: ["Iron, iron bars and a Necromantic Stone. It gives passive effects to the area around it and can summon Spectres, Banshees and Poltergeists."]
+	chapter.23635582361F220D.title: "Enigmatic Legacy+"
+	chapter.23635582361F220D.chapter_subtitle: ["Tiers 0-6"]
+	image.3B3172540D17E183.title: "&lEnigmatic Legacy+"
+	quest.510297175957BA25.title: "About Enigmatic Legacy+"
+	quest.510297175957BA25.quest_desc: ["Powerful trinkets and curses: the Cursed Ring, the Seven Curses, and rings, amulets and charms that bend the rules.", "", "Its gated machines, each made from its tier's materials (the Path lists them):", "&6Tier 2&r: Heart of the Earth", "&6Tier 5&r: Spellstone Table", "&6Tier 6&r: Majestic Elytra", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.3E4E48D44D173FD3.title: "&l&fTiers 0-1"
+	image.0CC9FE336D5ED403.title: "&l&fTier 2"
+	image.711E7F784375BA72.title: "&l&fTier 3"
+	image.031B4336FE4D932D.title: "&l&fTier 5"
+	image.15BAA0CE3FE54CC4.title: "&l&fTier 6"
+	quest.5769BFBF15266500.quest_desc: ["Made in the &eCutting Board&r."]
+	quest.4ACB98F34F8F3708.quest_desc: ["Made in the &eEnrichment Chamber&r."]
+	quest.0D9FAEEE210F9C88.quest_desc: ["Made in the &eSpellstone Table&r."]
+	quest.7B1C2FB5A8243E73.title: "Etherium Tools"
 	chapter_group.1A9645FBCEC6C7D3.title: "Magic: Dark Arts"
 	chapter.3199F01C2E0CCCA2.title: "Occultism"
 	chapter.3199F01C2E0CCCA2.chapter_subtitle: ["Tiers 0-3: spiritfire, chalk, Foliot to Marid, storage, miners, familiars"]
@@ -9156,6 +9243,23 @@
 	quest.4E559EA10003DC56.quest_desc: ["Accessories combine with one kind of gear (the tooltip says which) like items in a bundle, or in a crafting grid. Gear has a limited number of accessory slots, and loses its accessories if it breaks.", "Found on mobs, in chests and by fishing above the Abyss."]
 	quest.772CA6C5EDCC2A16.title: "Butterfly Wings Amulet"
 	quest.772CA6C5EDCC2A16.quest_desc: ["Throw any accessory into &bEther&r and it becomes a &eButterfly Wings Amulet&r, which erodes the armor of whatever you fight."]
+	chapter.07F853CAF1FC9FA4.title: "Eidolon: Repraised"
+	chapter.07F853CAF1FC9FA4.chapter_subtitle: ["Tiers 0-4"]
+	image.73EFEC6B042EBCE7.title: "&lEidolon: Repraised"
+	quest.40DFC3D61DE0D126.title: "About Eidolon: Repraised"
+	quest.40DFC3D61DE0D126.quest_desc: ["Dark rituals and soul magic: the wooden altar and brazier, the crucible, the soul enchanter and the research notes that unlock each step.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
+	image.657349BFC0062C8C.title: "&l&fTiers 0-1"
+	image.72568394BC2FD462.title: "&l&fTier 2"
+	image.6576EE7BE0D5D873.title: "&l&fTier 4"
+	quest.76D2F2355F792383.quest_desc: ["Makes Arcane Gold Ingot, Warped Sprouts, Gloom Incense, Magician's Wax and more."]
+	quest.35576FFDC5B1AEC6.quest_desc: ["Makes Deathbringer's Scythe, Raven Cloak, Gravity Belt, Soulbone Amulet and more."]
+	quest.15F7C77C0AE09412.quest_desc: ["Makes Sword of Sapping, Sanguine Amulet."]
+	quest.572D7CB3BE35DD1C.quest_desc: ["Made in the &eMagic Workbench&r."]
+	quest.64EA5212E9735585.quest_desc: ["Made in the &eMagic Workbench&r."]
+	quest.361DB395E6E8282A.quest_desc: ["Made in the &eMagic Workbench&r."]
+	quest.657CCCBD31585A11.quest_desc: ["Made in the &eCrucible&r."]
+	quest.08BE9871F2BBB7B3.quest_desc: ["Made in the &eMagic Workbench&r."]
+	quest.41667BB987C56DBF.quest_desc: ["Made in the &eMagic Workbench&r."]
 	chapter.243378FE7AA40AAF.title: "The Nether"
 	chapter.243378FE7AA40AAF.chapter_subtitle: ["Open from the start: fortresses, bastions, netherite, the Wither and the Nether bosses"]
 	image.0B87656191978359.title: "&l&fInto the Nether"

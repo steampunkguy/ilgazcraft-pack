@@ -1,0 +1,138 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_enigmatic"
+	group: "61CFD38EF28C4831"
+	icon: { count: 1, id: "enigmaticlegacyplus:earth_heart" }
+	id: "23635582361F220D"
+	images: [
+		{ id: "3B3172540D17E183", x: 1.606d, y: -7.55d, width: 9.611d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "54F36036E88042D8", x: 1.8d, y: -0.45d, width: 5.7d, height: 11d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "3E4E48D44D173FD3", x: 1.8d, y: -5.5d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "19EE81BCCB0E1B75", x: 7.7d, y: -0.45d, width: 3.9d, height: 11d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 40, order: -10 }
+		{ id: "0CC9FE336D5ED403", x: 8.15d, y: -5.5d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0C40D6D0C545DB7B", x: 12.7d, y: -0.45d, width: 3.9d, height: 11d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 40, order: -10 }
+		{ id: "711E7F784375BA72", x: 13.15d, y: -5.5d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "73E4E351BD99B982", x: 17.7d, y: -0.45d, width: 3.9d, height: 11d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 40, order: -10 }
+		{ id: "031B4336FE4D932D", x: 18.15d, y: -5.5d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2D67EDFAD24A305B", x: 21.8d, y: -0.45d, width: 2.1d, height: 11d, rotation: 0.0d, image: "#B03A8A", color: 11549322, alpha: 40, order: -10 }
+		{ id: "15BAA0CE3FE54CC4", x: 22.25d, y: -5.5d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 6
+	quest_links: [
+		{ id: "45CD0B65E2875E68", linked_quest: "7C255D1904D02873", x: 6.75d, y: -5.5d, shape: "hexagon", size: 0.75d }
+		{ id: "34D90D7CAE3011B4", linked_quest: "1E87624A1242B58D", x: 11.75d, y: -5.5d, shape: "hexagon", size: 0.75d }
+		{ id: "618C57C672480843", linked_quest: "71F00B0E1D9AA8CE", x: 16.75d, y: -5.5d, shape: "hexagon", size: 0.75d }
+		{ id: "7981F3A5F0AC1880", linked_quest: "5F66EE8DC4228ABB", x: 20.85d, y: -5.5d, shape: "hexagon", size: 0.75d }
+		{ id: "432683515EA4FE52", linked_quest: "654D26D470DC8C17", x: 6.8d, y: -2.25d, size: 1d }
+		{ id: "774A3DEB1E847D61", linked_quest: "04DFF7921E0D19D2", x: 16.8d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "28626C0CD4F8474F", linked_quest: "1938CC9F4FAFD105", x: 21.8d, y: -0.75d, shape: "diamond", size: 1.2d }
+		{ id: "4FE94D4F36F4FFFD", linked_quest: "1ABC6EE166305710", x: 18.6d, y: 0.188d, shape: "diamond", size: 1.2d }
+		{ id: "72EE4B863C63B9B1", linked_quest: "311F0FE64F6FB97C", x: 18.6d, y: 1.688d, shape: "diamond", size: 1.2d }
+		{ id: "76CF239015AD2FD5", linked_quest: "7D07D0BB9F308920", x: 18.6d, y: -2.812d, shape: "diamond", size: 1.2d }
+		{ id: "0B920307CE8AF1AE", linked_quest: "5F982FD9806BB4FD", x: 0d, y: 2.25d, shape: "diamond", size: 1.2d }
+		{ id: "68EA6119E5880147", linked_quest: "1F71D9690A1E9827", x: 11.8d, y: -2.625d, shape: "diamond", size: 1.2d }
+		{ id: "5957C94EC7AB4364", linked_quest: "1DD062ACA065C74F", x: 13.6d, y: -2.812d, shape: "diamond", size: 1.2d }
+		{ id: "504166E019D15C03", linked_quest: "2DDF50A3F955A37C", x: 13.6d, y: -1.312d, shape: "diamond", size: 1.2d }
+		{ id: "2C74A2339C897D71", linked_quest: "45866F8B5ACD2A59", x: 1.8d, y: 1.5d, shape: "diamond", size: 1.2d }
+		{ id: "08A13AA25805A1E5", linked_quest: "70FC8C487ACF5593", x: 3.6d, y: 1.5d, shape: "diamond", size: 1.2d }
+		{ id: "5901B5B127115F53", linked_quest: "48B6F8CAAE1F7422", x: 11.8d, y: 0.375d, shape: "diamond", size: 1.2d }
+	]
+	quests: [
+		{
+			id: "510297175957BA25"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "42ED2FCB5EFCB46D", type: "checkmark" }]
+			x: -3d
+			y: -1.05d
+		}
+		{
+			id: "23649091FC541780"
+			rewards: [{ id: "10A1633FB8A54A9C", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "4270F5061469508C", item: { count: 1, id: "enigmaticlegacyplus:ichor_droplet" }, type: "item" }]
+			x: 0d
+			y: -3.75d
+		}
+		{
+			id: "47B79A9FF62E94AD"
+			rewards: [{ id: "0514937BC068E7F3", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "0F6C02C0D9DB2410", item: { count: 1, id: "enigmaticlegacyplus:earth_heart_fragment" }, type: "item" }]
+			x: 0d
+			y: -2.25d
+		}
+		{
+			id: "5769BFBF15266500"
+			rewards: [{ id: "5FF1DF87AEBCAD97", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "45A5E53E82C24E4A", item: { count: 1, id: "enigmaticlegacyplus:astral_dust" }, type: "item" }]
+			x: 0d
+			y: -0.75d
+		}
+		{
+			id: "0E9D07D9848B69D0"
+			rewards: [{ id: "7FC88C018F036701", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "2039FB6D035E78E2", item: { count: 1, id: "enigmaticlegacyplus:spellcore" }, type: "item" }]
+			x: 0d
+			y: 0.75d
+		}
+		{
+			id: "4ACB98F34F8F3708"
+			rewards: [{ id: "721BE45D9015A0E3", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "40AF2217EEEF5D61", item: { count: 1, id: "enigmaticlegacyplus:etherium_ingot" }, type: "item" }]
+			x: 11.8d
+			y: 1.875d
+		}
+		{
+			id: "662BECAC6D12A2C2"
+			rewards: [{ id: "03C0FA4F82207207", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "7300D6BAAC68BC16", item: { count: 1, id: "enigmaticlegacyplus:evil_essence" }, type: "item" }]
+			x: 0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["5769BFBF15266500"]
+			id: "729024198688569A"
+			rewards: [{ id: "15B5D29260E7BBB9", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "56D3F0C88E1F5AD7", item: { count: 1, id: "enigmaticlegacyplus:ender_rod" }, type: "item" }]
+			x: 1.8d
+			y: 0d
+		}
+		{
+			dependencies: ["04DFF7921E0D19D2"]
+			id: "0D9FAEEE210F9C88"
+			rewards: [{ id: "5A45857C8A6A5950", item: { count: 2, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "74F03BC702ECC334", item: { count: 1, id: "enigmaticlegacyplus:illusion_lantern" }, type: "item" }]
+			x: 18.6d
+			y: -1.312d
+		}
+		{
+			dependencies: ["729024198688569A"]
+			id: "7B1C2FB5A8243E73"
+			rewards: [{ id: "622C1CAEB54B7A0D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "6DA7843226DA1F75", item: { count: 1, id: "enigmaticlegacyplus:etherium_sword" }, type: "item" }]
+			x: 11.8d
+			y: -1.125d
+		}
+		{
+			dependencies: ["654D26D470DC8C17"]
+			id: "4635E25ACB595431"
+			rewards: [{ id: "5E6D6BA42D90DD13", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "3DB6F28C78D31A42", item: { count: 1, id: "enigmaticlegacyplus:twisted_heart" }, type: "item" }]
+			x: 8.6d
+			y: -2.25d
+		}
+	]
+}

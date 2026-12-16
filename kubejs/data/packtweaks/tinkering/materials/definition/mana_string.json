@@ -1,0 +1,10 @@
+{
+  "craftable": true,
+  "hidden": false,
+  "sortOrder": 9,
+  "tier": 2,
+  "condition": {
+    "type": "neoforge:mod_loaded",
+    "modid": "botania"
+  }
+}

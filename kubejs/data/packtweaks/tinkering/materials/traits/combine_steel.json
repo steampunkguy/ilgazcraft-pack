@@ -4,5 +4,27 @@
       "level": 1,
       "name": "tconstruct:sharpweight"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:sharpweight"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_5"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:sharpweight"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:heavy_head"
+      }
+    ]
+  }
 }

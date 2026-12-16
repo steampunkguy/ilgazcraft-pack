@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "forbidden_arcanus:edelwood_planks"
+  },
+  "material": "packtweaks:edelwood",
+  "needed": 1,
+  "value": 1
+}

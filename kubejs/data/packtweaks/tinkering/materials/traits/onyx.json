@@ -1,0 +1,20 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "tconstruct:jagged"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:jagged"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:heavy_head"
+      }
+    ]
+  }
+}

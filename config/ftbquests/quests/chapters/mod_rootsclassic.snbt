@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_rootsclassic"
+	group: "324393B388EDD8EA"
+	icon: { count: 1, id: "rootsclassic:altar" }
+	id: "60159D1ECD04D94C"
+	images: [
+		{ id: "775DE2CA14AE901C", x: 0.406d, y: -8.3d, width: 7.211d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "736A19114D8C88AE", x: 1.8d, y: -0.45d, width: 5.7d, height: 12.5d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "3EA57C2F95D395DD", x: 1.8d, y: -6.25d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 5
+	quest_links: [
+		{ id: "261678F61B2F8747", linked_quest: "6DA840146581C02A", x: 3.6d, y: 0d, shape: "rsquare", size: 1.35d }
+		{ id: "46D72DD327FEE945", linked_quest: "1691EB3184198381", x: 0d, y: 1.5d, size: 1d }
+		{ id: "314304335660F001", linked_quest: "16F3D2CD46AE1EBF", x: 0d, y: 4.5d, size: 1d }
+	]
+	quests: [
+		{
+			id: "78C6BDAA062AAC33"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "47501D1D1C310233", type: "checkmark" }]
+			x: -3d
+			y: -1.05d
+		}
+		{
+			id: "6309BAC8A89B90A9"
+			rewards: [{ id: "7B3667395130F6C7", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "04D4E1FD9F1C30D6", item: { count: 1, id: "rootsclassic:pestle" }, type: "item" }]
+			x: 0d
+			y: -4.5d
+		}
+		{
+			id: "1BB0642AD71FFC29"
+			rewards: [{ id: "160589A41B4A36F8", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "14297C9697EC6E29", item: { count: 1, id: "rootsclassic:elderberry" }, type: "item" }]
+			x: 0d
+			y: -3d
+		}
+		{
+			id: "45203884D526650A"
+			rewards: [{ id: "1748A4A0756312E8", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "4ED9689BD2306BA8", item: { count: 1, id: "rootsclassic:old_root" }, type: "item" }]
+			x: 0d
+			y: -1.5d
+		}
+		{
+			id: "4DD869E73FCB71B8"
+			rewards: [{ id: "1DAFD4ADFBC9A6CF", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "0C0CD0197B1FFF67", item: { count: 1, id: "rootsclassic:engraved_blade" }, type: "item" }]
+			x: 0d
+			y: 3d
+		}
+		{
+			id: "1F44E67DB3770CB6"
+			rewards: [{ id: "1C6657A9ADCE4D3E", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "2F219C5E2095B33F", item: { count: 1, id: "rootsclassic:sylvan_hood" }, type: "item" }, { id: "42892071AF5855D6", item: { count: 1, id: "rootsclassic:sylvan_robe" }, type: "item" }, { id: "438C76BCBFC35DED", item: { count: 1, id: "rootsclassic:sylvan_boots" }, type: "item" }]
+			x: 1.8d
+			y: -0.75d
+		}
+		{
+			id: "077E55B07FF6EC9B"
+			rewards: [{ id: "7F172A38DAEEDC8F", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "63958607CB58AA65", item: { count: 1, id: "rootsclassic:wildwood_mask" }, type: "item" }, { id: "3BE6B04FEE77DF47", item: { count: 1, id: "rootsclassic:wildwood_leggings" }, type: "item" }, { id: "7E076D31DD638744", item: { count: 1, id: "rootsclassic:wildwood_boots" }, type: "item" }]
+			x: 1.8d
+			y: 0.75d
+		}
+		{
+			id: "1C214E8C37C40F1E"
+			rewards: [{ id: "74C07539DD32D3B7", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "2F80187A0F91C5DC", item: { count: 1, id: "rootsclassic:redcurrant" }, type: "item" }]
+			x: 1.8d
+			y: -2.25d
+		}
+		{
+			id: "666501B30BCB5C54"
+			rewards: [{ id: "5518936B48CA7F4C", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "45C4CB97060B2149", item: { count: 1, id: "rootsclassic:verdant_sprig" }, type: "item" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			id: "73FDD88A86A0ADC5"
+			rewards: [{ id: "37522EDFC5A7E6FC", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "07C20E0D9B8849A4", item: { count: 1, id: "rootsclassic:living_pickaxe" }, type: "item" }]
+			x: 1.8d
+			y: 2.25d
+		}
+	]
+}

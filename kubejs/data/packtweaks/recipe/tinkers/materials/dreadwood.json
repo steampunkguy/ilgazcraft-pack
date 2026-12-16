@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "iceandfire:dreadwood_planks"
+  },
+  "material": "packtweaks:dreadwood",
+  "needed": 1,
+  "value": 1
+}

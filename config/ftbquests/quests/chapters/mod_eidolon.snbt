@@ -1,0 +1,176 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_eidolon"
+	group: "1A9645FBCEC6C7D3"
+	icon: { count: 1, id: "eidolon_repraised:wooden_altar" }
+	id: "07F853CAF1FC9FA4"
+	images: [
+		{ id: "73EFEC6B042EBCE7", x: 1.694d, y: -10.675d, width: 9.789d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3BFD0B48444D9C0D", x: 0d, y: -3.137d, width: 2.1d, height: 11.875d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "657349BFC0062C8C", x: 0d, y: -8.625d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "116191AE9F5289BB", x: 6.8d, y: -3.137d, width: 9.3d, height: 11.875d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 40, order: -10 }
+		{ id: "72568394BC2FD462", x: 7.25d, y: -8.625d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "03E31B540A811173", x: 13.6d, y: -3.137d, width: 2.1d, height: 11.875d, rotation: 0.0d, image: "#5A4FB8", color: 5918648, alpha: 40, order: -10 }
+		{ id: "6576EE7BE0D5D873", x: 14.05d, y: -8.625d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 4
+	quest_links: [
+		{ id: "420285284DFBFF21", linked_quest: "7C255D1904D02873", x: 5.85d, y: -8.625d, shape: "hexagon", size: 0.75d }
+		{ id: "153B93DB1F22CF8C", linked_quest: "7CA9D2CF72D74CB4", x: 12.65d, y: -8.625d, shape: "hexagon", size: 0.75d }
+		{ id: "5051DA60F033E04E", linked_quest: "626FFC17928B13EE", x: 0d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "489218B0FF4CAF14", linked_quest: "628AB66C43AF42DF", x: 13.6d, y: -2.531d, shape: "diamond", size: 1.2d }
+		{ id: "3569DA4BAE8BA663", linked_quest: "7DF56434D768C876", x: 13.6d, y: -4.031d, shape: "diamond", size: 1.2d }
+		{ id: "4CDF815E1EF4012A", linked_quest: "479EF41132FDC3F9", x: 6.8d, y: -3.125d, shape: "diamond", size: 1.2d }
+		{ id: "5D4158E3C2B7488D", linked_quest: "336427BD6BF3DAFB", x: 8.6d, y: -6.875d, shape: "diamond", size: 1.2d }
+	]
+	quests: [
+		{
+			id: "40DFC3D61DE0D126"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "70527696978F9092", type: "checkmark" }]
+			x: -3d
+			y: -3.737d
+		}
+		{
+			dependencies: ["0717E409464BF571"]
+			id: "76D2F2355F792383"
+			rewards: [{ id: "36509F468DA1FD33", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "436AFC9FB39F1B77", item: { count: 1, id: "eidolon_repraised:crucible" }, type: "item" }]
+			x: 5d
+			y: -4.75d
+		}
+		{
+			id: "35576FFDC5B1AEC6"
+			rewards: [{ id: "10AF3BD1A07BE964", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "2289EA8DE5882016", item: { count: 1, id: "eidolon_repraised:worktable" }, type: "item" }]
+			x: 3.2d
+			y: -0.75d
+		}
+		{
+			dependencies: ["657CCCBD31585A11"]
+			id: "15F7C77C0AE09412"
+			rewards: [{ id: "7702C4CC0BE80B66", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "2C676623764DD44F", item: { count: 1, id: "eidolon_repraised:brazier" }, type: "item" }]
+			x: 8.6d
+			y: -5.375d
+		}
+		{
+			dependencies: ["76D2F2355F792383", "3E73AB896C0FB5C7"]
+			id: "3EB949F05F08AB93"
+			rewards: [{ id: "782B30DD360AFEFD", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "0FDC7E2035B17E97", item: { count: 1, id: "eidolon_repraised:research_table" }, type: "item" }]
+			x: 6.8d
+			y: -1.625d
+		}
+		{
+			dependencies: ["657CCCBD31585A11"]
+			id: "572D7CB3BE35DD1C"
+			rewards: [{ id: "792A8D159AA244BF", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "18AD1ED9069C2ADD", item: { count: 1, id: "eidolon_repraised:soul_enchanter" }, type: "item" }]
+			x: 8.6d
+			y: -2.375d
+		}
+		{
+			dependencies: ["0717E409464BF571", "5F7393F7849BB917"]
+			id: "64EA5212E9735585"
+			rewards: [{ id: "5943C603A5853F12", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "3EFCB5F25A23F000", item: { count: 1, id: "eidolon_repraised:planter" }, type: "item" }]
+			x: 5d
+			y: -3.25d
+		}
+		{
+			dependencies: ["0717E409464BF571", "5F7393F7849BB917"]
+			id: "361DB395E6E8282A"
+			rewards: [{ id: "5DFB162841F57CC3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "6BC52FD2AFF6A5B6", item: { count: 1, id: "eidolon_repraised:stone_altar" }, type: "item" }]
+			x: 5d
+			y: -1.75d
+		}
+		{
+			id: "643BC1161B26C63A"
+			rewards: [{ id: "5D2A0329283A1913", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "7CB3BF28C01DC29E", item: { count: 1, id: "eidolon_repraised:pewter_blend" }, type: "item" }]
+			x: 0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["643BC1161B26C63A"]
+			id: "0717E409464BF571"
+			rewards: [{ id: "1AA826681E2B79D6", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6C63FC5B46EF7EBF", item: { count: 1, id: "eidolon_repraised:pewter_ingot" }, type: "item" }]
+			x: 3.2d
+			y: -3.75d
+		}
+		{
+			id: "5F7393F7849BB917"
+			rewards: [{ id: "5CFA3EC792A7F4D0", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "0F4DC84CCE9789E1", item: { count: 1, id: "eidolon_repraised:soul_shard" }, type: "item" }]
+			x: 3.2d
+			y: -2.25d
+		}
+		{
+			dependencies: ["76D2F2355F792383", "5F7393F7849BB917"]
+			id: "657CCCBD31585A11"
+			rewards: [{ id: "5BC84685F7F6F931", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "78CD0C3E27EAEE98", item: { count: 1, id: "eidolon_repraised:arcane_gold_ingot" }, type: "item" }]
+			x: 6.8d
+			y: -4.625d
+		}
+		{
+			id: "3E73AB896C0FB5C7"
+			rewards: [{ id: "5411EC5F8796DF82", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "18D83E15F4FD83C0", item: { count: 1, id: "eidolon_repraised:enchanted_ash" }, type: "item" }]
+			x: 0d
+			y: 0d
+		}
+		{
+			id: "280645B7CFCAD950"
+			rewards: [{ id: "22586FEEDBD04860", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6A9A2F34890731E5", item: { count: 1, id: "eidolon_repraised:merammer_root" }, type: "item" }]
+			x: 3.2d
+			y: 0.75d
+		}
+		{
+			dependencies: ["657CCCBD31585A11"]
+			id: "08BE9871F2BBB7B3"
+			rewards: [{ id: "682DE2D12C734A9B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "151AC3F6C93C7ADC", item: { count: 1, id: "eidolon_repraised:reaper_scythe" }, type: "item" }]
+			x: 8.6d
+			y: -3.875d
+		}
+		{
+			dependencies: ["08BE9871F2BBB7B3"]
+			id: "41667BB987C56DBF"
+			rewards: [{ id: "67F9B127BCF2AFE2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "39FDF045091F9E16", item: { count: 1, id: "eidolon_repraised:deathbringer_scythe" }, type: "item" }]
+			x: 10.4d
+			y: -3.875d
+		}
+	]
+}

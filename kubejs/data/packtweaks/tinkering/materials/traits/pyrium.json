@@ -1,1 +1,42 @@
-{"default":[{"level":1,"name":"packtweaks:empowered"},{"level":2,"name":"packtweaks:fire_attuned"}]}
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:empowered"
+    },
+    {
+      "level": 2,
+      "name": "packtweaks:fire_attuned"
+    }
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "packtweaks:empowered"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:fire_attuned"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_2"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:empowered"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:fire_attuned"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:heavy_head"
+      }
+    ]
+  }
+}

@@ -1,1 +1,20 @@
-{"default":[{"level":1,"name":"packtweaks:fire_attuned"}]}
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:fire_attuned"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:fire_attuned"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:luck"
+      }
+    ]
+  }
+}

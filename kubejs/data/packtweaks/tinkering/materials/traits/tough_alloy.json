@@ -4,5 +4,27 @@
       "level": 1,
       "name": "tconstruct:stalwart"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:stalwart"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_6"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:stalwart"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:heavy_head"
+      }
+    ]
+  }
 }

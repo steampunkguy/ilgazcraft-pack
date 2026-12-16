@@ -1,1 +1,20 @@
-{"default":[{"level":1,"name":"packtweaks:spellbinding"}]}
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:spellbinding"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:spellbinding"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:luck"
+      }
+    ]
+  }
+}

@@ -4,5 +4,27 @@
       "level": 2,
       "name": "tconstruct:heavy"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 2,
+        "name": "tconstruct:heavy"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_6"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "tconstruct:heavy"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:heavy_head"
+      }
+    ]
+  }
 }

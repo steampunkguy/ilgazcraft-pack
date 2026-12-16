@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_powergrid"
+	group: "202B2D1AB2A6772E"
+	icon: { count: 1, id: "powergrid:conductive_casing" }
+	id: "3466615B605872BE"
+	images: [
+		{ id: "069DD26E5BD01010", x: 1.872d, y: -8.3d, width: 10.144d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "54CC61D2F2F272FF", x: 2.7d, y: -0.825d, width: 7.5d, height: 11.75d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "1BCE6A0C3960D310", x: 2.7d, y: -6.25d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6F61C9998885B85B", x: 10.4d, y: -0.825d, width: 5.7d, height: 11.75d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 40, order: -10 }
+		{ id: "66744103006A5027", x: 10.85d, y: -6.25d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 4
+	quest_links: [
+		{ id: "20332B0AB041CB45", linked_quest: "7C255D1904D02873", x: 9.45d, y: -6.25d, shape: "hexagon", size: 0.75d }
+		{ id: "0454561ED33EEE1D", linked_quest: "7795CB372436FB69", x: 8.6d, y: 1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "1BF4579604BFBD23", linked_quest: "5FA44D50168ED89F", x: 8.6d, y: 0d, shape: "diamond", size: 1.2d }
+	]
+	quests: [
+		{
+			id: "4B07349352C26BF0"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "4D663A7B21CE7EC9", type: "checkmark" }]
+			x: -3d
+			y: -1.425d
+		}
+		{
+			dependencies: ["2ACD7A9B219143F0", "71E391D56EF12EF1"]
+			id: "78250A1C42E93947"
+			rewards: [{ id: "490E6560C9E82378", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "5EB9154BF22E1894", item: { count: 1, id: "powergrid:portable_battery" }, type: "item" }]
+			x: 12.2d
+			y: -2.25d
+		}
+		{
+			dependencies: ["71E391D56EF12EF1"]
+			id: "74B0ED5D271537B0"
+			rewards: [{ id: "630A67811A8480E6", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "6767AB24AB762BDA", item: { count: 1, id: "powergrid:generator_induction_rotor" }, type: "item" }]
+			x: 3.6d
+			y: -4.5d
+		}
+		{
+			dependencies: ["291000ABACD97B64"]
+			id: "154A1768CBCAF610"
+			rewards: [{ id: "01556EB5D6CEA3D4", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "704B75DF8B0C928B", item: { count: 1, id: "powergrid:generator_commutator" }, type: "item" }]
+			x: 1.8d
+			y: -3d
+		}
+		{
+			dependencies: ["7795CB372436FB69"]
+			id: "2ACD7A9B219143F0"
+			rewards: [{ id: "1EAAA1560800221B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "1FEDF08A393825CF", item: { count: 1, id: "powergrid:battery" }, type: "item" }]
+			x: 10.4d
+			y: 0d
+		}
+		{
+			dependencies: ["7795CB372436FB69"]
+			id: "36A21B8CE305F978"
+			rewards: [{ id: "09490371EBBD5139", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "30E573513751C20C", item: { count: 1, id: "powergrid:generator_housing" }, type: "item" }]
+			x: 10.4d
+			y: 1.5d
+		}
+		{
+			id: "0642D2BF98C52F6E"
+			rewards: [{ id: "148C067DB82C441A", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "050DA70123E7B489", item: { count: 1, id: "powergrid:transformer_core" }, type: "item" }]
+			x: 0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["74B0ED5D271537B0"]
+			id: "7657A53257EE2A8E"
+			rewards: [{ id: "476CC0F47554BB8B", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "387DB1B027A917D5", item: { count: 1, id: "powergrid:generator_large_induction_rotor" }, type: "item" }]
+			x: 5.4d
+			y: -4.5d
+		}
+		{
+			id: "56D9EE1B121BAA86"
+			rewards: [{ id: "791CC8AE90D7E6D7", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "77F77D3D5A985B05", item: { count: 1, id: "powergrid:wire" }, type: "item" }]
+			x: 0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["56D9EE1B121BAA86"]
+			id: "71E391D56EF12EF1"
+			rewards: [{ id: "6F3BB8C0D2782EF3", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "03584225A8272402", item: { count: 1, id: "powergrid:copper_coil" }, type: "item" }]
+			x: 1.8d
+			y: -4.5d
+		}
+		{
+			id: "291000ABACD97B64"
+			rewards: [{ id: "3501FFDC5E05D3A0", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "46D4AF630DC34DC0", item: { count: 1, id: "powergrid:pins" }, type: "item" }]
+			x: 0d
+			y: -2.25d
+		}
+		{
+			id: "19BE167CC1310358"
+			rewards: [{ id: "103BD72FEE45CFCB", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "5A5B75AE527F37DD", item: { count: 1, id: "powergrid:iron_wire" }, type: "item" }]
+			x: 0d
+			y: -0.75d
+		}
+		{
+			id: "54A3AEF2AD659939"
+			rewards: [{ id: "59EBB53E7FBE35B5", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "29B35FC44011F048", item: { count: 1, id: "powergrid:integrated_circuit" }, type: "item" }]
+			x: 0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["19BE167CC1310358", "56D9EE1B121BAA86"]
+			id: "5D7528E9AF4C2956"
+			rewards: [{ id: "735EBFCC1C3481A0", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "54D2D6FC8025CBD5", item: { count: 1, id: "powergrid:string_light_cord" }, type: "item" }]
+			x: 1.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["19BE167CC1310358"]
+			id: "4EFBDC418838F044"
+			rewards: [{ id: "098346EC995EA2F2", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "5EB88103072F9A93", item: { count: 1, id: "powergrid:resistive_coil" }, type: "item" }]
+			x: 1.8d
+			y: 0d
+		}
+		{
+			dependencies: ["7795CB372436FB69"]
+			id: "377F2648511860DA"
+			rewards: [{ id: "34D549FCC5D896F2", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "36CF226A7CF9529C", item: { count: 1, id: "powergrid:circuit_design_table" }, type: "item" }]
+			x: 10.4d
+			y: 3d
+		}
+		{
+			id: "379F34559D0EFE96"
+			rewards: [{ id: "046788F78C47AE19", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "7224A460B888F54E", item: { count: 1, id: "powergrid:magnet" }, type: "item" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["154A1768CBCAF610"]
+			id: "1321ED55857771F4"
+			rewards: [{ id: "151CE79892D3F8BF", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "457A6A5DD6786C48", item: { count: 1, id: "powergrid:generator_vertical_commutator" }, type: "item" }]
+			x: 3.6d
+			y: -3d
+		}
+	]
+}

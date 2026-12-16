@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/onyx"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/onyx"
+  },
+  "material": "packtweaks:onyx",
+  "needed": 1,
+  "value": 1
+}

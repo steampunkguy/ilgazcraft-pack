@@ -1,1 +1,20 @@
-{"default":[{"level":1,"name":"packtweaks:source_flow"}]}
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:source_flow"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:source_flow"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:luck"
+      }
+    ]
+  }
+}

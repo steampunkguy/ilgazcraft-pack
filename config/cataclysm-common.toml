@@ -6,7 +6,7 @@
 			#Toughness
 			# Default: 4.0
 			# Range: 0.0 ~ 1000000.0
-			toughness = 4.0
+			toughness = 5.0
 			#Knockback Resistance
 			# Default: 0.15
 			# Range: 0.0 ~ 1000000.0
@@ -16,11 +16,11 @@
 			#Armor_Multiplier
 			# Default: 1.0
 			# Range: 0.0 ~ 1000000.0
-			armor_multiplier = 1.0
+			armor_multiplier = 1.2
 			#Toughness
 			# Default: 4.0
 			# Range: 0.0 ~ 1000000.0
-			toughness = 4.0
+			toughness = 6.0
 			#Knockback Resistance
 			# Default: 0.05
 			# Range: 0.0 ~ 1000000.0
@@ -64,7 +64,7 @@
 			#Tool attack damage
 			# Default: 14.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 14.0
+			attack_damage = 17.0
 			#Tool attack speed
 			# Default: 1.4
 			# Range: 0.0 ~ 1000000.0
@@ -80,7 +80,7 @@
 			#Tool attack damage
 			# Default: 11.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 11.0
+			attack_damage = 15.0
 			#Tool attack speed
 			# Default: 1.6
 			# Range: 0.0 ~ 1000000.0
@@ -96,7 +96,7 @@
 			#Tool attack damage
 			# Default: 11.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 11.0
+			attack_damage = 15.5
 			#Tool attack speed
 			# Default: 1.6
 			# Range: 0.0 ~ 1000000.0
@@ -112,7 +112,7 @@
 			#Tool attack damage
 			# Default: 11.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 11.0
+			attack_damage = 19.0
 			#Tool attack speed
 			# Default: 1.6
 			# Range: 0.0 ~ 1000000.0
@@ -128,7 +128,7 @@
 			#Tool attack damage
 			# Default: 13.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 13.0
+			attack_damage = 16.5
 			#Tool attack speed
 			# Default: 1.0
 			# Range: 0.0 ~ 1000000.0
@@ -148,7 +148,7 @@
 			#Tool attack damage
 			# Default: 13.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 13.0
+			attack_damage = 16.0
 			#Tool attack speed
 			# Default: 1.0
 			# Range: 0.0 ~ 1000000.0
@@ -168,7 +168,7 @@
 			#Tool attack damage
 			# Default: 13.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 13.0
+			attack_damage = 20.0
 			#Tool attack speed
 			# Default: 1.0
 			# Range: 0.0 ~ 1000000.0
@@ -228,7 +228,7 @@
 			#Tool attack damage
 			# Default: 15.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 15.0
+			attack_damage = 21.0
 			#Tool attack speed
 			# Default: 1.05
 			# Range: 0.0 ~ 1000000.0
@@ -244,7 +244,7 @@
 			#Tool attack damage
 			# Default: 8.5
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 8.5
+			attack_damage = 15.0
 			#Tool attack speed
 			# Default: 1.6
 			# Range: 0.0 ~ 1000000.0
@@ -254,7 +254,7 @@
 			#Tool attack damage
 			# Default: 8.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 8.0
+			attack_damage = 16.0
 			#Tool attack speed
 			# Default: 1.6
 			# Range: 0.0 ~ 1000000.0
@@ -274,7 +274,7 @@
 			#Tool attack damage
 			# Default: 16.0
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 16.0
+			attack_damage = 22.0
 			#Tool attack speed
 			# Default: 0.7
 			# Range: 0.0 ~ 1000000.0
@@ -298,7 +298,7 @@
 			#Tool attack damage
 			# Default: 10.5
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 10.5
+			attack_damage = 19.0
 			#Tool attack speed
 			# Default: 1.4
 			# Range: 0.0 ~ 1000000.0
@@ -308,7 +308,7 @@
 			#Tool attack damage
 			# Default: 8.5
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 8.5
+			attack_damage = 15.0
 			#Tool attack speed
 			# Default: 1.4
 			# Range: 0.0 ~ 1000000.0
@@ -318,7 +318,7 @@
 			#Tool attack damage
 			# Default: 8.5
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 8.5
+			attack_damage = 17.0
 			#Tool attack speed
 			# Default: 1.6
 			# Range: 0.0 ~ 1000000.0
@@ -352,7 +352,7 @@
 			#Tool attack damage
 			# Default: 9.5
 			# Range: 0.0 ~ 1000000.0
-			attack_damage = 9.5
+			attack_damage = 17.0
 			#Tool attack speed
 			# Default: 1.4
 			# Range: 0.0 ~ 1000000.0

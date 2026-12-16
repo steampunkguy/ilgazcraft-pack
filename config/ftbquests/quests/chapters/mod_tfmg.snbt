@@ -1,0 +1,297 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_tfmg"
+	group: "202B2D1AB2A6772E"
+	icon: { count: 1, id: "tfmg:casting_basin" }
+	id: "1690CA8DFD476D1C"
+	images: [
+		{ id: "04C20012A1FC887D", x: 5.206d, y: -9.907d, width: 16.811d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "307299B184355AF1", x: 1.8d, y: -1.575d, width: 5.7d, height: 13.464d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "3C6C8D9BE7ADAC5D", x: 1.8d, y: -7.857d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "79A0E40DDA090FEB", x: 9.5d, y: -1.575d, width: 7.5d, height: 13.464d, rotation: 0.0d, image: "#2F8F8F", color: 3116943, alpha: 40, order: -10 }
+		{ id: "755617C96A17585D", x: 9.95d, y: -7.857d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3CD49E6ED2F49144", x: 16.3d, y: -1.575d, width: 3.9d, height: 13.464d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 40, order: -10 }
+		{ id: "74EEBFBAB4FE2A11", x: 16.75d, y: -7.857d, width: 1.5d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 2
+	quest_links: [
+		{ id: "74E434280BEE0252", linked_quest: "7C255D1904D02873", x: 8.55d, y: -7.857d, shape: "hexagon", size: 0.75d }
+		{ id: "2B2ADFDBFD1F5CAA", linked_quest: "1E87624A1242B58D", x: 15.35d, y: -7.857d, shape: "hexagon", size: 0.75d }
+		{ id: "1A6AF96644220B70", linked_quest: "053094085DDAFB5D", x: 3.6d, y: -1.5d, size: 1d }
+		{ id: "4C80CD741485DEF4", linked_quest: "543CE1E57787960A", x: 3.6d, y: -4.5d, shape: "rsquare", size: 1.35d }
+		{ id: "0BEB216C4D768B63", linked_quest: "0C196253E164F5C4", x: 1.8d, y: -1.5d, shape: "rsquare", size: 1.35d }
+		{ id: "1DC3BC647DC8BE59", linked_quest: "03D8B71DFF4F7278", x: 6.8d, y: 1.5d, shape: "diamond", size: 1.2d }
+	]
+	quests: [
+		{
+			id: "710169C6BA21D364"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "0A35739D3B9BA75C", type: "checkmark" }]
+			x: -3d
+			y: -2.175d
+		}
+		{
+			dependencies: ["67252467364BBC98", "0B1650078897292C"]
+			id: "42FF1D528F5FD248"
+			rewards: [{ id: "43DE86B4FC6C9D63", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "45E62E1B45E0E739", item: { count: 1, id: "tfmg:winding_machine" }, type: "item" }]
+			x: 8.6d
+			y: -0.643d
+		}
+		{
+			dependencies: ["20FA2FB86284324D"]
+			id: "2C57E5D0C805B25C"
+			rewards: [{ id: "1B4A9E3B985C48C4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "4B7BA171833D5C94", item: { count: 1, id: "tfmg:heavy_machinery_casing" }, type: "item" }]
+			x: 8.6d
+			y: -5.143d
+		}
+		{
+			dependencies: ["42FF1D528F5FD248"]
+			id: "43E52D44FEC51C29"
+			rewards: [{ id: "4AE5250C94004693", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "2E510E2708760554", item: { count: 1, id: "tfmg:polarizer" }, type: "item" }]
+			x: 15.4d
+			y: -1.232d
+		}
+		{
+			id: "20FA2FB86284324D"
+			rewards: [{ id: "763ED228B316856E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "38EDADA926035DEF", item: { count: 1, id: "tfmg:steel_casing" }, type: "item" }]
+			x: 6.8d
+			y: -3d
+		}
+		{
+			dependencies: ["67252467364BBC98", "0B1650078897292C"]
+			id: "604F5C4B9556EF4F"
+			rewards: [{ id: "4D60508299ED9B18", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "4A1B6FFA7227C431", item: { count: 1, id: "tfmg:industrial_mixer" }, type: "item" }]
+			x: 8.6d
+			y: -2.143d
+		}
+		{
+			id: "39CAF48A0510A298"
+			rewards: [{ id: "5F584EB2A622E3B4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "49C6911F43465720", item: { count: 1, id: "tfmg:steel_fluid_tank" }, type: "item" }]
+			x: 6.8d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6DFB71D7C6DB4C6B"]
+			id: "537E2AB481509E30"
+			rewards: [{ id: "07A80E4BAF86BF54", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "6BF984125E54C124", item: { count: 1, id: "tfmg:cast_iron_fluid_tank" }, type: "item" }]
+			x: 3.6d
+			y: -3d
+		}
+		{
+			dependencies: ["28187CB188607615"]
+			id: "2F83A67D220070F4"
+			rewards: [{ id: "6AAF825FC1D2CBC1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "2FB09D2E25954177", item: { count: 1, id: "tfmg:industrial_aluminum_casing" }, type: "item" }]
+			x: 12.2d
+			y: -6.107d
+		}
+		{
+			dependencies: ["28187CB188607615"]
+			id: "43D36B233D8FE7D0"
+			rewards: [{ id: "3466ECB7EBAD1F5E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "2600F9B5BA04EC79", item: { count: 1, id: "tfmg:compressor" }, type: "item" }]
+			x: 12.2d
+			y: -4.607d
+		}
+		{
+			dependencies: ["67252467364BBC98", "0B1650078897292C"]
+			id: "17A3F6FFB03D9CCF"
+			rewards: [{ id: "55B9318217F5C6D1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "690CC11F82E4D83E", item: { count: 1, id: "tfmg:machine_input" }, type: "item" }]
+			x: 8.6d
+			y: 0.857d
+		}
+		{
+			dependencies: ["67252467364BBC98", "0B1650078897292C"]
+			id: "600C6DECB07F43BC"
+			rewards: [{ id: "4CEAC23BF47A8A4B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "215B985F92394355", item: { count: 1, id: "tfmg:steel_distillation_controller" }, type: "item" }]
+			x: 8.6d
+			y: 3.857d
+		}
+		{
+			dependencies: ["543CE1E57787960A", "43E52D44FEC51C29"]
+			id: "28AB32200750E34A"
+			rewards: [{ id: "466572321E0CDB3B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{ id: "212EF92F38A9CD1A", item: { count: 1, id: "tfmg:generator" }, type: "item" }]
+			x: 17.2d
+			y: -2.866d
+		}
+		{
+			id: "564EEABE4C2F4191"
+			rewards: [{ id: "2BCBEB99C6479929", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "7521719C5AD9257F", item: { count: 1, id: "tfmg:bauxite" }, type: "item" }]
+			x: 0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["2C57E5D0C805B25C"]
+			id: "28187CB188607615"
+			rewards: [{ id: "29F824216A28BB5D", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "4AB8B04C496A16F5", item: { count: 1, id: "tfmg:electrode_holder" }, type: "item" }]
+			x: 10.4d
+			y: -4.607d
+		}
+		{
+			dependencies: ["39CAF48A0510A298"]
+			id: "36B682B63A11B69C"
+			rewards: [{ id: "4C64F6D922514884", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "10413816BCA48084", item: { count: 1, id: "tfmg:steel_chemical_vat" }, type: "item" }]
+			x: 8.6d
+			y: -3.643d
+		}
+		{
+			id: "28D6BF0F5B55EBBA"
+			rewards: [{ id: "2798D2E122679D64", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "08B22930AE2478AE", item: { count: 1, id: "tfmg:cast_iron_ingot" }, type: "item" }]
+			x: 0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["28D6BF0F5B55EBBA"]
+			id: "6DFB71D7C6DB4C6B"
+			rewards: [{ id: "41D40B5125772FE3", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "3059AE8C009531C4", item: { count: 1, id: "tfmg:cast_iron_sheet" }, type: "item" }]
+			x: 1.8d
+			y: -3d
+		}
+		{
+			id: "0B1650078897292C"
+			rewards: [{ id: "4DD08876BDFB985A", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "1850FF9BE184D72B", item: { count: 1, id: "tfmg:rebar" }, type: "item" }]
+			x: 6.8d
+			y: 0d
+		}
+		{
+			id: "2C2C4AB0DCCFE6FE"
+			rewards: [{ id: "671664C48ADD9205", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "6B4879C77109C32C", item: { count: 1, id: "tfmg:constantan_wire" }, type: "item" }]
+			x: 0d
+			y: -0.75d
+		}
+		{
+			id: "43B6F87B72ED3EA8"
+			rewards: [{ id: "7879815DEC957CF3", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "676D8F95F5E92F9C", item: { count: 1, id: "tfmg:empty_spool" }, type: "item" }]
+			x: 0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2C2C4AB0DCCFE6FE", "43B6F87B72ED3EA8"]
+			id: "67252467364BBC98"
+			rewards: [{ id: "17E7690A39FA0594", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "3B2853E83CAD64CD", item: { count: 1, id: "tfmg:constantan_spool" }, type: "item" }]
+			x: 1.8d
+			y: 0d
+		}
+		{
+			dependencies: ["537E2AB481509E30", "604F5C4B9556EF4F"]
+			id: "0EF957FCB597320A"
+			rewards: [{ id: "3026D9199C5312F7", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "184C15E1E24BBD17", item: { count: 1, id: "tfmg:synthetic_string" }, type: "item" }]
+			x: 10.4d
+			y: -3.107d
+		}
+		{
+			dependencies: ["604F5C4B9556EF4F", "03D8B71DFF4F7278"]
+			id: "1E441E636B00FFFD"
+			rewards: [{ id: "0E00A1B11BF1C7D4", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "4DCDED6BBCAFCE1C", item: { count: 1, id: "tfmg:lithium_blade" }, type: "item" }]
+			x: 15.4d
+			y: 0.268d
+		}
+		{
+			dependencies: ["0B1650078897292C"]
+			id: "516C177AF1E4B76B"
+			rewards: [{ id: "4DBF2C9DF7D08C77", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "5289376AE7B594DF", item: { count: 1, id: "tfmg:oil_hammer" }, type: "item" }]
+			x: 8.6d
+			y: 2.357d
+		}
+		{
+			dependencies: ["28187CB188607615"]
+			id: "5A6F09E34738510C"
+			rewards: [{ id: "3EFEC541C0D5BCE1", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "467C616E06338249", item: { count: 1, id: "tfmg:aluminum_pickaxe" }, type: "item" }]
+			x: 12.2d
+			y: -3.107d
+		}
+		{
+			id: "54CC2B02358C4D56"
+			rewards: [{ id: "1EBD6D97CCBEF9FA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "1564B7C6F394B1FA", item: { count: 1, id: "tfmg:mixer_blade" }, type: "item" }]
+			x: 6.8d
+			y: 3d
+		}
+		{
+			id: "1A4D7883BB482FF9"
+			rewards: [{ id: "36B92E0E0CA5FE70", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "34E97CC7916B25A5", item: { count: 1, id: "tfmg:copper_electrode" }, type: "item" }]
+			x: 0d
+			y: 2.25d
+		}
+		{
+			id: "639E342FD6274008"
+			rewards: [{ id: "4B032185FC33D35B", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "523A2E0253230365", item: { count: 1, id: "tfmg:graphite_electrode" }, type: "item" }]
+			x: 0d
+			y: 3.75d
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:gems/ruby"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:gems/ruby"
+  },
+  "material": "packtweaks:ruby",
+  "needed": 1,
+  "value": 1
+}

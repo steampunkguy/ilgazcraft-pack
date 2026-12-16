@@ -4,5 +4,27 @@
       "level": 1,
       "name": "tconstruct:chrysophilite"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:grip": [
+      {
+        "level": 1,
+        "name": "tconstruct:chrysophilite"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:bow_tier_5"
+      }
+    ],
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "tconstruct:chrysophilite"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:light_head"
+      }
+    ]
+  }
 }

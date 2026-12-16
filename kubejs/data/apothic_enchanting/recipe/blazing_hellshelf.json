@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "apothic_enchanting",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "F": {
+      "item": "minecraft:fire_charge"
+    },
+    "I": {
+      "item": "apothic_enchanting:infused_hellshelf"
+    },
+    "A": {
+      "item": "occultism:afrit_essence"
+    }
+  },
+  "pattern": [
+    " A ",
+    "FIF",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apothic_enchanting:blazing_hellshelf"
+  }
+}

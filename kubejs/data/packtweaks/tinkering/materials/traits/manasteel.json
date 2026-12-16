@@ -1,1 +1,28 @@
-{"default":[{"level":1,"name":"packtweaks:arcane"},{"level":1,"name":"packtweaks:mana_mending"}]}
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:arcane"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:mana_mending"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:arcane"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:mana_mending"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:writable"
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mod_totemic"
+	group: "324393B388EDD8EA"
+	icon: { count: 1, id: "totemic:buffalo_hide" }
+	id: "2CC19124865A364A"
+	images: [
+		{ id: "1424C083566172A0", x: -1.283d, y: -6.05d, width: 3.833d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "535213C5F78351C7", x: 0d, y: -0.45d, width: 2.1d, height: 8d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 40, order: -10 }
+		{ id: "37C65722C71421AB", x: 0d, y: -4d, width: 2.34d, height: 0.42d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "09BB6B774D544CA9"
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "7DE949EE39759F2F", type: "checkmark" }]
+			x: -3d
+			y: -1.05d
+		}
+		{
+			id: "01D08561D712E320"
+			rewards: [{ id: "600D2DD00899F929", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "23F2E0C0F838ACB2", item: { count: 1, id: "totemic:buffalo_hide" }, type: "item" }]
+			x: 0d
+			y: -2.25d
+		}
+		{
+			id: "114C446566F251C3"
+			rewards: [{ id: "55D287F11D3C1359", item: { count: 2, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			size: 1d
+			tasks: [{ id: "34EC4A0EA2B668E3", item: { count: 1, id: "totemic:buffalo_tooth" }, type: "item" }]
+			x: 0d
+			y: -0.75d
+		}
+		{
+			id: "6301078BC5893E23"
+			rewards: [{ id: "49ED1D60CACF35EB", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "18103DD7E3484B33", item: { count: 1, id: "totemic:baykok_bow" }, type: "item" }]
+			x: 0d
+			y: 0.75d
+		}
+		{
+			id: "18CC9B858D24C2EA"
+			rewards: [{ id: "62069785FC742946", item: { count: 5, id: "lightmanscurrency:coin_copper" }, type: "item" }]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{ id: "06ECB53D167D7769", item: { count: 1, id: "totemic:totemic_staff" }, type: "item" }]
+			x: 0d
+			y: 2.25d
+		}
+	]
+}

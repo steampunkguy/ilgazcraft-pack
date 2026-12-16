@@ -1,15 +1,15 @@
 {
   "stats": {
     "tconstruct:head": {
-      "durability": 2000,
-      "melee_attack": 5.0,
-      "mining_speed": 8.5,
+      "durability": 1700,
+      "melee_attack": 31.81,
+      "mining_speed": 9.35,
       "mining_tier": "minecraft:netherite"
     },
     "tconstruct:handle": {
       "durability": 0.05,
       "melee_damage": 0.05,
-      "melee_speed": 0.0,
+      "melee_speed": 0.1,
       "mining_speed": 0.05
     },
     "tconstruct:binding": {},
