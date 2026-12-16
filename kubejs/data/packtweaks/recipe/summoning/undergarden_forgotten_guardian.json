@@ -1,0 +1,56 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "undergarden:utherium_crystal"
+ },
+ "item_inputs": [
+  {
+   "item": "undergarden:depthrock_bricks",
+   "count": 16
+  },
+  {
+   "item": "undergarden:cloggrum_ingot",
+   "count": 8
+  },
+  {
+   "item": "minecraft:diamond",
+   "count": 4
+  },
+  {
+   "item": "undergarden:froststeel_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "undergarden:forgotten_guardian",
+    "data": {
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "undergarden:undergarden"
+   }
+  }
+ ]
+}

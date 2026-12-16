@@ -27,6 +27,9 @@
     "id": "iceandfire:ice_dragon",
     "data": {
      "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ],
      "AgeTicks": 1800000,
      "Variant": "blue",
      "Gender": true,

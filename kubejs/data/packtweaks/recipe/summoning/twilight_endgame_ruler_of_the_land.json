@@ -30,7 +30,10 @@
    "entity": {
     "id": "twilight_endgame:ruler_of_the_land",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

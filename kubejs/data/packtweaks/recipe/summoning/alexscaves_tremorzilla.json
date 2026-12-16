@@ -1,0 +1,48 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "alexscaves:fissile_core"
+ },
+ "item_inputs": [
+  {
+   "item": "alexscaves:uranium_rod",
+   "count": 8
+  },
+  {
+   "item": "alexscaves:waste_drum",
+   "count": 8
+  },
+  {
+   "item": "alexscaves:heavy_bone",
+   "count": 8
+  },
+  {
+   "item": "ae2:singularity",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "alexscaves:tremorzilla",
+    "data": {
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100
+}

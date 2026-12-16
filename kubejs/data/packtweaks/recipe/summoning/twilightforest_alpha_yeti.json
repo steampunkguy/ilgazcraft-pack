@@ -26,7 +26,10 @@
    "entity": {
     "id": "twilightforest:alpha_yeti",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

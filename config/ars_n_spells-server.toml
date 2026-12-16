@@ -220,7 +220,7 @@ config_schema_version = 3
 	#Prevents stacking from exceeding this value. Set higher to allow more scaling.
 	# Default: 3.0
 	# Range: 1.0 ~ 10.0
-	spell_power_cap = 2.0
+	spell_power_cap = 4.0
 	#Master switch for both directions of cross-mod spell damage scaling:
 	#Iron's spell power scaling Ars spell damage, and Ars' Spell Damage Bonus
 	#perk adding to Iron's spell damage.

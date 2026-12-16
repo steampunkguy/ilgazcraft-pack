@@ -1,0 +1,56 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:ender_eye"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:white_wool",
+   "count": 16
+  },
+  {
+   "item": "minecraft:mossy_stone_bricks",
+   "count": 16
+  },
+  {
+   "item": "minecraft:gold_ingot",
+   "count": 4
+  },
+  {
+   "item": "twilightforest:ironwood_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "iceandfire:cyclops",
+    "data": {
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
+    }
+   },
+   "offset": [
+    0,
+    4,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 200,
+ "entity_inputs": [
+  {
+   "entity": {
+    "id": "minecraft:sheep",
+    "count": 4
+   }
+  }
+ ]
+}

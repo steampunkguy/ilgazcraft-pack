@@ -1,0 +1,56 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:bone_block"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:bone",
+   "count": 32
+  },
+  {
+   "item": "minecraft:basalt",
+   "count": 16
+  },
+  {
+   "item": "minecraft:magma_cream",
+   "count": 8
+  },
+  {
+   "item": "occultism:afrit_essence",
+   "count": 1
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "alexsmobs:bone_serpent",
+    "data": {
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "minecraft:the_nether"
+   }
+  }
+ ]
+}

@@ -26,7 +26,10 @@
    "entity": {
     "id": "legendary_monsters:cloud_golem",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

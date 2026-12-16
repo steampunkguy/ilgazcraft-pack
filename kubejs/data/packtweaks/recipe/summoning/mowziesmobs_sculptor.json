@@ -26,7 +26,10 @@
    "entity": {
     "id": "mowziesmobs:sculptor",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

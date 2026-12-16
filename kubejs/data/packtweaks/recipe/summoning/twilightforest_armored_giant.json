@@ -1,0 +1,52 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:iron_sword"
+ },
+ "item_inputs": [
+  {
+   "item": "minecraft:iron_block",
+   "count": 16
+  },
+  {
+   "item": "minecraft:cobblestone",
+   "count": 16
+  },
+  {
+   "tag": "c:ingots/steel",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "twilightforest:armored_giant",
+    "data": {
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "conditions": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "dimension": "twilightforest:twilight_forest"
+   }
+  }
+ ]
+}

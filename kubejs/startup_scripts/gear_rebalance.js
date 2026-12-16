@@ -18,7 +18,21 @@ var GR_RULES = [
   ['soulscraft_tarnished_legacy:radahn_', { 'generic.armor': 0.8, 'generic.armor_toughness': 0.75 }, 'T0 (mineshaft loot): 25/16 -> 20/12'],
   ['soulscraft_tarnished_legacy:maliketh_', { 'generic.armor_toughness': 0.625 }, 'T2-3: 24/16 -> 24/10'],
   ['ars_technica:machinaguard_', { 'generic.armor_toughness': 0.5 }, 'T2 mage armour: toughness 4 -> 2 a piece'],
-  ['antarchy:blood_gods_blade', { 'generic.attack_damage': 0.46 }, 'T2-3 chest loot: 25 -> 12 damage']
+  ['antarchy:blood_gods_blade', { 'generic.attack_damage': 0.46 }, 'T2-3 chest loot: 25 -> 12 damage'],
+  // early-weapon leaks (damage audit 2026-12-16): weapons reachable at Tier 0-2 that hit like Tier 3-7
+  ['born_in_chaos_v1:darkwarblade', { 'generic.attack_damage': 0.5 }, 'T0 recipe: 20 -> 10'],
+  ['born_in_chaos_v1:soulbane', { 'generic.attack_damage': 0.75 }, 'Lord Pumpkinhead drop (T0-1): 12 -> 9'],
+  ['born_in_chaos_v1:skullbreaker_hammer', { 'generic.attack_damage': 0.85 }, 'T0 recipe and drops: 11 -> 9.5'],
+  ['born_in_chaos_v1:great_reaper_axe', { 'generic.attack_damage': 0.9 }, 'T0: 10 -> 9'],
+  ['born_in_chaos_v1:wood_splitter_axe', { 'generic.attack_damage': 0.9 }, 'T0: 10 -> 9'],
+  ['iceandfire:dread_knight_sword', { 'generic.attack_damage': 0.75 }, 'Dread Knights (T4 Pit): ~17 -> 13'],
+  ['block_factorys_bosses:pirate_saber', { 'generic.attack_damage': 0.75 }, 'pirate drop (T0-1): 12 -> 9'],
+  ['irons_spellbooks:keeper_flamberge', { 'generic.attack_damage': 0.8 }, 'Nether Citadel chests (T0-1): 11 -> 9'],
+  ['irons_spellbooks:decrepit_scythe', { 'generic.attack_damage': 0.8 }, 'Tyros drop (T0-1): 11 -> 9'],
+  ['irons_spellbooks:legionnaire_flamberge', { 'generic.attack_damage': 0.8 }, 'craftable at T0: 11 -> 9'],
+  ['irons_spellbooks:hellrazor', { 'generic.attack_damage': 0.75 }, 'craftable at T0: 13 -> 10'],
+  ['irons_spellbooks:twilight_gale', { 'generic.attack_damage': 0.75 }, 'craftable at T0: 13 -> 10'],
+  ['twilightforest:glass_sword', { 'generic.attack_damage': 0.25 }, 'Aurora Palace chest (T2), one use: 40 (a 260-cap hit) -> 10']
 ]
 
 var GR_ITEMS = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM

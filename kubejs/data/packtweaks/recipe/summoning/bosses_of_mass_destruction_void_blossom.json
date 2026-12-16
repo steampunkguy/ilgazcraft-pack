@@ -26,7 +26,10 @@
    "entity": {
     "id": "bosses_of_mass_destruction:void_blossom",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

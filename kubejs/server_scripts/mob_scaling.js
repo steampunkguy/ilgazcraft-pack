@@ -33,6 +33,19 @@ function msOldDamage(d) {
   return MS_OLD_CURVE[i] + (t - i) * (MS_OLD_CURVE[i + 1] - MS_OLD_CURVE[i])
 }
 var MS_DMG_PER_TIER = 0.2
+// Damage audit (2026-12-16, user: "raise mob damage scaling from T5 so ordinary mobs still matter": health grew x28 by
+// Tier 8 but damage only x2.4, so from Tier 5 common mobs dealt 1-5 through armour). Damage factor per tier, from Tier 5
+// steeper: T2 x1.3 ... T5 x3.2, T8 x10. L2 Hostility's level floors came off Cataclysm and BOMD bosses at the same time
+// (kubejs/data/*/l2hostility_config), so bosses land about where they were and get this curve instead.
+// Copied in startup_scripts/combat_rules.js (CR_DMG_FACTOR) for hits the attribute can't reach.
+var MS_DMG_FACTOR = [1, 1, 1.3, 1.7, 2.3, 3.2, 4.5, 6.5, 10]
+// Mobs that aren't Enemy but fight like one: the pack's scaling skipped them (all Ice and Fire dragons, the Macabre
+// Pit bosses and its ~90 day variants, Mowzie's Sculptor, the Gaia Guardian). Bosses (packtweaks:bosses, c:bosses),
+// MONSTER-category mobs, and these ids/namespaces now scale too.
+var MS_EXTRA_IDS = { 'iceandfire:fire_dragon': 1, 'iceandfire:ice_dragon': 1, 'iceandfire:lightning_dragon': 1,
+  'iceandfire:sea_serpent': 1, 'iceandfire:cyclops': 1, 'mowziesmobs:sculptor': 1, 'botania:doppleganger': 1 }
+var MS_EXTRA_NS = { 'macabre': 1 }
+var MS_MONSTER = Java.loadClass('net.minecraft.world.entity.MobCategory').MONSTER
 var MS_RANGE = 64
 var MS_DIM_TIERS = {
   'twilightforest:twilight_forest': 2, 'undergarden:undergarden': 3, 'deeperdarker:otherside': 3,
@@ -159,6 +172,17 @@ function msNearestPlayerTier(entity, level) {
   return best ? msPlayerTier(best) : 0
 }
 
+function msFightsLikeEnemy(entity) {
+  try {
+    if (entity.isTame && entity.isTame()) return false // a player's dragon
+    var type = entity.getEntityType ? entity.getEntityType() : entity.getType()
+    var id = String(type.builtInRegistryHolder().key().location())
+    if (MS_EXTRA_IDS[id] || MS_EXTRA_NS[id.split(':')[0]]) return true
+    if (type.getCategory() == MS_MONSTER) return true
+  } catch (e) { msWarn('extra kinds', e) }
+  return msIsBoss(entity)
+}
+
 function msIsBoss(entity) {
   try {
     var type = entity.getEntityType ? entity.getEntityType() : null
@@ -173,7 +197,7 @@ EntityEvents.spawned(function (event) {
   var entity = event.entity
   try {
     if (!entity || !entity.isLiving() || entity.isPlayer()) return
-    if (!(entity instanceof MS_Enemy)) return
+    if (!(entity instanceof MS_Enemy) && !msFightsLikeEnemy(entity)) return
   } catch (e) { msWarn('kind', e); return }
   var level = event.level
   var tier = Math.max(msDimTier(level), msNearestPlayerTier(entity, level))
@@ -192,6 +216,6 @@ EntityEvents.spawned(function (event) {
     // mobs without a melee attack (ghasts, creepers...) have no attack damage attribute and are left alone
     var dmg = entity.getAttribute(MS_Attributes.ATTACK_DAMAGE)
     if (dmg != null && dmg.getModifier(MS_DMG_ID) == null)
-      dmg.addPermanentModifier(new MS_Modifier(MS_DMG_ID, MS_DMG_PER_TIER * (tier - 1), MS_Op.ADD_MULTIPLIED_BASE))
+      dmg.addPermanentModifier(new MS_Modifier(MS_DMG_ID, MS_DMG_FACTOR[Math.min(8, tier)] - 1, MS_Op.ADD_MULTIPLIED_BASE))
   } catch (e) { msWarn('damage', e) }
 })

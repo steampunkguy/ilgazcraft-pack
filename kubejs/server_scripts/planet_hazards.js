@@ -73,7 +73,7 @@ PlayerEvents.tick(function (event) {
 
 // Game time for tick-spaced checks: scripts have no player.age (it is undefined, so "age % n !== 0" skipped every
 // tick and this handler never ran; found by the bots 2026-12-16). KubeJS names first, vanilla as fallback.
-function %s(p) {
+function PH_now(p) {
   var l = null
   try { l = p.getLevel() } catch (e) {}
   if (!l) { try { l = p.level() } catch (e) {} }

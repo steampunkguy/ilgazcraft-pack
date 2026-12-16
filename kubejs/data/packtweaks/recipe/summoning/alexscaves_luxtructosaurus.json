@@ -1,0 +1,48 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "minecraft:magma_cream"
+ },
+ "item_inputs": [
+  {
+   "item": "alexscaves:primal_magma",
+   "count": 16
+  },
+  {
+   "item": "minecraft:magma_block",
+   "count": 16
+  },
+  {
+   "item": "alexscaves:heavy_bone",
+   "count": 8
+  },
+  {
+   "item": "twilightforest:fiery_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "alexscaves:luxtructosaurus",
+    "data": {
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100
+}

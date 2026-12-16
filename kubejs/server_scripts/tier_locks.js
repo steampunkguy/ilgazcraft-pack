@@ -66,6 +66,7 @@ var MATERIAL_TIERS = {
   'mekanism:advanced_control_circuit': 4,
   'mekanism:alloy_infused': 4,
   'mekanism:hdpe_sheet': 4,
+  'modern_industrialization:digital_circuit': 4,
   'neovitae:spiritus_gem_lesser': 4,
   'neovitae:tabula_animata': 4,
   'oritech:processing_unit': 4,
@@ -102,6 +103,7 @@ var MATERIAL_TIERS = {
   'macabre:gomoria_heart': 5,
   'macabre:morphegor_heart': 5,
   'macabre:valamon_heart': 5,
+  'modern_industrialization:processing_unit': 5,
   'theurgy:mercury_shard': 5,
   'cataclysm:ignitium_ingot': 6,
   'cataclysm:monstrous_horn': 6,
@@ -128,6 +130,7 @@ var MATERIAL_TIERS = {
   'eternal_starlight:tenacious_petal': 7,
   'eternal_starlight:thermal_springstone': 7,
   'evolvedmekanism:quantum_control_circuit': 7,
+  'modern_industrialization:quantum_circuit': 7,
   'ntmspace:raw_australium': 7,
   'nuclearcraft:basic_processor': 7,
   'nuclearcraft:extreme_ingot': 7,
@@ -209,7 +212,11 @@ var LOCKED_ARMOR = {
   'malum:malignant_stronghold_helmet': 6, 'malum:malignant_stronghold_chestplate': 6,
   'malum:malignant_stronghold_leggings': 6, 'malum:malignant_stronghold_boots': 6,
   'antarchy:royal_guardian_helmet': 6, 'antarchy:royal_guardian_chestplate': 6,
-  'antarchy:royal_guardian_leggings': 6, 'antarchy:royal_guardian_boots': 6
+  'antarchy:royal_guardian_leggings': 6, 'antarchy:royal_guardian_boots': 6,
+  // damage audit 2026-12-16: Tier 3 sets that drop in Tier 2 places (Antarchy chests and withers, Twilight affix loot)
+  'antarchy:ultimate_helmet': 3, 'antarchy:ultimate_chestplate': 3, 'antarchy:ultimate_leggings': 3, 'antarchy:ultimate_boots': 3,
+  'twilightforest:fiery_helmet': 3, 'twilightforest:fiery_chestplate': 3, 'twilightforest:fiery_leggings': 3,
+  'twilightforest:fiery_boots': 3
 }
 var EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 var ItemStack = Java.loadClass('net.minecraft.world.item.ItemStack')
@@ -245,6 +252,25 @@ ItemEvents.rightClicked(function (event) {
   if (tier && !hasTier(event.player, tier)) {
     lockMessage(event.player, event.item.hoverName.string, tier)
     event.cancel()
+  }
+})
+
+// Warium guns fire from the attack key and a held-item tick, not right-click, so the lock above never sees them (bots,
+// round 8, 2026-12-16): a Warium projectile fired by a player holding a Warium gun locked for them is removed.
+EntityEvents.spawned(function (event) {
+  var e = event.entity
+  if (!e || String(e.type).indexOf('wariumce:') !== 0) return
+  var owner = null
+  try { owner = e.getOwner() } catch (x) { return }
+  if (!owner || !owner.isPlayer || !owner.isPlayer()) return
+  var ids = [String(owner.mainHandItem.id), String(owner.offHandItem.id)]
+  for (var i = 0; i < ids.length; i++) {
+    var tier = ids[i].indexOf('wariumce:') === 0 ? LOCKED_ITEMS[ids[i]] : null
+    if (tier && !hasTier(owner, tier)) {
+      lockMessage(owner, (i === 0 ? owner.mainHandItem : owner.offHandItem).hoverName.string, tier)
+      event.cancel()
+      return
+    }
   }
 })
 
@@ -327,7 +353,7 @@ PlayerEvents.tick(function (event) {
 
 // Game time for tick-spaced checks: scripts have no player.age (it is undefined, so "age % n !== 0" skipped every
 // tick and this handler never ran; found by the bots 2026-12-16). KubeJS names first, vanilla as fallback.
-function %s(p) {
+function TL_now(p) {
   var l = null
   try { l = p.getLevel() } catch (e) {}
   if (!l) { try { l = p.level() } catch (e) {} }

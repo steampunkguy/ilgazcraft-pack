@@ -22,7 +22,10 @@
    "entity": {
     "id": "legendary_monsters:frostbitten_golem",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

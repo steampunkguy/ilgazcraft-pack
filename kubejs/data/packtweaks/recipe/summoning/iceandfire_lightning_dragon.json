@@ -27,6 +27,9 @@
     "id": "iceandfire:lightning_dragon",
     "data": {
      "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ],
      "AgeTicks": 1800000,
      "Variant": "electric",
      "Gender": true,

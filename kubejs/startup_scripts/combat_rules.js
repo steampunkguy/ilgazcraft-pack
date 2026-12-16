@@ -97,11 +97,15 @@ var CR_Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Att
 var CR_TIER_HP = ResourceLocation.parse('packtweaks:tier_health')
 var CR_TIER_DMG = ResourceLocation.parse('packtweaks:tier_damage')
 var CR_TIER_FAILED = false
+// Damage audit (2026-12-16): copy of mob_scaling.js MS_DMG_FACTOR (T5 x3.2, T8 x10); the mob's tier is read back from
+// its health modifier (0.3 per tier above 1)
+var CR_DMG_FACTOR = [1, 1, 1.3, 1.7, 2.3, 3.2, 4.5, 6.5, 10]
 function crTierFactor(mob) {
   var hp = mob.getAttribute(CR_Attributes.MAX_HEALTH)
   var m = hp == null ? null : hp.getModifier(CR_TIER_HP)
   if (m == null) return 1
-  return 1 + Number(m.amount()) * (0.2 / 0.3)
+  var tier = Math.max(0, Math.min(8, Math.round(1 + Number(m.amount()) / 0.3)))
+  return CR_DMG_FACTOR[tier]
 }
 try {
   NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', function (event) {

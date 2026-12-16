@@ -26,7 +26,10 @@
    "entity": {
     "id": "twilightforest:snow_queen",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

@@ -1,0 +1,56 @@
+{
+ "type": "summoningrituals:altar",
+ "initiator": {
+  "item": "alexscaves:amber"
+ },
+ "item_inputs": [
+  {
+   "item": "alexscaves:cycad",
+   "count": 16
+  },
+  {
+   "item": "alexscaves:fern_thatch",
+   "count": 16
+  },
+  {
+   "item": "minecraft:bone_block",
+   "count": 8
+  },
+  {
+   "item": "botania:terrasteel_ingot",
+   "count": 2
+  }
+ ],
+ "entity_outputs": [
+  {
+   "entity": {
+    "id": "alexscaves:atlatitan",
+    "data": {
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
+    }
+   },
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "spread": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "ticks": 100,
+ "entity_inputs": [
+  {
+   "entity": {
+    "id": "minecraft:cow",
+    "count": 2
+   }
+  }
+ ]
+}

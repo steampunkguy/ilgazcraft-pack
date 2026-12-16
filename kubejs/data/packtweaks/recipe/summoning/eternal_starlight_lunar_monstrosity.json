@@ -26,7 +26,10 @@
    "entity": {
     "id": "eternal_starlight:lunar_monstrosity",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

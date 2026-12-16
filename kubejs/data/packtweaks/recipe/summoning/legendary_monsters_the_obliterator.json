@@ -26,7 +26,10 @@
    "entity": {
     "id": "legendary_monsters:the_obliterator",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

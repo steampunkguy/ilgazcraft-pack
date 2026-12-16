@@ -26,7 +26,10 @@
    "entity": {
     "id": "legendary_monsters:withered_abomination",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

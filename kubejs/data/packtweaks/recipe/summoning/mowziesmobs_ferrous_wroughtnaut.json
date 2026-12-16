@@ -22,7 +22,10 @@
    "entity": {
     "id": "mowziesmobs:ferrous_wroughtnaut",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

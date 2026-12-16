@@ -1,11 +1,11 @@
 {
 	chapter_group.42E6813E585CDC54.title: "The Path"
 	chapter.0BE46B88103A60A3.title: "The Path: Start (Tiers 0-1)"
-	chapter.0BE46B88103A60A3.chapter_subtitle: ["Three routes to Tier 2, and 112 tech and 34 magic things free to make."]
+	chapter.0BE46B88103A60A3.chapter_subtitle: ["Three routes to Tier 2, and 105 tech and 41 magic things free to make."]
 	image.429542ABBC670858.title: "&6&lTHE PATH&r  &7Tiers 0 and 1"
 	quest.60DA7D6B50802F29.title: "How the Path works"
 	quest.60DA7D6B50802F29.quest_desc: ["Each Path chapter is one tier. Hold any Tier N &6material&r once to unlock that tier; each chapter shows &btech&r, &cexplore&r and &dmagic&r lines to the next tier's materials.", "", "The full rules are in the guide book (&6Tiers & Progression&r). Tiers 0 and 1 are free: the cards either side are what each mod lets you make now.", "", "Tick this quest to start the Path. Anything you did before still counts."]
-	image.346E993315EDC1B7.title: "&7Three routes to Tier 2, and 112 tech and 34 magic things free to make."
+	image.346E993315EDC1B7.title: "&7Three routes to Tier 2, and 105 tech and 41 magic things free to make."
 	image.4B1B2CCD8E3AE572.title: "&b&lTECH&r &7free: no tier material needed"
 	image.34BC9BDC1CA47E32.title: "&fActually\\n&fAdditions"
 	quest.7832B8B0A511BF51.quest_subtitle: "Actually Additions"
@@ -26,15 +26,9 @@
 	quest.723B635BE09E8E10.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
 	quest.691E8D4660329F2A.quest_subtitle: "Alex's Caves"
 	quest.691E8D4660329F2A.quest_desc: ["&7Its questline: the &eAlex's Caves&7 chapter under Tech: Nuclear and Endgame."]
-	image.22C0857F974478E4.title: "&fAlex's Mobs"
-	quest.6E0A2E9C8D1C1E42.quest_subtitle: "Alex's Mobs"
 	image.6CB12CEEE72A7BFA.title: "&fApplied\\n&fEnergistics 2"
 	quest.689D6A4EECF69EBF.quest_subtitle: "Applied Energistics 2"
 	quest.689D6A4EECF69EBF.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.6437088B3FCA7E31.title: "&fArs 'n' Spells"
-	quest.20C487C6651E22D6.quest_subtitle: "Ars 'n' Spells"
-	quest.0AAFB5E6BF2FA80B.quest_subtitle: "Ars 'n' Spells"
-	quest.611754A2DD7060CD.quest_subtitle: "Ars 'n' Spells"
 	image.3EECA00366CE295D.title: "&fClick Machine"
 	quest.74F95625656B692C.quest_subtitle: "Click Machine"
 	image.463BD845EBF6B804.title: "&fCreate"
@@ -149,6 +143,8 @@
 	quest.3E6B2A13E9CD69E3.quest_desc: ["&7Its questline: the &eImmersive Engineering&7 chapter under Tech: Create and Engineering."]
 	image.30DA14CF329EBA84.title: "&fImmersive\\n&fPaintings"
 	quest.2F2BE2BC47EAD183.quest_subtitle: "Immersive Paintings"
+	image.6DE5FD8A4C8E624B.title: "&fLet it Walk!"
+	quest.51D71B2D04E5DB84.quest_subtitle: "Let it Walk!"
 	image.20C3CE462170B259.title: "&fLightman's Currency"
 	quest.147AF97B731CEEFB.quest_subtitle: "Lightman's Currency"
 	quest.5D93A54F830612F5.quest_subtitle: "Lightman's Currency"
@@ -174,8 +170,6 @@
 	quest.03C5C6FDD121C8BA.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.244AA3AED13E1AE5.quest_subtitle: "Modern Industrialization"
 	quest.244AA3AED13E1AE5.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	image.43B77E74A9FD88EC.title: "&fNaturesAura"
-	quest.43BC113E3F168B2D.quest_subtitle: "NaturesAura"
 	image.1C0A87275EC4A888.title: "&fNeo Tinkers'"
 	quest.0150C53901FC4FCA.quest_subtitle: "Neo Tinkers'"
 	quest.0150C53901FC4FCA.quest_desc: ["&7Its questline: the &eTinkers' Construct&7 chapter under Gear."]
@@ -215,10 +209,6 @@
 	image.5C0CD8D5ECAC38B5.title: "&fRFToolsDimensions"
 	quest.5808F3D0F9E638E4.quest_subtitle: "RFToolsDimensions"
 	quest.5808F3D0F9E638E4.quest_desc: ["&7Its questline: the &eRFTools&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.23E8F1B0D2F636F8.title: "&fRoots Classic"
-	quest.6DA840146581C02A.quest_subtitle: "Roots Classic"
-	quest.1691EB3184198381.quest_subtitle: "Roots Classic"
-	quest.16F3D2CD46AE1EBF.quest_subtitle: "Roots Classic"
 	image.6F6E84A7B4B5A533.title: "&fRunes"
 	quest.1A5DE1B73B4669B3.quest_subtitle: "Runes"
 	image.2E3D71DC980789BF.title: "&fSimulated"
@@ -245,6 +235,10 @@
 	quest.5EDC8F23BA11E977.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.04B4038CDD022045.quest_subtitle: "Apothic Enchanting"
 	quest.04B4038CDD022045.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
+	image.6437088B3FCA7E31.title: "&fArs 'n' Spells"
+	quest.20C487C6651E22D6.quest_subtitle: "Ars 'n' Spells"
+	quest.0AAFB5E6BF2FA80B.quest_subtitle: "Ars 'n' Spells"
+	quest.611754A2DD7060CD.quest_subtitle: "Ars 'n' Spells"
 	image.47F92F40DBE6138E.title: "&fArs Nouveau"
 	quest.4F4603A6698D2438.quest_subtitle: "Ars Nouveau"
 	quest.4F4603A6698D2438.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
@@ -300,6 +294,8 @@
 	image.25E893DAFE991552.title: "&fMalum"
 	quest.3A614B683FA91022.quest_subtitle: "Malum"
 	quest.3A614B683FA91022.quest_desc: ["&7Its questline: the &eMalum&7 chapter under Magic: Dark Arts."]
+	image.43B77E74A9FD88EC.title: "&fNaturesAura"
+	quest.43BC113E3F168B2D.quest_subtitle: "NaturesAura"
 	image.0DC4EAC5C7A42A5D.title: "&fNeo Vitae"
 	quest.474118C9F0FB0B82.quest_subtitle: "Neo Vitae"
 	quest.474118C9F0FB0B82.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
@@ -311,6 +307,10 @@
 	quest.2BDCD83302CFA790.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
 	quest.78AE928DA28CC051.quest_subtitle: "Reliquary Reincarnations"
 	quest.78AE928DA28CC051.quest_desc: ["&7Its questline: the &eReliquary&7 chapter under Magic: Spells and Alchemy."]
+	image.23E8F1B0D2F636F8.title: "&fRoots Classic"
+	quest.6DA840146581C02A.quest_subtitle: "Roots Classic"
+	quest.1691EB3184198381.quest_subtitle: "Roots Classic"
+	quest.16F3D2CD46AE1EBF.quest_subtitle: "Roots Classic"
 	image.1E35EB3BC326ECD1.title: "&fThaumaturge"
 	quest.17120756B1E4DC25.quest_subtitle: "Thaumaturge"
 	quest.17120756B1E4DC25.quest_desc: ["&7Its questline: the &eThaumaturge&7 chapter under Magic: Spells and Alchemy."]
@@ -336,12 +336,12 @@
 	quest.5DF36A50D39143B8.quest_desc: ["Mix molten copper and molten gold in a &6Mixer Centrifuge&r, then stamp the dawnstone into ingots. Dawnstone is a &6Tier 2 material&r. So are Nature's Aura's infused iron and Eidolon's arcane gold, pewter and lesser soul gem."]
 	image.5703094ACA387322.title: "&d&lMAGIC"
 	chapter.286B2B945C3D0F29.title: "The Path: Tier 2, Industry and Research"
-	chapter.286B2B945C3D0F29.chapter_subtitle: ["Unlocks 53 tech and 15 magic machines."]
+	chapter.286B2B945C3D0F29.chapter_subtitle: ["Unlocks 51 tech and 17 magic machines."]
 	image.03B0AB3A88114357.title: "&6&lTIER 2&r  &eIndustry and Research"
 	quest.7C255D1904D02873.title: "Reach Tier 2"
 	quest.7C255D1904D02873.quest_subtitle: "Hold any Tier 2 material"
 	quest.7C255D1904D02873.quest_desc: ["Hold any &6Tier 2 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 2 materials&r (their tooltips say so too):", "&bTech:&r Steel Ingot, Steel Plate, Brass Ingot, Brass Casing, Precision Mechanism, Electron Tube, Sturdy Sheet, Steel Mechanical Component, Steel Mechanism, Empowered Restonia Crystal", "&dMagic:&r Dawnstone Ingot, Infused Iron Ingot, Ingot of the Skies, Pewter Ingot, Arcane Gold Ingot, Lesser Soul Gem", "&cExplore:&r Zanite Gemstone, Enchanted Gravitite", "", "Under this quest, three lines lead to &6Tier 3 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them."]
-	image.58007DBB01392C41.title: "&7Unlocks 53 tech and 15 magic machines."
+	image.58007DBB01392C41.title: "&7Unlocks 51 tech and 17 magic machines."
 	image.58551A07147C04AD.title: "&fNew places"
 	quest.5D498DE1D20CDCA9.title: "The Veil Key"
 	quest.5D498DE1D20CDCA9.quest_desc: ["Amethyst shards in the corners, crying obsidian above and below an eye of ender, and a &6Tier 2 magic metal&r either side: infused iron (Nature's Aura), pewter or arcane gold (Eidolon), or dawnstone (Embers). The key is reusable."]
@@ -359,8 +359,6 @@
 	quest.091191A6E0295A97.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
 	quest.34055DA059C16582.quest_subtitle: "Apotheosis"
 	quest.34055DA059C16582.quest_desc: ["&7Its questline: the &eApotheosis&7 chapter under Gear."]
-	image.08359405BB685F20.title: "&fArs Zero"
-	quest.33B46315A8441375.quest_subtitle: "Ars Zero"
 	image.5F527F31B4977DAB.title: "&fBaubley Heart\\n&fCanisters"
 	quest.78CD88AACED169C4.quest_subtitle: "Baubley Heart Canisters"
 	image.62104B71B884A39C.title: "&fCC: Tweaked"
@@ -412,8 +410,6 @@
 	quest.7426348C96D7BEFA.quest_subtitle: "Easy Villagers"
 	quest.09D4B1BAADEA4BAA.quest_subtitle: "Easy Villagers"
 	quest.3ED60A8AA44C155F.quest_subtitle: "Easy Villagers"
-	image.00BF784F4CC59E52.title: "&fEnigmaticLegacy+"
-	quest.654D26D470DC8C17.quest_subtitle: "EnigmaticLegacy+"
 	image.779BF92FD6421083.title: "&fExcessive Utilities"
 	quest.5F2B5B750EBCB6B0.quest_subtitle: "Excessive Utilities"
 	quest.5F2B5B750EBCB6B0.quest_desc: ["&7Its questline: the &eExcessive Utilities&7 chapter under Tech: Machines and Power."]
@@ -473,11 +469,15 @@
 	quest.26080C35A8DC86E9.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.5DC53F79CEE5F7AF.quest_subtitle: "Ars Nouveau"
 	quest.5DC53F79CEE5F7AF.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
+	image.08359405BB685F20.title: "&fArs Zero"
+	quest.33B46315A8441375.quest_subtitle: "Ars Zero"
 	image.12DBC10753C2675A.title: "&fBotania\\n&fRevived"
 	quest.403343A8909DFA15.quest_subtitle: "Botania Revived"
 	quest.403343A8909DFA15.quest_desc: ["&7Its questline: the &eBotania&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.6102B870D1DCCBA4.quest_subtitle: "Botania Revived"
 	quest.6102B870D1DCCBA4.quest_desc: ["&7Its questline: the &eBotania&7 chapter under Magic: Nature, Mana and Stars."]
+	image.00BF784F4CC59E52.title: "&fEnigmaticLegacy+"
+	quest.654D26D470DC8C17.quest_subtitle: "EnigmaticLegacy+"
 	image.4B82C6652FA7B08B.title: "&fForbidden Arcanus"
 	quest.6E4A8E1894CEE8B4.quest_subtitle: "Forbidden Arcanus"
 	quest.6E4A8E1894CEE8B4.quest_desc: ["&7Its questline: the &eForbidden Arcanus&7 chapter under Magic: Dark Arts."]
@@ -501,7 +501,7 @@
 	quest.517E68CA9F6EF03A.quest_desc: ["A gold plate, copper wire and a rubber sheet.", "", "&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.0B51E4E36C5C3126.quest_desc: ["A steel rod and copper wire.", "", "&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.7A9A7C629C29E5C9.title: "Tech route"
-	quest.7A9A7C629C29E5C9.quest_desc: ["Board, resistor, capacitor, inductor and copper wire in the Assembler (by hand it also takes an electron tube). An analog circuit is a &6Tier 3 material&r. So are MI's electronic circuit and motor, and PneumaticCraft's transistor and capacitor."]
+	quest.7A9A7C629C29E5C9.quest_desc: ["Board, resistor, capacitor, inductor and copper wire in the Assembler (by hand it also takes an electron tube). An analog circuit is a &6Tier 3 material&r. So are MI's electronic circuit and motor, and TFMG's transistor and capacitor."]
 	image.3C8EDD67DC749362.title: "&b&lTECH"
 	quest.70E78B46D1349E53.title: "Enter the Twilight Forest"
 	quest.70E78B46D1349E53.quest_desc: ["Build the portal the usual way (a 2x2 pool of water ringed with flowers or grass), but throw in &6any Tier 2 material&r instead of a diamond: steel, brass, a precision mechanism, dawnstone, infused iron, pewter, zanite... The Forest itself also needs Tier 2. Naga scales, the Lich's trophy and ironwood from here are Tier 3 materials."]
@@ -517,12 +517,12 @@
 	quest.0BD26D9B78E06A25.quest_desc: ["Drop iron into a Mana Pool full of mana. Manasteel is a &6Tier 3 material&r. So are terrasteel and the Rune of Mana, Thaumaturge's simple arcane mechanism, Occultism's afrit essence and Forbidden Arcanus' deorum."]
 	image.20281554F11331B5.title: "&d&lMAGIC"
 	chapter.1DC95E0F05D696B1.title: "The Path: Tier 3, Electric Age"
-	chapter.1DC95E0F05D696B1.chapter_subtitle: ["Unlocks 88 tech and 30 magic machines."]
+	chapter.1DC95E0F05D696B1.chapter_subtitle: ["Unlocks 87 tech and 31 magic machines."]
 	image.7FC55442EA6978A7.title: "&6&lTIER 3&r  &eElectric Age"
 	quest.1E87624A1242B58D.title: "Reach Tier 3"
 	quest.1E87624A1242B58D.quest_subtitle: "Hold any Tier 3 material"
 	quest.1E87624A1242B58D.quest_desc: ["Hold any &6Tier 3 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 3 materials&r (their tooltips say so too):", "&bTech:&r Transistor, Capacitor, Analog Circuit, Electronic Circuit, Motor", "&dMagic:&r Simple Arcane Mechanism, Manasteel Ingot, Terrasteel Ingot, Rune of Mana, Afrit Essence, Deorum Ingot", "&cExplore:&r Naga Scale, Twilight Lich Trophy, Ironwood Ingot", "", "Under this quest, three lines lead to &6Tier 4 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 1 movement or teleport items (see their tooltips)."]
-	image.5D149120DF877E1A.title: "&7Unlocks 88 tech and 30 magic machines."
+	image.5D149120DF877E1A.title: "&7Unlocks 87 tech and 31 magic machines."
 	image.57F2568B84913A00.title: "&fNew places"
 	quest.3D0400C43BD10459.title: "Enter the Otherside"
 	quest.3D0400C43BD10459.quest_desc: ["Unlocked at Tier 3. Deeper Darker's dimension behind the Deep Dark: a Warden's Heart of the Deep opens the portal. Soul crystals from its temples and Stalkers are a Tier 4 material."]
@@ -650,9 +650,6 @@
 	quest.384CB32F408A85A5.quest_subtitle: "Inventory Pets"
 	quest.0D1A2A289283521A.quest_subtitle: "Inventory Pets"
 	quest.4B2DD2F47EE7B279.quest_subtitle: "Inventory Pets"
-	image.08C6E917BC83889A.title: "&fIron's Arms\\n&f'n Artifice"
-	quest.5D2CC7BC81CFAA1C.quest_subtitle: "Iron's Arms 'n Artifice"
-	quest.5D2CC7BC81CFAA1C.quest_desc: ["&7Its questline: the &eIron's Arms 'n Artifice&7 chapter under Tech: Create and Engineering."]
 	image.4670A5500891B39C.title: "&fJust Dire Things"
 	quest.32163A05505069F2.quest_subtitle: "Just Dire Things"
 	quest.32163A05505069F2.quest_desc: ["&7Its questline: the &eJust Dire Things&7 chapter under Tech: Machines and Power."]
@@ -740,6 +737,9 @@
 	quest.30B7210C40ED0333.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
 	quest.762E77B27FD83932.quest_subtitle: "Goety"
 	quest.762E77B27FD83932.quest_desc: ["&7Its questline: the &eGoety&7 chapter under Magic: Dark Arts."]
+	image.08C6E917BC83889A.title: "&fIron's Arms\\n&f'n Artifice"
+	quest.5D2CC7BC81CFAA1C.quest_subtitle: "Iron's Arms 'n Artifice"
+	quest.5D2CC7BC81CFAA1C.quest_desc: ["&7Its questline: the &eIron's Arms 'n Artifice&7 chapter under Tech: Create and Engineering."]
 	image.5EBFF2165842F91B.title: "&fIron's Spells\\n&f'n Spellbooks"
 	quest.3C15DA19F8FC8452.quest_subtitle: "Iron's Spells 'n Spellbooks"
 	quest.3C15DA19F8FC8452.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
@@ -770,10 +770,11 @@
 	quest.03FC49B94436F2A0.quest_desc: ["&7Its questline: the &eWitchery&7 chapter under Magic: Spells and Alchemy."]
 	quest.48E3F0CB4C158244.quest_subtitle: "Witchery"
 	quest.48E3F0CB4C158244.quest_desc: ["&7Its questline: the &eWitchery&7 chapter under Magic: Spells and Alchemy."]
+	quest.3B205DA5D90AD8B6.quest_desc: ["MI's Electric Blast Furnace: with cupronickel coils it makes stainless steel, the frame of a digital circuit board.", "", "&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.49A898A8AE6E9C9C.quest_subtitle: "Mekanism"
-	quest.49A898A8AE6E9C9C.quest_desc: ["Mekanism starts here: it infuses metals with redstone, carbon or diamond.", "", "&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
+	quest.49A898A8AE6E9C9C.quest_desc: ["Mekanism starts here: it infuses metals with redstone, carbon or diamond. Its infused alloy is another way into Tier 4.", "", "&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
 	quest.5F74246517DD7030.title: "Tech route"
-	quest.5F74246517DD7030.quest_desc: ["Infuse copper with redstone in the Metallurgic Infuser. Infused alloy is a &6Tier 4 material&r. So are advanced control circuits, HDPE sheets, Ender IO's energetic alloy and dark steel, Oritech's processing unit and AE2's logic and engineering processors."]
+	quest.5F74246517DD7030.quest_desc: ["AND, OR and NOT gates, an electronic circuit and a digital circuit board in the Assembler. The board needs stainless steel plates and polyethylene. A digital circuit is a &6Tier 4 material&r. So are Mekanism's infused alloy, advanced control circuits, HDPE sheets, Ender IO's energetic alloy and dark steel, Oritech's processing unit and AE2's logic and engineering processors."]
 	image.5B72D44CD515C644.title: "&b&lTECH"
 	quest.61F92347B45D7680.title: "Enter the Undergarden"
 	quest.61F92347B45D7680.quest_desc: ["Unlocked at Tier 3. Its froststeel and forgotten ingots are Tier 4 materials."]
@@ -786,12 +787,12 @@
 	quest.2B35BEE28FF679B8.quest_desc: ["Starlight Infusion turns aquamarine into a resonating gem (Astral Sorcery starts at a focal point in the Veil). It is a &6Tier 4 material&r. So are Malum's soul-stained steel and hallowed gold, Neo Vitae's tabula animata and lesser spiritus gem, and Witchery's golden thread."]
 	image.457F22C69598B709.title: "&d&lMAGIC"
 	chapter.6389CBE1BCCD6D4F.title: "The Path: Tier 4, Networks and Automation"
-	chapter.6389CBE1BCCD6D4F.chapter_subtitle: ["Unlocks 31 tech and 31 magic machines."]
+	chapter.6389CBE1BCCD6D4F.chapter_subtitle: ["Unlocks 29 tech and 33 magic machines."]
 	image.0869341E2107D2FF.title: "&6&lTIER 4&r  &eNetworks and Automation"
 	quest.7CA9D2CF72D74CB4.title: "Reach Tier 4"
 	quest.7CA9D2CF72D74CB4.quest_subtitle: "Hold any Tier 4 material"
-	quest.7CA9D2CF72D74CB4.quest_desc: ["Hold any &6Tier 4 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 4 materials&r (their tooltips say so too):", "&bTech:&r Infused Alloy, Advanced Control Circuit, HDPE Sheet, Energetic Alloy Ingot, Dark Steel Ingot, Processing Unit, Logic Processor, Engineering Processor", "&dMagic:&r Resonating Gem, Tabula Animata, Lesser Spiritus Gem, Soulstained Steel Ingot, Hallowed Gold Ingot, Golden Thread", "&cExplore:&r Forgotten Ingot, Froststeel Ingot, Soul Crystal, Fiery Ingot, Carminite", "", "Under this quest, three lines lead to &6Tier 5 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 8 movement or teleport items (see their tooltips)."]
-	image.668A10B7A77B49F5.title: "&7Unlocks 31 tech and 31 magic machines."
+	quest.7CA9D2CF72D74CB4.quest_desc: ["Hold any &6Tier 4 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 4 materials&r (their tooltips say so too):", "&bTech:&r Infused Alloy, Advanced Control Circuit, HDPE Sheet, Energetic Alloy Ingot, Dark Steel Ingot, Processing Unit, Logic Processor, Engineering Processor, Digital Circuit", "&dMagic:&r Resonating Gem, Tabula Animata, Lesser Spiritus Gem, Soulstained Steel Ingot, Hallowed Gold Ingot, Golden Thread", "&cExplore:&r Forgotten Ingot, Froststeel Ingot, Soul Crystal, Fiery Ingot, Carminite", "", "Under this quest, three lines lead to &6Tier 5 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 8 movement or teleport items (see their tooltips)."]
+	image.668A10B7A77B49F5.title: "&7Unlocks 29 tech and 33 magic machines."
 	image.249BA6C509D1F148.title: "&fNew places"
 	quest.7386397DAF06FABE.title: "Enter the Pit"
 	quest.7386397DAF06FABE.quest_desc: ["Unlocked at Tier 4. Macabre's horror world of flesh and bone, where Ice and Fire's dragons nest. Craft a Sacrificial Dirk and use it until it gives you Crystalized Blood, then use the crystal to go there. The cracked crystal you get back takes you to the Overworld. Its bosses are in the Field Guide."]
@@ -802,9 +803,6 @@
 	image.200BA42FF72225FC.title: "&fApplied\\n&fEnergistics 2"
 	quest.14CCB4A0C0263D7B.quest_subtitle: "Applied Energistics 2"
 	quest.14CCB4A0C0263D7B.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.32385CD0FC5A26AF.title: "&fArs Zero"
-	quest.3F408010E12F1DC9.quest_subtitle: "Ars Zero"
-	quest.34D5FDAD15F5E95F.quest_subtitle: "Ars Zero"
 	image.5F74CD06E7B72BC3.title: "&fBaubley Heart\\n&fCanisters"
 	quest.69E33772CA998D32.quest_subtitle: "Baubley Heart Canisters"
 	image.577A28DB0148B9C2.title: "&fCC: Tweaked"
@@ -884,6 +882,9 @@
 	image.59466E5FEF7B64A9.title: "&fArs Nouveau"
 	quest.048AD9A1B0390876.quest_subtitle: "Ars Nouveau"
 	quest.048AD9A1B0390876.quest_desc: ["&7Its questline: the &eArs Nouveau&7 chapter under Magic: Nature, Mana and Stars."]
+	image.32385CD0FC5A26AF.title: "&fArs Zero"
+	quest.3F408010E12F1DC9.quest_subtitle: "Ars Zero"
+	quest.34D5FDAD15F5E95F.quest_subtitle: "Ars Zero"
 	image.5133B707F01178AF.title: "&fElementalCraft"
 	quest.3B1982B2779E1853.quest_subtitle: "ElementalCraft"
 	quest.3B1982B2779E1853.quest_desc: ["&7Its questline: the &eElementalCraft&7 chapter under Magic: Nature, Mana and Stars."]
@@ -941,7 +942,7 @@
 	quest.645AF5EF472CAF9D.quest_subtitle: "IntegratedDynamics"
 	quest.645AF5EF472CAF9D.quest_desc: ["Dries menril resin and liquid chorus into crystallized chunks.", "", "&7Its questline: the &eIntegrated Dynamics&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.6F4301958E6E798C.title: "Tech route"
-	quest.6F4301958E6E798C.quest_desc: ["Crystallized chorus and menril chunks around a diamond make four. A logic director is a &6Tier 5 material&r. So are Industrial Foregoing's pink slime ingot and simple machine frame, AE2 singularities, and Advanced AE's quantum alloy and quantum processor."]
+	quest.6F4301958E6E798C.quest_desc: ["Crystallized chorus and menril chunks around a diamond make four. A logic director is a &6Tier 5 material&r. So are Industrial Foregoing's pink slime ingot and simple machine frame, AE2 singularities, Advanced AE's quantum alloy and quantum processor, and MI's processing unit (its board takes HDPE sheets)."]
 	image.07D113ADE10FC099.title: "&b&lTECH"
 	quest.7D91786BB2A8A60E.title: "Explore route"
 	quest.7D91786BB2A8A60E.quest_desc: ["Slay a fire dragon. Dragons nest only in the Pit (Macabre, Tier 4): fire dragons in its cliffs, peaks and pits, ice dragons in its forests, meadows and fields, lightning dragons in any of those and its marshes. Dragon scales are a &6Tier 5 material&r, from any dragon (ice and lightning dragons count too). So is the heart of any Pit boss (Macabre: use a root on a False Idol in The Pit)."]
@@ -957,12 +958,12 @@
 	quest.6C70AA2063B94946.quest_desc: ["The Gaia Guardian drops Gaia Spirits. A Gaia Spirit is a &6Tier 5 material&r. So are EvilCraft's corrupted tear, ElementalCraft's swift alloy, drenched iron and springaline, and Theurgy's mercury shard."]
 	image.2D36ECFB7AA5A816.title: "&d&lMAGIC"
 	chapter.518982FE68B1D558.title: "The Path: Tier 5, Nuclear"
-	chapter.518982FE68B1D558.chapter_subtitle: ["Unlocks 43 tech and 10 magic machines."]
+	chapter.518982FE68B1D558.chapter_subtitle: ["Unlocks 41 tech and 12 magic machines."]
 	image.5220A1FD3105E59D.title: "&6&lTIER 5&r  &eNuclear"
 	quest.71F00B0E1D9AA8CE.title: "Reach Tier 5"
 	quest.71F00B0E1D9AA8CE.quest_subtitle: "Hold any Tier 5 material"
-	quest.71F00B0E1D9AA8CE.quest_desc: ["Hold any &6Tier 5 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 5 materials&r (their tooltips say so too):", "&bTech:&r Quantum Alloy, Quantum Processor, Singularity, Pink Slime Ingot, Simple Machine Frame, Logic Director", "&dMagic:&r Gaia Spirit, Corrupted Tear, Swift Alloy Ingot, Drenched Iron Ingot, Springaline Shard, Mercury Shard", "&cExplore:&r Dragon Scales (any dragon), Pit Boss Heart (any Macabre Pit boss)", "", "Under this quest, three lines lead to &6Tier 6 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 13 movement or teleport items (see their tooltips)."]
-	image.61EEA56C943B64AC.title: "&7Unlocks 43 tech and 10 magic machines."
+	quest.71F00B0E1D9AA8CE.quest_desc: ["Hold any &6Tier 5 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 5 materials&r (their tooltips say so too):", "&bTech:&r Quantum Alloy, Quantum Processor, Singularity, Pink Slime Ingot, Simple Machine Frame, Logic Director, Processing Unit", "&dMagic:&r Gaia Spirit, Corrupted Tear, Swift Alloy Ingot, Drenched Iron Ingot, Springaline Shard, Mercury Shard", "&cExplore:&r Dragon Scales (any dragon), Pit Boss Heart (any Macabre Pit boss)", "", "Under this quest, three lines lead to &6Tier 6 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 13 movement or teleport items (see their tooltips)."]
+	image.61EEA56C943B64AC.title: "&7Unlocks 41 tech and 12 magic machines."
 	image.2E561CFA56719CAE.title: "&fNew places"
 	quest.1AB88586A096AA61.title: "Enter the Wasteland"
 	quest.1AB88586A096AA61.quest_desc: ["Unlocked at Tier 5. NuclearCraft's irradiated world and its ghoul boss."]
@@ -984,8 +985,6 @@
 	quest.543430E5AAC454AA.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
 	image.7D14F135364787DD.title: "&fBaubley Heart\\n&fCanisters"
 	quest.4C77E097FD0488A6.quest_subtitle: "Baubley Heart Canisters"
-	image.015E8F0732657076.title: "&fEnigmaticLegacy+"
-	quest.04DFF7921E0D19D2.quest_subtitle: "EnigmaticLegacy+"
 	image.62CB7B675EF18433.title: "&fEvolved Mekanism"
 	quest.0BB08F8A1DF12554.quest_subtitle: "Evolved Mekanism"
 	quest.0BB08F8A1DF12554.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
@@ -1014,9 +1013,6 @@
 	quest.60DD51E64CC35DF2.quest_subtitle: "Inventory Pets"
 	quest.560188E3F459DA13.quest_subtitle: "Inventory Pets"
 	quest.1142FB496D5ECD2F.quest_subtitle: "Inventory Pets"
-	image.608B5AC0550BBB5C.title: "&fIron's Arms\\n&f'n Artifice"
-	quest.354643D6B39D7C10.quest_subtitle: "Iron's Arms 'n Artifice"
-	quest.354643D6B39D7C10.quest_desc: ["&7Its questline: the &eIron's Arms 'n Artifice&7 chapter under Tech: Create and Engineering."]
 	image.42F216C0F4F03CDE.title: "&fMekanism"
 	quest.00E3438205914910.quest_subtitle: "Mekanism"
 	quest.00E3438205914910.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
@@ -1071,9 +1067,14 @@
 	quest.640DCD494F7C0E50.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
 	quest.5A83E7E3482D2F18.quest_subtitle: "Apothic Enchanting"
 	quest.5A83E7E3482D2F18.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
+	image.015E8F0732657076.title: "&fEnigmaticLegacy+"
+	quest.04DFF7921E0D19D2.quest_subtitle: "EnigmaticLegacy+"
 	image.6CC3FEDCF694FA39.title: "&fEvilCraft"
 	quest.0B7D82157547BEF1.quest_subtitle: "EvilCraft"
 	quest.0B7D82157547BEF1.quest_desc: ["&7Its questline: the &eEvilCraft&7 chapter under Magic: Dark Arts."]
+	image.608B5AC0550BBB5C.title: "&fIron's Arms\\n&f'n Artifice"
+	quest.354643D6B39D7C10.quest_subtitle: "Iron's Arms 'n Artifice"
+	quest.354643D6B39D7C10.quest_desc: ["&7Its questline: the &eIron's Arms 'n Artifice&7 chapter under Tech: Create and Engineering."]
 	image.00255B7C061142AC.title: "&fIron's Gems\\n&f'n Jewelry"
 	quest.7F4A779B34552D7E.quest_subtitle: "Iron's Gems 'n Jewelry"
 	quest.7F4A779B34552D7E.quest_desc: ["&7Its questline: the &eIron's Spells 'n Spellbooks&7 chapter under Magic: Spells and Alchemy."]
@@ -1105,12 +1106,12 @@
 	quest.37AB864344FF929C.quest_desc: ["Eight arcane runes around an upgrade orb (or the orb and four runes in a Create mixer). Every school's upgrade orb is a &6Tier 6 material&r. So are Mahoutsukai's mana circuit and Neo Vitae's tabula aetherea. The mana orb and a tabula aetherea also make the orb of prophecy, Eternal Starlight's portal key."]
 	image.76CF98A5F80968D0.title: "&d&lMAGIC"
 	chapter.285E914927816CF6.title: "The Path: Tier 6, Space"
-	chapter.285E914927816CF6.chapter_subtitle: ["Unlocks 19 tech and 12 magic machines."]
+	chapter.285E914927816CF6.chapter_subtitle: ["Unlocks 18 tech and 13 magic machines."]
 	image.498FC8C7C527FBAB.title: "&6&lTIER 6&r  &eSpace"
 	quest.5F66EE8DC4228ABB.title: "Reach Tier 6"
 	quest.5F66EE8DC4228ABB.quest_subtitle: "Hold any Tier 6 material"
 	quest.5F66EE8DC4228ABB.quest_desc: ["Hold any &6Tier 6 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 6 materials&r (their tooltips say so too):", "&bTech:&r Solid Fuel (Rocket Propellant), Military Grade Circuit Board, Desh Compound Plate, Plate Advanced, Tough Alloy Ingot, Polonium Pellet", "&dMagic:&r Fire Upgrade Orb, Ice Upgrade Orb, Lightning Upgrade Orb, Holy Upgrade Orb, Ender Upgrade Orb, Blood Upgrade Orb, Evocation Upgrade Orb, Nature Upgrade Orb, Mana Upgrade Orb, Mana Circuit, Tabula Aetherea", "&cExplore:&r Ignitium Ingot, Monstrous Horn", "", "Under this quest, three lines lead to &6Tier 7 materials&r: &btech&r, &cexplore&r and &dmagic&r. Follow any one of them.", "", "Also unlocked: 11 movement or teleport items (see their tooltips)."]
-	image.78D8D5FDF9B10FCA.title: "&7Unlocks 19 tech and 12 magic machines."
+	image.78D8D5FDF9B10FCA.title: "&7Unlocks 18 tech and 13 magic machines."
 	image.6CCB8C3217D4149E.title: "&fNew places"
 	quest.3F1A127AE1E13306.title: "Land on Duna"
 	quest.3F1A127AE1E13306.quest_desc: ["Unlocked at Tier 6. The red planet, with its moon Ike. Moho, by the sun, opens at Tier 6 too. Same trip as the Mun, with a Duna drive."]
@@ -1122,8 +1123,6 @@
 	quest.15DFCE431B0FDF60.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
 	quest.7584822B1426D434.quest_subtitle: "Applied Energistics 2"
 	quest.7584822B1426D434.quest_desc: ["&7Its questline: the &eApplied Energistics 2&7 chapter under Tech: Storage, Mining and Mobs."]
-	image.54C02229492584FC.title: "&fArs Additions"
-	quest.06793FF85096959A.quest_subtitle: "Ars Additions"
 	image.4247B8F7F59973E5.title: "&fEvolved\\n&fMekanism"
 	quest.6F3409A0043E8774.quest_subtitle: "Evolved Mekanism"
 	quest.6F3409A0043E8774.quest_desc: ["Made here from Tier 6 materials, and itself a &6Tier 7 material&r: holding one unlocks Tier 7.", "", "&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
@@ -1166,6 +1165,8 @@
 	image.5A21F0C17F2DC41A.title: "&fApothic\\n&fEnchanting"
 	quest.17A04ED1058B25E5.quest_subtitle: "Apothic Enchanting"
 	quest.17A04ED1058B25E5.quest_desc: ["&7Its questline: the &eApothic Enchanting&7 chapter under Magic: Nature, Mana and Stars."]
+	image.54C02229492584FC.title: "&fArs Additions"
+	quest.06793FF85096959A.quest_subtitle: "Ars Additions"
 	image.35EB569F6DC1AB84.title: "&fNeo Vitae"
 	quest.0E9C96CDC5ED89B5.quest_subtitle: "Neo Vitae"
 	quest.0E9C96CDC5ED89B5.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
@@ -1189,7 +1190,7 @@
 	quest.72D286FE9060DEB1.quest_desc: ["&7Its questline: the &eNeo Vitae&7 chapter under Magic: Dark Arts."]
 	quest.44B866CB8AB7DE91.quest_desc: ["Create Propulsion: steerable ion thrust, the strongest ship engine. Built on the ion thruster."]
 	quest.0BC1F0DFF48096AA.title: "Tech route"
-	quest.0BC1F0DFF48096AA.quest_desc: ["Alloy tough alloy dust with hard carbon dust in NuclearCraft's Alloy Furnace. Extreme alloy is a &6Tier 7 material&r. So are thermoconducting alloy (extreme alloy and boron arsenide), NuclearCraft's basic processor and Evolved Mekanism's quantum control circuit."]
+	quest.0BC1F0DFF48096AA.quest_desc: ["Alloy tough alloy dust with hard carbon dust in NuclearCraft's Alloy Furnace. Extreme alloy is a &6Tier 7 material&r. So are thermoconducting alloy (extreme alloy and boron arsenide), NuclearCraft's basic processor, Evolved Mekanism's quantum control circuit and MI's quantum circuit (its board takes NuclearCraft's advanced plates)."]
 	image.5A066CBB1D51E251.title: "&b&lTECH"
 	quest.3AF14B092FF5E961.title: "Enter Eternal Starlight"
 	quest.3AF14B092FF5E961.quest_desc: ["Unlocked at Tier 6. Its metals, its thermal springstone and its bosses' drops are Tier 7 materials."]
@@ -1204,15 +1205,13 @@
 	quest.01BEC083FA6CB2BC.quest_desc: ["Mine thermal springstone in Eternal Starlight. It is a &6Tier 7 material&r. So are aethersent (from aethersent golems and creteors), starcore and golem steel."]
 	image.7D1494E88ABCC427.title: "&d&lMAGIC"
 	chapter.7C5D5DEE6EE5D3C3.title: "The Path: Tier 7, Endgame"
-	chapter.7C5D5DEE6EE5D3C3.chapter_subtitle: ["Unlocks 45 tech and 4 magic machines."]
+	chapter.7C5D5DEE6EE5D3C3.chapter_subtitle: ["Unlocks 43 tech and 5 magic machines."]
 	image.42DA04D0CF4270E5.title: "&6&lTIER 7&r  &eEndgame"
 	quest.6F0530C76D61AAF0.title: "Reach Tier 7"
 	quest.6F0530C76D61AAF0.quest_subtitle: "Hold any Tier 7 material"
-	quest.6F0530C76D61AAF0.quest_desc: ["Hold any &6Tier 7 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 7 materials&r (their tooltips say so too):", "&bTech:&r Extreme Ingot, Thermoconducting Ingot, Quantum Control Circuit, Basic Processor", "&dMagic:&r Golem Steel Ingot, Aethersent Ingot, Thermal Springstone, Starcore, Tenacious Petal", "&cExplore:&r Raw Australium", "", "Under this quest, three lines lead to &6Tier 8 materials&r: &btech&r, &cexplore&r and &dmagic&r. Any one reaches Tier 8; the capstone needs the end of all three.", "", "Also unlocked: 13 movement or teleport items (see their tooltips).", "", "Also unlocked: 17 nuclear explosives (see their tooltips)."]
-	image.548A0CB2D8F7393F.title: "&7Unlocks 45 tech and 4 magic machines."
+	quest.6F0530C76D61AAF0.quest_desc: ["Hold any &6Tier 7 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 7 materials&r (their tooltips say so too):", "&bTech:&r Extreme Ingot, Thermoconducting Ingot, Quantum Control Circuit, Basic Processor, Quantum Circuit", "&dMagic:&r Golem Steel Ingot, Aethersent Ingot, Thermal Springstone, Starcore, Tenacious Petal", "&cExplore:&r Raw Australium", "", "Under this quest, three lines lead to &6Tier 8 materials&r: &btech&r, &cexplore&r and &dmagic&r. Any one reaches Tier 8; the capstone needs the end of all three.", "", "Also unlocked: 13 movement or teleport items (see their tooltips).", "", "Also unlocked: 17 nuclear explosives (see their tooltips)."]
+	image.548A0CB2D8F7393F.title: "&7Unlocks 43 tech and 5 magic machines."
 	image.06D7F2246FD1D241.title: "&b&lTECH&r &7made from Tier 7 materials"
-	image.143CA5944249151E.title: "&fAdams\\n&fArs Plus"
-	quest.2990542F5FB4C3AE.quest_subtitle: "Adams Ars Plus"
 	image.445ED328FC7A4CF0.title: "&fAlchemistry"
 	quest.3E4902A5FD9322B9.quest_subtitle: "Alchemistry"
 	quest.3E4902A5FD9322B9.quest_desc: ["&7Its questline: the &eAlchemistry&7 chapter under Tech: Nuclear and Endgame."]
@@ -1255,15 +1254,13 @@
 	image.30CA2C5CC30CC258.title: "&fMekanism:\\n&fGenerators"
 	quest.4423B8C4E00EB7C5.quest_subtitle: "Mekanism: Generators"
 	quest.4423B8C4E00EB7C5.quest_desc: ["&7Its questline: the &eMekanism&7 chapter under Tech: Machines and Power."]
-	image.2B88E1E4457F9947.title: "&fModern Industrialization"
+	image.2B88E1E4457F9947.title: "&fModern\\n&fIndustrialization"
 	quest.534BBEB05B903B17.quest_subtitle: "Modern Industrialization"
 	quest.534BBEB05B903B17.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.2463DE35F116A00E.quest_subtitle: "Modern Industrialization"
 	quest.2463DE35F116A00E.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.1A4BE3C486E7342E.quest_subtitle: "Modern Industrialization"
 	quest.1A4BE3C486E7342E.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
-	quest.1A61D547AB262BCC.quest_subtitle: "Modern Industrialization"
-	quest.1A61D547AB262BCC.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	image.00AF4CC6618D96F3.title: "&fModular Force\\n&fField System"
 	quest.40018F927BF178F6.quest_subtitle: "Modular Force Field System"
 	quest.40018F927BF178F6.quest_desc: ["&7Its questline: the &eModular Force Field System&7 chapter under Tech: Storage, Mining and Mobs."]
@@ -1317,6 +1314,8 @@
 	quest.35D488FEBA88EC23.quest_subtitle: "WariumCE"
 	quest.35D488FEBA88EC23.quest_desc: ["&7Its questline: the &eWarium&7 chapter under Tech: Create and Engineering."]
 	image.5D8793F1518EC223.title: "&d&lMAGIC&r &7made from Tier 7 materials"
+	image.143CA5944249151E.title: "&fAdams\\n&fArs Plus"
+	quest.2990542F5FB4C3AE.quest_subtitle: "Adams Ars Plus"
 	image.2C2A0437A21C148A.title: "&fElementalCraft"
 	quest.0786574E6DB9AC69.quest_subtitle: "ElementalCraft"
 	quest.0786574E6DB9AC69.quest_desc: ["&7Its questline: the &eElementalCraft&7 chapter under Magic: Nature, Mana and Stars."]
@@ -1343,12 +1342,12 @@
 	quest.467E7D2DC6683F1D.quest_desc: ["Bind netherite, swift alloy, springaline and a pure crystal (from the Pure Infuser) with fire in an ElementalCraft binder. Fireite is a &6Tier 8 material&r, and the capstone needs it."]
 	image.1F57F726CEEF786B.title: "&d&lMAGIC"
 	chapter.5E4B7013D98D5B3F.title: "The Path: Tier 8, Capstone"
-	chapter.5E4B7013D98D5B3F.chapter_subtitle: ["The end of the Path: the capstone, and 13 tech machines."]
+	chapter.5E4B7013D98D5B3F.chapter_subtitle: ["The end of the Path: the capstone, and 14 tech machines."]
 	image.75EC87E0483DC03C.title: "&6&lTIER 8&r  &eCapstone"
 	quest.79D0EB4051C87262.title: "Reach Tier 8"
 	quest.79D0EB4051C87262.quest_subtitle: "Hold any Tier 8 material"
 	quest.79D0EB4051C87262.quest_desc: ["Hold any &6Tier 8 material&r once and this tier is yours: its machines (the cards: &btech&r on the left, &dmagic&r on the right), its dimensions and the items locked until now (their tooltips say when). Each teammate needs to hold one once.", "", "&6Tier 8 materials&r (their tooltips say so too):", "&bTech:&r Wyvern Core, Draconic Core", "&dMagic:&r Fireite Ingot", "&cExplore:&r Cursium Ingot, Essence of the Storm, Raw Lanthanium"]
-	image.1421FA140F7623A6.title: "&7The end of the Path: the capstone, and 13 tech machines."
+	image.1421FA140F7623A6.title: "&7The end of the Path: the capstone, and 14 tech machines."
 	image.71A3B519A310D75A.title: "&b&lTECH&r &7made from Tier 8 materials"
 	image.255DA0F7953ED331.title: "&fInventory Pets"
 	quest.6F1A626424AE7C7B.quest_subtitle: "Inventory Pets"
@@ -1364,6 +1363,9 @@
 	quest.27E33E616714AC86.quest_subtitle: "Inventory Pets"
 	quest.2C89002DEF393E8C.quest_subtitle: "Inventory Pets"
 	quest.62F659B9162FBC2E.quest_subtitle: "Inventory Pets"
+	image.6ACD939D3AA199F2.title: "&fModern\\n&fIndustrialization"
+	quest.1A61D547AB262BCC.quest_subtitle: "Modern Industrialization"
+	quest.1A61D547AB262BCC.quest_desc: ["&7Its questline: the &eModern Industrialization&7 chapter under Tech: Machines and Power."]
 	quest.432765DDE7100B1B.title: "The Capstone"
 	quest.432765DDE7100B1B.quest_desc: ["The Ultimate Table: a Draconic Core (tech), fireite (magic), and Maledictus's cursium and Scylla's essence of the storm (explore).", "", "You walked the whole Path."]
 	image.1DC38740B166BED5.title: "&6&lCAPSTONE"
@@ -2600,17 +2602,17 @@
 	quest.52CAB6614EF8512B.quest_desc: ["&6Tier 3&r: Crafted."]
 	quest.46AA97FE8C5B728F.quest_desc: ["&6Tier 3&r: Made with the Hellfire Forge Transform."]
 	quest.4DBBA9D5F2C8F020.quest_desc: ["&6Tier 3&r: Crafted."]
-	quest.67EB0A21FF0D906E.quest_desc: ["&6Tier 3&r: Crafted."]
 	quest.148A85C13A63EDAD.quest_desc: ["&6Tier 3&r: Crafted."]
 	quest.15105E0C0F6103EC.quest_desc: ["&6Tier 3&r: Made with the Mana Upgrade."]
-	quest.45B62C5C8DF9B4FA.quest_desc: ["&6Tier 3&r: Crafted."]
 	quest.6324E0C45DF845E1.quest_desc: ["&6Tier 3&r: Crafted."]
-	quest.0DB5E7241A6FA64D.quest_desc: ["&6Tier 3&r: Crafted."]
 	quest.4E0A3C29BBD62930.quest_desc: ["&6Tier 3&r: Crafted."]
 	quest.22FB3F4514586ED4.quest_desc: ["&6Tier 3&r: Crafted."]
-	quest.319F090376325D2A.quest_desc: ["&6Tier 3&r: Made with the Assembler."]
 	quest.7FA0040E72D37DE5.quest_desc: ["&6Tier 3&r: Crafted."]
 	quest.7FF9083CAC2F71A3.quest_desc: ["&6Tier 3&r: Crafted."]
+	quest.67EB0A21FF0D906E.quest_desc: ["&6Tier 4&r: Crafted."]
+	quest.319F090376325D2A.quest_desc: ["&6Tier 4&r: Made with the Assembler."]
+	quest.45B62C5C8DF9B4FA.quest_desc: ["&6Tier 5&r: Crafted."]
+	quest.0DB5E7241A6FA64D.quest_desc: ["&6Tier 5&r: Crafted."]
 	quest.177A8949D91F71F1.quest_desc: ["&6Found in the world&r: Comes from somewhere the recipe scan can't see: a special recipe, or a drop or chest added in code."]
 	image.508FA8F91982A220.title: "&lLevel 5"
 	quest.67F3271D245118C6.quest_desc: ["&6Tier 4&r: Crafted."]

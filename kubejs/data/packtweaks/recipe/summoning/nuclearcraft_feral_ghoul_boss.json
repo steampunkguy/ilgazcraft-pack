@@ -26,7 +26,10 @@
    "entity": {
     "id": "nuclearcraft:feral_ghoul_boss",
     "data": {
-     "PersistenceRequired": true
+     "PersistenceRequired": true,
+     "Tags": [
+      "lidgazcraft_summoned"
+     ]
     }
    },
    "offset": [

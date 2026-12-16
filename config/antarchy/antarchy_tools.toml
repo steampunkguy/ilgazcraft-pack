@@ -279,7 +279,7 @@
 	guardianSwordStormJumpRange = 9.0
 	# Default: 151.0
 	# Range: 0.0 ~ 4096.0
-	assailantBattleAxeAttackDamage = 22.0
+	assailantBattleAxeAttackDamage = 13.0
 	# Default: -2.9
 	# Range: -10.0 ~ 10.0
 	assailantBattleAxeAttackSpeed = -2.9
@@ -358,7 +358,7 @@
 	#Attack damage of Big Bertha.
 	# Default: 55.0
 	# Range: 0.0 ~ 4096.0
-	attackDamage = 15.0
+	attackDamage = 12.0
 	#Extra attack range in blocks while held in main hand.
 	# Default: 3.0
 	# Range: 0.0 ~ 32.0
@@ -408,7 +408,7 @@
 	#Melee attack damage of Kraken's Grasp.
 	# Default: 40.0
 	# Range: 0.0 ~ 4096.0
-	attackDamage = 16.0
+	attackDamage = 11.0
 	#Attack speed of Kraken's Grasp.
 	# Default: -2.9
 	# Range: -10.0 ~ 10.0
