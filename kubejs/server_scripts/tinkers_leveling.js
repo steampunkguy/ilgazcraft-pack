@@ -70,6 +70,20 @@ var TKL_TAG = {
 }
 var TKL_ORES = TKL_TagKey.create(TKL_Registries.BLOCK, TKL_RL.parse('c:ores'))
 var TKL_BOSSES = TKL_TagKey.create(TKL_Registries.ENTITY_TYPE, TKL_RL.parse('packtweaks:bosses'))
+// Boss tag members by id (2026-12-16): read from the registry instead of calling is(tag), whose overloads
+// (TagKey/ResourceLocation/...) KubeJS's Rhino can resolve to the ResourceLocation one and throw on every call.
+var TKL_BOSS_IDS = null
+function tklBossIds() {
+  if (TKL_BOSS_IDS != null && TKL_BOSS_IDS.n > 0) return TKL_BOSS_IDS.ids
+  var reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
+  var ids = {}, n = 0;
+  [TKL_BOSSES].forEach(function (tag) {
+    var it = reg.getTagOrEmpty(tag).iterator()
+    while (it.hasNext()) { ids[String(it.next().unwrapKey().get().location())] = true; n++ }
+  });
+  TKL_BOSS_IDS = { ids: ids, n: n }
+  return ids
+}
 
 var TKL_SLOTS = {
   mainhand: TKL_Slot.MAINHAND, offhand: TKL_Slot.OFFHAND,
@@ -161,7 +175,7 @@ function tklWorldTier(player) {
 
 function tklIsBoss(entity) {
   try {
-    return entity.getEntityType()['is(net.minecraft.tags.TagKey)'](TKL_BOSSES)
+    return tklBossIds()[String(entity.getEntityType().builtInRegistryHolder().key().location())] === true
   } catch (e) { tklWarn('bosstag', e) }
   return false
 }

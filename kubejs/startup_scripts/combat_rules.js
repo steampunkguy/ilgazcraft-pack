@@ -21,6 +21,20 @@ var TagKey = Java.loadClass('net.minecraft.tags.TagKey')
 var Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 var ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 var BOSS_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.parse('packtweaks:bosses'))
+// Boss tag members by id (2026-12-16): read from the registry instead of calling is(tag), whose overloads
+// (TagKey/ResourceLocation/...) KubeJS's Rhino can resolve to the ResourceLocation one and throw on every call.
+var CR_BOSS_IDS = null
+function crBossIds() {
+  if (CR_BOSS_IDS != null && CR_BOSS_IDS.n > 0) return CR_BOSS_IDS.ids
+  var reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
+  var ids = {}, n = 0;
+  [BOSS_TAG].forEach(function (tag) {
+    var it = reg.getTagOrEmpty(tag).iterator()
+    while (it.hasNext()) { ids[String(it.next().unwrapKey().get().location())] = true; n++ }
+  });
+  CR_BOSS_IDS = { ids: ids, n: n }
+  return ids
+}
 var Reduction = null
 try { Reduction = Java.loadClass('net.neoforged.neoforge.common.damagesource.DamageContainer$Reduction') } catch (e) {}
 
@@ -171,7 +185,7 @@ function crOnDamage(event) {
       return
     }
 
-    if (!crEntityType(entity)['is(net.minecraft.tags.TagKey)'](BOSS_TAG)) return
+    if (crBossIds()[crEntityId(entity)] !== true) return
     var player = attacker
     if (player && player.stages.has(bossStage(entity))) return // already beaten: no limit
     var id = crUuid(entity)

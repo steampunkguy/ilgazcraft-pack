@@ -75,6 +75,20 @@ var MS_DMG_ID = MS_RL.parse('packtweaks:tier_damage')
 var MS_EXP_ID = MS_RL.parse('packtweaks:tier_health_exp')
 var MS_BOSSES = MS_TagKey.create(MS_Registries.ENTITY_TYPE, MS_RL.parse('packtweaks:bosses'))
 var MS_C_BOSSES = MS_TagKey.create(MS_Registries.ENTITY_TYPE, MS_RL.parse('c:bosses'))
+// Boss tag members by id (2026-12-16): read from the registry instead of calling is(tag), whose overloads
+// (TagKey/ResourceLocation/...) KubeJS's Rhino can resolve to the ResourceLocation one and throw on every call.
+var MS_BOSS_IDS = null
+function msBossIds() {
+  if (MS_BOSS_IDS != null && MS_BOSS_IDS.n > 0) return MS_BOSS_IDS.ids
+  var reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
+  var ids = {}, n = 0;
+  [MS_BOSSES, MS_C_BOSSES].forEach(function (tag) {
+    var it = reg.getTagOrEmpty(tag).iterator()
+    while (it.hasNext()) { ids[String(it.next().unwrapKey().get().location())] = true; n++ }
+  });
+  MS_BOSS_IDS = { ids: ids, n: n }
+  return ids
+}
 
 var MS_WARNED = {}
 function msWarn(key, e) {
@@ -192,9 +206,7 @@ function msIsBoss(entity) {
   try {
     var type = entity.getEntityType ? entity.getEntityType() : null
     if (type == null) return false
-    var holder = type.builtInRegistryHolder()
-    // name the overload: a bare holder.is(tag) lets Rhino pick is(ResourceLocation) and throw on every spawn
-    return holder['is(net.minecraft.tags.TagKey)'](MS_BOSSES) || holder['is(net.minecraft.tags.TagKey)'](MS_C_BOSSES)
+    return msBossIds()[String(type.builtInRegistryHolder().key().location())] === true
   } catch (e) { msWarn('boss tag', e) }
   return false
 }

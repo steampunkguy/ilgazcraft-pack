@@ -27,6 +27,20 @@ var TagKey = Java.loadClass('net.minecraft.tags.TagKey')
 var Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 var ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 var BOSS_TAG = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.parse('packtweaks:bosses'))
+// Boss tag members by id (2026-12-16): read from the registry instead of calling is(tag), whose overloads
+// (TagKey/ResourceLocation/...) KubeJS's Rhino can resolve to the ResourceLocation one and throw on every call.
+var BE_BOSS_IDS = null
+function beBossIds() {
+  if (BE_BOSS_IDS != null && BE_BOSS_IDS.n > 0) return BE_BOSS_IDS.ids
+  var reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
+  var ids = {}, n = 0;
+  [BOSS_TAG].forEach(function (tag) {
+    var it = reg.getTagOrEmpty(tag).iterator()
+    while (it.hasNext()) { ids[String(it.next().unwrapKey().get().location())] = true; n++ }
+  });
+  BE_BOSS_IDS = { ids: ids, n: n }
+  return ids
+}
 
 // KubeJS replaces Entity.getType() with one that returns the id as text, so read the id either way.
 var BE_ENTITY_REG = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
@@ -43,7 +57,7 @@ function typeId(entity) {
   return beEntityId(entity)
 }
 function isBoss(entity) {
-  return entity && beEntityType(entity)['is(net.minecraft.tags.TagKey)'](BOSS_TAG)
+  return !!entity && beBossIds()[beEntityId(entity)] === true
 }
 
 EntityEvents.death(function (event) {
