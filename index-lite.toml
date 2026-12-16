@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "24c9119365c7a8729e76af20b83316b1e2ebc5b30a2770577e5062a724390fd4"
+hash = "4006116493172501547f3f87dd8dde6728e7b3b95dfa0e4c3f2ca7cabd710240"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "b611d63783e24267a681c72188f6d87dd162404595dd53a7bdcf64eaf5e66b26"
+hash = "2240779b891b8817af8d5c0f964822e63683f356457f205d28eef2e9e621ef99"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -7854,7 +7854,7 @@ hash = "5a9058652bc0b88b8810e0b94eba0e1a90cbff2472845c53a7e67442682a1579"
 
 [[files]]
 file = "config/structureessentials.json"
-hash = "a8e26b1c50062731d2572d8264732ed927445e161a33ae41e0b217858e651c4b"
+hash = "df4e65d95d76d6fbc40a48882ed4794cbcc7b0bc8ff60cbc1471b61b5b9c7ee9"
 
 [[files]]
 file = "config/submarine_hull.json"
@@ -19122,7 +19122,7 @@ hash = "2a61764f2e76238e1353aa2c4b2dfda51dcd254cebc71c5d37b934f643447e7d"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/treasure.json"
-hash = "fea7d822150ff7eee25b65686e5cb7186a7f5e283bebf96fff7bfa723a1152bc"
+hash = "6bf2213423fb491658ff58ba64275c7715b81e253d9be2c94cbb696a8c28de58"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/entity_type/aquatic.json"
@@ -24991,6 +24991,22 @@ hash = "ecb14d5579740566c9ae17a2e7942ff461457586b70034c31b1b5a7c57f9935f"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/wariumce/steel_ingot.json"
 hash = "45b95cff8d6cc09c37a491bc86726514e4f30af5502a4544d807f42dbd73142a"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/enchant_books/fracture_soul_magic.json"
+hash = "2b61b96479a12c8da1085f9efe600db47e11e85027c9ce5156f57151b6b0bce0"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/enchant_books/fracture_soul_tech.json"
+hash = "19e613194daa86b36c5f2b4c57e10e86f7d60b86b45e4d27ef3aa5b508b3a5f1"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/enchant_books/knowledge_of_the_ages_magic.json"
+hash = "6e6bb74911529be843d1944b1bcc416f6b711bcadb4936d055e7a399cfc43ac8"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/enchant_books/knowledge_of_the_ages_tech.json"
+hash = "e7ebd75ffef3590bda29c6663ed40d1e8bf2338b35aaa763c2138d8fd7d7af1f"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/endrem/cryptic_eye.json"
@@ -36943,7 +36959,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "af5a2fff40b47aceb0fdf20884e6e2edbdb29cd44d20debc4d0decf7afd1b53f"
+hash = "27446b2d40cad283c964e1a574e62d6d816c666184b7788f5c8fd761bab0c57f"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

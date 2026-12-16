@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "XBX",
+    "CPC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm:circuit_advanced"
+    },
+    "P": {
+      "item": "nuclearcraft:plate_advanced"
+    },
+    "X": {
+      "item": "minecraft:experience_bottle"
+    },
+    "B": {
+      "item": "minecraft:book"
+    }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "apothic_enchanting:knowledge_of_the_ages": 1
+        }
+      }
+    }
+  }
+}

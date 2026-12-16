@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "XBX",
+    "CPC"
+  ],
+  "key": {
+    "C": {
+      "item": "hbm:plate_desh"
+    },
+    "P": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "X": {
+      "item": "occultism:soul_gem"
+    },
+    "B": {
+      "item": "minecraft:book"
+    }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "occultism:fracture_soul": 1
+        }
+      }
+    }
+  }
+}
