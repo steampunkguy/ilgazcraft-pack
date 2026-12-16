@@ -55,8 +55,8 @@
 [Loot]
 	#These are relics whose loot is externally handled. For other relics, use the files in config/morerelics/relics.
 	#Format: 'loot_table_id|chance' (chance from 0.0 to 1.0, e.g. minecraft:chests/buried_treasure|0.75)
-	slumberingAmuletLoot = ["eternal_starlight:chests/cursed_garden|0.10"]
-	convergingOrbLoot = ["eternal_starlight:chests/golem_forge|0.15"]
+	slumberingAmuletLoot = []
+	convergingOrbLoot = []
 	twinFangsLoot = ["eternal_starlight:chests/cursed_garden|0.05"]
 	epochAppleLoot = ["eternal_starlight:chests/golem_forge|0.10"]
 	homesickLoot = ["eternal_starlight:chests/golem_forge|0.08"]

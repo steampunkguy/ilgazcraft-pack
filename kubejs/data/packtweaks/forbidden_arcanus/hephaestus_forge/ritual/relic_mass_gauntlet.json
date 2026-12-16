@@ -1,0 +1,74 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "lidgazcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "morerelics"
+    }
+  ],
+  "essences": {
+    "aureal": 6000,
+    "blood": 8000,
+    "experience": 3400,
+    "souls": 60
+  },
+  "inputs": [
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "draconicevolution:awakened_core"
+      }
+    },
+    {
+      "amount": 3,
+      "ingredient": {
+        "item": "cataclysm:cursium_ingot"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "lidgazcraft:esoteric_material"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "minecraft:netherite_block"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:heavy_core"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "morerelics:mass_gauntlet"
+    }
+  },
+  "forge_tier": 5
+}

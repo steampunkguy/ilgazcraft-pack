@@ -662,7 +662,13 @@ var LATE_TIERS = {
   'lidgazcraft:artifact_material': 6, 'lidgazcraft:heirloom_material': 7, 'lidgazcraft:esoteric_material': 8,
   'lidgazcraft:sigil_of_awakening': 6, 'lidgazcraft:artifact_reforging_table': 6, 'lidgazcraft:heirloom_reforging_table': 7,
   'lidgazcraft:esoteric_reforging_table': 8, 'lidgazcraft:draconium_spike': 4, 'lidgazcraft:awakened_spike': 7,
-  'lidgazcraft:chaotic_spike': 8
+  'lidgazcraft:chaotic_spike': 8,
+  // More Relics, crafted only in the Hephaestus Forge (pack_tools/morerelics_late.py, 2026-12-16); the JoJo relics
+  // grow from their roots, so they share the root's tier
+  'morerelics:opal_necklace': 7, 'morerelics:whims_of_fate': 7, 'morerelics:gravitum_glove': 7,
+  'morerelics:mass_gauntlet': 8, 'morerelics:tyrant_mask': 8, 'morerelics:king_crimson': 8,
+  'morerelics:slumbering_amulet': 8, 'morerelics:whispering_amulet': 8, 'morerelics:made_in_heaven': 8,
+  'morerelics:converging_orb': 8, 'morerelics:wonder_of_u': 8
 }
 Object.keys(LATE_TIERS).forEach(function (k) { if (!CRAFT_TIERS[k]) CRAFT_TIERS[k] = LATE_TIERS[k] })
 

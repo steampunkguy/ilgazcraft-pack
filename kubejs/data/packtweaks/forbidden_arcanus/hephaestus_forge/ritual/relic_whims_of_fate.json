@@ -1,0 +1,74 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evolvedmekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "lidgazcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "morerelics"
+    }
+  ],
+  "essences": {
+    "aureal": 4000,
+    "blood": 6000,
+    "experience": 2500,
+    "souls": 40
+  },
+  "inputs": [
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "evolvedmekanism:quantum_control_circuit"
+      }
+    },
+    {
+      "amount": 3,
+      "ingredient": {
+        "item": "eternal_starlight:aethersent_ingot"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "lidgazcraft:heirloom_material"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "minecraft:rabbit_foot"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "minecraft:nether_star"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:bone_block"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "morerelics:whims_of_fate"
+    }
+  },
+  "forge_tier": 4
+}

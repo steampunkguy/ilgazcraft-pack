@@ -34,14 +34,5 @@ levelingData:
     # Increment in experience required for each subsequent level of the relic
     step: 20
 lootData:
-    # List of conditions for obtaining the relic. Supports both direct ID specification and regular expressions.
-    # Pack (2026-12-08, pack_tools/relic_loot.py): only in chests of Tier 6+ dimensions.
-    entries:
-    -   biomes:
-        - .*
-        dimensions:
-        - eternal_starlight:starlight
-        - thaumaturge:outer_lands
-        tables:
-        - '[\w]+:chests\/[\w_\/]*[\w]+[\w_\/]*'
-        weight: 100
+    # Pack (2026-12-16, pack_tools/relic_loot.py): crafted only (Hephaestus Forge, Tier 7-8), never in chests.
+    entries: []

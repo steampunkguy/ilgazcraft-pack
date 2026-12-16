@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "lidgazcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "morerelics"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
+    }
+  ],
+  "essences": {
+    "aureal": 4000,
+    "blood": 6000,
+    "experience": 2500,
+    "souls": 40
+  },
+  "inputs": [
+    {
+      "amount": 3,
+      "ingredient": {
+        "item": "nuclearcraft:extreme_ingot"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "eternal_starlight:starcore"
+      }
+    },
+    {
+      "amount": 4,
+      "ingredient": {
+        "item": "lidgazcraft:heirloom_material"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "minecraft:nether_star"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "minecraft:totem_of_undying"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 1,
+      "id": "morerelics:opal_necklace"
+    }
+  },
+  "forge_tier": 4
+}
