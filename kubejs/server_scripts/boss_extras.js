@@ -73,11 +73,19 @@ function beOnDeath(event) {
   // Entity.distanceTo(Entity) to distanceToEntity, so these are its script names (fixed 2026-12-06:
   // the vanilla names threw, and nobody ever got boss credit).
   entity.getLevel().getPlayers().forEach(function (p) {
-    if (p.distanceToEntity(entity) <= 64 && !p.stages.has(stage)) {
+    if (beDistance(p, entity) <= 64 && !p.stages.has(stage)) {
       p.stages.add(stage)
       p.tell(Text.green('You beat ' + entity.getDisplayName().getString() + '! Future fights against it are no longer slowed down.'))
     }
   })
+}
+
+// distanceToEntity fails for some modded bosses (Ice and Fire dragons, mutants: "Cannot find function
+// distanceToEntity", practice run 2026-12-16), so nobody got boss credit for them; fall back to coordinates.
+function beDistance(p, entity) {
+  try { return p.distanceToEntity(entity) } catch (x) {}
+  var dx = p.getX() - entity.getX(), dy = p.getY() - entity.getY(), dz = p.getZ() - entity.getZ()
+  return Math.sqrt(dx * dx + dy * dy + dz * dz)
 }
 
 var BE_FTBTeams = null
