@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "afe37576710e3ffe9e0353e4f70baa5518082d6e8c97a9c5042be0cc95c58dcd"
+hash = "640a5977b9984d462b4b063dcc80dd8a5c265334d3caa1a05d488055db873ca0"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "e594cb01b43d641d0dfcb2cc257b0e61f735cbf565011e5570f4777a464e8282"
+hash = "2642d53dccc28e6d0f8be360f5b4347490f6349057101a4a1ee9fe26ba3d6a77"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -35608,6 +35608,11 @@ hash = "236202ea8a9b6e35de3d4d6d4ab79ee4eb8caeb44478d644add6a71be72dd77f"
 metafile = true
 
 [[files]]
+file = "mods/aeroworks.pw.toml"
+hash = "65779689937fd0ce7e9d0db7bc0dccfeb99f7934038e43a9c8c78513ceb7d690"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "da66aae3591b5bedc539408c039bb3e6718a84c22b5adc95721abf4dd46e1a12"
 metafile = true
@@ -36018,6 +36023,11 @@ hash = "ceb56f16eab5f506ac58545468f1efe4ec20a769e7a3f6724926048d79b08ea1"
 metafile = true
 
 [[files]]
+file = "mods/cbc-advanced-technologies-crash-fix.pw.toml"
+hash = "9f8b2093d5ed8b3213979984149ac6eb0620d4c5e7e287d76f416ab64e83a76a"
+metafile = true
+
+[[files]]
 file = "mods/cbc-enchanced-shells-create-big-cannons.pw.toml"
 hash = "9e016a7d80f11c512fab91eaaf730aaf4920021b961bdb042cafd3a91b80f46a"
 metafile = true
@@ -36168,6 +36178,11 @@ hash = "563d518f0d859322dc6379187169eeb53c80cf87f46c368ae038c9b1b9d51cf5"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-compatability.pw.toml"
+hash = "c34a8584e1d813f2144744f4df54f9116877ded01af32686d240236ebf7751b7"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-explosion-physics-simulated.pw.toml"
 hash = "64e7157f1676ffa3de45375fed8d47ffb44630f3d97de14ae267f918b1651c94"
 metafile = true
@@ -36178,8 +36193,18 @@ hash = "c63249595e3dc546866ef700617cf6f21dfd2b955274bd3a829c2d26c6c636bb"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-lift-patch.pw.toml"
+hash = "2ec7b44cc8bb2986a505f94622ef163dbf394d36026f7ca9bdca4cf7f60508fb"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "e30b34d68d306510bf7925c88a1d01201523040a432e780d1ef3508f63f1c77c"
+metafile = true
+
+[[files]]
+file = "mods/create-avionics-neoforge.pw.toml"
+hash = "8b8e278892d0502101e60ab2bf8d60778f1fef75dc79f8e9f7180620c24c670f"
 metafile = true
 
 [[files]]
@@ -36238,6 +36263,11 @@ hash = "1815f5fbef863f92c349c011f3c38088bd562eebde2139b3014d971f34c860a8"
 metafile = true
 
 [[files]]
+file = "mods/create-flight-control.pw.toml"
+hash = "a5f966fc4bcc247c24ee0ff693e6300fd017c21aa726dfbf6f77e84035a8fb8a"
+metafile = true
+
+[[files]]
 file = "mods/create-lazytick.pw.toml"
 hash = "45c7141cb5320523881427e03584632768f937a6cdfe22ce119c3d31031a2f44"
 metafile = true
@@ -36255,6 +36285,11 @@ metafile = true
 [[files]]
 file = "mods/create-occult-engineering.pw.toml"
 hash = "902eb1b08a8b032e92b7f41c4e5cce22dd41a13ffd4a30a77183111c2e90a0b5"
+metafile = true
+
+[[files]]
+file = "mods/create-offroad-narrow-roads.pw.toml"
+hash = "a74d4f619b6ce5fd8afa0fdac3ae940075005e16e4695ba4b58b4ec28ef0d69c"
 metafile = true
 
 [[files]]
@@ -36923,6 +36958,11 @@ hash = "97575324ceaf74c6c9e3176ec20f5716572a6dfcd705595f37684ae6cf1cced3"
 metafile = true
 
 [[files]]
+file = "mods/jade-sable-compat.pw.toml"
+hash = "d1abaa195240bcadaec46292285794afebc47bd5bf8a71f99438387814f5c1b8"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "10459d7498eb59aa125069847260895f7aea60d3906c6ab44d36e412b950ecd7"
 metafile = true
@@ -37474,8 +37514,18 @@ hash = "855e76ac6f7690e5482b477b5f2ebbc2b9f13f2a8b99226435d14ef315e23cf8"
 metafile = true
 
 [[files]]
+file = "mods/sable-cleanup.pw.toml"
+hash = "32c05766c3abc2a4bd12fff948817b4ae645b450a9153a1c2d091acb57bf1e59"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "a52cf3af6aca4bc28f04c10f800e93f7c3713f3da9e1d679075926e5a5df60ee"
+metafile = true
+
+[[files]]
+file = "mods/sablecompat.pw.toml"
+hash = "d5a6655758469055489c4087e7d41c8f5f9878b5ce74fd9f6123933c91e7a5b2"
 metafile = true
 
 [[files]]
