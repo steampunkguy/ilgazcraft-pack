@@ -1,12 +1,7 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "elementalcraft"
-    },
-    {
-      "type": "neoforge:mod_loaded",
-      "modid": "evilcraft"
+      "type": "neoforge:false"
     }
   ],
   "type": "evilcraft:blood_infuser",

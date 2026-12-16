@@ -1,27 +1,35 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "M": {
-      "item": "irons_artifice:mechanical_components"
-    },
-    "I": {
-      "tag": "c:ingots/gold"
-    },
-    "V": {
-      "tag": "c:ingots/swift_alloy"
-    },
-    "S": {
-      "item": "elementalcraft:springaline_shard"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "MI ",
-    "VSV",
-    " IM"
   ],
-  "result": {
-    "count": 1,
-    "id": "irons_artifice:clockwork_components"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 200,
+  "item_inputs": [
+    {
+      "item": "irons_artifice:mechanical_components",
+      "amount": 2
+    },
+    {
+      "tag": "c:ingots/gold",
+      "amount": 2
+    },
+    {
+      "tag": "c:ingots/swift_alloy",
+      "amount": 2
+    },
+    {
+      "item": "elementalcraft:springaline_shard",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "irons_artifice:clockwork_components",
+      "amount": 1
+    }
+  ]
 }

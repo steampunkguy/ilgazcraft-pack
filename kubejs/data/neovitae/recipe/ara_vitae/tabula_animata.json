@@ -1,12 +1,12 @@
 {
   "type": "neovitae:ara_vitae_recipe",
-  "bloodNeeded": 15000,
+  "bloodNeeded": 25000,
   "craftSpeed": 15,
   "drainSpeed": 10,
   "input": {
     "item": "neovitae:tabula_robur"
   },
-  "minTier": 2,
+  "minTier": 3,
   "output": {
     "count": 1,
     "id": "neovitae:tabula_animata"

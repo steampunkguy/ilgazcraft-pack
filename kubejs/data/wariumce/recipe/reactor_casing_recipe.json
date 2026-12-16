@@ -1,27 +1,35 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "pattern": [
-    "aDa",
-    "ccc",
-    "aMa"
-  ],
-  "key": {
-    "a": {
-      "item": "wariumce:beryllium_ingot"
-    },
-    "D": {
-      "tag": "c:storage_blocks/drenched_iron"
-    },
-    "c": {
-      "item": "wariumce:reenforced_concrete"
-    },
-    "M": {
-      "item": "theurgy:mercury_shard"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "result": {
-    "id": "wariumce:reactor_casing",
-    "count": 1
-  }
+  ],
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 400,
+  "item_inputs": [
+    {
+      "item": "wariumce:beryllium_ingot",
+      "amount": 4
+    },
+    {
+      "tag": "c:storage_blocks/drenched_iron",
+      "amount": 1
+    },
+    {
+      "item": "wariumce:reenforced_concrete",
+      "amount": 3
+    },
+    {
+      "item": "theurgy:mercury_shard",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "wariumce:reactor_casing",
+      "amount": 1
+    }
+  ]
 }

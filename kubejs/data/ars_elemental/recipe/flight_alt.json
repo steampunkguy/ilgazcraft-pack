@@ -1,12 +1,18 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ],
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "reagent": {
+    "item": "ars_nouveau:wilden_wing"
+  },
+  "pedestalItems": [
     {
       "item": "ars_elemental:yellow_archwood_log"
-    },
-    {
-      "item": "ars_nouveau:wilden_wing"
     },
     {
       "tag": "c:storage_blocks/aethersent"
@@ -21,5 +27,6 @@
   "result": {
     "count": 1,
     "id": "ars_nouveau:ritual_flight"
-  }
+  },
+  "sourceCost": 8000
 }

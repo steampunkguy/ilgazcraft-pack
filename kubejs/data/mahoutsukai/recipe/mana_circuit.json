@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DBD",
+    "DID"
+  ],
+  "key": {
+    "B": {
+      "item": "mahoutsukai:powdered_emerald"
+    },
+    "D": {
+      "item": "mahoutsukai:fae_essence"
+    },
+    "I": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    }
+  },
+  "result": {
+    "id": "mahoutsukai:mana_circuit"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "industrialforegoing"
+    }
+  ]
+}

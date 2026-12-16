@@ -31,17 +31,17 @@
           "tag": "c:ingots/gold"
         }
       },
-      "D": {
+      "M": {
         "type": "item",
         "ingredient": {
-          "item": "astralsorcery:stardust"
+          "tag": "c:ingots/manasteel"
         }
       }
     },
     "pattern": [
       "QGQ",
       "QGQ",
-      "QDQ"
+      "QMQ"
     ],
     "relay_pattern": [
       "     ",

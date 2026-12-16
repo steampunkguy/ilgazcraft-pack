@@ -1,36 +1,47 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "t": {
-      "tag": "c:ingots/tough_alloy"
-    },
-    "b": {
-      "item": "ae2:logic_processor"
-    },
-    "c": {
-      "item": "ae2:engineering_processor"
-    },
-    "d": {
-      "item": "ae2:energy_cell"
-    },
-    "e": {
-      "tag": "ae2:smart_dense_cable"
-    },
-    "a": {
-      "tag": "c:ingots/iron"
-    },
-    "P": {
-      "item": "nuclearcraft:plate_advanced"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "tbt",
-    "cde",
-    "aPa"
   ],
-  "result": {
-    "count": 1,
-    "id": "ae2:quantum_ring"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 600,
+  "item_inputs": [
+    {
+      "tag": "c:ingots/tough_alloy",
+      "amount": 2
+    },
+    {
+      "item": "ae2:logic_processor",
+      "amount": 1
+    },
+    {
+      "item": "ae2:engineering_processor",
+      "amount": 1
+    },
+    {
+      "item": "ae2:energy_cell",
+      "amount": 1
+    },
+    {
+      "tag": "ae2:smart_dense_cable",
+      "amount": 1
+    },
+    {
+      "tag": "c:ingots/iron",
+      "amount": 2
+    },
+    {
+      "item": "nuclearcraft:plate_advanced",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "ae2:quantum_ring",
+      "amount": 1
+    }
+  ]
 }

@@ -22,6 +22,10 @@
     {
       "amount": 2,
       "item": "nuclearcraft:plate_advanced"
+    },
+    {
+      "item": "mahoutsukai:mana_circuit",
+      "amount": 1
     }
   ],
   "fluid_inputs": [
@@ -34,6 +38,12 @@
     {
       "item": "modern_industrialization:quantum_circuit_board",
       "amount": 1
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mahoutsukai"
     }
   ]
 }

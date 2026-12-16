@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "draconicevolution:item_draconic_shield_control"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:nether_stars"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:nether_stars"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:nether_stars"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:nether_stars"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/netherite"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/netherite"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:chaotic_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:chaotic_core"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:item_chaotic_shield_control"
+  },
+  "techLevel": "draconic",
+  "totalEnergy": 32000000
+}

@@ -1,33 +1,43 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "P": {
-      "item": "mekanism:hdpe_sheet"
-    },
-    "W": {
-      "item": "cataclysm:lava_power_cell"
-    },
-    "C": {
-      "tag": "c:circuits/ultimate"
-    },
-    "X": {
-      "item": "mekanism:steel_casing"
-    },
-    "Q": {
-      "tag": "c:ingots/tough_alloy"
-    },
-    "A": {
-      "tag": "c:pellets/polonium"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "PWP",
-    "CXC",
-    "QAQ"
   ],
-  "result": {
-    "count": 1,
-    "id": "mekanism:modification_station"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 600,
+  "item_inputs": [
+    {
+      "item": "mekanism:hdpe_sheet",
+      "amount": 2
+    },
+    {
+      "item": "cataclysm:lava_power_cell",
+      "amount": 1
+    },
+    {
+      "tag": "c:circuits/ultimate",
+      "amount": 2
+    },
+    {
+      "item": "mekanism:steel_casing",
+      "amount": 1
+    },
+    {
+      "tag": "c:ingots/tough_alloy",
+      "amount": 2
+    },
+    {
+      "tag": "c:pellets/polonium",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mekanism:modification_station",
+      "amount": 1
+    }
+  ]
 }

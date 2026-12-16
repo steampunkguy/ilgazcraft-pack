@@ -211,6 +211,98 @@ function msIsBoss(entity) {
   return false
 }
 
+// Player power (2026-12-16, user: "look at apoth gems and curios and enchants and apoth reforges ... i dont wanna nerf
+// them just make enemies stronger"). Tier health assumes a tier T player hits for about the curve's 9 x 1.474^T at
+// 1.6 swings a second without crits. Gems, reforges (Heirloom's +100 flat), curios, attack speed and Apothic multi-crits
+// stack far past that. Power = the best of melee, a held bow and spells (msPowerRatioOf), against that baseline. When a player in range is r times above it, mobs spawning there
+// get health x r^0.75 (capped x500) and damage x r^0.3 (capped x8): the strong build still kills much faster than the
+// baseline, and a player without the gear meets the normal mobs. Buffed mobs give more XP and loot
+// (lidgazcraft PowerRewards.java) so getting strong is never a loss.
+// The damage factor is kept in the mob's persistent data (pt_power_dmg) so combat_rules.js scales its non-melee hits.
+var MS_POWER_HP_ID = MS_RL.parse('packtweaks:power_health')
+var MS_POWER_DMG_ID = MS_RL.parse('packtweaks:power_damage')
+var MS_POWER_HP_EXP = 0.75, MS_POWER_HP_CAP = 500, MS_POWER_DMG_EXP = 0.3, MS_POWER_DMG_CAP = 8
+var MS_BuiltIn = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+var MS_CRIT = null
+var MS_Ranged = Java.loadClass('net.minecraft.world.item.ProjectileWeaponItem')
+function msHolder(id) {
+  try { return MS_BuiltIn.ATTRIBUTE.getHolder(MS_RL.parse(id)).orElse(null) } catch (e) { return null }
+}
+function msCritAttrs() {
+  if (MS_CRIT == null) {
+    MS_CRIT = { c: msHolder('apothic_attributes:crit_chance'), d: msHolder('apothic_attributes:crit_damage'),
+      arrow: msHolder('apothic_attributes:arrow_damage'), draw: msHolder('apothic_attributes:draw_speed'),
+      spell: msHolder('irons_spellbooks:spell_power'), schools: [] }
+    // every school's power (Iron's and its addons): any attribute named *_spell_power
+    try {
+      MS_BuiltIn.ATTRIBUTE.keySet().forEach(function (k) {
+        var s = String(k)
+        if (/_spell_power$/.test(s)) { var h = msHolder(s); if (h != null) MS_CRIT.schools.push(h) }
+      })
+    } catch (e) { msWarn('spell schools', e) }
+  }
+  return MS_CRIT
+}
+function msAttr(player, holder, dflt) {
+  if (holder == null) return dflt
+  try { return Number(player.getAttributeValue(holder)) } catch (e) { return dflt }
+}
+// Apothic Attributes' crit (AttributeEvents.apothCriticalStrike, read 2026-12-16): while a roll is under the chance,
+// the chance drops by 1 and the hit gains base x (crit damage - 1), and crit damage shrinks x0.85 for the next one.
+// So extra crits add, they don't multiply. Expected multiplier:
+function msCritMult(player) {
+  var ca = msCritAttrs()
+  var c = Math.max(0, msAttr(player, ca.c, 0.05)), d = msAttr(player, ca.d, 1.5)
+  var mult = 1, p = 1
+  for (var i = 0; i < 20 && c > 0 && d > 1; i++) {
+    p *= Math.min(1, c)
+    mult += p * (d - 1)
+    c -= 1
+    d *= 0.85
+  }
+  return mult
+}
+// Ratio of a player's output to what their tier assumes, best of melee, a held bow/crossbow, and spells.
+// Melee: attack damage x attack speed (max 4) x crit, over the curve's 9 x 1.474^T x 1.6. Bows and spells are already
+// raised to the mob's tier by DamageCurve, so only the player's own multipliers count: arrow damage x draw speed x
+// crit for a held bow, spell power x the best school power for spells.
+function msPowerRatioOf(player, tier) {
+  var ca = msCritAttrs()
+  var base = 9 * Math.pow(200 / 9, Math.min(8, Math.max(0, tier)) / 8) * 1.6
+  var crit = msCritMult(player)
+  var r = 1
+  try {
+    var ad = player.getAttributeValue(MS_Attributes.ATTACK_DAMAGE)
+    var as = Math.min(4, Math.max(0.5, player.getAttributeValue(MS_Attributes.ATTACK_SPEED)))
+    r = Math.max(r, ad * as * crit / base)
+  } catch (e) { msWarn('melee power', e) }
+  try {
+    var held = player.getMainHandItem()
+    if (held && held.getItem() instanceof MS_Ranged)
+      r = Math.max(r, msAttr(player, ca.arrow, 1) * msAttr(player, ca.draw, 1) * crit)
+  } catch (e) { msWarn('ranged power', e) }
+  try {
+    var school = 1
+    ca.schools.forEach(function (h) { var v = msAttr(player, h, 1); if (v > school) school = v })
+    r = Math.max(r, msAttr(player, ca.spell, 1) * school)
+  } catch (e) { msWarn('spell power', e) }
+  return r
+}
+// highest power ratio among players in range, against the tier the mob is scaled at
+function msPowerRatio(entity, level, tier) {
+  var best = 1
+  try {
+    level.getPlayers().forEach(function (p) {
+      var dx = p.getX() - entity.getX(), dy = p.getY() - entity.getY(), dz = p.getZ() - entity.getZ()
+      if (dx * dx + dy * dy + dz * dz > MS_RANGE * MS_RANGE) return
+      try { if (p.isCreative() || p.isSpectator()) return } catch (x) {}
+      var r = msPowerRatioOf(p, tier)
+      if (r > best) best = r
+    })
+  } catch (e) { msWarn('power players', e) }
+  return best
+}
+
 EntityEvents.spawned(function (event) {
   var entity = event.entity
   try {
@@ -246,4 +338,20 @@ EntityEvents.spawned(function (event) {
       if (tg != null && tg.getModifier(MS_TOUGH_ID) == null) tg.addPermanentModifier(new MS_Modifier(MS_TOUGH_ID, MS_BOSS_TOUGH * steps, MS_Op.ADD_VALUE))
     }
   } catch (e) { msWarn('boss armour', e) }
+  try {
+    var r = msPowerRatio(entity, level, tier)
+    if (r > 1.05) {
+      var hpF = Math.min(MS_POWER_HP_CAP, Math.pow(r, MS_POWER_HP_EXP))
+      var dmF = Math.min(MS_POWER_DMG_CAP, Math.pow(r, MS_POWER_DMG_EXP))
+      var hpA = entity.getAttribute(MS_Attributes.MAX_HEALTH)
+      if (hpA != null && hpA.getModifier(MS_POWER_HP_ID) == null) {
+        hpA.addPermanentModifier(new MS_Modifier(MS_POWER_HP_ID, hpF - 1, MS_Op.ADD_MULTIPLIED_TOTAL))
+        entity.setHealth(entity.getMaxHealth())
+        var adA = entity.getAttribute(MS_Attributes.ATTACK_DAMAGE)
+        if (adA != null && adA.getModifier(MS_POWER_DMG_ID) == null)
+          adA.addPermanentModifier(new MS_Modifier(MS_POWER_DMG_ID, dmF - 1, MS_Op.ADD_MULTIPLIED_TOTAL))
+        entity.persistentData.putDouble('pt_power_dmg', dmF)
+      }
+    }
+  } catch (e) { msWarn('power scaling', e) }
 })

@@ -2,12 +2,16 @@
   "type": "malum:spirit_infusion",
   "extraInputs": [
     {
-      "count": 12,
+      "count": 8,
       "tag": "c:gems/quartz"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/manasteel"
     }
   ],
   "input": {
-    "count": 3,
+    "count": 2,
     "item": "minecraft:gold_ingot"
   },
   "result": {

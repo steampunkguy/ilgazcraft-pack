@@ -1,30 +1,39 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "Q": {
-      "item": "evolvedmekanism:quantum_control_circuit"
-    },
-    "F": {
-      "item": "mffs:focus_matrix"
-    },
-    "K": {
-      "item": "nuclearcraft:thermoconducting_ingot"
-    },
-    "B": {
-      "item": "mffs:battery"
-    },
-    "R": {
-      "item": "ntmspace:raw_australium"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "RQR",
-    "FFF",
-    "KBK"
   ],
-  "result": {
-    "count": 1,
-    "id": "mffs:projector"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 1200,
+  "item_inputs": [
+    {
+      "item": "ntmspace:raw_australium",
+      "amount": 2
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit",
+      "amount": 1
+    },
+    {
+      "item": "mffs:focus_matrix",
+      "amount": 3
+    },
+    {
+      "item": "nuclearcraft:thermoconducting_ingot",
+      "amount": 2
+    },
+    {
+      "item": "mffs:battery",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mffs:projector",
+      "amount": 1
+    }
+  ]
 }

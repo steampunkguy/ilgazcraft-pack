@@ -7,6 +7,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "malum"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
     }
   ],
   "type": "astralsorcery:altar_crafting",
@@ -36,12 +40,18 @@
         "ingredient": {
           "item": "astralsorcery:stardust"
         }
+      },
+      "A": {
+        "type": "item",
+        "ingredient": {
+          "item": "occultism:afrit_essence"
+        }
       }
     },
     "pattern": [
       "SIS",
       "SIS",
-      "DSD"
+      "DAD"
     ],
     "relay_pattern": [
       "     ",

@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    }
+  ],
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 1200,
+  "item_inputs": [
+    {
+      "tag": "evolvedmekanism:alloys/exoversal",
+      "amount": 4
+    },
+    {
+      "tag": "c:circuits/dense",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "evolvedmekanism:multiversal_control_circuit",
+      "amount": 1
+    }
+  ]
+}

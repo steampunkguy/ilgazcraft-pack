@@ -1,31 +1,39 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "machines",
-  "key": {
-    "D": {
-      "item": "minecraft:diamond"
-    },
-    "U": {
-      "item": "nuclearcraft:extreme_ingot"
-    },
-    "Q": {
-      "item": "evolvedmekanism:quantum_control_circuit"
-    },
-    "P": {
-      "item": "minecraft:piston"
-    },
-    "R": {
-      "item": "ntmspace:raw_australium"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "RDR",
-    "UQU",
-    "RPR"
   ],
-  "result": {
-    "count": 1,
-    "id": "alchemistry:combiner"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 1200,
+  "item_inputs": [
+    {
+      "item": "ntmspace:raw_australium",
+      "amount": 4
+    },
+    {
+      "item": "minecraft:diamond",
+      "amount": 1
+    },
+    {
+      "item": "nuclearcraft:extreme_ingot",
+      "amount": 2
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:piston",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "alchemistry:combiner",
+      "amount": 1
+    }
+  ]
 }

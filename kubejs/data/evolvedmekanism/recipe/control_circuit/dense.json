@@ -1,27 +1,35 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "K": {
-      "item": "nuclearcraft:thermoconducting_ingot"
-    },
-    "A": {
-      "tag": "evolvedmekanism:alloys/singular"
-    },
-    "O": {
-      "item": "nuclearcraft:extreme_ingot"
-    },
-    "C": {
-      "tag": "c:circuits/quantum"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "KAO",
-    "ACA",
-    " A "
   ],
-  "result": {
-    "count": 1,
-    "id": "evolvedmekanism:dense_control_circuit"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 1200,
+  "item_inputs": [
+    {
+      "item": "nuclearcraft:thermoconducting_ingot",
+      "amount": 1
+    },
+    {
+      "tag": "evolvedmekanism:alloys/singular",
+      "amount": 4
+    },
+    {
+      "item": "nuclearcraft:extreme_ingot",
+      "amount": 1
+    },
+    {
+      "tag": "c:circuits/quantum",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "evolvedmekanism:dense_control_circuit",
+      "amount": 1
+    }
+  ]
 }

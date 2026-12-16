@@ -11,5 +11,10 @@
   "output": {
     "count": 1,
     "id": "astralsorcery:resonating_gem"
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
 }

@@ -1,30 +1,47 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "P": {
-      "item": "nuclearcraft:plate_advanced"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mahoutsukai"
     },
-    "A": {
-      "tag": "evolvedmekanism:alloys/subatomic"
-    },
-    "H": {
-      "item": "hbm:circuit_advanced"
-    },
-    "C": {
-      "tag": "c:circuits/overclocked"
-    },
-    "U": {
-      "item": "ntmspace:duna_cobble"
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "PAH",
-    "ACA",
-    "UAU"
   ],
-  "result": {
-    "count": 1,
-    "id": "evolvedmekanism:quantum_control_circuit"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 600,
+  "item_inputs": [
+    {
+      "item": "nuclearcraft:plate_advanced",
+      "amount": 1
+    },
+    {
+      "tag": "evolvedmekanism:alloys/subatomic",
+      "amount": 4
+    },
+    {
+      "item": "hbm:circuit_advanced",
+      "amount": 1
+    },
+    {
+      "tag": "c:circuits/overclocked",
+      "amount": 1
+    },
+    {
+      "item": "ntmspace:duna_cobble",
+      "amount": 1
+    },
+    {
+      "item": "mahoutsukai:mana_circuit",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "evolvedmekanism:quantum_control_circuit",
+      "amount": 1
+    }
+  ]
 }

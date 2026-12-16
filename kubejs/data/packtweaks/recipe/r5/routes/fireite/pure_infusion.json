@@ -3,6 +3,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "elementalcraft"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
     }
   ],
   "type": "elementalcraft:pureinfusion",
@@ -12,16 +16,16 @@
       "tag": "c:ingots/netherite"
     },
     "air": {
-      "tag": "c:ingots/swift_alloy"
+      "item": "nuclearcraft:extreme_ingot"
     },
     "earth": {
       "item": "elementalcraft:springaline_shard"
     },
     "fire": {
-      "item": "elementalcraft:firecrystal"
+      "tag": "c:nether_stars"
     },
     "water": {
-      "tag": "c:ingots/drenched_iron"
+      "tag": "c:gems/starcore"
     }
   },
   "output": {

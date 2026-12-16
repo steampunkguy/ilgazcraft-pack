@@ -7,6 +7,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "draconicevolution"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "nuclearcraft"
     }
   ],
   "type": "draconicevolution:fusion_crafting",
@@ -48,6 +52,24 @@
       "consume": true,
       "ingredient": {
         "item": "elementalcraft:firecrystal"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:nether_stars"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:gems/starcore"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "nuclearcraft:extreme_ingot"
       }
     }
   ],

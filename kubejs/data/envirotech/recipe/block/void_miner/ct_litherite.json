@@ -1,32 +1,43 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "UQU",
-    "CMC",
-    "OLO"
-  ],
-  "key": {
-    "C": {
-      "tag": "c:gems/litherite"
-    },
-    "Q": {
-      "item": "evolvedmekanism:quantum_control_circuit"
-    },
-    "M": {
-      "item": "envirocore:laser_diode"
-    },
-    "O": {
-      "item": "nuclearcraft:extreme_ingot"
-    },
-    "L": {
-      "item": "envirocore:laser_core"
-    },
-    "U": {
-      "item": "ntmspace:raw_australium"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "result": {
-    "id": "envirotech:litherite_void_miner_ccu",
-    "count": 1
-  }
+  ],
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 1200,
+  "item_inputs": [
+    {
+      "item": "ntmspace:raw_australium",
+      "amount": 2
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit",
+      "amount": 1
+    },
+    {
+      "tag": "c:gems/litherite",
+      "amount": 2
+    },
+    {
+      "item": "envirocore:laser_diode",
+      "amount": 1
+    },
+    {
+      "item": "nuclearcraft:extreme_ingot",
+      "amount": 2
+    },
+    {
+      "item": "envirocore:laser_core",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "envirotech:litherite_void_miner_ccu",
+      "amount": 1
+    }
+  ]
 }

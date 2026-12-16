@@ -1,27 +1,35 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "I": {
-      "tag": "c:ingots/refined_obsidian"
-    },
-    "C": {
-      "tag": "c:circuits/ultimate"
-    },
-    "A": {
-      "item": "hbm:plate_desh"
-    },
-    "D": {
-      "item": "hbm:circuit_advanced"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "ICI",
-    "ADA",
-    "ICI"
   ],
-  "result": {
-    "count": 1,
-    "id": "mekanism:dimensional_stabilizer"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 600,
+  "item_inputs": [
+    {
+      "tag": "c:ingots/refined_obsidian",
+      "amount": 4
+    },
+    {
+      "tag": "c:circuits/ultimate",
+      "amount": 2
+    },
+    {
+      "item": "hbm:plate_desh",
+      "amount": 2
+    },
+    {
+      "item": "hbm:circuit_advanced",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mekanism:dimensional_stabilizer",
+      "amount": 1
+    }
+  ]
 }

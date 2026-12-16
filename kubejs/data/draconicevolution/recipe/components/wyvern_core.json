@@ -13,15 +13,24 @@
     },
     "Z": {
       "item": "ntmspace:raw_lanthanium"
+    },
+    "G": {
+      "item": "eternal_starlight:golem_steel_ingot"
     }
   },
   "pattern": [
     "ZBA",
     "BCB",
-    "ABZ"
+    "GBZ"
   ],
   "result": {
     "count": 1,
     "id": "draconicevolution:wyvern_core"
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ]
 }

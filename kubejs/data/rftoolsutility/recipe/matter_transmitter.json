@@ -1,33 +1,43 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "o": {
-      "tag": "c:ender_pearls"
-    },
-    "L": {
-      "item": "integrateddynamics:logic_director"
-    },
-    "F": {
-      "item": "rftoolsbase:machine_frame"
-    },
-    "M": {
-      "item": "theurgy:mercury_shard"
-    },
-    "i": {
-      "tag": "c:ingots/iron"
-    },
-    "X": {
-      "tag": "packtweaks:pit_hearts"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "ooo",
-    "LFM",
-    "iXi"
   ],
-  "result": {
-    "count": 1,
-    "id": "rftoolsutility:matter_transmitter"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 400,
+  "item_inputs": [
+    {
+      "tag": "c:ender_pearls",
+      "amount": 3
+    },
+    {
+      "item": "integrateddynamics:logic_director",
+      "amount": 1
+    },
+    {
+      "item": "rftoolsbase:machine_frame",
+      "amount": 1
+    },
+    {
+      "item": "theurgy:mercury_shard",
+      "amount": 1
+    },
+    {
+      "tag": "c:ingots/iron",
+      "amount": 2
+    },
+    {
+      "tag": "packtweaks:pit_hearts",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "rftoolsutility:matter_transmitter",
+      "amount": 1
+    }
+  ]
 }

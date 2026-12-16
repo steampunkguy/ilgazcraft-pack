@@ -28,11 +28,14 @@
     },
     {
       "tag": "c:gems/prismarine"
+    },
+    {
+      "item": "botania:elementium_ingot"
     }
   ],
   "output": [
     {
-      "count": 1,
+      "count": 2,
       "id": "elementalcraft:drenched_iron_ingot"
     }
   ]

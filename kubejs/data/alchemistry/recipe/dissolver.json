@@ -1,28 +1,35 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "machines",
-  "key": {
-    "P": {
-      "item": "minecraft:piston"
-    },
-    "T": {
-      "item": "eternal_starlight:thermal_springstone"
-    },
-    "Q": {
-      "item": "evolvedmekanism:quantum_control_circuit"
-    },
-    "R": {
-      "item": "ntmspace:raw_australium"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "RPR",
-    "TQT",
-    "RPR"
   ],
-  "result": {
-    "count": 1,
-    "id": "alchemistry:dissolver"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 1200,
+  "item_inputs": [
+    {
+      "item": "ntmspace:raw_australium",
+      "amount": 4
+    },
+    {
+      "item": "minecraft:piston",
+      "amount": 2
+    },
+    {
+      "item": "eternal_starlight:thermal_springstone",
+      "amount": 2
+    },
+    {
+      "item": "evolvedmekanism:quantum_control_circuit",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "alchemistry:dissolver",
+      "amount": 1
+    }
+  ]
 }

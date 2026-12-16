@@ -122,7 +122,10 @@ function crTierFactor(mob) {
   var m = hp == null ? null : hp.getModifier(CR_TIER_HP)
   if (m == null) return 1
   var tier = Math.max(0, Math.min(8, Math.round(1 + Number(m.amount()) / 0.3)))
-  return CR_DMG_FACTOR[tier]
+  // player-power factor set by mob_scaling.js (strong gem/reforge builds nearby when it spawned)
+  var pw = 1
+  try { pw = Number(mob.persistentData.getDouble('pt_power_dmg')) || 1 } catch (x) {}
+  return CR_DMG_FACTOR[tier] * Math.max(1, pw)
 }
 try {
   NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', function (event) {

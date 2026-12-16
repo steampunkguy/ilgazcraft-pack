@@ -10,15 +10,24 @@
     },
     "S": {
       "item": "elementalcraft:swift_alloy_ingot"
+    },
+    "I": {
+      "item": "industrialforegoing:pink_slime_ingot"
     }
   },
   "pattern": [
     "RSR",
     "ROR",
-    "RSR"
+    "RIR"
   ],
   "result": {
     "count": 1,
     "id": "irons_spellbooks:holy_upgrade_orb"
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "industrialforegoing"
+    }
+  ]
 }

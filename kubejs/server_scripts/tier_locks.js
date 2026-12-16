@@ -207,6 +207,35 @@ var LOCKED_BLOCKS = {
 var LOCKED_PLACING = {
   'astralsorcery:celestial_gateway': 6
 }
+// Structure leaks (2026-12-16, user: "you can find a lot of tier locked stuff in structures"): machines that are gated by
+// recipe but also sit in generated structures (Iron's catacombs/citadel/towers, Adam's Ars Plus libraries, Goety and
+// Goety addon keeps, villages), so mining one skipped its tier. Locked by use and by placing at the recipe's tier, so a
+// looted or mined one works no earlier than a crafted one. Found by scanning every structure NBT in the mod jars.
+var STRUCTURE_LEAKS = {
+  'irons_spellbooks:inscription_table': 3,     // 24 structures
+  'irons_jewelry:jewelcrafting_station': 5,    // village jeweler houses
+  'ars_nouveau:basic_spell_turret': 2,         // Adam's Ars Plus libraries and mausoleums
+  'ars_nouveau:enchanting_apparatus': 2,
+  'goety:dark_altar': 3, 'goety:dark_altar_blackstone': 3, 'goety:dark_altar_crypt_stone': 3,
+  'goety:dark_altar_deepslate': 3, 'goety:dark_altar_end_stone': 3, 'goety:dark_altar_highrock': 3,
+  'goety:dark_altar_marble': 3, 'goety:dark_altar_nether_brick': 3, 'goety:dark_altar_ominous_stone': 3,
+  'goety:dark_altar_prismarine': 3, 'goety:dark_altar_stone': 3,
+  'goety:cursed_infuser': 3,                   // graveyard basements
+  'computercraft:computer_advanced': 2,        // Advanced Peripherals scientist houses
+  'computercraft:turtle_normal': 4,
+  'evilcraft:blood_infuser': 4,                // werewolf mansion
+  'enigmaticlegacyplus:spellstone_table': 5,   // spellstone hut
+  'neovitae:master_ritual_stone': 4,           // Neo Vitae mini dungeon
+  'actuallyadditions:atomic_reconstructor': 2,
+  'nuclearcraft:manufactory': 5                // Wasteland bunker
+}
+Object.keys(STRUCTURE_LEAKS).forEach(function (k) {
+  if (!LOCKED_BLOCKS[k]) LOCKED_BLOCKS[k] = STRUCTURE_LEAKS[k]
+  if (!LOCKED_PLACING[k]) LOCKED_PLACING[k] = STRUCTURE_LEAKS[k]
+})
+// Glyphs found in Ars Zero necropolis chests and Adam's Ars Plus ruins: learned by right-click, so use-locked
+LOCKED_ITEMS['ars_nouveau:glyph_launch'] = 3
+LOCKED_ITEMS['ars_nouveau:glyph_blink'] = 3
 // Armour that comes off below the tier. Locked weapons (no damage) are in startup_scripts/combat_rules.js.
 var LOCKED_ARMOR = {
   'malum:malignant_stronghold_helmet': 6, 'malum:malignant_stronghold_chestplate': 6,

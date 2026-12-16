@@ -1,0 +1,84 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "draconicevolution:item_wyvern_undying"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium_awakened"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium_awakened"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium_awakened"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium_awakened"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "components": {
+          "minecraft:attribute_modifiers": {
+            "modifiers": []
+          },
+          "minecraft:enchantments": {
+            "levels": {}
+          },
+          "minecraft:lore": [],
+          "minecraft:max_stack_size": 1,
+          "minecraft:potion_contents": {
+            "potion": "minecraft:strong_healing"
+          },
+          "minecraft:rarity": "common",
+          "minecraft:repair_cost": 0
+        },
+        "items": "minecraft:potion",
+        "type": "neoforge:components"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:wyvern_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:wyvern_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:item_draconic_shield_capacity"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:item_draconic_undying"
+  },
+  "techLevel": "wyvern",
+  "totalEnergy": 8000000
+}

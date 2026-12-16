@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    }
+  ],
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 400,
+  "item_inputs": [
+    {
+      "tag": "evolvedmekanism:alloys/hypercharged",
+      "amount": 4
+    },
+    {
+      "tag": "c:circuits/ultimate",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "evolvedmekanism:overclocked_control_circuit",
+      "amount": 1
+    }
+  ]
+}

@@ -3,16 +3,20 @@
     {
       "type": "ars_additions:config",
       "config": "ritual_enabled"
-    }
-  ],
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    {
-      "item": "ars_nouveau:blue_archwood_log"
     },
     {
-      "item": "minecraft:nether_star"
+      "type": "neoforge:mod_loaded",
+      "modid": "ars_nouveau"
+    }
+  ],
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": false,
+  "reagent": {
+    "item": "minecraft:nether_star"
+  },
+  "pedestalItems": [
+    {
+      "item": "ars_nouveau:blue_archwood_log"
     },
     {
       "item": "irons_spellbooks:ender_upgrade_orb"
@@ -24,5 +28,6 @@
   "result": {
     "count": 1,
     "id": "ars_additions:ritual_chunk_loading"
-  }
+  },
+  "sourceCost": 8000
 }

@@ -10,15 +10,24 @@
     },
     "T": {
       "tag": "c:ingots/tough_alloy"
+    },
+    "D": {
+      "tag": "c:ingots/drenched_iron"
     }
   },
   "pattern": [
-    " P ",
+    "DP ",
     "TRT",
-    " P "
+    " PD"
   ],
   "result": {
     "count": 2,
     "id": "nuclearcraft:plate_advanced"
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "elementalcraft"
+    }
+  ]
 }

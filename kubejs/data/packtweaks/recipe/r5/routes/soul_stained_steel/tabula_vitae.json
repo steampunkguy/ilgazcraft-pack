@@ -7,10 +7,17 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "neovitae"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
     }
   ],
   "type": "neovitae:alchemytable",
   "input": [
+    {
+      "tag": "c:ingots/iron"
+    },
     {
       "tag": "c:ingots/iron"
     },
@@ -24,7 +31,7 @@
       "item": "malum:refined_soulstone"
     },
     {
-      "item": "malum:refined_soulstone"
+      "item": "occultism:afrit_essence"
     }
   ],
   "output": {

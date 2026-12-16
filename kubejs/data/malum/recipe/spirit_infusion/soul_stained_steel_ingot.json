@@ -2,12 +2,16 @@
   "type": "malum:spirit_infusion",
   "extraInputs": [
     {
-      "count": 12,
+      "count": 8,
       "item": "malum:refined_soulstone"
+    },
+    {
+      "count": 1,
+      "item": "occultism:afrit_essence"
     }
   ],
   "input": {
-    "count": 3,
+    "count": 2,
     "item": "minecraft:iron_ingot"
   },
   "result": {

@@ -2,35 +2,29 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "O": {
-      "item": "nuclearcraft:extreme_ingot"
+    "S": {
+      "tag": "c:ingots/steel"
     },
     "g": {
       "item": "minecraft:diamond_pickaxe"
     },
-    "K": {
-      "item": "nuclearcraft:thermoconducting_ingot"
-    },
     "o": {
-      "item": "ntmspace:raw_australium"
+      "tag": "c:obsidians"
     },
     "D": {
       "item": "minecraft:furnace"
     },
-    "i": {
-      "tag": "c:circuits/elite"
-    },
-    "R": {
-      "item": "cataclysm:witherite_ingot"
+    "A": {
+      "item": "mekanism:alloy_infused"
     },
     "m": {
       "tag": "quarryplus:markers"
     }
   },
   "pattern": [
-    "OgK",
+    "SgS",
     "oDo",
-    "iRm"
+    "AmA"
   ],
   "result": {
     "count": 1,

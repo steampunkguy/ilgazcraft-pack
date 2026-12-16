@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "draconicevolution:draconium_core"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:ingots/draconium"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/redstone"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/redstone"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/redstone"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/redstone"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:wyvern_energy_core"
+  },
+  "techLevel": "draconium",
+  "totalEnergy": 1000000
+}

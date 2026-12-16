@@ -1,33 +1,68 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": {
-      "tag": "c:storage_blocks/draconium"
-    },
-    "C": {
-      "item": "minecraft:elytra"
-    },
-    "A": {
-      "item": "draconicevolution:draconium_core"
-    },
-    "B": {
-      "item": "draconicevolution:module_core"
-    },
-    "S": {
-      "tag": "c:storage_blocks/aethersent"
-    },
-    "D": {
-      "item": "minecraft:firework_rocket"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
     }
+  ],
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "draconicevolution:module_core"
   },
-  "pattern": [
-    "#C#",
-    "ABA",
-    "SDS"
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/draconium"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/draconium"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "minecraft:elytra"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:draconium_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:draconium_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/aethersent"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:storage_blocks/aethersent"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "minecraft:firework_rocket"
+      }
+    }
   ],
   "result": {
     "count": 1,
     "id": "draconicevolution:item_wyvern_flight"
-  }
+  },
+  "techLevel": "draconium",
+  "totalEnergy": 2000000
 }

@@ -1,36 +1,47 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "a": {
-      "tag": "c:glass_blocks/cheap"
-    },
-    "b": {
-      "item": "ae2:fluix_glass_cable"
-    },
-    "c": {
-      "item": "ae2:io_port"
-    },
-    "Q": {
-      "item": "advanced_ae:quantum_processor"
-    },
-    "e": {
-      "item": "ae2:engineering_processor"
-    },
-    "S": {
-      "item": "ae2:singularity"
-    },
-    "D": {
-      "tag": "iceandfire:scales/dragon"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "aDa",
-    "bcb",
-    "QeS"
   ],
-  "result": {
-    "count": 1,
-    "id": "ae2:spatial_io_port"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 400,
+  "item_inputs": [
+    {
+      "tag": "c:glass_blocks/cheap",
+      "amount": 2
+    },
+    {
+      "tag": "iceandfire:scales/dragon",
+      "amount": 1
+    },
+    {
+      "item": "ae2:fluix_glass_cable",
+      "amount": 2
+    },
+    {
+      "item": "ae2:io_port",
+      "amount": 1
+    },
+    {
+      "item": "advanced_ae:quantum_processor",
+      "amount": 1
+    },
+    {
+      "item": "ae2:engineering_processor",
+      "amount": 1
+    },
+    {
+      "item": "ae2:singularity",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "ae2:spatial_io_port",
+      "amount": 1
+    }
+  ]
 }

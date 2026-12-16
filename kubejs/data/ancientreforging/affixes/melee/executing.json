@@ -1,0 +1,20 @@
+{
+  "type": "apotheosis:executing",
+  "categories": [
+    "apotheosis:melee_weapon",
+    "apotheosis:trident"
+  ],
+  "definition": {
+    "affix_type": "ability",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "values": {
+    "ancientreforging:ancient": {
+      "min": 0.12,
+      "max": 0.15
+    }
+  }
+}

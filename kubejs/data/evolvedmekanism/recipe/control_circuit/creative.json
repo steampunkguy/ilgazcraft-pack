@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
+    }
+  ],
+  "type": "modern_industrialization:assembler",
+  "eu": 64,
+  "duration": 2400,
+  "item_inputs": [
+    {
+      "tag": "evolvedmekanism:alloys/creative",
+      "amount": 4
+    },
+    {
+      "tag": "c:circuits/multiversal",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "evolvedmekanism:creative_control_circuit",
+      "amount": 1
+    }
+  ]
+}

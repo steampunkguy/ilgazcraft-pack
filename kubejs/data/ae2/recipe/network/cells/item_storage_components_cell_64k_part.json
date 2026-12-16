@@ -1,33 +1,43 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "a": {
-      "tag": "c:dusts/glowstone"
-    },
-    "b": {
-      "item": "ae2:calculation_processor"
-    },
-    "c": {
-      "item": "ae2:cell_component_16k"
-    },
-    "d": {
-      "item": "ae2:quartz_glass"
-    },
-    "L": {
-      "item": "modern_industrialization:processing_unit"
-    },
-    "S": {
-      "item": "ae2:singularity"
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "modern_industrialization"
     }
-  },
-  "pattern": [
-    "aba",
-    "cdc",
-    "LcS"
   ],
-  "result": {
-    "count": 1,
-    "id": "ae2:cell_component_64k"
-  }
+  "type": "modern_industrialization:assembler",
+  "eu": 32,
+  "duration": 400,
+  "item_inputs": [
+    {
+      "tag": "c:dusts/glowstone",
+      "amount": 2
+    },
+    {
+      "item": "ae2:calculation_processor",
+      "amount": 1
+    },
+    {
+      "item": "ae2:cell_component_16k",
+      "amount": 3
+    },
+    {
+      "item": "ae2:quartz_glass",
+      "amount": 1
+    },
+    {
+      "item": "modern_industrialization:processing_unit",
+      "amount": 1
+    },
+    {
+      "item": "ae2:singularity",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "ae2:cell_component_64k",
+      "amount": 1
+    }
+  ]
 }

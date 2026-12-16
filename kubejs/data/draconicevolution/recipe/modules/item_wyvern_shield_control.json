@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "draconicevolution:module_core"
+  },
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:gems/diamond"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:gems/diamond"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:gems/diamond"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "tag": "c:gems/diamond"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:dragon_heart"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:wyvern_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:wyvern_core"
+      }
+    },
+    {
+      "consume": true,
+      "ingredient": {
+        "item": "draconicevolution:particle_generator"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:item_wyvern_shield_control"
+  },
+  "techLevel": "wyvern",
+  "totalEnergy": 4000000
+}

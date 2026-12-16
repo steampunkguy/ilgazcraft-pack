@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:dropper"
+    },
+    "Q": {
+      "item": "quarryplus:solid_fuel_quarry"
+    },
+    "g": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "o": {
+      "tag": "c:obsidians"
+    },
+    "U": {
+      "item": "modern_industrialization:processing_unit"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    }
+  },
+  "pattern": [
+    "DgD",
+    "oQo",
+    "RUR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "quarryplus:quarry"
+  }
+}

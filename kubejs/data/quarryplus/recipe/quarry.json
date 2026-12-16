@@ -1,39 +1,30 @@
 {
-  "type": "extendedcrafting:shaped_table",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "key": {
-    "O": {
-      "item": "nuclearcraft:extreme_ingot"
-    },
-    "o": {
-      "item": "ntmspace:raw_australium"
-    },
-    "K": {
-      "item": "nuclearcraft:thermoconducting_ingot"
-    },
-    "i": {
-      "tag": "c:circuits/elite"
+    "S": {
+      "tag": "c:ingots/steel"
     },
     "g": {
       "item": "minecraft:diamond_pickaxe"
     },
+    "o": {
+      "tag": "c:obsidians"
+    },
     "D": {
       "item": "minecraft:dropper"
     },
-    "R": {
-      "item": "cataclysm:witherite_ingot"
+    "U": {
+      "item": "modern_industrialization:processing_unit"
     },
     "m": {
       "tag": "quarryplus:markers"
     }
   },
   "pattern": [
-    "   O   ",
-    "  oKo  ",
-    " i g i ",
-    "OKgDgKO",
-    " i g i ",
-    "  oRo  ",
-    "   m   "
+    "SoS",
+    "gDg",
+    "mUS"
   ],
   "result": {
     "count": 1,

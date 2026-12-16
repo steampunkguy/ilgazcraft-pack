@@ -46,7 +46,7 @@ module_damage_custom = 32
 	# Range: 0 ~ 9223372036854775807
 	base_charge_rate = 350000
 	#Whether Meka-Tana can be enchanted. False by default. Use at your own risk.
-	enchantments = false
+	enchantments = true
 
 #Meka-Bow Settings
 [meka_bow]
@@ -85,7 +85,7 @@ module_damage_custom = 32
 	# Range: 0 ~ 9223372036854775807
 	base_charge_rate = 350000
 	#Whether Meka-Bow can be enchanted. False by default. Use at your own risk.
-	enchantments = false
+	enchantments = true
 
 #Meka-Gun Settings
 [meka_gun]
@@ -132,4 +132,4 @@ module_damage_custom = 32
 	# Range: 0 ~ 9223372036854775807
 	base_charge_rate = 350000
 	#Whether Meka-Gun can be enchanted. False by default. Use at your own risk.
-	enchantments = false
+	enchantments = true
