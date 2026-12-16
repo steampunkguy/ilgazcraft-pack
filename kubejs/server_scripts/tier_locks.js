@@ -320,9 +320,10 @@ PlayerEvents.tick(function (event) {
       var tier = LOCKED_ARMOR[String(stack.id)]
       if (tier && !hasTier(player, tier)) {
         var copy = stack.copy()
+        var name = copy.hoverName.string  // read before add(): add() empties the stack it moves
         player.setItemSlot(slot, ItemStack.EMPTY)
         if (!player.getInventory().add(copy)) player.drop(copy, false)
-        lockMessage(player, copy.hoverName.string, tier)
+        lockMessage(player, name, tier)
       }
     })
     // locked pets: out of the hotbar (0-8) and offhand (40) into the main inventory, or dropped if it's full
