@@ -94,9 +94,9 @@
 		#Cooldown Time in Ticks [20 Ticks per Second] - Default: [40 (5s)]
 		maxProgress = 40
 		#Amount of Power Consumed per Operation - Default: [500FE]
-		powerPerOperation = 20000
+		powerPerOperation = 2000000
 		#Max Stored Power [FE] - Default: [70000 FE]
-		maxStoredPower = 70000
+		maxStoredPower = 2000000
 
 	[MachineAgricultureHusbandryConfig.SewerConfig]
 		#Cooldown Time in Ticks [20 Ticks per Second] - Default: [100 (5s)]

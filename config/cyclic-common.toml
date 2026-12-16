@@ -267,11 +267,11 @@
 			# Damage dealt at point blank range
 			# Default: 20
 			# Range: > 1
-			damage_close = 20
+			damage_close = 8
 			# Damage dealt when firing at range
 			# Default: 12
 			# Range: > 1
-			damage_far = 12
+			damage_far = 5
 			# Energy cost per firing; only drained when living targets are hit
 			# Default: 250
 			# Range: > 1

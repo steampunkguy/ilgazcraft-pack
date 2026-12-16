@@ -5,11 +5,11 @@ enrichmentChamber = 150
 #Energy per operation in Joules of: Osmium Compressor
 # Default: 100
 # Range: 0 ~ 9223372036854775807
-osmiumCompressor = 100
+osmiumCompressor = 300
 #Energy per operation in Joules of: Combiner
 # Default: 50
 # Range: 0 ~ 9223372036854775807
-combiner = 50
+combiner = 150
 #Energy per operation in Joules of: Crusher
 # Default: 50
 # Range: 0 ~ 9223372036854775807
@@ -41,15 +41,15 @@ chargepad = 1024000
 #Energy per operation in Joules of: Rotary Condensentrator
 # Default: 50
 # Range: 0 ~ 9223372036854775807
-rotaryCondensentrator = 50
+rotaryCondensentrator = 150
 #Energy per operation in Joules of: Chemical Oxidizer
 # Default: 200
 # Range: 0 ~ 9223372036854775807
-chemicalOxidizer = 200
+chemicalOxidizer = 600
 #Energy per operation in Joules of: Chemical Infuser
 # Default: 200
 # Range: 0 ~ 9223372036854775807
-chemicalInfuser = 200
+chemicalInfuser = 600
 #Energy per operation in Joules of: Chemical Injection Chamber
 # Default: 400
 # Range: 0 ~ 9223372036854775807
@@ -57,7 +57,7 @@ chemicalInjectionChamber = 2000
 #Energy per operation in Joules of: Precision Sawmill
 # Default: 50
 # Range: 0 ~ 9223372036854775807
-precisionSawmill = 50
+precisionSawmill = 150
 #Energy per operation in Joules of: Chemical Dissolution Chamber
 # Default: 400
 # Range: 0 ~ 9223372036854775807
@@ -77,7 +77,7 @@ seismicVibrator = 50
 #Energy per operation in Joules of: Pressurized Reaction Chamber
 # Default: 5
 # Range: 0 ~ 9223372036854775807
-pressurizedReactionBase = 5
+pressurizedReactionBase = 15
 #Energy per operation in Joules of: Fluidic Plenisher
 # Default: 100
 # Range: 0 ~ 9223372036854775807
@@ -97,11 +97,11 @@ modificationStation = 400
 #Energy per operation in Joules of: Isotopic Centrifuge
 # Default: 200
 # Range: 0 ~ 9223372036854775807
-isotopicCentrifuge = 200
+isotopicCentrifuge = 2000
 #Energy per operation in Joules of: Nutritional Liquifier
 # Default: 200
 # Range: 0 ~ 9223372036854775807
-nutritionalLiquifier = 200
+nutritionalLiquifier = 600
 #Energy per operation in Joules of: Nucleosynthesizer
 # Default: 100000
 # Range: 0 ~ 9223372036854775807

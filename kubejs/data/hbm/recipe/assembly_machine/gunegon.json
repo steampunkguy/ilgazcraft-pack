@@ -1,0 +1,53 @@
+{
+  "type": "hbm:assembly_machine",
+  "name": "ass.gunegon",
+  "input_items": [
+    {
+      "ingredient": "#c:mechanisms/saturnite",
+      "count": 4
+    },
+    {
+      "ingredient": "#c:plates/steel",
+      "count": 16
+    },
+    {
+      "ingredient": "#c:plates/lead",
+      "count": 24
+    },
+    {
+      "ingredient": "hbm:coil_gold_torus",
+      "count": 32
+    },
+    {
+      "ingredient": "hbm:circuit_bismoid",
+      "count": 4
+    },
+    {
+      "ingredient": "hbm:plate_polymer",
+      "count": 8
+    },
+    {
+      "ingredient": "hbm:battery_lithium",
+      "count": 2
+    },
+    {
+      "ingredient": "hbm:machine_waste_drum"
+    },
+    {
+      "material": "copper",
+      "shape": "wire",
+      "count": 8
+    }
+  ],
+  "output_items": [
+    "hbm:gun_egon"
+  ],
+  "duration": 256,
+  "power": 100,
+  "order": 91392,
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

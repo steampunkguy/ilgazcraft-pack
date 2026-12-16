@@ -182,7 +182,7 @@
 		#Missile Damage
 		# Default: 16.0
 		# Range: 0.0 ~ 100000.0
-		missile_damage = 16.0
+		missile_damage = 30.0
 		#Howitzer Cooldown
 		# Default: 100
 		# Range: 0 ~ 1000
@@ -340,7 +340,7 @@
 		#Laser Damage
 		# Default: 7.0
 		# Range: 0.0 ~ 1000000.0
-		laser_damage = 7.0
+		laser_damage = 16.0
 
 	[tools_and_abilities.ancient_spear]
 		#SandStorm

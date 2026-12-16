@@ -78,7 +78,7 @@
 	#Damage dealt to non-player targets.
 	# Default: 18.0
 	# Range: 0.0 ~ 1024.0
-	attackDamage = 18.0
+	attackDamage = 11.0
 	#Health restored to players hit by arrows from this bow.
 	# Default: 8.0
 	# Range: 0.0 ~ 1024.0
@@ -86,7 +86,7 @@
 	#Draw speed relative to a normal bow. 2.5 = 2.5x as fast.
 	# Default: 2.5
 	# Range: 0.1 ~ 16.0
-	drawSpeedMultiplier = 2.5
+	drawSpeedMultiplier = 1.25
 	#If true, Ultimate Bows are automatically given and keep the Flame enchant.
 	comesEnchantedWithFlame = true
 	#Enchantability of the Ultimate Bow.

@@ -100,3 +100,31 @@ ServerEvents.loaded(function (event) {
   JsonIO.write(GSD_OUT, { count: n, failed: failed, items: items })
   console.info('[gear_stats_dump] wrote ' + n + ' items (' + failed + ' failed) to ' + GSD_OUT)
 })
+
+// Weapon damage from item components (2026-12-16). Since 1.20.5 tools keep their attack damage and speed in the
+// stack's minecraft:attribute_modifiers component, which getDefaultAttributeModifiers() above doesn't see, so the
+// gear sweep had no tool damage (NamelessIllega1: the sculkium axe hits ~40, its sword 9). Rewritten on every world
+// load to kubejs/exported/weapon_components.json: id, class and the component's modifiers, for every item that has any.
+var GSD_ATTR_MODS = Java.loadClass('net.minecraft.core.component.DataComponents').ATTRIBUTE_MODIFIERS
+ServerEvents.loaded(function (event) {
+  var items = {}
+  var n = 0, failed = 0
+  var it = GSD_REG.keySet().iterator()
+  while (it.hasNext()) {
+    var id = String(it.next().toString())
+    try {
+      var stack = Item.of(id)
+      var comp = stack.get(GSD_ATTR_MODS)
+      if (comp == null) continue
+      var mods = gsdModifiers(comp)
+      if (!mods.length) continue
+      items[id] = { cls: gsdKind(stack.getItem()), dur: Number(stack.getMaxDamage()), mods: mods }
+      n++
+    } catch (e) {
+      failed++
+      if (failed <= 5) console.warn('[gear_stats_dump] components ' + id + ': ' + e)
+    }
+  }
+  JsonIO.write('kubejs/exported/weapon_components.json', { count: n, failed: failed, items: items })
+  console.info('[gear_stats_dump] wrote ' + n + ' component stat items (' + failed + ' failed)')
+})

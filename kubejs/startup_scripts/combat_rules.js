@@ -26,7 +26,10 @@ var bossBudget = {} // entity UUID -> { tokens, tick }
 var LOCKED_WEAPONS = { 'malum:tyrving': 6, 'malum:weight_of_worlds': 6, 'malum:edge_of_deliverance': 6,
   // Mahoutsukai Noble Phantasms (their right-click abilities are locked in server_scripts/tier_locks.js)
   'mahoutsukai:caliburn': 5, 'mahoutsukai:clarent': 5, 'mahoutsukai:morgan': 5, 'mahoutsukai:rule_breaker': 5,
-  'mahoutsukai:theripper': 5, 'mahoutsukai:rhongomyniad': 6 }
+  'mahoutsukai:theripper': 5, 'mahoutsukai:rhongomyniad': 6,
+  // Antarchy's Royal Guardian sword: 111 attack damage from one early boss's scales (2026-12-16, steampunk_guy: "very
+  // strong and possible to get very early")
+  'antarchy:royal_guardian_sword': 6 }
 var lockWarned = {} // player UUID -> game time of last warning
 
 // KubeJS replaces Entity.getType() with one that returns the id as text, so read the id either way.

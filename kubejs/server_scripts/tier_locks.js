@@ -142,10 +142,17 @@ var MATERIAL_TIERS = {
 // end MATERIAL_TIERS
 
 var LOCKED_ITEMS = {
+  // ranged audit 2026-12-16: guns far above their recipe tier (a T0 handgun at 2-5x T8 sword DPS, T2 rifles 50+ a hit)
+  'reliquary:handgun': 4,
+  'wariumce:single_shot_rifle': 5, 'wariumce:breech_rifle': 5, 'wariumce:scoped_breech_rifle': 5,
+  'wariumce:automatic_rifle': 3, 'wariumce:burst_rifle': 3, 'wariumce:battle_rifle': 3, 'wariumce:machine_carbine': 3,
+  'wariumce:light_machine_gun': 3, 'wariumce:lmg_animated': 3, 'wariumce:smg_animated': 3, 'wariumce:eradication': 3,
   'evilcraft:broom': 4,                       // flight table: brooms at T4
   'irons_spellbooks:teleportation_amulet': 5, // teleport items at T5+
   'eternal_starlight:wand_of_teleportation': 5,
-  'cyclic:scepter_teleport': 5               // made in Cyclic's solidifier, whose recipe has no free slot
+  'cyclic:scepter_teleport': 5,              // made in Cyclic's solidifier, whose recipe has no free slot
+  'antarchy:royal_guardian_sword': 6,        // Royal Guardian set: Tier 6-8 stats from early King scales (2026-12-16)
+  'antarchy:royal_guardian_shield': 6
 }
 // Mahoutsukai (2026-12-05): its magic starts from a keybind blood circle, so there is no recipe to gate.
 // Spells are learned by right-clicking scrolls, so scrolls, staffs and Noble Phantasm weapons are use-locked.
@@ -200,7 +207,9 @@ var LOCKED_PLACING = {
 // Armour that comes off below the tier. Locked weapons (no damage) are in startup_scripts/combat_rules.js.
 var LOCKED_ARMOR = {
   'malum:malignant_stronghold_helmet': 6, 'malum:malignant_stronghold_chestplate': 6,
-  'malum:malignant_stronghold_leggings': 6, 'malum:malignant_stronghold_boots': 6
+  'malum:malignant_stronghold_leggings': 6, 'malum:malignant_stronghold_boots': 6,
+  'antarchy:royal_guardian_helmet': 6, 'antarchy:royal_guardian_chestplate': 6,
+  'antarchy:royal_guardian_leggings': 6, 'antarchy:royal_guardian_boots': 6
 }
 var EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 var ItemStack = Java.loadClass('net.minecraft.world.item.ItemStack')
@@ -278,8 +287,8 @@ BlockEvents.placed(function (event) {
 
 PlayerEvents.tick(function (event) {
   var player = event.player
-  if (player.age % 5 !== 0) return
-  if (player.age % 20 === 0 && !player.isCreative()) {
+  if (TL_now(player) % 5 !== 0) return
+  if (TL_now(player) % 20 === 0 && !player.isCreative()) {
     ARMOR_SLOTS.forEach(function (slot) {
       var stack = player.getItemBySlot(slot)
       var tier = LOCKED_ARMOR[String(stack.id)]
@@ -309,9 +318,21 @@ PlayerEvents.tick(function (event) {
   }
   if (player.isFallFlying() && !hasTier(player, GLIDE_TIER)) {
     player.stopFallFlying()
-    if (player.age % 100 === 0 || !player.persistentData.getBoolean('packtweaks_glide_warned')) {
+    if (TL_now(player) % 100 === 0 || !player.persistentData.getBoolean('packtweaks_glide_warned')) {
       player.persistentData.putBoolean('packtweaks_glide_warned', true)
       lockMessage(player, 'Gliding', GLIDE_TIER)
     }
   }
 })
+
+// Game time for tick-spaced checks: scripts have no player.age (it is undefined, so "age % n !== 0" skipped every
+// tick and this handler never ran; found by the bots 2026-12-16). KubeJS names first, vanilla as fallback.
+function %s(p) {
+  var l = null
+  try { l = p.getLevel() } catch (e) {}
+  if (!l) { try { l = p.level() } catch (e) {} }
+  if (!l) return 0
+  try { if (typeof l.getTime === 'function') return Number(l.getTime()) } catch (e) {}
+  try { return Number(l.getGameTime()) } catch (e) {}
+  return 0
+}

@@ -53,7 +53,7 @@ function phSuited(player, kind) {
 
 PlayerEvents.tick(function (event) {
   var player = event.player
-  if (player.age % 40 !== 0) return
+  if (PH_now(player) % 40 !== 0) return
   try {
     var kind = PH_HAZARDS[phDim(player)]
     if (!kind || player.isCreative() || player.isSpectator()) return
@@ -70,3 +70,15 @@ PlayerEvents.tick(function (event) {
     if (!PH_FAILED) { PH_FAILED = true; console.error('[packtweaks] planet hazard error (now silent): ' + e) }
   }
 })
+
+// Game time for tick-spaced checks: scripts have no player.age (it is undefined, so "age % n !== 0" skipped every
+// tick and this handler never ran; found by the bots 2026-12-16). KubeJS names first, vanilla as fallback.
+function %s(p) {
+  var l = null
+  try { l = p.getLevel() } catch (e) {}
+  if (!l) { try { l = p.level() } catch (e) {} }
+  if (!l) return 0
+  try { if (typeof l.getTime === 'function') return Number(l.getTime()) } catch (e) {}
+  try { return Number(l.getGameTime()) } catch (e) {}
+  return 0
+}

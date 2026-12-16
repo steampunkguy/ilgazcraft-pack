@@ -23,6 +23,18 @@ function wtuCheck(player, server) {
 
 PlayerEvents.loggedIn(function (event) { wtuCheck(event.player, event.server) })
 PlayerEvents.tick(function (event) {
-  if (event.player.age % 200 !== 0) return
+  if (WTU_now(event.player) % 200 !== 0) return
   wtuCheck(event.player, event.server)
 })
+
+// Game time for tick-spaced checks: scripts have no player.age (it is undefined, so "age % n !== 0" skipped every
+// tick and this handler never ran; found by the bots 2026-12-16). KubeJS names first, vanilla as fallback.
+function %s(p) {
+  var l = null
+  try { l = p.getLevel() } catch (e) {}
+  if (!l) { try { l = p.level() } catch (e) {} }
+  if (!l) return 0
+  try { if (typeof l.getTime === 'function') return Number(l.getTime()) } catch (e) {}
+  try { return Number(l.getGameTime()) } catch (e) {}
+  return 0
+}

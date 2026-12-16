@@ -51,7 +51,7 @@ module_damage_custom = 32
 #Meka-Bow Settings
 [meka_bow]
 	#Base Damage of Meka-Bow
-	base_damage = 32
+	base_damage = 15
 	#Cost in Joules of using Meka-Bow.
 	# Default: 625000
 	# Range: 0 ~ 9223372036854775807
@@ -90,7 +90,7 @@ module_damage_custom = 32
 #Meka-Gun Settings
 [meka_gun]
 	#Base damage of Meka-Gun
-	base_damage = 32
+	base_damage = 15
 	#Cost in Joules of using Meka-Gun.
 	# Default: 625000
 	# Range: 0 ~ 9223372036854775807
@@ -122,7 +122,7 @@ module_damage_custom = 32
 	#Ticks between shots of Meka-Gun.
 	# Default: 5
 	# Range: 1 ~ 10000
-	fire_interval = 5
+	fire_interval = 10
 	#Base energy capacity of Meka-Gun.
 	# Default: 16000000
 	# Range: 0 ~ 9223372036854775807
