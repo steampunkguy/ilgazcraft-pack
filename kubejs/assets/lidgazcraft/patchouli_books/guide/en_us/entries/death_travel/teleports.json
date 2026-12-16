@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)FTB Essentials$() commands, each with a 5 s warmup:$(li)/sethome, /home: one home, 2 min cooldown$(li)/spawn"
+      "text": "$(l)FTB Essentials$(): only two teleport commands.$(li)/spawn: back to spawn, 10 s cooldown"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)/tpa: 1 min cooldown$(li)/rtp: 10 min cooldown$(li)/back: only after dying$(br)Dimension locks still apply."
+      "text": "$(li)/back: returns you to where you were before /spawn, or to where you died. 5 s warmup, 2 min cooldown.$(br)No /home, /tpa or /rtp. Dimension locks still apply."
     },
     {
       "type": "patchouli:text",

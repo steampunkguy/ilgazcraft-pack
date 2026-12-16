@@ -185,7 +185,7 @@
 			
 			# Should be the /back command only be used for returning to the last death point?
 			# Default: false
-			only_on_death: true
+			only_on_death: false
 			
 			# Warm-up time before /back command executes (in seconds)
 			# You can override this with FTB Ranks using ftbessentials.back.warmup
@@ -215,7 +215,7 @@
 			cooldown: 120
 			
 			# Default: true
-			enabled: true
+			enabled: false
 			
 			# The minimum Y value for homes, as set by the /sethome command
 			# Default: -2147483648
@@ -238,7 +238,7 @@
 		# Allows admins to jump (teleport) to the focused block
 		jump: {
 			# Default: true
-			enabled: true
+			enabled: false
 		}
 		playerspawn: {
 			# Cooldown between /playerspawn commands (in seconds)
@@ -248,7 +248,7 @@
 			cooldown: 10
 			
 			# Default: true
-			enabled: true
+			enabled: false
 			
 			# Warm-up time before /playerspawn command executes (in seconds)
 			# You can override this with FTB Ranks using ftbessentials.playerspawn.warmup
@@ -287,7 +287,7 @@
 			dimension_whitelist: [ ]
 			
 			# Default: true
-			enabled: true
+			enabled: false
 			
 			# /rtp max distance from spawn point
 			# Default: 25000
@@ -337,7 +337,7 @@
 			cooldown: 60
 			
 			# Default: true
-			enabled: true
+			enabled: false
 			
 			# Warm-up time before /tpa command executes (in seconds)
 			# You can override this with FTB Ranks using ftbessentials.tpa.warmup
@@ -367,7 +367,7 @@
 			cooldown: 10
 			
 			# Default: true
-			enabled: true
+			enabled: false
 			
 			# Warm-up time before /warp command executes (in seconds)
 			# You can override this with FTB Ranks using ftbessentials.warp.warmup
