@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "BPB",
+    " G "
+  ],
+  "key": {
+    "B": {
+      "item": "createthrusters:blackstone_alloy"
+    },
+    "P": {
+      "item": "createthrusters:propulsion_upgrade_t2"
+    },
+    "G": {
+      "item": "tfmg:transistor"
+    }
+  },
+  "result": {
+    "id": "createthrusters:propulsion_upgrade_t3",
+    "count": 1
+  }
+}

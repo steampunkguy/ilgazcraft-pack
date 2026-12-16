@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "9dd410cbcd22ea853b2dce2241f90abffb4b90103d0e32f9464b75cf9a1d6bc2"
+hash = "afe37576710e3ffe9e0353e4f70baa5518082d6e8c97a9c5042be0cc95c58dcd"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "1e246f740a70f37912fa407d3e311c4adf854d8f9c93be6d7146ec5a8edeb5c6"
+hash = "e594cb01b43d641d0dfcb2cc257b0e61f735cbf565011e5570f4777a464e8282"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -12123,6 +12123,42 @@ hash = "a498f7b21508134b154417cd849898a76aa9e6c25a78e2f5df5eb236dd342256"
 [[files]]
 file = "kubejs/data/createpropulsion/recipe/splashing/crushed_raw_platinum.json"
 hash = "eb4c517428aa1fa2bdb7a27f94fb2ebc9b9a43d2f0dd5fa55c104dd1e302ace2"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/alternator.json"
+hash = "f5cf36163c2768fadaa2abb4fe0b676fab5cd094eb1dc1bd0ab7c52185ddfb05"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/processing_upgrade_haunting_t3.json"
+hash = "3fd157cbc229a9cb3a2a04ed63247b7cf9a29610472170c41f7f5a06e4ddcc17"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/processing_upgrade_haunting_t4.json"
+hash = "d115e7cdc57e5b1a794bc6d4c025c153954b1b8d8f3b48cf99e33178abafccf4"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/processing_upgrade_smelting_t3.json"
+hash = "9d9e44ad073adcc4987c913411ea907a2f44aae3df530d783b4050f11da940fa"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/processing_upgrade_smelting_t4.json"
+hash = "2a413ade40bd0375eea446fefd9ae2e9720194dd868b32cf2d2f6153939c7a7e"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/processing_upgrade_smoking_t3.json"
+hash = "e272f0dc7ddb8ce557a453f3e87a93279af60b96bc8b7305b3b076efac73c44e"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/processing_upgrade_smoking_t4.json"
+hash = "8fcba8a3def761f80b6dfc5f823fa69b11ffac2fd436a2de7bbb8922b2fb76eb"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/propulsion_upgrade_t3.json"
+hash = "89721221267efb8a328af1b0a6868305a8998e1895e61a68dc6ee3c2f9d1511e"
+
+[[files]]
+file = "kubejs/data/createthrusters/recipe/propulsion_upgrade_t4.json"
+hash = "b905dbf1da0f2abd59b9f8f4dbe312fcada82b80991fb0d8de0b0d13e035cb10"
 
 [[files]]
 file = "kubejs/data/cyclic/enchantment/excavate.json"
@@ -36134,6 +36170,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics-explosion-physics-simulated.pw.toml"
 hash = "64e7157f1676ffa3de45375fed8d47ffb44630f3d97de14ae267f918b1651c94"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "c63249595e3dc546866ef700617cf6f21dfd2b955274bd3a829c2d26c6c636bb"
 metafile = true
 
 [[files]]
