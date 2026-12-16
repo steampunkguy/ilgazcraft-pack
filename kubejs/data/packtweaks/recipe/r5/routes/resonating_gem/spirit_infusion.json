@@ -16,7 +16,7 @@
   },
   "extraInputs": [
     {
-      "count": 2,
+      "count": 8,
       "tag": "c:gems/amethyst"
     }
   ],
@@ -27,11 +27,11 @@
   "spirits": [
     {
       "type": "malum:arcane",
-      "count": 2
+      "count": 6
     },
     {
       "type": "malum:aerial",
-      "count": 1
+      "count": 3
     }
   ]
 }

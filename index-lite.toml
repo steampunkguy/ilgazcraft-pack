@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "4006116493172501547f3f87dd8dde6728e7b3b95dfa0e4c3f2ca7cabd710240"
+hash = "9dd410cbcd22ea853b2dce2241f90abffb4b90103d0e32f9464b75cf9a1d6bc2"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "2240779b891b8817af8d5c0f964822e63683f356457f205d28eef2e9e621ef99"
+hash = "1e246f740a70f37912fa407d3e311c4adf854d8f9c93be6d7146ec5a8edeb5c6"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4634,7 +4634,7 @@ hash = "890c5dde15507b5a718b42f4db422220a8db70155b56190eb06c5ee782f42550"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fg_mining.snbt"
-hash = "e8f50c6ac9fc2de7881dcacd69830d8ae3677f3396ea0cabb7ecaea6a41a7ba1"
+hash = "b5c358554e1584d10010202bc999c0d1b6e2bba9e21e48e0babcc4cdded9be50"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fg_storage.snbt"
@@ -4878,31 +4878,31 @@ hash = "cf253a3cc13683b5c37246eb7dccaed9d9d083266636a5e08e42e4474654ca1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_0_start.snbt"
-hash = "ea963ab561fe8630478ed69cfb1c34de4475b4cf23be72726d2206d6fd60636d"
+hash = "2a74a6afd8764fab549e1f142c8dd8f15bb7457e106b6bfec11fafcce72aeb34"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_2.snbt"
-hash = "85884c6ba9821408221a148bcb104d5d731a20212079fa3fd73e0d00b439ce44"
+hash = "4c1cf37d5e6da57895ee35f56891fa29904b315aaf3afcf70ed5473f60270181"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_3.snbt"
-hash = "70cd33bbc07c5e93a3979bfa947bf257d23992c96116fc7ffeecf2701890bb96"
+hash = "4631f000b82e8eb6d691b7f7cb2bda28997435f7bd81e4698b127261d6f39da4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_4.snbt"
-hash = "f29dfe59e4f21f7f497f0659e9c6d6c4ad49b1de27a6cbebb5325ab128e380e3"
+hash = "6b3152393e11c23bbd8a32a57312c0b42f60839cbb1f3921a39d005c190314ec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_5.snbt"
-hash = "000ca93d6fef35c4c20f1234e2e978f4f4f0662b57a2198bf805c4f38305b9af"
+hash = "78b4571fd3e5e6500769f55850ebf0453097af2216802f354022afd9496abd17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_6.snbt"
-hash = "bff51fe9c76651adf30218bfaf901537971d6264eb9cbef0f9f1815b3bee78c1"
+hash = "71ac0a5c163b773ecb7042feaa4e88b0ab5677c38c6d43da1c31aa0192387a28"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_7.snbt"
-hash = "89aa7950095b15d75e7738d80e67905a193b0e11f225a7a52be0bcc1576011f5"
+hash = "49daa998eda482df771118569b76ee3a17fd527a14a0b4c2018e4cb4f65263fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/path_8.snbt"
@@ -4918,7 +4918,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4f5cbb57ab84b57273d96b6247083932287eb9310866b6559e1e79274cfc0c34"
+hash = "cc50a931ae07ed77fcde89ec5f8d7a9f3c4fbfd1f8ba1e7b3efb95954e564eba"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/tier_2.snbt"
@@ -9793,6 +9793,10 @@ file = "kubejs/data/astralsorcery/recipe/astrolabe.json"
 hash = "9b56e790b44778c30a13922a67da59b141ab553877a229b82e9cfb754c1f1f8a"
 
 [[files]]
+file = "kubejs/data/astralsorcery/recipe/infusion/resonating_gem.json"
+hash = "aec63d9ccd442a52e099808e45765f31f9622e8cb1164838dffd7fcc1f9ab0a3"
+
+[[files]]
 file = "kubejs/data/astralsorcery/recipe/tome.json"
 hash = "5a4e5d7cf69e112a1d8c93a4219f7b4d20fb46725d1c28dbbedc97c0351bc10d"
 
@@ -12666,7 +12670,7 @@ hash = "49d75120dc32175c49910748eac9fc36aca13e96efff41b810ff793e0d8ef87e"
 
 [[files]]
 file = "kubejs/data/elementalcraft/recipe/infusion/drenched_iron_ingot.json"
-hash = "44460d2479aac3120e46810f3688029e5365a6c948531096ba046c98d453d259"
+hash = "b3c85e13c2ae01989c155966cc55834e871f9573e87e4a1f52a62d1f22becff3"
 
 [[files]]
 file = "kubejs/data/elementalcraft/recipe/pure_infuser.json"
@@ -25190,7 +25194,7 @@ hash = "2aab55ddcd09f5dc4e72dbdce7d23bb03aaabd68d6aa684abe5a4048742665dc"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/hallowed_gold/tabula_vitae.json"
-hash = "8d2869a2a5d4b30db95c086986b3496e4202eccaea892a386eba99db4e5c2ee6"
+hash = "d296d83a3742a74f6cdab3ab0240cc2a713f65d2088d6c250d97597939b50b09"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/lesser_soul_gem/alchemy.json"
@@ -25210,11 +25214,11 @@ hash = "6fcb8c2187d686b4537bb8e0a145ed36c97fdbcdd01561b5a584fae134dee7b9"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/resonating_gem/ara_vitae.json"
-hash = "f123528ce86264af572190282a8a31bb5d8084324f3708ee6f66013ff7b0a26b"
+hash = "5c4e5fc3432c7f920c35d330e7715e1ea599240cd34bc85aa67926b8c3d7c178"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/resonating_gem/spirit_infusion.json"
-hash = "09ac239a3564eb243d722918e238c2d1b330a58e92689d32408dfb55dc08afa9"
+hash = "acaab67e1ee703ed2846b07e47a72bb629cd5afdff3b9f417a620a1c5096437f"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/soul_stained_steel/altar.json"
@@ -25222,7 +25226,7 @@ hash = "e4c86bcaeec17e88f85b3ee399f95cf631746b7858cecfb2c5e16c7cf0ad7027"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/soul_stained_steel/tabula_vitae.json"
-hash = "f0f602eab4737e720a4d628694f055f3084da84b4c449fe0b316e63f80ca1873"
+hash = "80c25c5b98a9883a5eadf4442cc263ccd879c6db592a15248bbbd3e6e7747537"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/routes/spiritus_gem_lesser/altar.json"
@@ -35442,7 +35446,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/mob_scaling.js"
-hash = "6de6e7b6aeeb7a9d9c7dc4dd52d76f19abe0bdedb247828dcb4e8b1a9ec781fe"
+hash = "d1f8064befcf661924ff9379aef186bd8b2dbd6c5f10b2c7fb7d2bf71a7569b2"
 
 [[files]]
 file = "kubejs/server_scripts/perf_log.js"
@@ -36959,7 +36963,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "27446b2d40cad283c964e1a574e62d6d816c666184b7788f5c8fd761bab0c57f"
+hash = "c460b159784dd519043c8716cd9bc639ed1faa22970b386ba57854252875d583"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

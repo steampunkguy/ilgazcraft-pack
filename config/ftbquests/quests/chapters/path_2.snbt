@@ -11,60 +11,54 @@
 		{ id: "28F3B2547256D9DE", x: 3.6d, y: -3.84d, width: 3d, height: 0.12d, rotation: 0.0d, image: "#3FA34D", color: 4170573, alpha: 200, order: -9 }
 		{ id: "58551A07147C04AD", x: 3.6d, y: -3.48d, width: 2.544d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "1524920FCC20F94B", x: -11.244d, y: -1.65d, width: 10.489d, height: 0.55d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0357F261639ACDCC", x: -22.035d, y: 0.225d, width: 3.929d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "063753EC997801E8", x: -22.035d, y: -0.94d, width: 3.929d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "4808A6A305B826A0", x: -22.035d, y: -0.38d, width: 2.011d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "4E1D50A62ABDD88D", x: -17.567d, y: 0.225d, width: 4.107d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "6EE310D0A971C786", x: -17.567d, y: -0.94d, width: 4.107d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "5F1DD2B8FB6BE7E9", x: -17.567d, y: -0.38d, width: 2.678d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3C9DCD7CBDC6AF5C", x: -13.099d, y: 0.225d, width: 3.929d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "65F51D76E50F5968", x: -13.099d, y: -0.94d, width: 3.929d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "7433FA7096C35526", x: -13.099d, y: -0.38d, width: 2.456d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "08E5B8A005E670A3", x: -8.342d, y: 0.225d, width: 4.685d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "433C38F063AB1763", x: -8.342d, y: -0.94d, width: 4.685d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "5F527F31B4977DAB", x: -8.342d, y: -0.38d, width: 3.256d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "2689FC2DD89C8673", x: -20.717d, y: 3.775d, width: 6.567d, height: 3.75d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "6C5062A5036D569F", x: -20.717d, y: 1.96d, width: 6.567d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "62104B71B884A39C", x: -20.717d, y: 2.52d, width: 2.722d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "369B8A1B0B9DB20B", x: -13.7d, y: 3.775d, width: 6.567d, height: 3.75d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "7F92D4E73FB03AB5", x: -13.7d, y: 1.96d, width: 6.567d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "4D13972C40F2EE70", x: -13.7d, y: 2.52d, width: 4.5d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "06E3C5F93DC638CD", x: -7.983d, y: 3.775d, width: 3.967d, height: 3.75d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "0DF8DC487FF1DFC8", x: -7.983d, y: 1.96d, width: 3.967d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "09EC64E1B0A559DB", x: -7.983d, y: 2.52d, width: 2.5d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1180E8E9828F2978", x: -21.15d, y: 8.425d, width: 5.7d, height: 4.65d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "0349572BFB66E967", x: -21.15d, y: 6.16d, width: 5.7d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "00F10DA77B82A84E", x: -21.15d, y: 6.52d, width: 1.344d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "0CA421EFA12FC393", x: -15d, y: 8.425d, width: 5.7d, height: 4.65d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "216BD06207A6CD21", x: -15d, y: 6.16d, width: 5.7d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "1306381E7BFB6DA9", x: -15d, y: 6.52d, width: 3.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1E70CB29513E6C11", x: -8.85d, y: 8.425d, width: 5.7d, height: 4.65d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "413D5685BBAA056E", x: -8.85d, y: 6.16d, width: 5.7d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "779BF92FD6421083", x: -8.85d, y: 6.52d, width: 4.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "6D71DA2BB8C7C77C", x: -21.765d, y: 12.425d, width: 4.471d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "319FCFBC0C539ECE", x: -21.765d, y: 11.26d, width: 4.471d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "6707C6D6C35ED847", x: -21.765d, y: 11.82d, width: 3.789d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "6F8ABC94FC79013C", x: -16.738d, y: 12.425d, width: 4.682d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "0BF48FE061BC9A9F", x: -16.738d, y: 11.26d, width: 4.682d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "186274FA3739167D", x: -16.738d, y: 11.82d, width: 4.011d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7E16A56392AA5956", x: -11.784d, y: 12.425d, width: 4.326d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "7ECCAF936AAA7C90", x: -11.784d, y: 11.26d, width: 4.326d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "0656163C3EB9DA0B", x: -11.784d, y: 11.82d, width: 3.656d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "094A0E3EC3922C3A", x: -7.585d, y: 12.425d, width: 3.171d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "5DC2AF155E96B672", x: -7.585d, y: 11.26d, width: 3.171d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "16F4F5EFE47F5B81", x: -7.585d, y: 11.82d, width: 2.056d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "7EAF7163B61D4811", x: -22.166d, y: 15.325d, width: 3.668d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "24C378278B0E60C2", x: -22.166d, y: 14.16d, width: 3.668d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "261AD1790A1316BE", x: -22.166d, y: 14.72d, width: 2.989d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "32EBE2CDA6FBB2EF", x: -18.048d, y: 15.325d, width: 3.668d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "3CFBE184F8AE61A0", x: -18.048d, y: 14.16d, width: 3.668d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "78A8D1ED0EAC8DCD", x: -18.048d, y: 14.72d, width: 2.989d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1DCD3270BDA3B8F1", x: -13.997d, y: 15.325d, width: 3.535d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "69C40DEEAA78300D", x: -13.997d, y: 14.16d, width: 3.535d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "736CA9B97D8B65ED", x: -13.997d, y: 14.72d, width: 2.856d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "6548FD5A9DE33D98", x: -8.89d, y: 15.325d, width: 5.779d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
-		{ id: "3F4F8803CA769FA3", x: -8.89d, y: 14.16d, width: 5.779d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
-		{ id: "1DF14D36E6523830", x: -8.89d, y: 14.72d, width: 2.011d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0357F261639ACDCC", x: -20.953d, y: 0.225d, width: 3.093d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "063753EC997801E8", x: -20.953d, y: -0.94d, width: 3.093d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "4808A6A305B826A0", x: -20.953d, y: -0.38d, width: 2.011d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "4E1D50A62ABDD88D", x: -17.322d, y: 0.225d, width: 3.271d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "6EE310D0A971C786", x: -17.322d, y: -0.94d, width: 3.271d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "5F1DD2B8FB6BE7E9", x: -17.322d, y: -0.38d, width: 2.678d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "3C9DCD7CBDC6AF5C", x: -13.69d, y: 0.225d, width: 3.093d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "65F51D76E50F5968", x: -13.69d, y: -0.94d, width: 3.093d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "7433FA7096C35526", x: -13.69d, y: -0.38d, width: 2.456d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "2689FC2DD89C8673", x: -8.847d, y: 0.225d, width: 5.693d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "6C5062A5036D569F", x: -8.847d, y: -0.94d, width: 5.693d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "62104B71B884A39C", x: -8.847d, y: -0.38d, width: 2.722d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "369B8A1B0B9DB20B", x: -19.467d, y: 4.425d, width: 6.067d, height: 5.05d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "7F92D4E73FB03AB5", x: -19.467d, y: 1.96d, width: 6.067d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "4D13972C40F2EE70", x: -19.467d, y: 2.52d, width: 4.5d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "06E3C5F93DC638CD", x: -14.25d, y: 4.425d, width: 3.467d, height: 5.05d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "0DF8DC487FF1DFC8", x: -14.25d, y: 1.96d, width: 3.467d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "09EC64E1B0A559DB", x: -14.25d, y: 2.52d, width: 2.5d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1180E8E9828F2978", x: -9.033d, y: 4.425d, width: 6.067d, height: 5.05d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "0349572BFB66E967", x: -9.033d, y: 1.96d, width: 6.067d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "00F10DA77B82A84E", x: -9.033d, y: 2.52d, width: 1.344d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "0CA421EFA12FC393", x: -19.683d, y: 9.075d, width: 5.633d, height: 3.35d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "216BD06207A6CD21", x: -19.683d, y: 7.46d, width: 5.633d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "1306381E7BFB6DA9", x: -19.683d, y: 7.82d, width: 3.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1E70CB29513E6C11", x: -13.6d, y: 9.075d, width: 5.633d, height: 3.35d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "413D5685BBAA056E", x: -13.6d, y: 7.46d, width: 5.633d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "779BF92FD6421083", x: -13.6d, y: 7.82d, width: 4.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6D71DA2BB8C7C77C", x: -8.167d, y: 9.075d, width: 4.333d, height: 3.35d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "319FCFBC0C539ECE", x: -8.167d, y: 7.46d, width: 4.333d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "6707C6D6C35ED847", x: -8.167d, y: 7.82d, width: 3.789d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6F8ABC94FC79013C", x: -20.162d, y: 12.425d, width: 4.676d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "0BF48FE061BC9A9F", x: -20.162d, y: 11.26d, width: 4.676d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "186274FA3739167D", x: -20.162d, y: 11.82d, width: 4.011d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "094A0E3EC3922C3A", x: -15.791d, y: 12.425d, width: 3.165d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "5DC2AF155E96B672", x: -15.791d, y: 11.26d, width: 3.165d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "16F4F5EFE47F5B81", x: -15.791d, y: 11.82d, width: 2.056d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "7EAF7163B61D4811", x: -11.931d, y: 12.425d, width: 3.654d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "24C378278B0E60C2", x: -11.931d, y: 11.26d, width: 3.654d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "261AD1790A1316BE", x: -11.931d, y: 11.82d, width: 2.989d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "32EBE2CDA6FBB2EF", x: -7.827d, y: 12.425d, width: 3.654d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "3CFBE184F8AE61A0", x: -7.827d, y: 11.26d, width: 3.654d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "78A8D1ED0EAC8DCD", x: -7.827d, y: 11.82d, width: 2.989d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1DCD3270BDA3B8F1", x: -13.728d, y: 15.325d, width: 3.356d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "69C40DEEAA78300D", x: -13.728d, y: 14.16d, width: 3.356d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "736CA9B97D8B65ED", x: -13.728d, y: 14.72d, width: 2.856d, height: 0.8d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6548FD5A9DE33D98", x: -8.8d, y: 15.325d, width: 5.6d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
+		{ id: "3F4F8803CA769FA3", x: -8.8d, y: 14.16d, width: 5.6d, height: 0.12d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 200, order: -9 }
+		{ id: "1DF14D36E6523830", x: -8.8d, y: 14.72d, width: 2.011d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "0F44090D5D8CA129", x: 11.397d, y: -1.65d, width: 10.794d, height: 0.55d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "4C9225087187E402", x: 7.883d, y: 0.225d, width: 3.767d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
 		{ id: "4275A34B264B68A5", x: 7.883d, y: -0.94d, width: 3.767d, height: 0.12d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 200, order: -9 }
@@ -93,18 +87,18 @@
 		{ id: "7764EC20506EFBEE", x: 17.267d, y: 6.025d, width: 4.467d, height: 2.45d, rotation: 0.0d, image: "#101418", color: 1053720, alpha: 150, order: -10 }
 		{ id: "6A7D404FE235D488", x: 17.267d, y: 4.86d, width: 4.467d, height: 0.12d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 200, order: -9 }
 		{ id: "3EF4B0E2AE6DE0C8", x: 17.267d, y: 5.42d, width: 2.9d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3E6377C0E62EB4AC", x: -3.6d, y: 7.3d, width: 3.2d, height: 13.5d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 55, order: -10 }
+		{ id: "3E6377C0E62EB4AC", x: -3.6d, y: 7.375d, width: 3.2d, height: 13.65d, rotation: 0.0d, image: "#2F6FB0", color: 3108784, alpha: 55, order: -10 }
 		{ id: "3C8EDD67DC749362", x: -3.651d, y: 1d, width: 1.3d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "103577EA6F072CA1", x: 0d, y: 7.3d, width: 3.2d, height: 13.5d, rotation: 0.0d, image: "#B03A3A", color: 11549242, alpha: 55, order: -10 }
+		{ id: "103577EA6F072CA1", x: 0d, y: 7.375d, width: 3.2d, height: 13.65d, rotation: 0.0d, image: "#B03A3A", color: 11549242, alpha: 55, order: -10 }
 		{ id: "7D39725390BF5E5D", x: 0d, y: 1d, width: 1.913d, height: 0.34d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "67909F98655D1DDD", x: 3.6d, y: 7.3d, width: 3.2d, height: 13.5d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 55, order: -10 }
+		{ id: "67909F98655D1DDD", x: 3.6d, y: 7.375d, width: 3.2d, height: 13.65d, rotation: 0.0d, image: "#8A3FB8", color: 9060280, alpha: 55, order: -10 }
 		{ id: "20281554F11331B5", x: 3.762d, y: 1d, width: 1.522d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "646186DAEB13C34C", x: 0d, y: 16.85d, width: 6.131d, height: 0.46d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "1D5543CA4F8F6D7B", x: 0d, y: 17.35d, width: 4.709d, height: 0.34d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "646186DAEB13C34C", x: 0d, y: 17d, width: 6.131d, height: 0.46d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "1D5543CA4F8F6D7B", x: 0d, y: 17.5d, width: 4.709d, height: 0.34d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 1
 	quest_links: [
-		{ id: "746CBA6CC158EBD5", linked_quest: "1E87624A1242B58D", x: 0d, y: 15.4d, shape: "hexagon", size: 2d }
+		{ id: "746CBA6CC158EBD5", linked_quest: "1E87624A1242B58D", x: 0d, y: 15.55d, shape: "hexagon", size: 2d }
 	]
 	quests: [
 		{
@@ -146,7 +140,7 @@
 			rewards: [{ id: "114509BFC0D58A07", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "640BF7589757782B", item: { count: 1, id: "actuallyadditions:atomic_reconstructor" }, type: "item" }]
-			x: -22.035d
+			x: -20.953d
 			y: 0.75d
 		}
 		{
@@ -156,7 +150,7 @@
 			rewards: [{ id: "008B4F22B33B4F36", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "088C3334CBF9A424", item: { count: 1, id: "advancedperipherals:peripheral_casing" }, type: "item" }]
-			x: -17.567d
+			x: -17.322d
 			y: 0.75d
 		}
 		{
@@ -166,7 +160,7 @@
 			rewards: [{ id: "44FFBCDD75F04D5D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "6D8D4532AF0FA5AE", item: { count: 1, id: "apotheosis:salvaging_table" }, type: "item" }]
-			x: -13.749d
+			x: -14.34d
 			y: 0.75d
 		}
 		{
@@ -176,17 +170,7 @@
 			rewards: [{ id: "249AE0C919C56728", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "6EBDC03936AD067B", item: { count: 1, id: "apotheosis:simple_reforging_table" }, type: "item" }]
-			x: -12.449d
-			y: 0.75d
-		}
-		{
-			dependencies: ["7C255D1904D02873"]
-			hide_dependency_lines: true
-			id: "78CD88AACED169C4"
-			rewards: [{ id: "6896690864EDB71F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "rsquare"
-			tasks: [{ id: "1E2BDF1F4F77AAB7", item: { count: 1, id: "bhc:red_heart_canister" }, type: "item" }]
-			x: -8.342d
+			x: -13.04d
 			y: 0.75d
 		}
 		{
@@ -196,8 +180,8 @@
 			rewards: [{ id: "6D2577EDA0095683", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "4DFFFEE25FAF37B3", item: { count: 1, id: "computercraft:computer_advanced" }, type: "item" }]
-			x: -22.667d
-			y: 3.65d
+			x: -10.797d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -206,8 +190,8 @@
 			rewards: [{ id: "43E0E1B26A7C426B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "4D29D51D96FD326C", item: { count: 1, id: "computercraft:computer_normal" }, type: "item" }]
-			x: -21.367d
-			y: 3.65d
+			x: -9.497d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -216,8 +200,8 @@
 			rewards: [{ id: "60FF0EEBB70AC06D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "70B31052EC79C1A8", item: { count: 1, id: "computercraft:pocket_computer_advanced" }, type: "item" }]
-			x: -20.067d
-			y: 3.65d
+			x: -8.197d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -226,8 +210,8 @@
 			rewards: [{ id: "2DC1B7CCB827820D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "19643C9B21EE37C5", item: { count: 1, id: "computercraft:pocket_computer_normal" }, type: "item" }]
-			x: -18.767d
-			y: 3.65d
+			x: -6.897d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -236,7 +220,7 @@
 			rewards: [{ id: "3C066852EF6F26CC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "0B3B4E8881D226F8", item: { count: 1, id: "createbigcannons:cannon_builder" }, type: "item" }]
-			x: -15.65d
+			x: -21.417d
 			y: 3.65d
 		}
 		{
@@ -246,7 +230,7 @@
 			rewards: [{ id: "6B8A66C2E18C1855", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "230714A1B28C702F", item: { count: 1, id: "createbigcannons:cannon_carriage" }, type: "item" }]
-			x: -14.35d
+			x: -20.117d
 			y: 3.65d
 		}
 		{
@@ -256,7 +240,7 @@
 			rewards: [{ id: "05F0E9CEB47A3A95", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "72A15B1D83DA43C9", item: { count: 1, id: "createbigcannons:cannon_drill" }, type: "item" }]
-			x: -13.05d
+			x: -18.817d
 			y: 3.65d
 		}
 		{
@@ -266,7 +250,7 @@
 			rewards: [{ id: "6F87B2130D2EEB5D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "44D7FE4462527DA5", item: { count: 1, id: "createbigcannons:cannon_loader" }, type: "item" }]
-			x: -11.75d
+			x: -17.517d
 			y: 3.65d
 		}
 		{
@@ -276,7 +260,7 @@
 			rewards: [{ id: "1AA75413037D026A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "7C7DC00CA953CC99", item: { count: 1, id: "createbigcannons:cannon_mount" }, type: "item" }]
-			x: -15.65d
+			x: -21.417d
 			y: 4.95d
 		}
 		{
@@ -286,7 +270,7 @@
 			rewards: [{ id: "48E809EB344F98CA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "54304A363CFD7DC8", item: { count: 1, id: "createbigcannons:fixed_cannon_mount" }, type: "item" }]
-			x: -14.35d
+			x: -20.117d
 			y: 4.95d
 		}
 		{
@@ -296,7 +280,7 @@
 			rewards: [{ id: "292E1A8D411E7C91", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "790AA7FB31A53275", item: { count: 1, id: "powergrid:conductive_casing" }, type: "item" }]
-			x: -7.983d
+			x: -14.25d
 			y: 3.65d
 		}
 		{
@@ -306,8 +290,8 @@
 			rewards: [{ id: "3575E69BBED79D63", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "10CA398F4F8C174F", item: { count: 1, id: "cyclic:battery" }, type: "item" }]
-			x: -23.1d
-			y: 7.45d
+			x: -10.983d
+			y: 3.65d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -316,8 +300,8 @@
 			rewards: [{ id: "2D30E1D8934BB7EB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "6EA75499484F5177", item: { count: 1, id: "cyclic:crusher" }, type: "item" }]
-			x: -21.8d
-			y: 7.45d
+			x: -9.683d
+			y: 3.65d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -326,8 +310,8 @@
 			rewards: [{ id: "1053BECEB13E2406", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "26008368673B6845", item: { count: 1, id: "cyclic:generator_fluid" }, type: "item" }]
-			x: -20.5d
-			y: 7.45d
+			x: -8.383d
+			y: 3.65d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -336,8 +320,8 @@
 			rewards: [{ id: "4711C8294B811C5F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "170AD12BD493AEDB", item: { count: 1, id: "cyclic:generator_food" }, type: "item" }]
-			x: -19.2d
-			y: 7.45d
+			x: -7.083d
+			y: 3.65d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -346,8 +330,8 @@
 			rewards: [{ id: "255EB76957FBDFBB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "561709C674AD3FB5", item: { count: 1, id: "cyclic:generator_fuel" }, type: "item" }]
-			x: -23.1d
-			y: 8.75d
+			x: -10.983d
+			y: 4.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -356,8 +340,8 @@
 			rewards: [{ id: "76209F87AFACE053", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "690F7D2EAC6EBCFF", item: { count: 1, id: "cyclic:generator_item" }, type: "item" }]
-			x: -21.8d
-			y: 8.75d
+			x: -9.683d
+			y: 4.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -366,8 +350,8 @@
 			rewards: [{ id: "3FC7CFA0F68572E3", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "5B29D08ABBE58FD4", item: { count: 1, id: "cyclic:generator_solar" }, type: "item" }]
-			x: -20.5d
-			y: 8.75d
+			x: -8.383d
+			y: 4.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -376,8 +360,8 @@
 			rewards: [{ id: "40391E60677A97D5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "2B06FE533A014172", item: { count: 1, id: "cyclic:melter" }, type: "item" }]
-			x: -19.2d
-			y: 8.75d
+			x: -7.083d
+			y: 4.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -386,8 +370,8 @@
 			rewards: [{ id: "2592869FC9E13EAC", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "20910A1080B29CF9", item: { count: 1, id: "cyclic:solidifier" }, type: "item" }]
-			x: -23.1d
-			y: 10.05d
+			x: -10.983d
+			y: 6.25d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -396,8 +380,8 @@
 			rewards: [{ id: "38B6E1D3C21D87B5", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "70BA7F7417076638", item: { count: 1, id: "easy_villagers:breeder" }, type: "item" }]
-			x: -16.95d
-			y: 7.45d
+			x: -21.633d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -406,8 +390,8 @@
 			rewards: [{ id: "62338C0C53BCDA03", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "29E70014661226CF", item: { count: 1, id: "easy_villagers:converter" }, type: "item" }]
-			x: -15.65d
-			y: 7.45d
+			x: -20.333d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -416,8 +400,8 @@
 			rewards: [{ id: "6154EA6FE10BD556", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "24742EBC5A52F076", item: { count: 1, id: "easy_villagers:farmer" }, type: "item" }]
-			x: -14.35d
-			y: 7.45d
+			x: -19.033d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -426,8 +410,8 @@
 			rewards: [{ id: "17465A135CC725A9", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "5650F3A537259C6A", item: { count: 1, id: "easy_villagers:iron_farm" }, type: "item" }]
-			x: -13.05d
-			y: 7.45d
+			x: -17.733d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -436,8 +420,8 @@
 			rewards: [{ id: "54CDC9A2A2E8E224", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "6A5F10273B704057", item: { count: 1, id: "easy_villagers:trader" }, type: "item" }]
-			x: -16.95d
-			y: 8.75d
+			x: -21.633d
+			y: 10.05d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -446,8 +430,8 @@
 			rewards: [{ id: "61DD9D6E92E223DA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "555D21901EA5B3AB", item: { count: 1, id: "excessive_utilities:furnace_generator" }, type: "item" }]
-			x: -10.8d
-			y: 7.45d
+			x: -15.55d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -456,8 +440,8 @@
 			rewards: [{ id: "1210E90B69A9F13F", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "41C34A5D69F55F3A", item: { count: 1, id: "excessive_utilities:machine_block" }, type: "item" }]
-			x: -9.5d
-			y: 7.45d
+			x: -14.25d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -466,8 +450,8 @@
 			rewards: [{ id: "0C63B34386F20153", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "147572610E474B48", item: { count: 1, id: "excessive_utilities:magic_infuser" }, type: "item" }]
-			x: -8.2d
-			y: 7.45d
+			x: -12.95d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -476,8 +460,8 @@
 			rewards: [{ id: "75FFF3AB192D941B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "38C5881C7D7FE4F9", item: { count: 1, id: "excessive_utilities:magmatic_generator" }, type: "item" }]
-			x: -6.9d
-			y: 7.45d
+			x: -11.65d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -486,8 +470,8 @@
 			rewards: [{ id: "642E69289C4B3745", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "64782E9BD8973DBC", item: { count: 1, id: "excessive_utilities:resonator" }, type: "item" }]
-			x: -10.8d
-			y: 8.75d
+			x: -15.55d
+			y: 10.05d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -496,8 +480,8 @@
 			rewards: [{ id: "1CB3849AEDFDCC5E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "7534D9D7271FEF92", item: { count: 1, id: "justdirethings:generatorfluidt1" }, type: "item" }]
-			x: -23.065d
-			y: 12.95d
+			x: -9.467d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -506,8 +490,8 @@
 			rewards: [{ id: "3E4479C1D1E4357C", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "03039D3EE7B85358", item: { count: 1, id: "justdirethings:gooblock_tier1" }, type: "item" }]
-			x: -21.765d
-			y: 12.95d
+			x: -8.167d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -516,8 +500,8 @@
 			rewards: [{ id: "47769C8E2CA5A985", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "4B651A66F12048FE", item: { count: 1, id: "justdirethings:gooblock_tier2" }, type: "item" }]
-			x: -20.465d
-			y: 12.95d
+			x: -6.867d
+			y: 8.75d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -526,7 +510,7 @@
 			rewards: [{ id: "6263C7E0A2195B55", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "5A993A9964AF0C23", item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }, type: "item" }]
-			x: -18.038d
+			x: -21.462d
 			y: 12.95d
 		}
 		{
@@ -536,7 +520,7 @@
 			rewards: [{ id: "138AB732672CAB4A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "734ED0DB050B6052", item: { count: 1, id: "mob_grinding_utils:fan" }, type: "item" }]
-			x: -16.738d
+			x: -20.162d
 			y: 12.95d
 		}
 		{
@@ -546,17 +530,7 @@
 			rewards: [{ id: "5A75EF6ABDC469BA", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "3985EDEACC04AE5F", item: { count: 1, id: "mob_grinding_utils:spikes" }, type: "item" }]
-			x: -15.438d
-			y: 12.95d
-		}
-		{
-			dependencies: ["7C255D1904D02873"]
-			hide_dependency_lines: true
-			id: "7E3AAEFF4B3570C6"
-			rewards: [{ id: "4693F0B3E668C62B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
-			shape: "rsquare"
-			tasks: [{ id: "7A762038A01D6D01", item: { count: 1, id: "modern_industrialization:bronze_boiler" }, type: "item" }]
-			x: -11.784d
+			x: -18.862d
 			y: 12.95d
 		}
 		{
@@ -566,7 +540,7 @@
 			rewards: [{ id: "6448E8134BCF7441", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "13692AFA793B8B9D", item: { count: 1, id: "nameless_trinkets:dubious_dust" }, type: "item" }]
-			x: -7.585d
+			x: -15.791d
 			y: 12.95d
 		}
 		{
@@ -576,8 +550,8 @@
 			rewards: [{ id: "64A0920EECD8D01A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "350C06D3F51EC37B", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }, type: "item" }]
-			x: -22.166d
-			y: 15.85d
+			x: -11.931d
+			y: 12.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -586,8 +560,8 @@
 			rewards: [{ id: "65D35F2E956372DB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "5D8D50DC583DDB31", item: { count: 1, id: "sophisticatedstorage:controller" }, type: "item" }]
-			x: -18.698d
-			y: 15.85d
+			x: -8.477d
+			y: 12.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -596,8 +570,8 @@
 			rewards: [{ id: "5F839F4562FAC778", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "704503276742F481", item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" }, type: "item" }]
-			x: -17.398d
-			y: 15.85d
+			x: -7.177d
+			y: 12.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -606,7 +580,7 @@
 			rewards: [{ id: "1722292A2F0A697B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "42E944EBA375737E", item: { count: 1, id: "toms_storage:inventory_connector" }, type: "item" }]
-			x: -13.997d
+			x: -13.728d
 			y: 15.85d
 		}
 		{
@@ -616,7 +590,7 @@
 			rewards: [{ id: "1FC838FF7454EF71", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "72CFEBE1A04437BA", item: { count: 1, id: "wariumce:assembly_furnace" }, type: "item" }]
-			x: -10.84d
+			x: -10.75d
 			y: 15.85d
 		}
 		{
@@ -626,7 +600,7 @@
 			rewards: [{ id: "230C65E8B73D168A", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "1EAF33C03D072437", item: { count: 1, id: "wariumce:assembly_machine" }, type: "item" }]
-			x: -9.54d
+			x: -9.45d
 			y: 15.85d
 		}
 		{
@@ -636,7 +610,7 @@
 			rewards: [{ id: "20754F77D0F07AFE", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "19DCC9FDCB1DF731", item: { count: 1, id: "wariumce:blast_furnace" }, type: "item" }]
-			x: -8.24d
+			x: -8.15d
 			y: 15.85d
 		}
 		{
@@ -646,7 +620,7 @@
 			rewards: [{ id: "62FEC027C8580301", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			tasks: [{ id: "2BC8303395F937D6", item: { count: 1, id: "wariumce:mechanical_press" }, type: "item" }]
-			x: -6.94d
+			x: -6.85d
 			y: 15.85d
 		}
 		{
@@ -811,13 +785,23 @@
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
+			id: "7E3AAEFF4B3570C6"
+			rewards: [{ id: "4693F0B3E668C62B", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{ id: "7A762038A01D6D01", item: { count: 1, id: "modern_industrialization:bronze_boiler" }, type: "item" }]
+			x: -3.6d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7E3AAEFF4B3570C6"]
 			id: "554EAD2F2924E914"
 			rewards: [{ id: "0C4FD649ABF8794E", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			size: 1.2d
 			tasks: [{ id: "2A41D971CAEA2C51", item: { count: 1, id: "modern_industrialization:analog_circuit_board" }, type: "item" }]
 			x: -3.6d
-			y: 2.25d
+			y: 4.36d
 		}
 		{
 			dependencies: ["554EAD2F2924E914"]
@@ -827,7 +811,7 @@
 			size: 1.2d
 			tasks: [{ id: "732E98FD6905B229", item: { count: 1, id: "modern_industrialization:resistor" }, type: "item" }]
 			x: -3.6d
-			y: 4.85d
+			y: 6.47d
 		}
 		{
 			dependencies: ["7F70C77CB22F3836"]
@@ -837,7 +821,7 @@
 			size: 1.2d
 			tasks: [{ id: "2AC59B213E33AEE2", item: { count: 1, id: "modern_industrialization:capacitor" }, type: "item" }]
 			x: -3.6d
-			y: 7.45d
+			y: 8.58d
 		}
 		{
 			dependencies: ["517E68CA9F6EF03A"]
@@ -847,7 +831,7 @@
 			size: 1.2d
 			tasks: [{ id: "32DE8DE6405DF114", item: { count: 1, id: "modern_industrialization:inductor" }, type: "item" }]
 			x: -3.6d
-			y: 10.05d
+			y: 10.69d
 		}
 		{
 			dependencies: ["0B51E4E36C5C3126"]
@@ -857,7 +841,7 @@
 			size: 1.6d
 			tasks: [{ id: "79C732F08D672B58", item: { count: 1, id: "modern_industrialization:analog_circuit" }, type: "item" }]
 			x: -3.6d
-			y: 12.8d
+			y: 12.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -877,7 +861,7 @@
 			size: 1.2d
 			tasks: [{ entity: "twilightforest:naga", id: "12A5AB577FC183EE", type: "kill", value: 1L }]
 			x: 0d
-			y: 7.45d
+			y: 7.525d
 		}
 		{
 			dependencies: ["4FFCCA52B9308B72"]
@@ -887,7 +871,7 @@
 			size: 1.6d
 			tasks: [{ id: "448F909483F60538", item: { count: 1, id: "twilightforest:naga_scale" }, type: "item" }]
 			x: 0d
-			y: 12.8d
+			y: 12.95d
 		}
 		{
 			dependencies: ["7C255D1904D02873"]
@@ -907,7 +891,7 @@
 			size: 1.2d
 			tasks: [{ id: "3D7433936B09FD49", item: { count: 1, id: "botania:mana_pool" }, type: "item" }]
 			x: 3.6d
-			y: 7.45d
+			y: 7.525d
 		}
 		{
 			dependencies: ["5A53470AACFE0652"]
@@ -917,7 +901,7 @@
 			size: 1.6d
 			tasks: [{ id: "05ED74D31ED254F9", item: { count: 1, id: "botania:manasteel_ingot" }, type: "item" }]
 			x: 3.6d
-			y: 12.8d
+			y: 12.95d
 		}
 	]
 }

@@ -188,7 +188,8 @@ function msIsBoss(entity) {
     var type = entity.getEntityType ? entity.getEntityType() : null
     if (type == null) return false
     var holder = type.builtInRegistryHolder()
-    return holder.is(MS_BOSSES) || holder.is(MS_C_BOSSES)
+    // name the overload: a bare holder.is(tag) lets Rhino pick is(ResourceLocation) and throw on every spawn
+    return holder['is(net.minecraft.tags.TagKey)'](MS_BOSSES) || holder['is(net.minecraft.tags.TagKey)'](MS_C_BOSSES)
   } catch (e) { msWarn('boss tag', e) }
   return false
 }

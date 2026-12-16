@@ -21,14 +21,14 @@
 		{ id: "3236429B2AC3D537", x: 1.761d, y: 2.8d, width: 3.522d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 		{ id: "77832C03AD7A1093", x: 20.117d, y: 4.4d, width: 41.433d, height: 1.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
 		{ id: "1D23DAF2EDE25E68", x: 2.228d, y: 4.4d, width: 4.456d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "3B0A284C22F52236", x: 20.117d, y: 12d, width: 41.433d, height: 13.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "3B0A284C22F52236", x: 20.117d, y: 11.5d, width: 41.433d, height: 12.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
 		{ id: "60FC484315DF53EC", x: 1.028d, y: 6d, width: 2.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "274BED3D35A0C407", x: 20.117d, y: 22.6d, width: 41.433d, height: 7.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
-		{ id: "508FA8F91982A220", x: 1.028d, y: 19.6d, width: 2.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "6E480C5A11F3909B", x: 20.117d, y: 30.7d, width: 41.433d, height: 8.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
-		{ id: "5378C79B63287247", x: 1.028d, y: 27.2d, width: 2.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
-		{ id: "5D1372815DE7EDC7", x: 20.117d, y: 36.3d, width: 41.433d, height: 2.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
-		{ id: "657C7EBA80C4F27E", x: 1.028d, y: 35.8d, width: 2.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "274BED3D35A0C407", x: 20.117d, y: 21.6d, width: 41.433d, height: 7.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "508FA8F91982A220", x: 1.028d, y: 18.6d, width: 2.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "6E480C5A11F3909B", x: 20.117d, y: 29.7d, width: 41.433d, height: 8.4d, rotation: 0.0d, image: "#6E8C7A", color: 7244922, alpha: 40, order: -10 }
+		{ id: "5378C79B63287247", x: 1.028d, y: 26.2d, width: 2.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
+		{ id: "5D1372815DE7EDC7", x: 20.117d, y: 35.3d, width: 41.433d, height: 2.4d, rotation: 0.0d, image: "#B08D57", color: 11570519, alpha: 40, order: -10 }
+		{ id: "657C7EBA80C4F27E", x: 1.028d, y: 34.8d, width: 2.056d, height: 0.4d, rotation: 0.0d, image: "", text_on_image: true, text_shadow: true }
 	]
 	order_index: 2
 	quest_links: [ ]
@@ -448,81 +448,81 @@
 			y: 15.0d
 		}
 		{
-			id: "67EB0A21FF0D906E"
-			optional: true
-			tasks: [{ id: "134EE81499371495", item: { count: 1, id: "modern_industrialization:stainless_steel_drill" }, type: "item" }]
-			x: 14.055555555555557d
-			y: 15.0d
-		}
-		{
 			id: "148A85C13A63EDAD"
 			optional: true
 			tasks: [{ id: "7583E92C10DC2310", item: { count: 1, id: "modern_industrialization:steel_drill" }, type: "item" }]
-			x: 15.055555555555557d
+			x: 14.055555555555557d
 			y: 15.0d
 		}
 		{
 			id: "15105E0C0F6103EC"
 			optional: true
 			tasks: [{ id: "5171C13FCFA19EB5", item: { count: 1, id: "botania:terra_pick" }, type: "item" }]
-			x: 13.055555555555557d
-			y: 16.0d
-		}
-		{
-			id: "45B62C5C8DF9B4FA"
-			optional: true
-			tasks: [{ id: "56933A5304DCC5C7", item: { count: 1, id: "modern_industrialization:titanium_drill" }, type: "item" }]
-			x: 14.055555555555557d
-			y: 16.0d
+			x: 15.055555555555557d
+			y: 15.0d
 		}
 		{
 			id: "6324E0C45DF845E1"
 			optional: true
 			tasks: [{ id: "411335A99DDD5146", item: { count: 1, id: "hbm:titanium_pickaxe" }, type: "item" }]
-			x: 15.055555555555557d
-			y: 16.0d
-		}
-		{
-			id: "0DB5E7241A6FA64D"
-			optional: true
-			tasks: [{ id: "0CAF77CC4761B7A4", item: { count: 1, id: "extended_industrialization:ultimate_laser_drill" }, type: "item" }]
 			x: 13.055555555555557d
-			y: 17.0d
+			y: 16.0d
 		}
 		{
 			id: "4E0A3C29BBD62930"
 			optional: true
 			tasks: [{ id: "26C6220A1DDF0714", item: { count: 1, id: "antarchy:ultimate_pickaxe" }, type: "item" }]
 			x: 14.055555555555557d
-			y: 17.0d
+			y: 16.0d
 		}
 		{
 			id: "22FB3F4514586ED4"
 			optional: true
 			tasks: [{ id: "4501D811AB75C4D9", item: { count: 1, id: "undergarden:utherium_pickaxe" }, type: "item" }]
 			x: 15.055555555555557d
-			y: 17.0d
-		}
-		{
-			id: "319F090376325D2A"
-			optional: true
-			tasks: [{ id: "15027FA2252F3DEA", item: { count: 1, id: "industrialization_overdrive:vajra" }, type: "item" }]
-			x: 13.055555555555557d
-			y: 18.0d
+			y: 16.0d
 		}
 		{
 			id: "7FA0040E72D37DE5"
 			optional: true
 			tasks: [{ id: "2D4E01B508A89342", item: { count: 1, id: "evilcraft:vengeance_pickaxe" }, type: "item" }]
-			x: 14.055555555555557d
-			y: 18.0d
+			x: 13.055555555555557d
+			y: 17.0d
 		}
 		{
 			id: "7FF9083CAC2F71A3"
 			optional: true
 			tasks: [{ id: "05BB69311CD8BBAD", item: { count: 1, id: "botania:glass_pickaxe" }, type: "item" }]
-			x: 15.055555555555557d
-			y: 18.0d
+			x: 14.055555555555557d
+			y: 17.0d
+		}
+		{
+			id: "67EB0A21FF0D906E"
+			optional: true
+			tasks: [{ id: "134EE81499371495", item: { count: 1, id: "modern_industrialization:stainless_steel_drill" }, type: "item" }]
+			x: 16.855555555555558d
+			y: 6.0d
+		}
+		{
+			id: "319F090376325D2A"
+			optional: true
+			tasks: [{ id: "15027FA2252F3DEA", item: { count: 1, id: "industrialization_overdrive:vajra" }, type: "item" }]
+			x: 17.855555555555558d
+			y: 6.0d
+		}
+		{
+			id: "45B62C5C8DF9B4FA"
+			optional: true
+			tasks: [{ id: "56933A5304DCC5C7", item: { count: 1, id: "modern_industrialization:titanium_drill" }, type: "item" }]
+			x: 20.65555555555556d
+			y: 6.0d
+		}
+		{
+			id: "0DB5E7241A6FA64D"
+			optional: true
+			tasks: [{ id: "0CAF77CC4761B7A4", item: { count: 1, id: "extended_industrialization:ultimate_laser_drill" }, type: "item" }]
+			x: 21.65555555555556d
+			y: 6.0d
 		}
 		{
 			id: "177A8949D91F71F1"
@@ -536,504 +536,504 @@
 			optional: true
 			tasks: [{ id: "3DD9C945C24E58D7", item: { count: 1, id: "macabre:abhorrent_pickaxe" }, type: "item" }]
 			x: 16.855555555555558d
-			y: 19.6d
+			y: 18.6d
 		}
 		{
 			id: "71D9EC4179A790FC"
 			optional: true
 			tasks: [{ id: "1FF650A22A14C122", item: { count: 1, id: "mekanism:atomic_disassembler" }, type: "item" }]
 			x: 17.855555555555558d
-			y: 19.6d
+			y: 18.6d
 		}
 		{
 			id: "20FC880F209C453F"
 			optional: true
 			tasks: [{ id: "1F85135ACD3E0589", item: { count: 1, id: "macabre:blood_clot_pickaxe" }, type: "item" }]
 			x: 18.855555555555558d
-			y: 19.6d
+			y: 18.6d
 		}
 		{
 			id: "4E424D58E67ABB1B"
 			optional: true
 			tasks: [{ id: "62466D095E2A9FEC", item: { count: 1, id: "macabre:brittle_pickaxe" }, type: "item" }]
 			x: 16.855555555555558d
-			y: 20.6d
+			y: 19.6d
 		}
 		{
 			id: "5D42EC5EFBF16D52"
 			optional: true
 			tasks: [{ id: "7D52A94E99261954", item: { count: 1, id: "macabre:drenched_pickaxe" }, type: "item" }]
 			x: 17.855555555555558d
-			y: 20.6d
+			y: 19.6d
 		}
 		{
 			id: "3A780D5564262156"
 			optional: true
 			tasks: [{ id: "09B63424B56624A4", item: { count: 1, id: "macabre:dried_pickaxe" }, type: "item" }]
 			x: 18.855555555555558d
-			y: 20.6d
+			y: 19.6d
 		}
 		{
 			id: "5A92D3DED1F1B917"
 			optional: true
 			tasks: [{ id: "73E0909E103296F7", item: { count: 1, id: "justdirethings:eclipsealloy_paxel" }, type: "item" }]
 			x: 16.855555555555558d
-			y: 21.6d
+			y: 20.6d
 		}
 		{
 			id: "42DEAB67F8BA635B"
 			optional: true
 			tasks: [{ id: "3803E2430849E614", item: { count: 1, id: "justdirethings:eclipsealloy_pickaxe" }, type: "item" }]
 			x: 17.855555555555558d
-			y: 21.6d
+			y: 20.6d
 		}
 		{
 			id: "02A1CA9DDCDC5EB1"
 			optional: true
 			tasks: [{ id: "47B64C6761355022", item: { count: 1, id: "botania:elementium_pickaxe" }, type: "item" }]
 			x: 18.855555555555558d
-			y: 21.6d
+			y: 20.6d
 		}
 		{
 			id: "2E370CD1A3DDABA8"
 			optional: true
 			tasks: [{ id: "6E33C8D8A4A61BA6", item: { count: 1, id: "oritech:portable_laser" }, type: "item" }]
 			x: 16.855555555555558d
-			y: 22.6d
+			y: 21.6d
 		}
 		{
 			id: "1C88E1AF0FACDB70"
 			optional: true
 			tasks: [{ id: "0E77FD0E0B0AABFF", item: { count: 1, id: "macabre:ferrum_pickaxe" }, type: "item" }]
 			x: 17.855555555555558d
-			y: 22.6d
+			y: 21.6d
 		}
 		{
 			id: "4A7B61CD02A97AFD"
 			optional: true
 			tasks: [{ id: "30AACF3ED915B434", item: { count: 1, id: "undergarden:froststeel_pickaxe" }, type: "item" }]
 			x: 18.855555555555558d
-			y: 22.6d
+			y: 21.6d
 		}
 		{
 			id: "498E85E145F091F4"
 			optional: true
 			tasks: [{ id: "48CEB676A65E467A", item: { count: 1, id: "industrialforegoing:infinity_drill" }, type: "item" }]
 			x: 16.855555555555558d
-			y: 23.6d
+			y: 22.6d
 		}
 		{
 			id: "2B7B675531EEACF6"
 			optional: true
 			tasks: [{ id: "482D219F8D9DADE5", item: { count: 1, id: "astralsorcery:iridescent_crystal_pickaxe" }, type: "item" }]
 			x: 17.855555555555558d
-			y: 23.6d
+			y: 22.6d
 		}
 		{
 			id: "1CC5945A6DD1E6DF"
 			optional: true
 			tasks: [{ id: "350050EA3669725C", item: { count: 1, id: "neovitae:lex_vitae" }, type: "item" }]
 			x: 18.855555555555558d
-			y: 23.6d
+			y: 22.6d
 		}
 		{
 			id: "7F66B14704E7501F"
 			optional: true
 			tasks: [{ id: "250E6714B0829506", item: { count: 1, id: "macabre:plasma_pickaxe" }, type: "item" }]
 			x: 16.855555555555558d
-			y: 24.6d
+			y: 23.6d
 		}
 		{
 			id: "058F16E090E55148"
 			optional: true
 			tasks: [{ id: "4ACEB98D5D7592AF", item: { count: 1, id: "macabre:soaked_pickaxe" }, type: "item" }]
 			x: 17.855555555555558d
-			y: 24.6d
+			y: 23.6d
 		}
 		{
 			id: "0C98F43D4B35E286"
 			optional: true
 			tasks: [{ id: "05D7DB81B6B21FB3", item: { count: 1, id: "malum:soul_stained_steel_pickaxe" }, type: "item" }]
 			x: 18.855555555555558d
-			y: 24.6d
+			y: 23.6d
 		}
 		{
 			id: "1B9C0D8ED420397A"
 			optional: true
 			tasks: [{ id: "5DD2A21DC5043B42", item: { count: 1, id: "malum:spellweaving_pickaxe" }, type: "item" }]
 			x: 16.855555555555558d
-			y: 25.6d
+			y: 24.6d
 		}
 		{
 			id: "178572B9D22CD44B"
 			optional: true
 			tasks: [{ id: "347CA398687F41C7", item: { count: 1, id: "macabre:teething_pickaxe" }, type: "item" }]
 			x: 17.855555555555558d
-			y: 25.6d
+			y: 24.6d
 		}
 		{
 			id: "248A527FEC49902D"
 			optional: true
 			tasks: [{ id: "29A2E3916B82136E", item: { count: 1, id: "macabre:wasted_pickaxe" }, type: "item" }]
 			x: 18.855555555555558d
-			y: 25.6d
+			y: 24.6d
 		}
 		{
 			id: "74D890712A28D473"
 			optional: true
 			tasks: [{ id: "289D52D15B94CA1C", item: { count: 1, id: "undergarden:forgotten_pickaxe" }, type: "item" }]
 			x: 35.855555555555554d
-			y: 19.6d
+			y: 18.6d
 		}
 		{
 			id: "3FC1A2836F991003"
 			optional: true
 			tasks: [{ id: "75ABA9D36B816576", item: { count: 1, id: "deeperdarker:resonarium_pickaxe" }, type: "item" }]
 			x: 36.855555555555554d
-			y: 19.6d
+			y: 18.6d
 		}
 		{
 			id: "08FD45E109480B83"
 			optional: true
 			tasks: [{ id: "0541BB29328B0CF1", item: { count: 1, id: "deeperdarker:warden_pickaxe" }, type: "item" }]
 			x: 37.855555555555554d
-			y: 19.6d
+			y: 18.6d
 		}
 		{
 			id: "381B4C3D895C64C2"
 			optional: true
 			tasks: [{ id: "2D6CC9F7CC30B6FC", item: { count: 1, id: "evolvedmekanism:better_gold_paxel" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "0E552D9407D73978"
 			optional: true
 			tasks: [{ id: "3E29C7C17C30968E", item: { count: 1, id: "evolvedmekanism:better_gold_pickaxe" }, type: "item" }]
 			x: 21.65555555555556d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "63D1F56B2B8B1B28"
 			optional: true
 			tasks: [{ id: "2423FC6BBC3111BF", item: { count: 1, id: "hbm:bismuth_pickaxe" }, type: "item" }]
 			x: 22.65555555555556d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "2496B6A014CAC5FC"
 			optional: true
 			tasks: [{ id: "0650F200BFCE15A5", item: { count: 1, id: "hbm:cmb_pickaxe" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 28.200000000000003d
+			y: 27.200000000000003d
 		}
 		{
 			id: "6531B85B2349D5E1"
 			optional: true
 			tasks: [{ id: "17DF4D2B51F2C90B", item: { count: 1, id: "hbm:chlorophyte_pickaxe" }, type: "item" }]
 			x: 21.65555555555556d
-			y: 28.200000000000003d
+			y: 27.200000000000003d
 		}
 		{
 			id: "455C099DBCB8623B"
 			optional: true
 			tasks: [{ id: "2CB6C7C06BED93DF", item: { count: 1, id: "hbm:cobalt_decorated_pickaxe" }, type: "item" }]
 			x: 22.65555555555556d
-			y: 28.200000000000003d
+			y: 27.200000000000003d
 		}
 		{
 			id: "4633CC11F03D3ABC"
 			optional: true
 			tasks: [{ id: "3034F098A8AFE05C", item: { count: 1, id: "hbm:hand_drill_desh" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 29.200000000000003d
+			y: 28.200000000000003d
 		}
 		{
 			id: "1BFDAE7ECBB45AD9"
 			optional: true
 			tasks: [{ id: "063724645AD4ABD7", item: { count: 1, id: "hbm:desh_pickaxe" }, type: "item" }]
 			x: 21.65555555555556d
-			y: 29.200000000000003d
+			y: 28.200000000000003d
 		}
 		{
 			id: "57FC1A0F5F5340C7"
 			optional: true
 			tasks: [{ id: "0A2A35D7D8B1406C", item: { count: 1, id: "iceandfire:dragonsteel_fire_pickaxe" }, type: "item" }]
 			x: 22.65555555555556d
-			y: 29.200000000000003d
+			y: 28.200000000000003d
 		}
 		{
 			id: "5CCB364E6568B545"
 			optional: true
 			tasks: [{ id: "70C1628176D67075", item: { count: 1, id: "hbm:hand_drill" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 30.200000000000003d
+			y: 29.200000000000003d
 		}
 		{
 			id: "6C2B8EC081D4E045"
 			optional: true
 			tasks: [{ id: "32796544D7D8115A", item: { count: 1, id: "iceandfire:dragonsteel_ice_pickaxe" }, type: "item" }]
 			x: 21.65555555555556d
-			y: 30.200000000000003d
+			y: 29.200000000000003d
 		}
 		{
 			id: "57968D454915C4A0"
 			optional: true
 			tasks: [{ id: "7F4E2FA7CC6B9B9D", item: { count: 1, id: "hbm:elec_pickaxe" }, type: "item" }]
 			x: 22.65555555555556d
-			y: 30.200000000000003d
+			y: 29.200000000000003d
 		}
 		{
 			id: "498133CF431521C6"
 			optional: true
 			tasks: [{ id: "34629BEFCB16CC9C", item: { count: 1, id: "cataclysm:infernal_forge" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 31.200000000000003d
+			y: 30.200000000000003d
 		}
 		{
 			id: "0E87B29DF88E0490"
 			optional: true
 			tasks: [{ id: "44399F4ECFCEF771", item: { count: 1, id: "iceandfire:dragonsteel_lightning_pickaxe" }, type: "item" }]
 			x: 21.65555555555556d
-			y: 31.200000000000003d
+			y: 30.200000000000003d
 		}
 		{
 			id: "6FDE05C659BFABCA"
 			optional: true
 			tasks: [{ id: "619DAB140950ABC2", item: { count: 1, id: "hbm:volcanic_pickaxe" }, type: "item" }]
 			x: 22.65555555555556d
-			y: 31.200000000000003d
+			y: 30.200000000000003d
 		}
 		{
 			id: "565D65FB7E80A094"
 			optional: true
 			tasks: [{ id: "757DC1F790EC2EDB", item: { count: 1, id: "nuclearcraft:multitool" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 32.2d
+			y: 31.200000000000003d
 		}
 		{
 			id: "5ADE19EC91B1AA84"
 			optional: true
 			tasks: [{ id: "1FDB35032265AA8F", item: { count: 1, id: "evolvedmekanism:plaslitherite_paxel" }, type: "item" }]
 			x: 21.65555555555556d
-			y: 32.2d
+			y: 31.200000000000003d
 		}
 		{
 			id: "3CE59435071DA8B4"
 			optional: true
 			tasks: [{ id: "70B2FA5CF4483863", item: { count: 1, id: "evolvedmekanism:plaslitherite_pickaxe" }, type: "item" }]
 			x: 22.65555555555556d
-			y: 32.2d
+			y: 31.200000000000003d
 		}
 		{
 			id: "44AA169D9C999C2E"
 			optional: true
 			tasks: [{ id: "0F467BBB0C6B476F", item: { count: 1, id: "oritech:promethium_pickaxe" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 33.2d
+			y: 32.2d
 		}
 		{
 			id: "199D96FCF1A7AAB6"
 			optional: true
 			tasks: [{ id: "17A21190C66826E6", item: { count: 1, id: "nuclearcraft:spaxelhoe_thorium" }, type: "item" }]
 			x: 21.65555555555556d
-			y: 33.2d
+			y: 32.2d
 		}
 		{
 			id: "15890D4A45C448AC"
 			optional: true
 			tasks: [{ id: "0DCBBC1185FF502C", item: { count: 1, id: "hbm:starmetal_pickaxe" }, type: "item" }]
 			x: 22.65555555555556d
-			y: 33.2d
+			y: 32.2d
 		}
 		{
 			id: "3F2BA6C035B9D385"
 			optional: true
 			tasks: [{ id: "2C239240648C8AD3", item: { count: 1, id: "cataclysm:void_forge" }, type: "item" }]
 			x: 20.65555555555556d
-			y: 34.2d
+			y: 33.2d
 		}
 		{
 			id: "3CF5210282B9C74C"
 			optional: true
 			tasks: [{ id: "1C4543BC4C91EE11", item: { count: 1, id: "eternal_starlight:amaramber_pickaxe" }, type: "item" }]
 			x: 24.45555555555556d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "29C44A008D78321B"
 			optional: true
 			tasks: [{ id: "1C4D92205ED16E93", item: { count: 1, id: "eternal_starlight:deepsilver_pickaxe" }, type: "item" }]
 			x: 25.45555555555556d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "358047997553091B"
 			optional: true
 			tasks: [{ id: "3A8E155B7D8BE255", item: { count: 1, id: "eternal_starlight:glacite_pickaxe" }, type: "item" }]
 			x: 26.45555555555556d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "06BF025121F8F9B9"
 			optional: true
 			tasks: [{ id: "5F76B994BA9CAC87", item: { count: 1, id: "eternal_starlight:glistering_morning_star" }, type: "item" }]
 			x: 24.45555555555556d
-			y: 28.200000000000003d
+			y: 27.200000000000003d
 		}
 		{
 			id: "78B908D44A8D6508"
 			optional: true
 			tasks: [{ id: "04F146C07586F1F7", item: { count: 1, id: "eternal_starlight:gravity_pickaxe" }, type: "item" }]
 			x: 25.45555555555556d
-			y: 28.200000000000003d
+			y: 27.200000000000003d
 		}
 		{
 			id: "53726CA6984D5EB0"
 			optional: true
 			tasks: [{ id: "0032744551C8FE7E", item: { count: 1, id: "eternal_starlight:malarite_pickaxe" }, type: "item" }]
 			x: 26.45555555555556d
-			y: 28.200000000000003d
+			y: 27.200000000000003d
 		}
 		{
 			id: "551C4A878240245D"
 			optional: true
 			tasks: [{ id: "67D3058B99F418C3", item: { count: 1, id: "mekanism:meka_tool" }, type: "item" }]
 			x: 24.45555555555556d
-			y: 29.200000000000003d
+			y: 28.200000000000003d
 		}
 		{
 			id: "6F6318755F3B9E0D"
 			optional: true
 			tasks: [{ id: "3B5D4EB8745B8E27", item: { count: 1, id: "hbm:mese_pickaxe" }, type: "item" }]
 			x: 25.45555555555556d
-			y: 29.200000000000003d
+			y: 28.200000000000003d
 		}
 		{
 			id: "390C687E17169942"
 			optional: true
 			tasks: [{ id: "4F4C2677F7DE82EC", item: { count: 1, id: "nuclearcraft:qnp" }, type: "item" }]
 			x: 26.45555555555556d
-			y: 29.200000000000003d
+			y: 28.200000000000003d
 		}
 		{
 			id: "4AFCF30D4F71C45B"
 			optional: true
 			tasks: [{ id: "6B25D91BDF0BAD95", item: { count: 1, id: "hbm:schrabidium_pickaxe" }, type: "item" }]
 			x: 24.45555555555556d
-			y: 30.200000000000003d
+			y: 29.200000000000003d
 		}
 		{
 			id: "4195FD289022A8AB"
 			optional: true
 			tasks: [{ id: "3714FEB2A203C57F", item: { count: 1, id: "nuclearcraft:spaxelhoe_tough" }, type: "item" }]
 			x: 25.45555555555556d
-			y: 30.200000000000003d
+			y: 29.200000000000003d
 		}
 		{
 			id: "7A86B1E4B55D1939"
 			optional: true
 			tasks: [{ id: "41573C6ECF993519", item: { count: 1, id: "eternal_starlight:starlit_diamond_pickaxe" }, type: "item" }]
 			x: 26.45555555555556d
-			y: 30.200000000000003d
+			y: 29.200000000000003d
 		}
 		{
 			id: "184224770C64DDFA"
 			optional: true
 			tasks: [{ id: "2FF759586C09D22E", item: { count: 1, id: "hbm:alloy_pickaxe" }, type: "item" }]
 			x: 35.855555555555554d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "44CBBD7D677CB4DC"
 			optional: true
 			tasks: [{ id: "07C766C258DF2E91", item: { count: 1, id: "eternal_starlight:flowglaze_pickaxe" }, type: "item" }]
 			x: 36.855555555555554d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "35B68168AC6F0996"
 			optional: true
 			tasks: [{ id: "05D28F4304E96BA5", item: { count: 1, id: "eternal_starlight:starfire_hammer" }, type: "item" }]
 			x: 37.855555555555554d
-			y: 27.200000000000003d
+			y: 26.200000000000003d
 		}
 		{
 			id: "267D771084F89E0C"
 			optional: true
 			tasks: [{ id: "314D94087D84663C", item: { count: 1, id: "eternal_starlight:starfire_pickaxe" }, type: "item" }]
 			x: 35.855555555555554d
-			y: 28.200000000000003d
+			y: 27.200000000000003d
 		}
 		{
 			id: "68A7615855737DC1"
 			optional: true
 			tasks: [{ id: "3F7D1540117239F3", item: { count: 1, id: "eternal_starlight:thermal_springstone_hammer" }, type: "item" }]
 			x: 28.25555555555556d
-			y: 35.800000000000004d
+			y: 34.800000000000004d
 		}
 		{
 			id: "2969432A588F533C"
 			optional: true
 			tasks: [{ id: "34D181487E7B1D8F", item: { count: 1, id: "eternal_starlight:thermal_springstone_pickaxe" }, type: "item" }]
 			x: 29.25555555555556d
-			y: 35.800000000000004d
+			y: 34.800000000000004d
 		}
 		{
 			id: "5DE1D18085CADB76"
 			optional: true
 			tasks: [{ id: "04761C621D55D73C", item: { count: 1, id: "eternal_starlight:underminer" }, type: "item" }]
 			x: 30.25555555555556d
-			y: 35.800000000000004d
+			y: 34.800000000000004d
 		}
 		{
 			id: "6C08D192CC6D95BA"
 			optional: true
 			tasks: [{ id: "6D8F08CD595AD8C0", item: { count: 1, id: "eternal_starlight:unrealium_pickaxe" }, type: "item" }]
 			x: 28.25555555555556d
-			y: 36.800000000000004d
+			y: 35.800000000000004d
 		}
 		{
 			id: "1DE034590F79F1B8"
 			optional: true
 			tasks: [{ id: "1B55A4721BF7E7BF", item: { count: 1, id: "draconicevolution:wyvern_pickaxe" }, type: "item" }]
 			x: 29.25555555555556d
-			y: 36.800000000000004d
+			y: 35.800000000000004d
 		}
 		{
 			id: "2BB98362E335F017"
 			optional: true
 			tasks: [{ id: "6192295FA9DDB39F", item: { count: 1, id: "cataclysm:brontes" }, type: "item" }]
 			x: 32.05555555555556d
-			y: 35.800000000000004d
+			y: 34.800000000000004d
 		}
 		{
 			id: "1A8777029BDF812E"
 			optional: true
 			tasks: [{ id: "27DE6F9757452DD4", item: { count: 1, id: "draconicevolution:chaotic_pickaxe" }, type: "item" }]
 			x: 33.05555555555556d
-			y: 35.800000000000004d
+			y: 34.800000000000004d
 		}
 		{
 			id: "2CE61691F7C70912"
 			optional: true
 			tasks: [{ id: "38E057A092D158D6", item: { count: 1, id: "draconicevolution:chaotic_staff" }, type: "item" }]
 			x: 34.05555555555556d
-			y: 35.800000000000004d
+			y: 34.800000000000004d
 		}
 		{
 			id: "3A739A89C2EFAC42"
 			optional: true
 			tasks: [{ id: "498119DF66C41D89", item: { count: 1, id: "draconicevolution:draconic_pickaxe" }, type: "item" }]
 			x: 32.05555555555556d
-			y: 36.800000000000004d
+			y: 35.800000000000004d
 		}
 		{
 			id: "73C62CE13D028218"
 			optional: true
 			tasks: [{ id: "27E05A3454B20B6D", item: { count: 1, id: "draconicevolution:draconic_staff" }, type: "item" }]
 			x: 33.05555555555556d
-			y: 36.800000000000004d
+			y: 35.800000000000004d
 		}
 	]
 }

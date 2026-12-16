@@ -391,13 +391,23 @@
 		}
 		{
 			dependencies: ["5F66EE8DC4228ABB"]
+			id: "13850D052F4917EA"
+			rewards: [{ id: "3D1B75EB46D2A87D", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{ id: "7FCE3AC0893E02C9", item: { count: 1, id: "modern_industrialization:fusion_chamber" }, type: "item" }]
+			x: -3.6d
+			y: 2.25d
+		}
+		{
+			dependencies: ["13850D052F4917EA"]
 			id: "44B866CB8AB7DE91"
 			rewards: [{ id: "5EA1606D613E2AEB", item: { count: 1, id: "lightmanscurrency:coin_iron" }, type: "item" }]
 			shape: "rsquare"
 			size: 1.2d
 			tasks: [{ id: "28252FE8F24797F1", item: { count: 1, id: "createpropulsion:vector_thruster" }, type: "item" }]
 			x: -3.6d
-			y: 2.25d
+			y: 4.1d
 		}
 		{
 			dependencies: ["44B866CB8AB7DE91"]
