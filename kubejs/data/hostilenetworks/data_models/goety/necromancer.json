@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ],
+  "entity": "goety:necromancer",
+  "variants": [],
+  "name_color": "#4A3A5A",
+  "display": {},
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.goety.necromancer",
+  "fabricator_drops": [
+    {
+      "id": "goety:ectoplasm",
+      "count": 4
+    },
+    {
+      "id": "goety:grave_dust",
+      "count": 4
+    },
+    {
+      "id": "goety:forbidden_piece",
+      "count": 1
+    }
+  ]
+}

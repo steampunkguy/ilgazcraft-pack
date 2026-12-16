@@ -1,0 +1,33 @@
+{
+  "comment": "Pack overrides (lidgazcraft RadiationProof): full MekaSuit or a Draconic/Chaotic chestpiece is fully radiation proof. Reduction is 10^-resistance.",
+  "entries": [
+    {
+      "item": "mekanism:mekasuit_helmet",
+      "resistance": 5
+    },
+    {
+      "item": "mekanism:mekasuit_bodyarmor",
+      "resistance": 5
+    },
+    {
+      "item": "mekanism:mekasuit_pants",
+      "resistance": 5
+    },
+    {
+      "item": "mekanism:mekasuit_boots",
+      "resistance": 5
+    },
+    {
+      "item": "draconicevolution:draconic_chestpiece",
+      "resistance": 20
+    },
+    {
+      "item": "draconicevolution:chaotic_chestpiece",
+      "resistance": 20
+    },
+    {
+      "item": "draconicevolution:wyvern_chestpiece",
+      "resistance": 20
+    }
+  ]
+}

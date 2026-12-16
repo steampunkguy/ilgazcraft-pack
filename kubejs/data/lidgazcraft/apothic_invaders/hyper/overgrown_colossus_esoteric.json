@@ -1,0 +1,120 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "legendary_monsters"
+    }
+  ],
+  "type": "apotheosis:invader",
+  "entity": "legendary_monsters:overgrown_colossus",
+  "size": {
+    "width": 4,
+    "height": 6
+  },
+  "stats": {
+    "lidgazcraft:esoteric": {
+      "attribute_modifiers": [
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_value",
+          "value": {
+            "min": 5000,
+            "max": 7000
+          }
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 2.5,
+            "max": 3.5
+          }
+        },
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 35
+        },
+        {
+          "attribute": "minecraft:generic.armor_toughness",
+          "operation": "add_value",
+          "value": 18
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_base",
+          "value": {
+            "min": 0.2,
+            "max": 0.3
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 1.0
+        }
+      ],
+      "effects": [
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0.0
+        }
+      ],
+      "enchant_chance": 1.0,
+      "enchantment_levels": {
+        "primary": 100,
+        "secondary": 70
+      }
+    }
+  },
+  "basic_data": {
+    "bonus_loot": [
+      "lidgazcraft:hyper/esoteric"
+    ],
+    "name": "use_name_generation",
+    "constraints": {
+      "stages": [
+        "tier_8"
+      ]
+    },
+    "valid_gear_sets": {
+      "haven": [
+        "#pinnacle_melee"
+      ],
+      "frontier": [
+        "#pinnacle_melee"
+      ],
+      "ascent": [
+        "#pinnacle_melee"
+      ],
+      "summit": [
+        "#pinnacle_melee"
+      ],
+      "pinnacle": [
+        "#pinnacle_melee"
+      ]
+    },
+    "weights": {
+      "haven": {
+        "weight": 2,
+        "quality": 0.0
+      },
+      "frontier": {
+        "weight": 2,
+        "quality": 0.0
+      },
+      "ascent": {
+        "weight": 2,
+        "quality": 0.0
+      },
+      "summit": {
+        "weight": 2,
+        "quality": 0.0
+      },
+      "pinnacle": {
+        "weight": 2,
+        "quality": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "apothic_attributes:fire_damage",
+  "categories": [
+    "apotheosis:melee_weapon",
+    "apotheosis:trident"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [
+      "apotheosis:melee/attribute/glacial"
+    ],
+    "weights": {
+      "quality": 0.1,
+      "weight": 25
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "apotheosis:uncommon": {
+      "min": 2.0,
+      "max": 4.0,
+      "step": 0.25
+    },
+    "apotheosis:rare": {
+      "min": 2.0,
+      "max": 5.0,
+      "step": 0.25
+    },
+    "apotheosis:epic": {
+      "min": 4.0,
+      "max": 6.0,
+      "step": 0.25
+    },
+    "apotheosis:mythic": {
+      "min": 4.0,
+      "max": 10.0,
+      "step": 0.25
+    },
+    "lidgazcraft:artifact": {
+      "min": 6.5,
+      "max": 16.25,
+      "step": 0.4062
+    },
+    "lidgazcraft:heirloom": {
+      "min": 7.8,
+      "max": 19.5,
+      "step": 0.4875
+    },
+    "lidgazcraft:esoteric": {
+      "min": 10.4,
+      "max": 26.0,
+      "step": 0.65
+    }
+  }
+}

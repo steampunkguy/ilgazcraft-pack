@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "minecraft:generic.armor_toughness",
+  "categories": [
+    "apotheosis:shield"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.0,
+      "weight": 30
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "lidgazcraft:artifact": {
+      "min": 6,
+      "max": 10,
+      "step": 1.0
+    },
+    "lidgazcraft:heirloom": {
+      "min": 10,
+      "max": 15,
+      "step": 1.25
+    },
+    "lidgazcraft:esoteric": {
+      "min": 15,
+      "max": 24,
+      "step": 2.25
+    }
+  }
+}

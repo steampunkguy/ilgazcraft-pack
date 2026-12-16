@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "lidgazcraft:heirloom_material"
+    },
+    "S": {
+      "item": "draconicevolution:wyvern_core"
+    },
+    "T": {
+      "item": "lidgazcraft:artifact_reforging_table"
+    },
+    "B": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "STS",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "lidgazcraft:heirloom_reforging_table"
+  }
+}

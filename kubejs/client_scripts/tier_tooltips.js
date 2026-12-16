@@ -657,6 +657,15 @@ function tierLines(id) {
   return lines
 }
 
+// Hand-kept (not generated): late items gated only by their inputs (2026-12-16, Apotheosis tiers and spikes)
+var LATE_TIERS = {
+  'lidgazcraft:artifact_material': 6, 'lidgazcraft:heirloom_material': 7, 'lidgazcraft:esoteric_material': 8,
+  'lidgazcraft:sigil_of_awakening': 6, 'lidgazcraft:artifact_reforging_table': 6, 'lidgazcraft:heirloom_reforging_table': 7,
+  'lidgazcraft:esoteric_reforging_table': 8, 'lidgazcraft:draconium_spike': 4, 'lidgazcraft:awakened_spike': 7,
+  'lidgazcraft:chaotic_spike': 8
+}
+Object.keys(LATE_TIERS).forEach(function (k) { if (!CRAFT_TIERS[k]) CRAFT_TIERS[k] = LATE_TIERS[k] })
+
 // Only real items: some gates are Tinkers modifiers (tconstruct:wings) or items from mods that aren't
 // installed, and KubeJS reports those as errors later, so try/catch can't stop it.
 var TT_ITEMS = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM

@@ -1,0 +1,38 @@
+{
+  "type": "apotheosis:catalyzing",
+  "definition": {
+    "affix_type": "ability",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 25
+    }
+  },
+  "values": {
+    "apotheosis:epic": {
+      "min": 200.0,
+      "max": 400.0,
+      "step": 20.0
+    },
+    "apotheosis:mythic": {
+      "min": 300.0,
+      "max": 600.0,
+      "step": 20.0
+    },
+    "lidgazcraft:artifact": {
+      "min": 487.5,
+      "max": 975.0,
+      "step": 32.5
+    },
+    "lidgazcraft:heirloom": {
+      "min": 585.0,
+      "max": 1170.0,
+      "step": 39.0
+    },
+    "lidgazcraft:esoteric": {
+      "min": 780.0,
+      "max": 1560.0,
+      "step": 52.0
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "type": "apotheosis:omnetic",
+  "categories": [],
+  "definition": {
+    "affix_type": "basic_effect",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 5.0,
+      "weight": 25
+    }
+  },
+  "values": {
+    "ancientreforging:ancient": {
+      "items": [
+        {
+          "count": 1,
+          "id": "minecraft:netherite_axe"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_shovel"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_pickaxe"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_sword"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_hoe"
+        }
+      ],
+      "name": "netherite"
+    },
+    "lidgazcraft:artifact": {
+      "items": [
+        {
+          "count": 1,
+          "id": "minecraft:netherite_axe"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_shovel"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_pickaxe"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_sword"
+        },
+        {
+          "count": 1,
+          "id": "minecraft:netherite_hoe"
+        }
+      ],
+      "name": "netherite"
+    },
+    "lidgazcraft:heirloom": {
+      "items": [
+        {
+          "count": 2,
+          "id": "minecraft:netherite_axe"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_shovel"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_pickaxe"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_sword"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_hoe"
+        }
+      ],
+      "name": "netherite"
+    },
+    "lidgazcraft:esoteric": {
+      "items": [
+        {
+          "count": 2,
+          "id": "minecraft:netherite_axe"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_shovel"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_pickaxe"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_sword"
+        },
+        {
+          "count": 2,
+          "id": "minecraft:netherite_hoe"
+        }
+      ],
+      "name": "netherite"
+    }
+  }
+}

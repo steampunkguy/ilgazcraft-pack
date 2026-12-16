@@ -1,0 +1,28 @@
+{
+  "type": "apotheosis:psychic",
+  "definition": {
+    "affix_type": "ability",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "values": {
+    "ancientreforging:ancient": {
+      "min": 0.8,
+      "max": 1.6
+    },
+    "lidgazcraft:artifact": {
+      "min": 1.0,
+      "max": 2.0
+    },
+    "lidgazcraft:heirloom": {
+      "min": 1.2,
+      "max": 2.4
+    },
+    "lidgazcraft:esoteric": {
+      "min": 1.6,
+      "max": 3.2
+    }
+  }
+}

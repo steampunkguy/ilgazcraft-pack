@@ -1,0 +1,72 @@
+{
+  "type": "apotheosis:mob_effect",
+  "definition": {
+    "affix_type": "basic_effect",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "mob_effect": "apothic_attributes:knowledge",
+  "stack_on_reapply": true,
+  "stacking_limit": 3,
+  "target": "attack_self",
+  "types": [
+    "apotheosis:melee_weapon",
+    "apotheosis:trident"
+  ],
+  "values": {
+    "ancientreforging:ancient": {
+      "duration": {
+        "min": 600.0,
+        "max": 1500.0,
+        "step": 20.0
+      },
+      "amplifier": {
+        "min": 0.0,
+        "max": 3.0,
+        "step": 0.5
+      },
+      "cooldown": 600
+    },
+    "lidgazcraft:artifact": {
+      "duration": {
+        "min": 750.0,
+        "max": 1875.0,
+        "step": 25.0
+      },
+      "amplifier": {
+        "min": 0.0,
+        "max": 3.75,
+        "step": 0.625
+      },
+      "cooldown": 600
+    },
+    "lidgazcraft:heirloom": {
+      "duration": {
+        "min": 900.0,
+        "max": 2250.0,
+        "step": 30.0
+      },
+      "amplifier": {
+        "min": 0.0,
+        "max": 4.5,
+        "step": 0.75
+      },
+      "cooldown": 600
+    },
+    "lidgazcraft:esoteric": {
+      "duration": {
+        "min": 1200.0,
+        "max": 3000.0,
+        "step": 40.0
+      },
+      "amplifier": {
+        "min": 0.0,
+        "max": 6.0,
+        "step": 1.0
+      },
+      "cooldown": 600
+    }
+  }
+}

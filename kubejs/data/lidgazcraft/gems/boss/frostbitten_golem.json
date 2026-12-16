@@ -1,0 +1,88 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "legendary_monsters"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "perfect",
+  "weights": {
+    "haven": {
+      "weight": 0
+    },
+    "frontier": {
+      "weight": 0
+    },
+    "ascent": {
+      "weight": 0
+    },
+    "summit": {
+      "weight": 0
+    },
+    "pinnacle": {
+      "weight": 0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "apothic_attributes:cold_damage",
+      "gem_class": {
+        "key": "frostbitten_golem_w",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:trident"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "perfect": 30
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "gem_class": {
+        "key": "frostbitten_golem_a",
+        "types": [
+          "apotheosis:chestplate"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "perfect": 12
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "apothic_attributes:mining_speed",
+      "gem_class": {
+        "key": "frostbitten_golem_t",
+        "types": [
+          "apotheosis:breaker"
+        ]
+      },
+      "operation": "add_multiplied_total",
+      "values": {
+        "perfect": 0.8
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "irons_spellbooks:ice_spell_power",
+      "gem_class": {
+        "key": "frostbitten_golem_m",
+        "types": [
+          "irons_apothic:staff",
+          "irons_apothic:spellbook"
+        ]
+      },
+      "operation": "add_multiplied_base",
+      "values": {
+        "perfect": 0.35
+      }
+    }
+  ]
+}

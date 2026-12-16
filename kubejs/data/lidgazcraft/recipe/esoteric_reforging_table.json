@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "lidgazcraft:esoteric_material"
+    },
+    "S": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "T": {
+      "item": "lidgazcraft:heirloom_reforging_table"
+    },
+    "B": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "STS",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "lidgazcraft:esoteric_reforging_table"
+  }
+}

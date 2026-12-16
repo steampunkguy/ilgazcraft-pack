@@ -1,0 +1,88 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "legendary_monsters"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "perfect",
+  "weights": {
+    "haven": {
+      "weight": 0
+    },
+    "frontier": {
+      "weight": 0
+    },
+    "ascent": {
+      "weight": 0
+    },
+    "summit": {
+      "weight": 0
+    },
+    "pinnacle": {
+      "weight": 0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "gem_class": {
+        "key": "cloud_golem_f",
+        "types": [
+          "apotheosis:boots"
+        ]
+      },
+      "operation": "add_multiplied_base",
+      "values": {
+        "perfect": 0.25
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "minecraft:generic.attack_knockback",
+      "gem_class": {
+        "key": "cloud_golem_w",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:trident"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "perfect": 2
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "apothic_attributes:arrow_velocity",
+      "gem_class": {
+        "key": "cloud_golem_b",
+        "types": [
+          "apotheosis:bow"
+        ]
+      },
+      "operation": "add_multiplied_total",
+      "values": {
+        "perfect": 0.6
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "irons_spellbooks:lightning_spell_power",
+      "gem_class": {
+        "key": "cloud_golem_m",
+        "types": [
+          "irons_apothic:staff",
+          "irons_apothic:spellbook"
+        ]
+      },
+      "operation": "add_multiplied_base",
+      "values": {
+        "perfect": 0.35
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "minecraft:generic.burning_time",
+  "categories": [
+    "apotheosis:helmet"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "operation": "add_multiplied_base",
+  "values": {
+    "ancientreforging:ancient": {
+      "min": -0.9,
+      "max": -1.5,
+      "step": -0.05
+    },
+    "lidgazcraft:artifact": {
+      "min": -1.125,
+      "max": -1.875,
+      "step": -0.0625
+    },
+    "lidgazcraft:heirloom": {
+      "min": -1.35,
+      "max": -2.25,
+      "step": -0.075
+    },
+    "lidgazcraft:esoteric": {
+      "min": -1.8,
+      "max": -3.0,
+      "step": -0.1
+    }
+  }
+}

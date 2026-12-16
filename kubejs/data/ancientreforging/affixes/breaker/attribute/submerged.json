@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "minecraft:player.submerged_mining_speed",
+  "categories": [
+    "apotheosis:breaker"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "ancientreforging:ancient": {
+      "min": 1.0,
+      "max": 1.8
+    },
+    "lidgazcraft:artifact": {
+      "min": 1.25,
+      "max": 2.25
+    },
+    "lidgazcraft:heirloom": {
+      "min": 1.5,
+      "max": 2.7
+    },
+    "lidgazcraft:esoteric": {
+      "min": 2.0,
+      "max": 3.6
+    }
+  }
+}

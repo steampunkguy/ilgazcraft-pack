@@ -1,0 +1,88 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "perfect",
+  "weights": {
+    "haven": {
+      "weight": 0
+    },
+    "frontier": {
+      "weight": 0
+    },
+    "ascent": {
+      "weight": 0
+    },
+    "summit": {
+      "weight": 0
+    },
+    "pinnacle": {
+      "weight": 0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "apothic_attributes:armor_pierce",
+      "gem_class": {
+        "key": "the_leviathan_w",
+        "types": [
+          "apotheosis:melee_weapon",
+          "apotheosis:trident"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "perfect": 25
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "gem_class": {
+        "key": "the_leviathan_a",
+        "types": [
+          "apotheosis:helmet"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "perfect": 5
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "apothic_attributes:arrow_damage",
+      "gem_class": {
+        "key": "the_leviathan_b",
+        "types": [
+          "apotheosis:bow"
+        ]
+      },
+      "operation": "add_multiplied_total",
+      "values": {
+        "perfect": 0.5
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "irons_spellbooks:nature_spell_power",
+      "gem_class": {
+        "key": "the_leviathan_m",
+        "types": [
+          "irons_apothic:staff",
+          "irons_apothic:spellbook"
+        ]
+      },
+      "operation": "add_multiplied_base",
+      "values": {
+        "perfect": 0.5
+      }
+    }
+  ]
+}

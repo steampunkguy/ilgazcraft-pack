@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "entity": "alexscaves:gammaroach",
+  "variants": [],
+  "name_color": "#8AB02A",
+  "display": {},
+  "sim_cost": 384,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.alexscaves.gammaroach",
+  "fabricator_drops": [
+    {
+      "id": "alexscaves:toxic_paste",
+      "count": 4
+    }
+  ]
+}

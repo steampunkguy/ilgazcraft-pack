@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "entity": "alexscaves:teletor",
+  "variants": [],
+  "name_color": "#C02A2A",
+  "display": {},
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.alexscaves.teletor",
+  "fabricator_drops": [
+    {
+      "id": "alexscaves:raw_scarlet_neodymium",
+      "count": 4
+    },
+    {
+      "id": "alexscaves:raw_azure_neodymium",
+      "count": 4
+    }
+  ]
+}

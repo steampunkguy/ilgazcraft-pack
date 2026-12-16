@@ -1,0 +1,29 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "lidgazcraft:dodge_charges",
+  "categories": [
+    "apotheosis:chestplate"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 20
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "apotheosis:rare": 0.5,
+    "apotheosis:epic": {
+      "min": 0.5,
+      "max": 1,
+      "step": 0.5
+    },
+    "apotheosis:mythic": 1,
+    "ancientreforging:ancient": 1,
+    "lidgazcraft:artifact": 1,
+    "lidgazcraft:heirloom": 2,
+    "lidgazcraft:esoteric": 2
+  }
+}

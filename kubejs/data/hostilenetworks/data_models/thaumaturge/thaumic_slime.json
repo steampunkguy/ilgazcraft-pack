@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "entity": "thaumaturge:thaumic_slime",
+  "variants": [],
+  "name_color": "#A040C0",
+  "display": {},
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.thaumaturge.thaumic_slime",
+  "fabricator_drops": [
+    {
+      "id": "thaumaturge:essentia_crystal",
+      "count": 4
+    }
+  ]
+}

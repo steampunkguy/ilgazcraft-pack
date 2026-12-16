@@ -1,0 +1,58 @@
+{
+  "type": "apotheosis:mob_effect",
+  "definition": {
+    "affix_type": "basic_effect",
+    "exclusive_set": [],
+    "weights": {
+      "pinnacle": {
+        "quality": 0.75,
+        "weight": 20
+      }
+    }
+  },
+  "mob_effect": "apothic_attributes:sundering",
+  "stack_on_reapply": true,
+  "stacking_limit": 4,
+  "target": "arrow_target",
+  "types": [
+    "apotheosis:bow"
+  ],
+  "values": {
+    "apotheosis:mythic": {
+      "duration": {
+        "min": 80.0,
+        "max": 160.0,
+        "step": 20.0
+      },
+      "amplifier": 0.0,
+      "cooldown": 40
+    },
+    "lidgazcraft:artifact": {
+      "duration": {
+        "min": 130.0,
+        "max": 260.0,
+        "step": 32.5
+      },
+      "amplifier": 0.0,
+      "cooldown": 40
+    },
+    "lidgazcraft:heirloom": {
+      "duration": {
+        "min": 156.0,
+        "max": 312.0,
+        "step": 39.0
+      },
+      "amplifier": 0.0,
+      "cooldown": 40
+    },
+    "lidgazcraft:esoteric": {
+      "duration": {
+        "min": 208.0,
+        "max": 416.0,
+        "step": 52.0
+      },
+      "amplifier": 0.0,
+      "cooldown": 40
+    }
+  }
+}

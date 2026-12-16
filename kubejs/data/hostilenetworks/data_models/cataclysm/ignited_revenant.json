@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:ignited_revenant",
+  "variants": [],
+  "name_color": "#E05A10",
+  "display": {},
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.cataclysm.ignited_revenant",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:burning_ashes",
+      "count": 3
+    }
+  ]
+}

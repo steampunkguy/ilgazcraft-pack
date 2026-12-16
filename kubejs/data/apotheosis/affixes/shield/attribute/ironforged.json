@@ -1,0 +1,50 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "minecraft:generic.armor",
+  "categories": [
+    "apotheosis:shield"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 25
+    }
+  },
+  "operation": "add_multiplied_base",
+  "values": {
+    "apotheosis:common": {
+      "min": 0.1,
+      "max": 0.15
+    },
+    "apotheosis:uncommon": {
+      "min": 0.1,
+      "max": 0.15
+    },
+    "apotheosis:rare": {
+      "min": 0.15,
+      "max": 0.2
+    },
+    "apotheosis:epic": {
+      "min": 0.15,
+      "max": 0.25
+    },
+    "apotheosis:mythic": {
+      "min": 0.2,
+      "max": 0.3
+    },
+    "lidgazcraft:artifact": {
+      "min": 0.325,
+      "max": 0.4875
+    },
+    "lidgazcraft:heirloom": {
+      "min": 0.39,
+      "max": 0.585
+    },
+    "lidgazcraft:esoteric": {
+      "min": 0.52,
+      "max": 0.78
+    }
+  }
+}

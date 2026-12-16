@@ -1,0 +1,45 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "lidgazcraft:perfect_parry_window",
+  "categories": [
+    "apotheosis:helmet"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 20
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "apotheosis:rare": 1,
+    "apotheosis:epic": 1,
+    "apotheosis:mythic": {
+      "min": 1,
+      "max": 2,
+      "step": 1
+    },
+    "ancientreforging:ancient": {
+      "min": 1,
+      "max": 2,
+      "step": 1
+    },
+    "lidgazcraft:artifact": {
+      "min": 1,
+      "max": 2,
+      "step": 1
+    },
+    "lidgazcraft:heirloom": {
+      "min": 2,
+      "max": 3,
+      "step": 2
+    },
+    "lidgazcraft:esoteric": {
+      "min": 2,
+      "max": 4,
+      "step": 2
+    }
+  }
+}

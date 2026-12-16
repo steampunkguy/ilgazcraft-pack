@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:damage_reduction",
+  "categories": [
+    "apotheosis:chestplate",
+    "apotheosis:leggings"
+  ],
+  "damage_type": "physical",
+  "definition": {
+    "affix_type": "ability",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "values": {
+    "ancientreforging:ancient": {
+      "min": 0.15,
+      "max": 0.3
+    },
+    "lidgazcraft:artifact": {
+      "min": 0.1875,
+      "max": 0.375
+    },
+    "lidgazcraft:heirloom": {
+      "min": 0.225,
+      "max": 0.45
+    },
+    "lidgazcraft:esoteric": {
+      "min": 0.3,
+      "max": 0.6
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "irons_spellbooks:max_mana",
+  "categories": [
+    "irons_apothic:staff",
+    "irons_apothic:spellbook",
+    "apotheosis:helmet",
+    "apotheosis:chestplate",
+    "apotheosis:leggings",
+    "apotheosis:boots"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.0,
+      "weight": 30
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "lidgazcraft:artifact": {
+      "min": 300,
+      "max": 500,
+      "step": 50.0
+    },
+    "lidgazcraft:heirloom": {
+      "min": 500,
+      "max": 800,
+      "step": 75.0
+    },
+    "lidgazcraft:esoteric": {
+      "min": 800,
+      "max": 1300,
+      "step": 125.0
+    }
+  }
+}

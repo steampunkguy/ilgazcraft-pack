@@ -1,0 +1,17 @@
+{
+  "type": "apotheosis:salvaging",
+  "input": {
+    "type": "apotheosis:affix",
+    "rarity": "lidgazcraft:esoteric"
+  },
+  "outputs": [
+    {
+      "min_count": 1,
+      "max_count": 3,
+      "stack": {
+        "count": 1,
+        "id": "lidgazcraft:esoteric_material"
+      }
+    }
+  ]
+}

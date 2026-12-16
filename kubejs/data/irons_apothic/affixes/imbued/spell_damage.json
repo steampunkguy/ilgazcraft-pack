@@ -1,0 +1,33 @@
+{
+  "type": "irons_apothic:imbued_spell_trigger",
+  "definition": {
+    "affix_type": "ability",
+    "weights": {
+      "weight": 15,
+      "quality": 0.1
+    },
+    "exclusive_set": []
+  },
+  "trigger": "SPELL_DAMAGE",
+  "target": "TARGET",
+  "values": {
+    "apotheosis:mythic": {
+      "cooldown": 2400
+    },
+    "lidgazcraft:artifact": {
+      "cooldown": 2400
+    },
+    "lidgazcraft:heirloom": {
+      "cooldown": 2400
+    },
+    "lidgazcraft:esoteric": {
+      "cooldown": 2400
+    }
+  },
+  "types": [
+    "apotheosis:helmet",
+    "apotheosis:chestplate",
+    "apotheosis:leggings",
+    "apotheosis:boots"
+  ]
+}

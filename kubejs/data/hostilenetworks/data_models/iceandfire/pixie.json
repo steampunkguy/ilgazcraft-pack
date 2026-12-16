@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "entity": "iceandfire:pixie",
+  "variants": [],
+  "name_color": "#E0A0E0",
+  "display": {},
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.iceandfire.pixie",
+  "fabricator_drops": [
+    {
+      "id": "iceandfire:pixie_dust",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "minecraft:generic.oxygen_bonus",
+  "categories": [
+    "apotheosis:helmet"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "operation": "add_value",
+  "values": {
+    "ancientreforging:ancient": {
+      "min": 1.65,
+      "max": 2.5
+    },
+    "lidgazcraft:artifact": {
+      "min": 2.0625,
+      "max": 3.125
+    },
+    "lidgazcraft:heirloom": {
+      "min": 2.475,
+      "max": 3.75
+    },
+    "lidgazcraft:esoteric": {
+      "min": 3.3,
+      "max": 5.0
+    }
+  }
+}

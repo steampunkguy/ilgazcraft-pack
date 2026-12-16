@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:clawdian",
+  "variants": [],
+  "name_color": "#2A6A8A",
+  "display": {
+    "scale": 0.7
+  },
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.cataclysm.clawdian",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:chitin_claw",
+      "count": 1
+    },
+    {
+      "id": "cataclysm:lacrima",
+      "count": 2
+    }
+  ]
+}

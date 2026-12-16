@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    }
+  ],
+  "entity": "occultism:afrit_wild",
+  "variants": [],
+  "name_color": "#E04A10",
+  "display": {},
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.occultism.afrit_wild",
+  "fabricator_drops": [
+    {
+      "id": "occultism:afrit_essence",
+      "count": 1
+    }
+  ]
+}

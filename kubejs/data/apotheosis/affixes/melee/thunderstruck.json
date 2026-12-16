@@ -1,0 +1,42 @@
+{
+  "type": "apotheosis:thunderstruck",
+  "categories": [
+    "apotheosis:melee_weapon",
+    "apotheosis:trident"
+  ],
+  "definition": {
+    "affix_type": "ability",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 25
+    }
+  },
+  "values": {
+    "apotheosis:epic": {
+      "min": 3.0,
+      "max": 6.0,
+      "step": 1.0
+    },
+    "apotheosis:mythic": {
+      "min": 4.0,
+      "max": 8.0,
+      "step": 1.0
+    },
+    "lidgazcraft:artifact": {
+      "min": 6.5,
+      "max": 13.0,
+      "step": 1.625
+    },
+    "lidgazcraft:heirloom": {
+      "min": 7.8,
+      "max": 15.6,
+      "step": 1.95
+    },
+    "lidgazcraft:esoteric": {
+      "min": 10.4,
+      "max": 20.8,
+      "step": 2.6
+    }
+  }
+}

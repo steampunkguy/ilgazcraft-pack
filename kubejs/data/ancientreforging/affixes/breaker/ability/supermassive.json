@@ -1,0 +1,52 @@
+{
+  "type": "apotheosis:radial",
+  "categories": [
+    "apotheosis:breaker"
+  ],
+  "definition": {
+    "affix_type": "ability",
+    "exclusive_set": [
+      "ancientreforging:breaker/effect/radial"
+    ],
+    "weights": {
+      "pinnacle": {
+        "quality": 5.0,
+        "weight": 20
+      }
+    }
+  },
+  "values": {
+    "ancientreforging:ancient": [
+      {
+        "x": 9,
+        "xOff": 0,
+        "y": 9,
+        "yOff": 0
+      }
+    ],
+    "lidgazcraft:artifact": [
+      {
+        "x": 11,
+        "xOff": 0,
+        "y": 11,
+        "yOff": 0
+      }
+    ],
+    "lidgazcraft:heirloom": [
+      {
+        "x": 14,
+        "xOff": 0,
+        "y": 14,
+        "yOff": 0
+      }
+    ],
+    "lidgazcraft:esoteric": [
+      {
+        "x": 18,
+        "xOff": 0,
+        "y": 18,
+        "yOff": 0
+      }
+    ]
+  }
+}

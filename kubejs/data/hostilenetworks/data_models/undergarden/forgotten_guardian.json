@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "entity": "undergarden:forgotten_guardian",
+  "variants": [],
+  "name_color": "#4A5A6A",
+  "display": {
+    "scale": 0.7
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.undergarden.forgotten_guardian",
+  "fabricator_drops": [
+    {
+      "id": "undergarden:forgotten_nugget",
+      "count": 8
+    }
+  ]
+}

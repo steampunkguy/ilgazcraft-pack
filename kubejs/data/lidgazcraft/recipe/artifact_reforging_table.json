@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "lidgazcraft:artifact_material"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "T": {
+      "item": "ancientreforging:ancient_reforging_table"
+    },
+    "B": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "STS",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "lidgazcraft:artifact_reforging_table"
+  }
+}

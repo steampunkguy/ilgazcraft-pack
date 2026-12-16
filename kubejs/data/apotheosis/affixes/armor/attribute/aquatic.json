@@ -1,0 +1,50 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "neoforge:swim_speed",
+  "categories": [
+    "apotheosis:boots"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 25
+    }
+  },
+  "operation": "add_multiplied_total",
+  "values": {
+    "apotheosis:common": {
+      "min": 0.2,
+      "max": 0.3
+    },
+    "apotheosis:uncommon": {
+      "min": 0.2,
+      "max": 0.3
+    },
+    "apotheosis:rare": {
+      "min": 0.3,
+      "max": 0.5
+    },
+    "apotheosis:epic": {
+      "min": 0.3,
+      "max": 0.5
+    },
+    "apotheosis:mythic": {
+      "min": 0.4,
+      "max": 0.7
+    },
+    "lidgazcraft:artifact": {
+      "min": 0.65,
+      "max": 1.1375
+    },
+    "lidgazcraft:heirloom": {
+      "min": 0.78,
+      "max": 1.365
+    },
+    "lidgazcraft:esoteric": {
+      "min": 1.04,
+      "max": 1.82
+    }
+  }
+}

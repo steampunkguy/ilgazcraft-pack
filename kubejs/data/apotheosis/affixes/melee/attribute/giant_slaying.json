@@ -23,6 +23,18 @@
     "apotheosis:mythic": {
       "min": 0.05,
       "max": 0.08
+    },
+    "lidgazcraft:artifact": {
+      "min": 0.055,
+      "max": 0.088
+    },
+    "lidgazcraft:heirloom": {
+      "min": 0.06,
+      "max": 0.096
+    },
+    "lidgazcraft:esoteric": {
+      "min": 0.065,
+      "max": 0.104
     }
   }
 }

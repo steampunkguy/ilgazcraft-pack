@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "entity": "alexscaves:watcher",
+  "variants": [],
+  "name_color": "#2A2A3A",
+  "display": {},
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.alexscaves.watcher",
+  "fabricator_drops": [
+    {
+      "id": "alexscaves:dark_tatters",
+      "count": 4
+    },
+    {
+      "id": "alexscaves:occult_gem",
+      "count": 1
+    }
+  ]
+}

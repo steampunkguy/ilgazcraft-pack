@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:draugr",
+  "variants": [],
+  "name_color": "#5A6A78",
+  "display": {},
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.cataclysm.draugr",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:black_steel_nugget",
+      "count": 9
+    },
+    {
+      "id": "cataclysm:black_steel_ingot",
+      "count": 1
+    }
+  ]
+}

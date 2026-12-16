@@ -339,7 +339,8 @@ EntityEvents.spawned(function (event) {
     }
   } catch (e) { msWarn('boss armour', e) }
   try {
-    var r = msPowerRatio(entity, level, tier)
+    // spawner mobs (tagged by lidgazcraft Spikes) skip power scaling: a strong player AFK at a farm isn't punished
+    var r = entity.persistentData.getBoolean('pt_spawner') ? 1 : msPowerRatio(entity, level, tier)
     if (r > 1.05) {
       var hpF = Math.min(MS_POWER_HP_CAP, Math.pow(r, MS_POWER_HP_EXP))
       var dmF = Math.min(MS_POWER_DMG_CAP, Math.pow(r, MS_POWER_DMG_EXP))

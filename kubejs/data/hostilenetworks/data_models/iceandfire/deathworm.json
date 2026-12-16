@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "entity": "iceandfire:deathworm",
+  "variants": [],
+  "name_color": "#C8A86A",
+  "display": {
+    "scale": 0.6
+  },
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.iceandfire.deathworm",
+  "fabricator_drops": [
+    {
+      "id": "iceandfire:deathworm_chitin_yellow",
+      "count": 2
+    },
+    {
+      "id": "iceandfire:deathworm_chitin_red",
+      "count": 2
+    },
+    {
+      "id": "iceandfire:deathworm_chitin_white",
+      "count": 2
+    }
+  ]
+}

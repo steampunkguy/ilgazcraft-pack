@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "entity": "eternal_starlight:creteor",
+  "variants": [],
+  "name_color": "#5A6AA0",
+  "display": {
+    "scale": 0.7
+  },
+  "sim_cost": 2048,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.eternal_starlight.creteor",
+  "fabricator_drops": [
+    {
+      "id": "eternal_starlight:raw_aethersent",
+      "count": 2
+    },
+    {
+      "id": "eternal_starlight:creteor_hide",
+      "count": 2
+    }
+  ]
+}

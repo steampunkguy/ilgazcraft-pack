@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "excessive_utilities:netherite_spike"
+    },
+    "I": {
+      "item": "draconicevolution:draconium_ingot"
+    },
+    "B": {
+      "item": "draconicevolution:draconium_block"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SIS",
+    "IBI"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lidgazcraft:draconium_spike"
+  }
+}

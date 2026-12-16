@@ -1,0 +1,121 @@
+{
+  "type": "apotheosis:rarity",
+  "color": "#D42A2A",
+  "invader_sound": "apotheosis:invader_mythic",
+  "material": "lidgazcraft:heirloom_material",
+  "render_data": {
+    "beam_height": 6.0,
+    "beam_radius": 0.06,
+    "beam_texture": "apotheosis:textures/rarity/beam.png",
+    "glow_radius": 0.12,
+    "glow_texture": "apotheosis:textures/rarity/glow.png",
+    "particle": {
+      "enabled": true
+    },
+    "shadow": {
+      "alpha": 255,
+      "frame_time": 1.5,
+      "frames": 7,
+      "size": 0.7,
+      "texture": "apotheosis:textures/rarity/shadow_t4.png"
+    }
+  },
+  "rules": [
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "basic_effect"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "basic_effect"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "basic_effect"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "ability"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "ability"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "ability"
+    },
+    {
+      "type": "apotheosis:select",
+      "chance": 0.8,
+      "if_true": {
+        "type": "apotheosis:socket",
+        "min": 6,
+        "max": 7
+      },
+      "if_false": {
+        "type": "apotheosis:socket",
+        "min": 8,
+        "max": 8
+      }
+    },
+    {
+      "type": "apotheosis:select",
+      "chance": 0.8,
+      "if_true": {
+        "type": "apotheosis:durability",
+        "min": 0.8,
+        "max": 1.0
+      },
+      "if_false": {
+        "type": "apotheosis:component",
+        "components": {
+          "!apotheosis:durability_bonus": {},
+          "minecraft:unbreakable": {}
+        }
+      }
+    }
+  ],
+  "sort_index": 1000,
+  "weights": {
+    "haven": {
+      "weight": 0
+    },
+    "frontier": {
+      "weight": 0
+    },
+    "ascent": {
+      "weight": 0
+    },
+    "summit": {
+      "weight": 0
+    },
+    "pinnacle": {
+      "weight": 0
+    }
+  }
+}

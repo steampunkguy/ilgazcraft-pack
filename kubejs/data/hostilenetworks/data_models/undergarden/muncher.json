@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "entity": "undergarden:muncher",
+  "variants": [],
+  "name_color": "#5A4A3A",
+  "display": {},
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.undergarden.muncher",
+  "fabricator_drops": [
+    {
+      "id": "undergarden:cloggrum_nugget",
+      "count": 8
+    },
+    {
+      "id": "undergarden:froststeel_nugget",
+      "count": 8
+    }
+  ]
+}

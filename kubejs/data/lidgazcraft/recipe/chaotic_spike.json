@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "lidgazcraft:awakened_spike"
+    },
+    "I": {
+      "item": "draconicevolution:chaos_shard"
+    },
+    "B": {
+      "item": "draconicevolution:awakened_draconium_block"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SIS",
+    "IBI"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lidgazcraft:chaotic_spike"
+  }
+}

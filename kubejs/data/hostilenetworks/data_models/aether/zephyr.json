@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ],
+  "entity": "aether:zephyr",
+  "variants": [],
+  "name_color": "#D0E0F0",
+  "display": {},
+  "sim_cost": 384,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.aether.zephyr",
+  "fabricator_drops": [
+    {
+      "id": "aether:cold_aercloud",
+      "count": 4
+    }
+  ]
+}

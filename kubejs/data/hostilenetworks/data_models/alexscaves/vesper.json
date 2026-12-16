@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "entity": "alexscaves:vesper",
+  "variants": [],
+  "name_color": "#3A2A4A",
+  "display": {},
+  "sim_cost": 384,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.alexscaves.vesper",
+  "fabricator_drops": [
+    {
+      "id": "alexscaves:vesper_wing",
+      "count": 2
+    },
+    {
+      "id": "alexscaves:guano",
+      "count": 8
+    }
+  ]
+}

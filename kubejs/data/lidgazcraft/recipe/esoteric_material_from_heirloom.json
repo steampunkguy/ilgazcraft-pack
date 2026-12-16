@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "lidgazcraft:heirloom_material"
+    },
+    "C": {
+      "item": "draconicevolution:awakened_core"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MCM",
+    "MMM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "lidgazcraft:esoteric_material"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "lidgazcraft:artifact_material"
+    },
+    "R": {
+      "item": "apotheosis:sigil_of_rebirth"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "ARA",
+    "RNR",
+    "ARA"
+  ],
+  "result": {
+    "count": 2,
+    "id": "lidgazcraft:sigil_of_awakening"
+  }
+}

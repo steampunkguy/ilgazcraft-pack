@@ -1,0 +1,53 @@
+{
+  "type": "apotheosis:mob_effect",
+  "definition": {
+    "affix_type": "basic_effect",
+    "exclusive_set": [],
+    "weights": {
+      "weight": 25
+    }
+  },
+  "mob_effect": "minecraft:blindness",
+  "target": "hurt_attacker",
+  "types": [
+    "apotheosis:helmet"
+  ],
+  "values": {
+    "ancientreforging:ancient": {
+      "duration": {
+        "min": 120.0,
+        "max": 300.0,
+        "step": 20.0
+      },
+      "amplifier": 0.0,
+      "cooldown": 100
+    },
+    "lidgazcraft:artifact": {
+      "duration": {
+        "min": 150.0,
+        "max": 375.0,
+        "step": 25.0
+      },
+      "amplifier": 0.0,
+      "cooldown": 100
+    },
+    "lidgazcraft:heirloom": {
+      "duration": {
+        "min": 180.0,
+        "max": 450.0,
+        "step": 30.0
+      },
+      "amplifier": 0.0,
+      "cooldown": 100
+    },
+    "lidgazcraft:esoteric": {
+      "duration": {
+        "min": 240.0,
+        "max": 600.0,
+        "step": 40.0
+      },
+      "amplifier": 0.0,
+      "cooldown": 100
+    }
+  }
+}

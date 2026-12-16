@@ -830,7 +830,7 @@ hash = "62a170b22f9a05bc3cfed63efc534772288db7e9fe17a5df04e1ea6c0c8f8fac"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
-hash = "761595a4dccbec7e2aa8353879c7490a03bf0d3958f34c55552847eb29ee9df6"
+hash = "f70505841fe02240508b98d0273a6736e7246b1b69e60afcd1e16511e2f8ceee"
 
 [[files]]
 file = "config/apotheosis/apothic_enchanting.cfg"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "066f5d426e63017fb3bdadfbc1bb205a46b567b8d3b65399d4a0c3bccbbe231b"
+hash = "1161c2fc2e6a82db414e97aa053d6528cea7cea9dfe46151a9acba58bc46bc6e"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "5dada4e36f8fbcd91ef3c6e8d01f4800aca78f341d5ccaf6a025d9e0a8cc5b18"
+hash = "af5379fc42058862cb1f626569a63fa04b743e4fa14ca3b19190ee1eef2ea7c4"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4658,7 +4658,7 @@ hash = "4dc30e6ff98935170d032a10f0baa3bf1addf2c9c52c15322baca3f9f6ba5f62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_apotheosis.snbt"
-hash = "b80ded6d98c1eb3c17c878aeb3c14a3770ecb14d6ccfb7f0ffc37baee9944778"
+hash = "af56a227f1cbb073230fecf25aaa496ba9b041a4a660e7e367c26dc814d81593"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mod_apothic_enchanting.snbt"
@@ -4962,7 +4962,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1190b90cad50f6e7f1ff0f76a08fcad1d4cb6ac4582abb9b1473ad762a8b22c6"
+hash = "6374bd24452485f47f45c799091569c78df0c3e6bc340d543df0261f3d5eaefd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/tier_2.snbt"
@@ -5131,6 +5131,10 @@ hash = "3863a528da8ac0b4e820a32f26fd4a76c5f485c438d15c179c8b27d5d605f56a"
 [[files]]
 file = "config/hbmConfig/hbmMachines.json"
 hash = "02c42d00ba4b8089c44ba1d73cad60dd9408b9344ef655c5d026d471a3d2f201"
+
+[[files]]
+file = "config/hbmConfig/hbmRadResist.json"
+hash = "861a87f25e2e93dcd2af09ea1cc723f82e9da36806e6554a8e79ea74e58d2d5a"
 
 [[files]]
 file = "config/hbmConfig/hbmServer.json"
@@ -9090,7 +9094,7 @@ hash = "f22a0952e14b38845ca53511ec4d9737021e77d48adceaa56352a60b43ffe9e1"
 
 [[files]]
 file = "kubejs/client_scripts/tier_tooltips.js"
-hash = "12f8427939ad8eb99233ff07799b9f4c23356bda01eee0170ad576023b94fe6c"
+hash = "5c43bb4fe7ec32d83061025c3b019f5307afb007df25c943594f5df0558d361f"
 
 [[files]]
 file = "kubejs/client_scripts/tinkers_leveling_tooltips.js"
@@ -9381,12 +9385,360 @@ file = "kubejs/data/almostunified/tags/item/emi_strict.json"
 hash = "42494db36ec38949e64abde3863891a2b5c5eadd2e01c1097a9fd8efce446776"
 
 [[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/adamantine.json"
+hash = "2b5da2c851206bef0e93845e51d44834545880d4346f19252475fcffb3e680fb"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/aquatic.json"
+hash = "8d243956620fab21b2ec7888e7b2653ec8283c59c3f2733c1d62a6a1aefde257"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/blessed.json"
+hash = "6f168d598bd2edfbb0cd5c0ce58ed962248f7a395b4c5ae6ef13c2a34f05a205"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/elastic.json"
+hash = "2e23ff2cbb25d62a9e9dcb7fc224496f84a93ab56a29472d3ac98e60e08176ae"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/fireproof.json"
+hash = "55def2b8305d55078c35d65f4bb4f8e684dce82827019d8e654cd2a843be8a52"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/fortunate.json"
+hash = "8f39f9197df0053c52ab58a7b338ebd55e4ca9a0751d29fd75e4138a52e234bb"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/gravitational.json"
+hash = "bab4bc107baa726539530c07688c779e6745d7f441426960f4467f677ad886f9"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/ironforged.json"
+hash = "022099ff31d157da3671891d7b1d27c8421d6ab7ebaaca1182c30b19f1e3c650"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/oxygenated.json"
+hash = "71be7cbbfc1d9d286c7a38a59905b38bc25a0c32dba46255f06c725e606859b5"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/spiritual.json"
+hash = "dc612d7bb6a1376203e51f229df93e78bad6c91548e7ca86b1f69e70268ef0d6"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/stalwart.json"
+hash = "9c72c11593b22f3413531cf6be4added727af50b1954ce8b0feb45ddc2b7f960"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/steel_touched.json"
+hash = "4461ff8c77fa73bc4a3931cb44612c47ed78b1e30c01f337155239d2573ead68"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/timekeeping.json"
+hash = "4e63408138ec9180146965d8e892792d33154abffa5c63d6d93a7e0f0e07c2b1"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/unbound.json"
+hash = "0ca462ec95dab452245afb38345dcf071330e7c40fa94b2ce8b55720abc6c912"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/windswept.json"
+hash = "47b6e2160d04b3439abb80dbc08138bebfc4b93302b222be8e5dcbb3d79736e4"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/attribute/winged.json"
+hash = "43d0eda96b3cc6c1710e7c2804081f59205a9e9d787f6754f7ef78208f6c2375"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/dmg_reduction/blast_forged.json"
+hash = "b61812f55436ce8b2d1946eea3bcc54fecfb0abe21fdbbd5975c0180c87058ac"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/dmg_reduction/blockading.json"
+hash = "71c1ebed0c4be545c2edb911ab7c1801ba86f00658815f3f9732c499d3b74ba0"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/dmg_reduction/deflective.json"
+hash = "e5b382476f7d9b48ae845e183ca2dd13ce8d596bfbcdac2b7369dd2a6fec5418"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/dmg_reduction/feathery.json"
+hash = "888c3a97a672b03de12b01a10e6c1af43a0d70c2fa40dea12e577a5b7ec5a13b"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/dmg_reduction/grounded.json"
+hash = "2ce518323a4876f69a577eaf8b67292a7c4a24d28716306b6bc0df17e3b10b5d"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/dmg_reduction/runed.json"
+hash = "40accc8180bdf21dcb626f0853723928a7b9724897221959ee416c2ca5c37c4b"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/mob_effect/blinding.json"
+hash = "7453bb944c4f5f15f6c22a2dde617fe79b95176c846c1b7fce03114b6280c163"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/mob_effect/bolstering.json"
+hash = "a513c10ea108e292008db4b389a1e672ea85d50294c0196dd66bf93d2f5a7dd9"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/mob_effect/bursting.json"
+hash = "23906380cc491fda8c3c036c9a9498081157a6f89c635a9bb3c161789a9083dc"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/mob_effect/nimble.json"
+hash = "02c6919c184df43c45a1c3a8b71ca8beb4f4c37655738af0c0d46e629273a8a4"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/armor/mob_effect/revitalizing.json"
+hash = "b1d2e75eee0fc53e1bdaa1eac84ec3901ffc04e69c27305a905981df019dc243"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/ability/enlightened.json"
+hash = "de68a9391ac363907c6832772abf046deffc46ac6fcf9e479bca1b828b09fa5c"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/ability/supermassive.json"
+hash = "a0d0cee26c6f0726220156db2c8b20cee284968becbab94be63714774b4d849a"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/attribute/destructive.json"
+hash = "322476b3fbae08e6c896d487f7ea30ae442b251fbe2a20741c783918c522e706"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/attribute/experienced.json"
+hash = "8bfdc989fe4788bd0d86ae91558d03a91f320598f4a900a08888decde29a1d75"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/attribute/lengthy.json"
+hash = "3b6daf6f8d0292455a5ba5c099840c83b61e0280b2712780cf5614705419514d"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/attribute/submerged.json"
+hash = "92e0a799953658e42ff6c307c1144131b26c54d94a86b132deae04c4e5518144"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/effect/omnetic.json"
+hash = "2e042370ac90ee88368d6cec25e49e875ba52d9dd5fb27b2ab5d340d77c33f26"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/effect/radial.json"
+hash = "cf9b905868a89bb60411de4665132893dde887e7eb70f42c95d5adcccb7c3d18"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/enchantment/prosperous.json"
+hash = "76ef503130971d4f9f87d346d9d6c8eecbcef7042fd6a05ad0b63121b31012cb"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/mob_effect/spelunkers.json"
+hash = "98b77f151cc7a21dbc563517a4c122e3cf8d5bdbfe2996e0b2b0f604cd2e45a0"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/breaker/mob_effect/swift.json"
+hash = "75f038b64abd760d424f68434962972101a2752b1f8c6ae68f1a78153f04f09a"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/generic/attribute/lucky.json"
+hash = "98a342839d3a516bbf028d8e1d377869ba4eb1a82d7a1c13cb5dc0a14aafb79f"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/berserking.json"
+hash = "ce1f57d8b6ff594fdcc9cb22e5f9237ef3f2c459bc3c989547127c25d091b0b4"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/forceful.json"
+hash = "904cfd3b77cd407edf3c5eb9ed99b17d764cad31dd4e0d09de12f026ac3e0a18"
+
+[[files]]
 file = "kubejs/data/ancientreforging/affixes/melee/attribute/giant_slaying.json"
-hash = "38b5e6f20820c922b8845107af5197dcfde33d6465d73a13f33c44af7a47ad90"
+hash = "e67e95d0ef083e6ee3112e7310733b46f6a4bca1dce48eed41e1de69ec311ceb"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/glacial.json"
+hash = "0a22bc87e34866a953dbe08c09426a8007229f2aa749c6768c048c4722f7e92e"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/graceful.json"
+hash = "e31a2886409d6d5af6f6536ff8dc851be110ee5f03da3925d153490861c44c71"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/infernal.json"
+hash = "dee73948899edd0af819e288c541adb34b0e73910803ba6607748fd09ad9dc54"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/intricate.json"
+hash = "749a4c0d4755772575c18421f991c63473dac559a2d74813f4080c36b91831ff"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/lacerating.json"
+hash = "d84043417f53b6032c9b82319f2b7e2d1debd3a37611c224778de2fb97d00b1f"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/lengthy.json"
+hash = "df9707db0387b9834cbf505b166788e2f6e3de68e6c9c34839db0ddbca7afe62"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/murderous.json"
+hash = "46ab7542aca30f27d274b5b71daff78a74adea032c9a6379b019e7a9f2173fd4"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/piercing.json"
+hash = "e6353ff3dce7122cfa7f7bd9600fe122ba9dc698385bc7f628878803a677af00"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/vampiric.json"
+hash = "fb15143fc9f61feb230e43b9407f7c7e493afea37ed9f66ff8c1ca8a24a9bac2"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/attribute/violent.json"
+hash = "5f84874a68003bda7f12de48f5d8fdeed86b72b8dc2179bec9ffb7da231ce603"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/cleaving.json"
+hash = "52f0d6f6cdf5bba963e88860524416290feae0c18243581f6ce15f5b37e81b2c"
 
 [[files]]
 file = "kubejs/data/ancientreforging/affixes/melee/executing.json"
-hash = "ed4ee36783fdfc40a4493c1cfdc64bd97463664c26bbc9db6d71f6c86423bae2"
+hash = "10add1b41aff45c2ff443191ac201e7c56543d4ec94232dad649152b7506ebe4"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/festive.json"
+hash = "29428c7f56bc6c633d16ebc5360c1a3a9dd13eac9a347b46d2046f3070827a2c"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/mob_effect/bloodletting.json"
+hash = "7bea960db6c3b52c25f3e6d380240a6b35ce47fef5efd38e05429c0f047d6059"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/mob_effect/caustic.json"
+hash = "b87ac2ceac2a712bfe167e7f8fcd4bc25e4a385f41aadefa114bee5f990f6ba2"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/mob_effect/elusive.json"
+hash = "2ebaa181c7cc99012d81e2f588706189375f6a8006308c77a86ef645a2ae02d6"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/mob_effect/omniscient.json"
+hash = "dc7c19ebb6f5dd5eeaaa46e9f9246a7eef37d0ab51053057af01eaa64c566e66"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/mob_effect/sophisticated.json"
+hash = "b5aae1230d1e72b4a2afc2fab65a7c1253f586682e23fcd8f0160ec14a157df4"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/mob_effect/weakening.json"
+hash = "e2a05e68424ff2e1b511ab487e23e76a36fc0761d9e1d2fd6dd397a677194e02"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/melee/thunderstruck.json"
+hash = "23c975a2aaa6b331fa540aa057b23ce21845d007ecee2c06636e201fd19c8dfd"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/attribute/agile.json"
+hash = "eaf421fa34e02c42f783538ac7352564d20a7fd892790b7cbfd3a787658e69bb"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/attribute/elven.json"
+hash = "88c5867db6eea18923f4c1d2a8d5fb1c06a5b296a6bafce64d303ebea85c5da0"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/attribute/streamlined.json"
+hash = "0320fe8787c0e9442a9b3daf1079fe40b7dfd3c9492bb10e6b6f6376ca9a742c"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/attribute/windswept.json"
+hash = "4920e1661a2d5bdbc47f9e52256f33b486a33a6e93877765759a54dcddba84c7"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/enchantment/prosperous.json"
+hash = "23b104a6ddfda657a4dec6c7602d10495cdf44537c29873f856e81da956b2507"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/acidic.json"
+hash = "4c866e2c9395f621cf14e0e64561cbd80787e72328e7a16b8acb6fa7e5756412"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/blighted.json"
+hash = "4faa9dfb1a8b4219267a3a85812003a04db331fbabb754ad25677cc06b74a2ec"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/deathbound.json"
+hash = "d38f4a37e66f6f0ef9deb344b751f1f81033bba2405f8cdee5fc66e576c5aecc"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/ensnaring.json"
+hash = "0f716eb22b84e6d94d20aa34224b5aa88ecda66fc55568cb582dfd6d3fe6a583"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/fleeting.json"
+hash = "ede26a0b4d8eb426fed3ea5b83f5258308938f791a9830761a6076645c57c3b8"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/grievous.json"
+hash = "98a097492e25f3999e763397b65d887b7a9783506fc69680ae10db259520725a"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/ivy_laced.json"
+hash = "ea34871ad550d8d276fc9d027558c15f01dee4e14480a619b0f6de9dddbf9576"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/mob_effect/shulkers.json"
+hash = "896ee38f7d5779c6d5e6bba39050087bf04b179d0837099f8c4aed718fb7fa4f"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/ranged/spectral.json"
+hash = "85d7159bec1d548577cfe06e7283c64e1f87f7bbf091873d9f9e395dfa6e3b22"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/attribute/ironforged.json"
+hash = "5787f38b98cb31f72e2a02539328bfe0c342cc6d06460f5302ea17335d164988"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/attribute/stalwart.json"
+hash = "a4b371de689d2a630471d890534641b8c87d38344fa5ce1a988a2a5fbd9e100a"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/attribute/steel_touched.json"
+hash = "770ff335d300b202db0e4e1f1e3df5068fbefbb2f5c9c1384bb2d23fafe491e6"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/catalyzing.json"
+hash = "4b8371919f4f72517c10b37d749d02acc65e654a42a7d6c471760ca8fef6f90a"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/mob_effect/devilish.json"
+hash = "b53a98952ce3f99db6f7b49bf4d8c249c632a2486430481b65afbe731b5a9fab"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/mob_effect/galvanizing.json"
+hash = "64d19251c367a1d937e3018389f86dd8248ae7b663c5f6ccc9c05a3a48cd875c"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/mob_effect/reinforcing.json"
+hash = "d7885c201e733f7a31ee4be899e3eae16dfb02961bc09f58342d09374e56c49a"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/mob_effect/venomous.json"
+hash = "3dee0b8e27d40cfed23a9e6ed4598c0c0036ec581797309afa3ef7d065c43a45"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/mob_effect/withering.json"
+hash = "1e475144438842a89a7145d3b93403fe2beb1db3e15f5919ee86fd343cd207dc"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/shield/psychic.json"
+hash = "289443aca495632bf0a2175f5ee452da800fd203124168433372d358433af1d4"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/weapon/attribute/nullifying.json"
+hash = "9fc7581d0621172b824f74139990d87eddec42ba809ebb8e579d8c2d9313fe44"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/weapon/attribute/runebreaking.json"
+hash = "37b2ea03dc637d004be0448938f979e3bee4f74b4a6429efe2d6ff0c6ddaba19"
+
+[[files]]
+file = "kubejs/data/ancientreforging/affixes/weapon/attribute/shredding.json"
+hash = "0a29a4e87047f7443461fdb8524b7d5aa6994d047b203026d879347e5d404ef5"
 
 [[files]]
 file = "kubejs/data/antarchy/loot_table/chests/fallen_kingdom_castle/treasure.json"
@@ -9485,10 +9837,6 @@ file = "kubejs/data/antarchy/tags/block/duplicator_tree_blacklist.json"
 hash = "aa0bd730418fc14abf588b72ce4255124bbda9256da39431179a070b3b8eaf4b"
 
 [[files]]
-file = "kubejs/data/ao_apotheotic_port/affixes/stock/melee/executing.json"
-hash = "921bc02bb550990d557fa27b9ccefd3f899954bc36713cffb3dac0bee6c387d7"
-
-[[files]]
 file = "kubejs/data/apotheosis/advancement/progression/ascent.json"
 hash = "ae2ca6f1654bbe526a9a263002c0178ce733e1bacc3e3577066929fd9c5aba04"
 
@@ -9505,16 +9853,436 @@ file = "kubejs/data/apotheosis/advancement/progression/summit.json"
 hash = "87a24fef050579afcb1143274b437b92e5aaa730925ead891d17c1b6792b80a0"
 
 [[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/adamantine.json"
+hash = "f4305c8cb2e508bd07ca81fafb4c300069b729bc125b7977129029bfc3456bdb"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/aquatic.json"
+hash = "8bf175cb4cfcb3b58158c5ab0cb884ce4b582582dbea04e79e63bb93bdf9c74f"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/blessed.json"
+hash = "72a7c6c3c44fde1524fbe483dd77111a98e21c09ef248cda49c22efcf5771a40"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/elastic.json"
+hash = "3407172eb467b1543108265bfc66a307907c169e55900f0a5b1b7421280a1581"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/fireproof.json"
+hash = "92fb8484d443abf4a4f3bd850f4c9ccebe32632d24204c84258c2f35f0825a76"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/fortunate.json"
+hash = "7448b0b08787680ff95afb85dfd485393398b7fd94a89410f099f3ee2f7b9227"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/gravitational.json"
+hash = "0c3fffe7be6d73f2e71b147b98bef1f667cd245e813aae0dbc5b9420d50dfa97"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/ironforged.json"
+hash = "eaf168b91f4312e6ac830affd9b60a1ed3fedbeaf02f47bbe40fc269e7fe453a"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/oxygenated.json"
+hash = "d5eb37ff397e281bf245c40b13a9cafd372bef511b2fc360ebc040e79f351d7c"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/spiritual.json"
+hash = "ee017844c4431a03bf72dc3c3667f099a47290e231fdceef77c9fd1ae2dd7ecf"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/stalwart.json"
+hash = "f76bdceda667535d96a5945839d4877070ade45a3b61c434ae26a939899a9ef7"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/steel_touched.json"
+hash = "6269112887aff30363cebaeb4cc43ffb106bf885d20cb69cb02a947589b3f576"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/timekeeping.json"
+hash = "8279f95412637e17178275ff62721c3e6b0601d444a92a5506a45577b1211743"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/unbound.json"
+hash = "934ebfa47d227f0f1f1e24f51fcc8b012c22b24e9d728c101ba4d15a933e2012"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/windswept.json"
+hash = "85f15de83cc63c13201abc87f1a9025da6e047a580a3376bbb38d41d39cd8e0c"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/winged.json"
+hash = "6f65efe91b2210cf655719a6a09dee808bf3a3732769d790ac396a8c7044b5ce"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/dmg_reduction/blast_forged.json"
+hash = "c99d7a4682617d299d1d057401340b2dff00e3030c55c619a2bae2babf5ef5df"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/dmg_reduction/blockading.json"
+hash = "58e21a899618205c12ab539fda9624e54118794d77698e9c189e5be9badbf129"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/dmg_reduction/deflective.json"
+hash = "3be249313cff82ce4cecfe189deda5784435d26483eba9fa90c980d881c3f3e7"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/dmg_reduction/feathery.json"
+hash = "5a4f5c164aaacaf225a5f1dc38b5cf0e290b6d398886cbd118cbebd898c92085"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/dmg_reduction/grounded.json"
+hash = "b99bed90f0ef55efddd4b821d769cab2cc6dfbbc0c95b636a02b1919dc164939"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/dmg_reduction/runed.json"
+hash = "4f4b9f108ab49f767a6c94f075943c45327c3a212dfba63331b282f851df1749"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/mob_effect/blinding.json"
+hash = "3e48fc1972e97f35a25453b8b527a6ebaed713ff21736fa5d1f562cf446ae995"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/mob_effect/bolstering.json"
+hash = "ff9a1d98575ba31627e70829ab2db5c10cc71b8979c615d4fdc0ad212e73f58e"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/mob_effect/bursting.json"
+hash = "413d17aaa01a4a0df98cc473b50589df7a41f0b0b9d748afcd8dd4403a85b6de"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/mob_effect/nimble.json"
+hash = "ab8c6ae737945a2c672e059153752164569dfe798d93f670d3153594535c2f07"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/mob_effect/revitalizing.json"
+hash = "05daf2b557620e2f6dcd2a8c32ba39111df001d326c3ac098d0296688f4303b7"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/ability/enlightened.json"
+hash = "70175eccf87669b763452f1bebbfb8dc20996fea59153382c2a058245f2a7ddd"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/ability/supermassive.json"
+hash = "38fd5f5ad8d6fdca62e2d3e196ce404d7857ff2e46dd4684dc8b3cf62dab9368"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/attribute/destructive.json"
+hash = "8dd5a89cd44c8c30636c007c66156de3537b487c8026e1592e229fb7702f9503"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/attribute/experienced.json"
+hash = "a11dfdebd1ba1da1fdb9a43d32663779f1e20207c8e3b5159fd16d1689b8818f"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/attribute/lengthy.json"
+hash = "2c885b7b65614e961e09d3609fad62e6c7b3c7d74564d8dba08663b6a2ff6cf4"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/attribute/submerged.json"
+hash = "4ecef3454cd6b1b14a9c21a2e9df5596e85379b3e3806c70275f225211e74aa9"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/effect/omnetic.json"
+hash = "1748c4b91e207449200d6024a56ef273015eeb6344ad59aaf3c25714399522df"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/effect/radial.json"
+hash = "0146c080898fef819b1f40921e220131353d4ba8ee1337e1978a5e6b201989c4"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/enchantment/prosperous.json"
+hash = "17553e35ad8b6023b5410ff1db1f92ac2ce2d61700671792df1219fb401dfd5c"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/mob_effect/spelunkers.json"
+hash = "4c52941d82721653028a56de69b7b06efb923dbb9b95ce4738cc223df188f119"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/breaker/mob_effect/swift.json"
+hash = "65d6c49f9ba20ddb9314a9e2399ae09c787b15b50add5ea64740fda24b4e4b40"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_abyss_potency.json"
+hash = "1b3e3a77ada1d04dded60f87d6d7cd15701eda065c103f6961c7214f94909ae0"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_casting_speed.json"
+hash = "99373716efa32eb9f8e9c1702369effeeddcf8a06ecaefde27f15de956a4f202"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_cooldown_discount.json"
+hash = "3c492a922ac290548ca4a293adc0137cfd38424a21d1e3d237175e165dbed025"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_frost_potency.json"
+hash = "cb8b1d1c1b3d7b502b737947cd585f0389902edd748d8be2254d80102d5f3f5a"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_geomancy_potency.json"
+hash = "a2125cd0d493af154cf5a8a604f4f8f4e25d3aee1f9caca7fe722ccf9e99ecb5"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_necromancy_potency.json"
+hash = "39ab6a02850c7ffdbf8b2ebb9428c06e846de69b93f576251c4dd8e27a5778ef"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_nether_potency.json"
+hash = "36487c3091ac2e7d02366790b6fd6a10af5b0c8eed4e5573894607bcbbcd545f"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_soul_discount.json"
+hash = "0af0d6d02aedc406ab24f17e37394a5c0a2ad3a0c9142cb2cb84d6bfa994ae89"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_spell_burning.json"
+hash = "08b5e3bd0d6f546cdef5307dda549ce03e0a16a32f8296f1119d941ec18263c3"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_spell_duration.json"
+hash = "e330ff0db5844daf25e6bc62bdf068cc1a952488d9a5ed66778851e7342fa98a"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_spell_potency.json"
+hash = "bf708f4fe6cf5021736519e41d5241aab55766c45f22208a20a248f03de6b60e"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_spell_radius.json"
+hash = "c1b9d0d18559cae67d8e279134c3ba2952db3bc968aceabb6953cf09eb535ae4"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_spell_range.json"
+hash = "e0a4d008007cc0a65cf0030317510f1eb44a5c2a3d45ca11ffc3e1256e5bc3ed"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_spell_velocity.json"
+hash = "bfc4191fecc1001bf80b98ba59d0150a2e318f7a2529722486a95e4865c0a144"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_storm_potency.json"
+hash = "dcf7c0ed3926ff1b8a443a1ebe42e6a2fbb95a64993dd1ec0fc4da0171b14e77"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_void_potency.json"
+hash = "a9aa31f4ea83380385d50ce8bd59d749a7a1390ecee3eae06caacc57abd2c372"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_wild_potency.json"
+hash = "d0c8c98705973496f425e2ccacf7b0948b8a6ab0daf55147672523ea6c17b941"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/dark_wand/attribute/dark_wand_wind_potency.json"
+hash = "a8e104135c41b1e41cba671175c3b270b212b25adc526f0907f5256210756024"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/generic/attribute/lucky.json"
+hash = "6ad2def6370aa743e1ea231e5ffe7b3cf249715538a37398d9a6b9777147e08a"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/berserking.json"
+hash = "86bc11b55b42040d4e09934e60ac9c4d1f189ec17115637142ff63cb59687f41"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/forceful.json"
+hash = "5eb7ea61ed0de79f0401f8e5be013ec0c9ec97b40ef6ac074e665ac4d893b60d"
+
+[[files]]
 file = "kubejs/data/apotheosis/affixes/melee/attribute/giant_slaying.json"
-hash = "2302ba275ede4534a0f3120015a4ca5529e63b34afed6d7081bd63142a97bae8"
+hash = "d1c451af5535589886f915143a9c51f37dc914bf217e0d9709c85d77667d7ac3"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/glacial.json"
+hash = "1b583644c547b2fdff54a6855edba826bca4e2c85a295dde08b8a4454c3fe05d"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/graceful.json"
+hash = "70a42adb5f5002b5bed09385c5c75f15e7eb792753b9c8d149cdc8f583e78ba2"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/infernal.json"
+hash = "2c6a1b8f61a8a6ca705bb58cc90534db1180693ec212ae84957e8c99bacf4e3d"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/intricate.json"
+hash = "3676aed9bf72165be819a09054bdee64782eaf80409ce5baee213d738098d997"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/lacerating.json"
+hash = "301aa8e67d06210b8b35ce1a45d6fb2a5aa91ada81d82e0aa1707e744bfd8203"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/lengthy.json"
+hash = "18eb0957c29d47a5a1f30003f3929a40227d947226538580eb64a10a855b25d4"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/murderous.json"
+hash = "851f58b17234eef63eeeec43d034e26103cc1b115aba30d45231c68e514fe379"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/piercing.json"
+hash = "0b893caac6b161a8ba385bff5a42282b64ae4a2aa7acb785b76c1103dcdc653c"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/vampiric.json"
+hash = "dc8ecde7da8c0c6e3bbbb9e2c8f723018977f66d41ea1dff4e327b667d828c5d"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/attribute/violent.json"
+hash = "3619b7f219f6fe776f355781ac41434148d160c0c56eecbcbcbb987b400f5b06"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/cleaving.json"
+hash = "18faa9cccfaa52c5f89d5413b26791029e0918c25a29eb6f0e90a4375b9df83e"
 
 [[files]]
 file = "kubejs/data/apotheosis/affixes/melee/executing.json"
-hash = "e28835537263eaee2894f396acfb2a1a2775abc3c2a43128a77ef1cdede16e3b"
+hash = "9dae10c1b8e34380dda8ed8dbb8654571d6fde1cf38148a6e6ab5d9fdf5300db"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/festive.json"
+hash = "b413d1964f9adf7e4f96abeadeeb6e204542edce5e88963dd803e63835347e28"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/mob_effect/bloodletting.json"
+hash = "21669f9131c295c1929069ccfa68a0a7adf18273ab0a03f2593dd128e165b95c"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/mob_effect/caustic.json"
+hash = "1a9af387d743a58021bbbc72215c45e2c5ff389c035e043fa9fd467f08784acb"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/mob_effect/elusive.json"
+hash = "4adc6a97f30439c016af0ad693a17730173ee33b79872f73b377160f7b0f46ae"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/mob_effect/omniscient.json"
+hash = "2763d21905ff4229e65f4deec746d3f059d7f46208fd98e381172fdc25cbb796"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/mob_effect/sophisticated.json"
+hash = "16a6f4549b0ac36b55e64d00dd92bc6d7e3aa985c59bfbc01f689251cf232009"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/mob_effect/weakening.json"
+hash = "aeaa15bd5a8c46e91ed218e019c56099b85a683d520e970af31b11d7ffed0cba"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/melee/thunderstruck.json"
+hash = "d79d1d1a476fffc40d3e85cfa7e2017ea99001fe942a9bf3825d04d742c47a0d"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/attribute/agile.json"
+hash = "b5e5936a3f616987bdf3531fc9ef4a1e90678539f4585d85f315f145fbb970a4"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/attribute/elven.json"
+hash = "dbde8cedee6f9cc08db16cc2512efafb9088a5de62a8d625db3b7802040d7e90"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/attribute/streamlined.json"
+hash = "7b7b8c77157f346edf5e89ef7f4b73dd6f21210df472dba50ed83367aafd5a29"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/attribute/windswept.json"
+hash = "8945cd7d81bcaa0c6bcc6f0bb4cb94022803140f55cebaf47f1582358ebe4eee"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/enchantment/prosperous.json"
+hash = "04320929d47203515f6794896d060a0523e12046aa7c25f644f34b6b1a5239a4"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/acidic.json"
+hash = "b7e58e9b9fff8b084537e7a4ccd916f11c2c7e88afd7f3a61ce538d224391443"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/blighted.json"
+hash = "6b09d5792cdad7925625f367a54dbcd6904871f66a760c044105185b3f29d6f6"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/deathbound.json"
+hash = "280217b39a234e14550e99d7a79304c575b1d8577c22cecbb1469d63d5706433"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/ensnaring.json"
+hash = "674613fed77239c459407a67ed38c2c7a12c9f9a3fb7488aeb606c865556777f"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/fleeting.json"
+hash = "14ba2e3921ea8eca274d0eefee357a896a7f945c5425921f80f1abdd31a6c37d"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/grievous.json"
+hash = "50aeadfd64fc529a69a602f2bb35c5fdca9d2dea772582cb01dd1fc03b9307f6"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/ivy_laced.json"
+hash = "4de6bf9c3fbf7bad251a8686ef74cf27555dccfd4379e54e08531a754cc0eb22"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/mob_effect/shulkers.json"
+hash = "3de941686db9aa2ab9b8d08792624b9f99770361f7cb3265ebf9da432f6cee84"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/ranged/spectral.json"
+hash = "7d607a51053225ad8af9a41adb06424946979795a3e1127598f573cc97447d4a"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/attribute/ironforged.json"
+hash = "a5acc8ef6594cdacd1b6acf007ff27c4b2baa6266d0040b5fbc48f8554e9a656"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/attribute/stalwart.json"
+hash = "5f82d9b5089f041291027b54aa2363d97f7498f60d825229e0a4949260b55b28"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/attribute/steel_touched.json"
+hash = "23f6b2e9cd859617f00b169885c975c25ab0bfd45b6153d57700b052bf57ac57"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/catalyzing.json"
+hash = "aa02ff5e17a7f47e8b516bdc1f67f3818efdbde4fdc40a4400b62119873417d8"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/mob_effect/devilish.json"
+hash = "eb034561d29d55ca83c70aaf61e23003215a1507fcfaa8e1aeb74561422f3473"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/mob_effect/galvanizing.json"
+hash = "044997650745665ed665c0a235a9a60a5a3d3613ce05f1bc3f7fc9987c460fdc"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/mob_effect/reinforcing.json"
+hash = "04a3a136a4392a22fd187ee88db2b2c4a7f2302884f8d5239f4980608d1c546e"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/mob_effect/venomous.json"
+hash = "6819cbc5a99a5794094b52efeb5b8fa7bc665669b3259a07478892b209b7a27c"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/mob_effect/withering.json"
+hash = "f24c73b53015c4e203babdc08aeee9c9a1c61a1cdbdc3b5275dd9e8838d60846"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/shield/psychic.json"
+hash = "d41aaeeb82f5eaec12f3a61600810f705b58a2f3caf3ce8ed2ee4d21aa25e96c"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/weapon/attribute/nullifying.json"
+hash = "b79231456e3bd8e17ae56511966b5841040c3b3899c90dcd05ff94826a989c62"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/weapon/attribute/runebreaking.json"
+hash = "3b51898aa08648f721b00497b11f038a503c5016334a61283be7eca8fcf180b5"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/weapon/attribute/shredding.json"
+hash = "658aaba9eaf1c7f6f392ff64bc7485d3a7e9457781f6bbd8b0ebfa9b8ff7f17d"
 
 [[files]]
 file = "kubejs/data/apotheosis/data_maps/item/loot_category_overrides.json"
-hash = "0b6a17bc00fb30f87a6b9d597f04825d3ab6c603dc59700ea9b2892651debe94"
+hash = "268c21ae580ca5daff612ee5f949ce257c00bed08feea15a2bd508893276bf3d"
 
 [[files]]
 file = "kubejs/data/apotheosis/gems/core/brawlers.json"
@@ -12771,6 +13539,18 @@ hash = "e43bc44a06034ed68b0eae3728a91922437f9c62cf4fcabbb6d8b1b4ec897809"
 [[files]]
 file = "kubejs/data/easy_villagers/recipe/trader.json"
 hash = "110b0597cb1ca373108d4d319386b8e394c620ea43a14652a1beee400acdd432"
+
+[[files]]
+file = "kubejs/data/eidolon_repraised/affixes/ability/hailing.json"
+hash = "91ce82b4297847332ab77d4df391f7a1937ba0114ae2e3ba7b7fca081fb6f2a1"
+
+[[files]]
+file = "kubejs/data/eidolon_repraised/affixes/ability/tracking.json"
+hash = "e2f0a27cfabd839bf6d28b8d04f644cc8f120fc52d50be751ff01cf0c85d8ba4"
+
+[[files]]
+file = "kubejs/data/eidolon_repraised/affixes/attribute/magic_power.json"
+hash = "7a0a0fb565dfa2662c34ef48dde02f2c32c88c5dd72e40fa3e9649af167a26b7"
 
 [[files]]
 file = "kubejs/data/eidolon_repraised/neoforge/biome_modifier/lead_ore.json"
@@ -17181,6 +17961,122 @@ file = "kubejs/data/hbm/weapon_attributes/wrench_flipped.json"
 hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
+file = "kubejs/data/hostilenetworks/data_models/aether/blue_swet.json"
+hash = "00f2fdbd2b5f25cf96f640bd92a5fefcc4f8e425ec52ae5a19b3fdebae2f7343"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/aether/zephyr.json"
+hash = "0fa352f27b3bdd2e3e04fac750c24806a8d2401f788c2f4e3df6da2e0da67e0f"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/alexscaves/ferrouslime.json"
+hash = "22d78dc7d69a86016f4309727e12db6e94bf9a40d6b73dba1cb7b3895e62a43f"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/alexscaves/gammaroach.json"
+hash = "6a6b1da036f988c3bf6bbdf2553e0ff5f9205de80ebc508200e81a81099aa085"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/alexscaves/nucleeper.json"
+hash = "6483d724205511b35d7cdc756f670da591fa52feb1a9681f2bd10fc195e5f24f"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/alexscaves/teletor.json"
+hash = "200192881cbe733647145754f1a98b7138098240fc7b2f67fc9cfac014ae6180"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/alexscaves/vesper.json"
+hash = "fe363f46a76365bdda579703fe49c46d555555f1464e727f2a72d860792cc43a"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/alexscaves/watcher.json"
+hash = "b6686244d2c0c15eb250dcd9fd1bd23df283fd260259c120493a1a0a1744cf47"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/cataclysm/clawdian.json"
+hash = "ffd8592bcadc4c32a52acbbe5639408243b73460f53e646bd7be285c89506183"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/cataclysm/draugr.json"
+hash = "f799d9db235892d8989430ec47343eb365a8c78e3bb51440c985e8e47fdd8cbf"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/cataclysm/ender_golem.json"
+hash = "a0d4f3ada610bf252b79ecc5f41a77bc412a3acd70c411c66478e575fb939206"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/cataclysm/ignited_revenant.json"
+hash = "b0dbee31854c64efe204154a7014c0794549fad64d9ef3a84774ff8c37648ea7"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/cataclysm/koboleton.json"
+hash = "4bc65b409c531384a78283176632cdfda7f61d2a3e0b55b7158210eba3bfcff0"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/deeperdarker/sculk_snapper.json"
+hash = "5330aab78158bc8db8944fe764081e927d0253b3053b40bbd03bfbcd1607d817"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/deeperdarker/sludge.json"
+hash = "e1ed328c0901fbc8c3824041c7d7d664b72a0e33bb35effb31164e49bf6fcb6b"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/deeperdarker/stalker.json"
+hash = "c8aa1456014427b11575c5b885d21f3c1e1f43d3e8f2da8d626fe13d2ee0d02d"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/eternal_starlight/creteor.json"
+hash = "e3ed0945989dac3be5466a917f775c1749db3654888d34fd72fd4f035612784d"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/eternal_starlight/freeze.json"
+hash = "02276f9d5215937e55c42c1631b3d357066681b35ccc96a51ced3404d6a07f60"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/eternal_starlight/lonestar_skeleton.json"
+hash = "60b8ac52832e7c7f773fdc8e0b44865e5e5a55956015f3d249677ccfce735d65"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/goety/necromancer.json"
+hash = "9241124a7e670174fb66b1f05ecf84355ae6ea2a32134074b9f900bb772a8a66"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/hbm/entity_radiation_blaze.json"
+hash = "f834cc400913a948373b3812db53e91ad86f9fd8359bff0d2b44876964a260f5"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/iceandfire/deathworm.json"
+hash = "e33735b62dc587c28e03a80ca6e1ce806cbf73b176090658a0c4e50dbc3dfbe9"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/iceandfire/dread_thrall.json"
+hash = "7b1db22e9f08b038d46fd06a3eb0b8ec8ed5dde3481ad331b10b23b169be8b7a"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/iceandfire/ghost.json"
+hash = "7af940561546c201bea5088d9f175da973764d60d74ec56a3b4745e37e75279c"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/iceandfire/pixie.json"
+hash = "106f69da1096f65b979ffcbc46c2d75c05ef43405ceb2ee366ea1b4b21138671"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/iceandfire/siren.json"
+hash = "47d0ce498249b63d5bad407e361cd1182fa2f09d979b03b675ba93c6fe6fd84f"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/iceandfire/troll.json"
+hash = "d6bbfb62a0fe67d11f52654300ee3b001963cdb9b054278e7424bc04486d8a98"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/occultism/afrit_wild.json"
+hash = "c87547c250144bad6dee52f84704bd054c613a97fb122b19a46e84cca7d990ed"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/thaumaturge/thaumic_slime.json"
+hash = "e07130f1f6a98505d1ac2ba92c71abced3945f4f6d2b3e648392914803d59f37"
+
+[[files]]
 file = "kubejs/data/hostilenetworks/data_models/twilightforest/alpha_yeti.json"
 hash = "8427599e65a025a380c8994fbfca473fdfc0f08afb2f82cf4ff24354aeeeacc6"
 
@@ -17207,6 +18103,18 @@ hash = "f70dc202c4ac6954a485b800dcb24253d2b4c9552e5f7c904e8bbea47be3871a"
 [[files]]
 file = "kubejs/data/hostilenetworks/data_models/twilightforest/ur_ghast.json"
 hash = "f687b7d13c0fbbf338663b3512080749d318bfcb195289748082d20d24654471"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/undergarden/forgotten_guardian.json"
+hash = "05779fe8e42838f4ca7625585c72ccfdcd651a11e996a1da00a3d6c340f4e029"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/undergarden/muncher.json"
+hash = "e3cacca7459dcfd7d06f53433643514989a5cbd7f90f91df35ecef8df9922365"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/undergarden/rotwalker.json"
+hash = "4c5553245758e31e4b1fe1c3c36367d95dee363e1334060a03b6a5bdc9a5cd91"
 
 [[files]]
 file = "kubejs/data/hostilenetworks/data_models/wither.json"
@@ -18011,6 +18919,550 @@ hash = "9f745ffa8c798ab4a4312745c8c3f0232812d8d09ba28215df83247b84b87916"
 [[files]]
 file = "kubejs/data/ironjetpacks/recipe/ultimate_coil.json"
 hash = "adb261df5fc4615b5a44c5df1ac44cd96230b3b1c951cd341b14dd1ebc34aedb"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/armor/spell/ball_lightning.json"
+hash = "41ce0041863bc011787ebaae19b43b937db70ec2624fb7c7911ef0fbd5dd42af"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/armor/spell/energy_burst.json"
+hash = "9b078898fa4859cac99ebb7e2ceea2b0fd68d68718a0183ba5c2992cbd528058"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/armor/spell/evasive.json"
+hash = "bc2f3d957a49c3c2db8efc2c3d5f45ef25ea1663013e284110ac4fddab7d2906"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/armor/spell/flamedash.json"
+hash = "c4824cc7358c5557e30fdb9a6df46163b21c98c4a649297f49ea9d43b0602d57"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/armor/spell/oakskinned.json"
+hash = "0618570bf6aea782db7c965e944476cd6078496eb63b7dcf50f0849f4e158603"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/armor/spell/shielding.json"
+hash = "c89815d122b06f2dd2848a196ca20e0fd4021d6cf8efd3bc48ba5d60b20fc692"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/armor/spell/wither_skull.json"
+hash = "f69480b365afd19390a5d7d6d362e70a7e5dce52213689a780499d959daa3acd"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_abyssal/attribute.json"
+hash = "ce82f64feba7d8154d27c35a62c15dc5cecb92923b38f5d9003b462068634636"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_abyssal/chthonic.json"
+hash = "2d7a82bf0e7ecfb373cdd7e5e8e9a1027634c44c03aa527aab5900381c72d83a"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_abyssal/mana_cost.json"
+hash = "93d9f3b870c062f05ff2e92508e4d389f0f374db623f9b76c60a912b4b1c6a6e"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_aero/attribute.json"
+hash = "ff930c4d14ef3923670adcee8104ba04abaec06944a8989a2969b76a975c34d1"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_aero/gale_caller.json"
+hash = "b207a014185f90eef22b18b8d6512400d573f466f9c6bfa333e5ee9aa64b70c9"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_aero/mana_cost.json"
+hash = "031a533dd13d9631e0d6d974d3eea4b7b486400c78cda4a2c6812a47546b9d9d"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_blood/attribute.json"
+hash = "5b177b8f6a0dc4667dac6a6e7a3a9a6fc825a5c30fe122981dc1fdb8ee83e3ca"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_blood/mana_cost.json"
+hash = "18f29bf9d5796d1d005a525063dc00edf881ba09dd7a85caa5891ed553605c58"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_blood/necromancers.json"
+hash = "9972e5594cf754ab798cd115c131b8794fcfee1cb749a569f9e927e5ec563b46"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_eldritch/attribute.json"
+hash = "b596e7c8bd05ecd2ce2f6ee839fe4cf8598661d23f0c30efdfe538362269fd40"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_eldritch/hasturian.json"
+hash = "795d082d680450e7e392f531c079847a47c6e93c2719a0e5769ded79824c13b3"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_eldritch/mana_cost.json"
+hash = "8d510fe9ee6f6a4fa7ac399c1d209815308a8c42e195635c993aef5b04a869ce"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ender/attribute.json"
+hash = "561ca4e0bc3216d4c91000aa9ebc172fa6d0cf23ec913df58a93f72380eeb361"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ender/mana_cost.json"
+hash = "da141ae9b9d7a41aaf5a1c5ac71b4bc6d5fab01b3714dee85bc18a90cdab8551"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ender/void_seers.json"
+hash = "d5d4a6a072b1801fcfa37a5e8ad4e6aeb29e2a2ed5604268e4c66d0756c068b0"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_evocation/attribute.json"
+hash = "3c2ce0102d9bacfb76cab93c8ade8139d7ac26b285731a44573980ca5fbac62c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_evocation/conjurer.json"
+hash = "48c19905ca14b765178598cd4041ff529c799cebca1e28e380d73941cbd9f1f9"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_evocation/mana_cost.json"
+hash = "30a80e2f58e6619175217ffbe48d34dba2bb893d1b885ac2a4d0fc55ae32521c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_fire/attribute.json"
+hash = "8a9b4b77ba14df3dfb135ab6bb9049e26605b8c375e2cb7cb736befd4393a72d"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_fire/mana_cost.json"
+hash = "0425fba15f62f2ab71ff9deb58ca93b7e694693fc56f91a49d3dae07f845e773"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_fire/pyromancers.json"
+hash = "6038916fb0784b1fff1bdcd6905bc5cb09cad2393519b39d1403ef55c32afecd"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_geo/attribute.json"
+hash = "5fc7f30ea6d155a8f90836472e59d80a53b088a6edad5cef5d7cbde437de43e8"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_geo/geomancers.json"
+hash = "bfac2b98d79c716f0c9fab9fab1d7c5b148c1892d5f52c95c2d577e34773dd47"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_geo/mana_cost.json"
+hash = "e550cae6352a94c9ec127613dac0889241d8760440b34816fadf53593b694ce4"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_holy/attribute.json"
+hash = "1c6fb8d210884b546be69b67ffbf4e13c470f10ba8042126e1d85ca747bed262"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_holy/clerics.json"
+hash = "20fcaae49032fb02e1b5b7cc5cdf77f7739a39ab7cd735e1b1db86b2731fe257"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_holy/mana_cost.json"
+hash = "eaf6f9168f1c3b072dccac62e041fa3a32a939771d723dbfe29bc57b768c5971"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_hydro/attribute.json"
+hash = "55a59977691e48db5f380c20e3766f855ba52ac58a4183a22adf752e3402cc85"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_hydro/hydromancer.json"
+hash = "0626f9624ff0226138f5c8a06c02adb18cb8c800dd4b2d304a9a3888118b38c7"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_hydro/mana_cost.json"
+hash = "29160d72d84001d82b82539068f74385275f51df7b1bb39f838633206312d972"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ice/attribute.json"
+hash = "c19f4c29cfab1ba616a57489dac31c9d51dbeea3ae409938ccde0fe531017c68"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ice/cryomancers.json"
+hash = "38aad2cfc3e3350bd3a56f2412688fb371538b59f893bdf8d09666fad07fb8ed"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ice/mana_cost.json"
+hash = "d19213dd058ca56d64911857acaec220ec13e7df7d2694771cbd5d8d3d470652"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_lightning/attribute.json"
+hash = "55baff73b579ef280dcc29eaf7916295a8c4492def5b001bd8461a197fe27ae9"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_lightning/electromancers.json"
+hash = "207f6e5eb39a90cc6f0ebe8a66eac72488f9328615ff7958022274b7962fe486"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_lightning/mana_cost.json"
+hash = "6d43e0e9df1faedc0c5768a7cc3137463bb985c4eee8ae4a58a0ced73aac5899"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_nature/attribute.json"
+hash = "0e59ef099f072d541fc06347d92ce5260654845dd66238eb1774f8e7a6b4269c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_nature/mana_cost.json"
+hash = "cfffbf8826bb20d017b752900cca81e51e8bcefc1b1b8059c0f8047daf3beefd"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_nature/terraformer.json"
+hash = "2b0a39044a9cfd7a4aafae21b499b239d4500e19070f9045c9795577e78b5782"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_necro/attribute.json"
+hash = "62e2b4eebcc8df8340a88c96823724d9bb79e146aff9da61bb0df6df9316a46b"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_necro/lich.json"
+hash = "d1678d8cab1b7b5379be4bb49396e7b7e79822516a977e34d9cf91cd7e8c75f5"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_necro/mana_cost.json"
+hash = "21f1c4bb58aeabe61f5983a712b626fe3ed48ccdc0df996f2b2a2a62bc277174"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_none/attribute.json"
+hash = "7797c76fac6c3db5a04e2cb0084f8ff4a08d8c4b6c54f5f7dabf8ea35a8c70e2"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_none/mana_cost.json"
+hash = "75a084899125df88e804d2ce5df3790740b5755f4de16a1e6ce8c4ac76c1887e"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_none/spell_level.json"
+hash = "f04bc9f6202ec7703cdfc891e4fa69a133a5fc9cf3da35fdf6539d477ecc0fb5"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_radiance/attribute.json"
+hash = "32fe73b6c1e485c7869be6ffa4bafadeff9b0794ccbc391db1d589c3bb9cf37b"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_radiance/mana_cost.json"
+hash = "29f113b116cee7005352d18e831c422bd1f55a7704f39435dbf1353e30c31bf2"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_radiance/mycelial.json"
+hash = "f5ebef35fe2a2bf9b22ea5cf45d4f3f78dd9d1c116a1df47d2567ac5f726c904"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ritual/attribute.json"
+hash = "356790244ee6ed02f28bcbdefc26b775b941de27e6551b79d9423f0430e093f0"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ritual/mana_cost.json"
+hash = "fda620ef266624472a9de03459b844d83b1149095d895887715673a65dde7320"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_ritual/ritualist.json"
+hash = "c1ed2449a11e6f86313b0e09a884f6ec7ecfc5620b1a6b3dcdfdd478751ec556"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_shadow/attribute.json"
+hash = "5fb26d19e88a27fedd81a7e9763a1c0112358f23df5576da2a755674c224abea"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_shadow/mana_cost.json"
+hash = "ce920fafb39d6f3042a3a05d19eff3590f48348ac9f0caae088154225bf063ae"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_shadow/warlocks.json"
+hash = "d675ed93fedcafc29926ec43904ba8e69f79dcf46ac09c6005c0b68a00a7e30c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_sound/attribute.json"
+hash = "db16689952c338d2b673e267e1b795285a0ed51c80a1d5b801275e5b366a25e2"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_sound/bardic.json"
+hash = "bd8d7a700eba1dd5fa636b6b11d3b51dafbaf80f850b54ced41710bfedb274d0"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_sound/mana_cost.json"
+hash = "27fe52e20baa580af858acc077122c72d8ea706125df6b674872f8f92b91ceb5"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_spellblade/attribute.json"
+hash = "375c756414a6c1a6b2b2d70d88932620b9ccb3b81e3c0e76f560890c2afd79f9"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_spellblade/blade_dancer.json"
+hash = "624dc984c0f8f8a82adc680c41f4d99ffb15c7a2de21d3b0f107791eb31850ca"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_spellblade/mana_cost.json"
+hash = "cfcf0bf216f4e90507e134d6f4f8c0401329891cf583ce66092851889c24fe09"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_spirit/attribute.json"
+hash = "a35169a789a4a5fcc8093cb3a26afb2b241a499a78f42150863e185373eccb0e"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_spirit/harmonic.json"
+hash = "ae5bc2236522cf6d3581613da943933b527848ff47f83ed86dbbb133e040ff2d"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_spirit/mana_cost.json"
+hash = "40d97183a2e6117d6e215ef3d5678adf5485b9d85ba44cecbdf39108e684cb82"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_symmetry/attribute.json"
+hash = "2a6aa4bc9ca6938c9086503e798986df74fc26fc1f5662d62b950c44f233c5ef"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_symmetry/equilibrium.json"
+hash = "07e5343083357bb41888a093e6fb1980d3b86ce89f8a3ad99654320636ca7d1c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_symmetry/mana_cost.json"
+hash = "f3e3a97798c3d716aebb4ab1fa4257caa4529f3f19799aae76be1f3ff33a1058"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_technomancy/attribute.json"
+hash = "eef838c0b5613de84cf16ee12f08f1ac63c6527d51a995c7788c9bd162a56be8"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_technomancy/mana_cost.json"
+hash = "f8498cc1900393cdc70693c12fb0b00f54477e45affa1cb01adf2d257bac2535"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_technomancy/technocrat.json"
+hash = "3d1fa22d67feeb69e25b678e51566cc96896dad08a8470d57f9cca10e23ff3e9"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_wind/aeromancer.json"
+hash = "16b352ed398a750d06029b220733d57eb2b6285f082208588b8debfd2ea2d3f4"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_wind/attribute.json"
+hash = "835fa46247dffaac0eb48402fe81bcd29d5b2fa748a548671b3fe5598b0f2a7d"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/elemental/school_wind/mana_cost.json"
+hash = "83346f1889661433ed91b9d08671a4bde56e9710142ba15cfc367452f9bbf269"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/festive.json"
+hash = "5765a37042b5c76eb9a184d0565036da35634c22e0df620fd8c41911ca65a76b"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/imbued/hurt.json"
+hash = "89d96dc1cf3d73cf126ab2b4de29956a9fafd37d1d597c6cf86fd8931d2ebaa6"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/imbued/melee_hit.json"
+hash = "ecb9cd46f2e821f70b0471c308c9c4ed78b59f957a9e0af65ede8efc76034134"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/imbued/projectile_hit.json"
+hash = "d74111129844b20c7189ab57d2eaec3ba425fecb5c5c1d44e4cb4f4c93129057"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/imbued/shield_block.json"
+hash = "c9878ad6bdd84ea0791ece0fedbc412786c9c41993eb3d5622f34fc5f5bd9a2b"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/imbued/spell_damage.json"
+hash = "adc6c6b9de99e3d8b5dbe4d34d84b54470a60cd99806e4a8b0dec05dce499c17"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/attribute/brutish.json"
+hash = "3974a5821a6c27c6ac2f1197479bf233e120e7b611f166c728d237ad69a6ec94"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/attribute/capacity.json"
+hash = "aa01757f5b9999757ed9cfbbce5b53d21b861d4f47a476a641ae182bb7bd7f6d"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/attribute/intricate.json"
+hash = "9f4d5748ece627d9e88c19bb10d11d6d50834d43edfd6dcaac0219fc786ed693"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/attribute/restorative.json"
+hash = "efda8971dfd9a2794df335e5cc39e9ecb3bc260dfcd05a15df8c51f07dfb1807"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/attribute/vampiric.json"
+hash = "c5827b26f385dab0eb4497b505ea810912d6a7c3f8f347cf4a039c58fef9de0c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/attribute/vigorous.json"
+hash = "390e5b3ca4ff9dfc8fc649ad059b3efbe7fc0126868650ef6a837ffac52d393d"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/attribute/volatile.json"
+hash = "9c3acc9e261704ec4b6e90fc9ae42e879932a9ac880dddaad3828c237c7e7e46"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/elusive.json"
+hash = "26c36bcedbcea35ade73a972079e77a769dbfa19a711cc9242f478c5f41a8daa"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/fortifying.json"
+hash = "d41c132a617c015f1d880dc36d265e07ce5aa78de11f599d7f404871ec68bf4e"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/inspiring.json"
+hash = "5ab04a24bde77e6ec755266ee7685139d10d61c8a61ba15527b2e217a0be25df"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/invigorating.json"
+hash = "3d4a2a922ad48f400c86303a18464a086c885a8d138c1ad4851260de3b000a02"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/obliviating.json"
+hash = "88876f25df67cbd433015d728fb5ac5d9efbaeb5466b5e6908b90583bec7360c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/protective.json"
+hash = "b37b56e64182dcc8738f46a2bc92d11e126c44a5259c3b51827c13a57b39879c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/smothering.json"
+hash = "1bae49ec531cd5c7edb473cfc444e8c1731ceee0a90a211fa92f3a001de2b130"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/mob_effect/sophisticated.json"
+hash = "28173cd356db332b16ee6377743c890fd0d217dc320f297028d4740d685bbcb4"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/spell/blessed.json"
+hash = "5295de304540e7964928a69f8d1ee157daa2ef59f23fc8e614edbdd854a4ecaf"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/spell/echoing.json"
+hash = "3473512b21cfde95c2c0ef5e101bf0101ab83f6d4eab657baa7f160a5cf78d8f"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/spell/oakskinned.json"
+hash = "de1352535d9d766dba04a271e2947342f45114bb29c783a99da320307d01d07f"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/spell/rejuvenating.json"
+hash = "68b2e266c5fc7d389c0857cbd7f4fdb47971f1d8df5e56f31a7d9db67d970528"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/magic_weapons/spell/thunderous.json"
+hash = "017a3cc6e29c1af74dda21130956aaf40584636d4f26dbb80f6b05887d3c3de6"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/abyssal_echo.json"
+hash = "2779163cab725e6a0875b993f3961d4b03dcb85774afeae0d60236ccb6f05151"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/blood_slash.json"
+hash = "90a3ff52402942f42c4cf80010e7d0d01583d22800b64a2cd68e9764676bc8f3"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/divine_smite.json"
+hash = "ffb5edc0c9a1fd16196ffa8bc9b41651652a8684fdd1cfdadec527b239fd07ab"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/flaming_strike.json"
+hash = "70b69cc0700df5aaf31be2da67c22fcc0278c37a3599bcd6723123919d860182"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/frostbite.json"
+hash = "30d85526c9ccdb3377354b1017237eafd1d6ec3f57a00a7ba66ab5022a4922cc"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/hallow_slash.json"
+hash = "e2c1a96cf4b6d674b57aa1bad44cf555ff9d5ebcc03285a390bf12b2aefb1dbd"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/infection_slash.json"
+hash = "c516287884e1d7f4bff2d50be7431eb9d91a94568c38da40bcf4d9ab3897cde3"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/infernal_strike.json"
+hash = "1b5685f28332104baebbe0d20e20042cc93adc8e0c56df5a9834ec8418e9b2dd"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/nephrite_slash.json"
+hash = "7c42eae6919f0dd8fb1881fbb601e10c3b9a43d8f4989476bffba112524543d8"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/nights_edge_strike.json"
+hash = "6632970198a76fa399ad56706a9b268e120afeeeee9ecfc6a28871920276d6f2"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/sanguinite_evisceration.json"
+hash = "0cd6a60c391f5988d8ce5db618aaf23ae141a181acdeb766459bad45c7a1adc1"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/static_cleave.json"
+hash = "97517703e07ab6c943556470c1f2c1750cef162939dad1568034554da991b6c3"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/stomp.json"
+hash = "eee5676747b69bc45256dd341d69e8049111197e8c18cafe9fa8f8bf76dbf569"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/vein_ripper.json"
+hash = "46d199579ac7a998cc9dda10b15c11de0360e6a5eebfa7eabf5f93b1fcda777c"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/melee/spell/vile_slash.json"
+hash = "cdcae5883013b6b17c3e296641f85bb2a31b73497ace0725c7ce90a2a03e719b"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/clamor_note.json"
+hash = "34f49daf7ac2c335e5b932c76624db3ba4cb1dfda2972c216ca44bac986a2582"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/fire_arrow.json"
+hash = "429ec1dcf2f898ff7c15696ba3d8f54a3806bff8e8bffd3eafb98b5afd431f7e"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/ice_arrow.json"
+hash = "407ca5bad652eda2b4a5611a449ebb64418a52a4da904c65e6826166633565a5"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/magic_arrow.json"
+hash = "f5fdbae3d7f3f1edfc7da95243b7896bd2982d63cae08c1e4db8ea977c5ceaf8"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/poison_arrow.json"
+hash = "547f207e0a743a0b0ed8a99c77f8b82087497cae9a1fb28f3788ec10aba052cb"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/splitting_shuriken.json"
+hash = "f687edc21f4710f7ffc357053577b986f7c584dfb65b4e9a302eb9991c67e0bd"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/sunbeam.json"
+hash = "e93dd5c62af6296de3f58f8980230fe2c7b2838172703e43e39243422df51b32"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/volley.json"
+hash = "df48b16ce75eea3d858f2cd4e1171d9b43d892b9d748c604ab821ce50920cbb2"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/water_trident.json"
+hash = "fd8e1969f6c67a0a56cda650b32fc0e24d6e8668c3dfd310253d4be96aa6c8c7"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/ranged/spell/wind_blade.json"
+hash = "47dd3b97f6315e8740b372602249dc4b0d243ba97e71fb962cc67baca01808f5"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/shield/spell/airbending.json"
+hash = "eab71059b4fe4b5d4ab9e8f6fcc7323393fa51c2f49e3f306b95e70af26056c3"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/shield/spell/airblast.json"
+hash = "4ce66d6caab36030a213a81fbc718674c9d77969cff3f8bb3d2ac1fb61904ddf"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/shield/spell/drapes_of_reflection.json"
+hash = "e672edaf5c5bec0d3943946d25fa9ec0197a079024c85b326e62297d4596aadb"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/shield/spell/fortifying.json"
+hash = "8c1f226a67463a9a8a815078ebf60d0094c2bf85b37b8eeccb6d5907e52278a1"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/shield/spell/projecting.json"
+hash = "f58c97076f0c1bb397104516c81d5197e3a5e6e46b76a8b257071c2ae18db531"
+
+[[files]]
+file = "kubejs/data/irons_apothic/affixes/shield/spell/tundra_terrain.json"
+hash = "27e3e0345d96fa18b52c620cc031ffc2629fa4052fa2a1c21a96de1e904297c8"
 
 [[files]]
 file = "kubejs/data/irons_apothic/gems/core/bloody_pearl.json"
@@ -18869,6 +20321,1006 @@ file = "kubejs/data/let_it_walk/recipe/crafting/jet_foot.json"
 hash = "9e5fc8674821acd56dff8791504eaa8e894f384a6127eea0a376118a674e06c5"
 
 [[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/evasive.json"
+hash = "43dd4deb29d25c63d6180d7c753429ee265bfb23e533093ba345eef20ff9f9d1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/fleetfooted.json"
+hash = "d0adb748778638325c4ba95aa1b2161588db51805ef641ce2d63dbe9c84fc6f4"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/keen.json"
+hash = "50b28ad6412dd1211be4a51031da67427904c1ff196bb615eb7ba03791a1b395"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/phantom.json"
+hash = "e88187083dc3d2cf6f9ec38001bd9c5a29d44de4dc0597cc67ebedfbb64bac97"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/riposting.json"
+hash = "8d7a2f8a5821e2bb724ae330232eef69d7de6fd49b8b1fb4b4fc35cd82841a79"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/stalwart.json"
+hash = "46238965e09dff499abf9e550fc124417d3eaae7f5bc7c898b18c686a63958a2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/thundering.json"
+hash = "8b238f4576c90a0ee9e27efac8067be258addc0e3950cede65acc4bfbf60ac4d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/parry_dodge/vengeful.json"
+hash = "8d2b3435f86f7fcaeceeadf2eebf5a34068439cdee984a1af297f979dac79169"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/archmage.json"
+hash = "6ac860e3eac378f0f42e561fb42697d13913af0e2b9846e2cfd9377e762d2d82"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/bastion.json"
+hash = "dda3abd2c5d0259a848bcef21ea070406b9510559fb981035f1f4f820958fa04"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/boundless.json"
+hash = "0d3278892377e36492dcf3d35d28a315f16fd96f84b4f82891611f446a8e1725"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/omniscient.json"
+hash = "0de2e4224a8edea054910eb331800ef2d52ea67daeae34498a343575b750671e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/starpiercing.json"
+hash = "f9068a79351cfa0fb72101d7cd4b15eb4dd7f7744ea159dd9f825d4f1ac08fb5"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/timeless.json"
+hash = "428a52b66376973bb6eb3606d485878ab867b3303df85b77a23f7198f9337bda"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/titanic.json"
+hash = "ea8e6d344d83bdfed5f45a31a2d4f5727184e609b3cc44e9bc7c1e24a605af3b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/undying.json"
+hash = "4c11680f21d015b8235900ace4720bd00609e4be4ac1103d421d2b7814143920"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/voidstriding.json"
+hash = "2c671439117ec1a01130722deeb2be0e1cae008f3077e18a580e82b8b3f49215"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/affixes/signature/worldrending.json"
+hash = "b5dc24736d0451b6cb7e21a98764eeb3cc3e65b6f243d0213df0f4e3e8e1cdad"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ancient_remnant_artifact.json"
+hash = "f5f446aad32948140344d8023afc0298ae06dce8694ac12f148729cc6d21f2d2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ancient_remnant_esoteric.json"
+hash = "bcedd204bbe9e874bf5a3a64a1c9e778a69a79361063d263afe2aa87c132701f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ancient_remnant_heirloom.json"
+hash = "0a08c69a4daa21847c1c27868347199793ff9f63cab28e1d5c260af421753eb2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/annihilation_pursuer_artifact.json"
+hash = "60fba1928f4c5d5b647a8c253bff9590d7d62453e10b6010c9606b6e9dfdb30f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/annihilation_pursuer_esoteric.json"
+hash = "6a66d469b56d1b1c13b3fe5ca3dcc51e0a33b5c909c8554d2e8d0ec5f50f2ba5"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/annihilation_pursuer_heirloom.json"
+hash = "5fac1b4e6c8724fb6ae69f77ce4d33e95897240664605416b03cd11cbe9afb82"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ender_guardian_artifact.json"
+hash = "7328ba361fe4e4c4cba1f4ca637818f7b6cdca0fb215870f6823e4a763413424"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ender_guardian_esoteric.json"
+hash = "06a9374a0bdce8cb6e682b506f79f269ce6681ef5016e3351ca5ea2649850d1e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ender_guardian_heirloom.json"
+hash = "10207b986258e729a55550afaf61dc4fce6e9b1e5089b01ffa44daa16c45d15f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/endersent_artifact.json"
+hash = "75b2d108a292db4f8ffbd72eba84c69b24b8791acf95d50483bd0c090539f628"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/endersent_esoteric.json"
+hash = "087616641ee9b6b72f45e8ad70825f9431ad64592b04ca2f852b5168b8b35a34"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/endersent_heirloom.json"
+hash = "74720f37c0747b6e838278babc7c2910d9b3a64244769bb1285ddc1b60838b2a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ferrous_wroughtnaut_artifact.json"
+hash = "b45b0fb5459d77cdcb45c84f6dafe3952cdbac3aa9504e96fa73d109ea49f52e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ferrous_wroughtnaut_esoteric.json"
+hash = "6805a6a6e193d5a960c4b8aa63b453e070ec231e7ecc62515084de2f3e171b32"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ferrous_wroughtnaut_heirloom.json"
+hash = "0b086471b46c410cef2b039ddac47e552b500a5d1dcc0b06337327e5ade37bd7"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/frostbitten_golem_artifact.json"
+hash = "c169b4ddbc6b45828f0174761f32c448f98e4775271cde29d65d23693146903a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/frostbitten_golem_esoteric.json"
+hash = "3917c18b3b61aa1b86d31962620d991b954543f17f802df7c436c4f5a5051f41"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/frostbitten_golem_heirloom.json"
+hash = "00978fc1a1a5e04e403e5c74f600e90c3bde0982b43ed7f9b6e76ade1cb2527a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/frostmaw_artifact.json"
+hash = "06116355a63c4fcd2c7f6e971afa5bfe3d18b23dae466fa6fcf77940406459f6"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/frostmaw_esoteric.json"
+hash = "1ea4d0f56748449535dda0447475185482290bdccbed656529a8e15234bf05ad"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/frostmaw_heirloom.json"
+hash = "8b49d52c154e688be67e96e5f2ef7cf4093f930d66e634f65d8d74f6cb41b603"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ignis_artifact.json"
+hash = "3322eff87b69cc1831ae8efa8bee4da57df0a193a2ac8a99eb7c6cd96bcaaf8a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ignis_esoteric.json"
+hash = "e76b948cfc963c834459f22352337684507ebf97b19a2b1016992d14286700d1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/ignis_heirloom.json"
+hash = "8940f2ecfc3c3370ef05959dc07a0314304f7453cca23ceaef7fca570c14bb72"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/invoker_artifact.json"
+hash = "14c32987a77a6fd80d1935ad2f78760e421a9fa2801ccfda249b35939143a083"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/invoker_esoteric.json"
+hash = "e0060a56f14b6c02eca1a3a222f9d385ef4c28cb0c7199bde7566bccc1ec98b5"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/invoker_heirloom.json"
+hash = "d3403a4bdbcbb54755fe639fa848cafcb8c0697fe26c40ce456dc2c04fb39c05"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lava_eater_artifact.json"
+hash = "1fad0f5d940667f0a5d2cca88748c42b3f7dcce0c5c1e840025d10c62fbf78f3"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lava_eater_esoteric.json"
+hash = "7a1fe040c6a6eaa1f19380afb65fb622d30993e63653bbd04f6bc8a4a69aefef"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lava_eater_heirloom.json"
+hash = "33a7c6f01e75e3f8df5ba1b17b780ac0a3d1503ae1e807b3c85124fff787f54a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lich_artifact.json"
+hash = "cabfea9a71605bbdc106cc031c69b585058abe687162508154ce2263d35f03af"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lich_esoteric.json"
+hash = "05de8a81e57e37a799981ec6b612eef6e2309ce111e0ef3e5a6941f2f3532d1e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lich_heirloom.json"
+hash = "cfc0b9820b72477da251e367b40de548262d5359fccc15f9333fee75d8d6fa3c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lord_pumpkinhead_artifact.json"
+hash = "f978ab0b90273bb45e85384344d68064c08b4da30f34671d4d34fbbd4d59c275"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lord_pumpkinhead_esoteric.json"
+hash = "cca113565c0d9b55910d2b0c041e804cc07cf440c226f85498d19b78686e4850"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lord_pumpkinhead_heirloom.json"
+hash = "fb5632c4575be32a461b942fb46ef9126cb313ff55d2c7d48309b15638bf06b1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lord_the_headless_artifact.json"
+hash = "2f6fd6b03742716ddbc3b7192838ae458d0904e6bedd68350d184a2fcdca9e58"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lord_the_headless_esoteric.json"
+hash = "18fd94f20890617f7197e27f5f0a51888c499d316ae28189882ab274fdf63a09"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lord_the_headless_heirloom.json"
+hash = "bb3ab8f1bef0c0ada88b949c18b6a0a4fb1c90ebc8beb52aa1d28b39cc9543b8"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lunar_monstrosity_artifact.json"
+hash = "52692c955363cda1057ce91d427a27aa4bdaa6282e54192f0b7e3af980e0ca7a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lunar_monstrosity_esoteric.json"
+hash = "49bdf6544a55497cd5fafa4776a51847a26babc9112849bb9b638071e87e4e4a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/lunar_monstrosity_heirloom.json"
+hash = "bafee1667f44f160c46e1b49bdd01b26367a07d983dc8d900caca408840c5ad0"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/maledictus_artifact.json"
+hash = "b5c426433846911f58d0fe3b82b5513e27190f0ba18ec0581f4d1406f5d9e1d5"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/maledictus_esoteric.json"
+hash = "b0440e0b6a9c04b630803b4d7f0b0778c6bb246e5d0800ff3fb4e37c28fa5d46"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/maledictus_heirloom.json"
+hash = "d5496f4f363a3a521b57f70506c57a64dc2ea8004b30b3fe8f08596bce4834e6"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/netherite_monstrosity_artifact.json"
+hash = "fd6d6f87b6ea776593afc4b1b6555867fefa5e4b67acc439bb64042a8fb79e83"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/netherite_monstrosity_esoteric.json"
+hash = "1109e1ca1961e6253e69bac8951ca81bbf267d95ce961a5c36662d246c76b399"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/netherite_monstrosity_heirloom.json"
+hash = "559ca999b873e9028e1e19ec002ac53e22e07fc16640a839c6edb127dd1e70e4"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/overgrown_colossus_artifact.json"
+hash = "8d7b12438f90bb45cd26800f8e8dd172e89905e857d888c9256b605596b9b260"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/overgrown_colossus_esoteric.json"
+hash = "beccd362a82ed01566a45fb9a11d33bd9b05fe1d6181e0912f87691b814c9665"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/overgrown_colossus_heirloom.json"
+hash = "66c7249e3c53b4ceae77901f61265ad54d6bf57e4e253894e4c36db99e6b8e18"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/posessed_paladin_artifact.json"
+hash = "09110bf0e0cd5ae38943066d7b79fb33ab9fe14c3928efd7bd5bcd206c32d929"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/posessed_paladin_esoteric.json"
+hash = "d5f0c8ae745c644a02f905307058d20ad49ca86225ed33dbd662c6a3b48b85d7"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/posessed_paladin_heirloom.json"
+hash = "7d20cff6557fbcd6009b76b87648362bb2fbdfbdd74f46139b8b8ec575358363"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/starlight_golem_artifact.json"
+hash = "5c5cbcb9baac26f1ba729b2924d342a0e751bb12c64d039402b362a8fc7307da"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/starlight_golem_esoteric.json"
+hash = "32f258909bbe2f27f318c9dedb66106f640e2791b81d850e571a97ba188f629e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/starlight_golem_heirloom.json"
+hash = "a132c975323ed9ab80b806d6eb83f0fe01df773ccb6d4412c0a365bc300732ab"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/the_harbinger_artifact.json"
+hash = "8fc0aa6206e41d95a18086b2104f53a7ca4ef74320f3d4948fabfef634cea567"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/the_harbinger_esoteric.json"
+hash = "8f345a61b2184460a030b6a55b847ffbd5702863b9a25d69900d5adb71a6c894"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/the_harbinger_heirloom.json"
+hash = "bbe8fbd0e0332479b33a1c410e56362598938d9cc9cebd4873c2c5f3c5a1ad33"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/the_obliterator_artifact.json"
+hash = "dd38cdb0312623c60d151830764d2c7327ec41ec5c4fce91fa72d83536c5433b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/the_obliterator_esoteric.json"
+hash = "38d92185705e0a4dc8cd40fd9bbbfdaf863cf05a6e496ba4f3ef6756552ec236"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/the_obliterator_heirloom.json"
+hash = "0f78e329331f4cf78298b6be53154279777dc39fd201f52592a90a3fe4c5f8d2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/warden_artifact.json"
+hash = "b58218627a40a756e7cb8d4a4347d296ded46750db1faac4b11a95c0e29dece4"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/warden_esoteric.json"
+hash = "ba11ac46db9476a105269251da77a015b0f814371c5409de75c28b2b099f6057"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/warden_heirloom.json"
+hash = "2a530f72c6296aea0057d4b07d56eedbd3bb45b3209e62fa554e6e94e04d1902"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/withered_abomination_artifact.json"
+hash = "5459fe01380fd7ade5c7d7c5fcad8b198463e9beaea027c79d78e496683cd0bc"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/withered_abomination_esoteric.json"
+hash = "ba568d55b129c88a6eea469c731afb0657c8cde8bfeecb41a498a47fcacc2297"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/apothic_invaders/hyper/withered_abomination_heirloom.json"
+hash = "5084e40943d5bec29808dc4241fc0375b805b12978c09c9e5bde6804a6308f4a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/alpha_yeti.json"
+hash = "d51775bef178c9952c2897f639d3a95c7aeb8bf7dbc61727646522cb370eb8f0"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ancient_guardian.json"
+hash = "c2464a57aafb95eed318f8ad20018ca5bd30723cc9d64a267ecd4fe59f24572e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ancient_remnant.json"
+hash = "e7260a656543aa52424e4f99f6347b76e741f0ab31a89354c30afa402ecec806"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/annihilation_pursuer.json"
+hash = "e5c783ec55d0202e95c3e15c6c7772a20cf29bf88230177bdccc31347be14cdc"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/baal.json"
+hash = "b50bb09223662cccd0f4e2c6bbedd540eb41804a92ebb164d76df402c2df01d9"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/captain_cornelia.json"
+hash = "5609a5f89565fe52c1c382a8356c1ca0411d70fdfd230323a9b071da3f8600ef"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/cloud_golem.json"
+hash = "82400b4a48cfa16f7542f789cd6ba8302aa5d2494ca410263832bf69f6da1d42"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/draconic_guardian.json"
+hash = "4f2bb1fe11649d5055cab2d9e2f1e0afaaf387013af35e0012ccb68cf5f07683"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/eldritch_golem.json"
+hash = "61dcaf6a5a4d6026e9445fd19dcf96265b47cf09ea00d80bc39237f172dba292"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/eldritch_hierophant.json"
+hash = "93af2fdcd120c8d5472550b90556eab88cd6da3322ee63d04087ee1e4e0fbe68"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/eldritch_warden.json"
+hash = "2dcc3354d9e226f341a8521cd282cd53d72385220b0ca15f4c52bc3a36020783"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ender_dragon.json"
+hash = "e4d805bc6aa87d0c71fd86ecd0cf0ed09570710c7326e2fa258f5eb83e0d4995"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ender_guardian.json"
+hash = "66d381f604247e5eec58a598ab8ef8259f1dea1ef8e25b7088f3be645bf0d482"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/endersent.json"
+hash = "9a73d3caf5dc469002f2ca6c78a08d13f0bfefa538d57bc386afeb38ab6532cb"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/feral_ghoul_boss.json"
+hash = "a95f686756fbb59fed716c7fbb22b35b654db29c0ea95ef87e0cc6a036bbd50a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ferrous_wroughtnaut.json"
+hash = "2a94cf35e9d3f9f74c6a294cbf4b8904dee63e2a3673b41a2efbc1afef452cbc"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/fire_dragon.json"
+hash = "76ee9fece8c7e30edab849dfbd07741efbb988ee0d83fca2ac7bb5f535cfa16b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/frostbitten_golem.json"
+hash = "a814c45d8fa3fd6f729d3961632cbd4f89b8b153e6454d030f6cb664d591d7d3"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/frostmaw.json"
+hash = "b72e5d4998a7d0b34f9d4c04dcb81fbb0a13cacce7b6af781d47e3ad9ff6e885"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/gaia_guardian.json"
+hash = "31f3e8e3f6b6e332fed0c35dff142e2c2f83a1b6382bae24dad901b3a3e9829d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/gargamaw.json"
+hash = "b8e3d1483c82eec51ed9325128a406019606a6cad9daee132f6474e8442ebcce"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/gauntlet.json"
+hash = "404ada29a0cd057659c9cd08eb8665c951521575276572e3ca5e0300f0867b33"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/gomoria.json"
+hash = "322b50af447a8d1f33ec8cc562191d9d877ddf3c220a8e38238703ef87a46049"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/hydra.json"
+hash = "33f69cc78604f6db5ecb9a16683df23138fa93e79e62b5e2805f3f8fc2f19102"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ice_dragon.json"
+hash = "c4fec0387e8261fa3f444888ebe8bdf4bb586bd3e9a08fa14e0b3a16c162db27"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ignis.json"
+hash = "679b1eae5bf4129375e5ca40ebe96680efca5d309c1b656790e79e93c6c9c89c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/invoker.json"
+hash = "25f4ae13f47bb5a5d328d30ddbdc0d7f28e746d33c64ccbb3c6180c530f99fc7"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/knight_phantom.json"
+hash = "dc37e8f7fa6ff757f3e721541c720212dc91d4d749fb12418e560e9c37bb0c30"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/lava_eater.json"
+hash = "46e134aa4519fcb365f7bd10434715159c24e0e9dfc688726819b1586cf4d19b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/lich.json"
+hash = "475d7142d5726593fdae079453f6c49c868b961119e550aa1036e104131e51bc"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/lightning_dragon.json"
+hash = "b2060b21e05afdc7e09f7d66e75b62113d33cc4c50deb254cb62023312ffe0e1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/lord_pumpkinhead.json"
+hash = "8a2b889ca7358a93a65badecd60b9449d24746d3f4378b24563719638802278e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/lord_the_headless.json"
+hash = "450357aee7de67bae19b29f415c93944747cc2741c98a61fb7597dd311f9de38"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/lunar_monstrosity.json"
+hash = "e4e019b6d55ee1aae7dffabc2a13e261e3540b6aaa451d8cf68043a74b149e03"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/maledictus.json"
+hash = "12b23ba5d65b17bfb4544d253de8e4111a1cd9e966a286f76da889cb8a761199"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/maze_mother.json"
+hash = "5c8b85dc58c66bf5c2da7a9d6772f8dc675051ae90ccaee88ab51fdd835300e2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/minoshroom.json"
+hash = "096066b11830bcd0253e83ba1e0ae2ec68696a7db872fee1e7130315d0ab679d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/morphegor.json"
+hash = "0707805c0ea279acc35c568b0127bf992ff40062c19a7403e369226d9ee219d5"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/naga.json"
+hash = "83bc750bb59bc6cface6cbd07834204e08e08acdfa7997795708eee40d262857"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/netherite_monstrosity.json"
+hash = "734d853faff6b570b14698cbad5cefa514c0a3ab73249e9ecc62cd719efcb84b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/obsidilith.json"
+hash = "57b30ad75b5e16f09437988738d29ed6768439c4ba55562507336ef8c154b50c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/overgrown_colossus.json"
+hash = "5d9ff922c74cdf3b9bb768de29e7adc39872d272eaf14224a69a6f9f6725ea45"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/posessed_paladin.json"
+hash = "38d9d68fa501ae0609197475cfc86b05d7f2fabbd2a2692a6c74914aa429dd43"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ruler_of_the_land.json"
+hash = "607618f5e458f287cdef0d75be37e93522c54c6fa189a22e5358c7dad6d86c2c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/sculptor.json"
+hash = "795907c731ddda4bf2278b6312eca71a0cee478f0314de67fb5026d64acbac24"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/scylla.json"
+hash = "33903b55ed64e140ff5d6b280a567aa01cedaaadd8a064766cb4d81e83ae2971"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/slider.json"
+hash = "62b07becb708b49672f8d39b76f5a77aa6ce9a1e0b2d1a64c20af20396824dbd"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/snow_queen.json"
+hash = "a43693cacb1d298cdd7b0bdb618e53fd99db5bdca8b268a51be3653bcf77c7a6"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/starlight_golem.json"
+hash = "2636f09f51091e31d5f9ada4988a8eb970997a4cee2b53b64e2594f1e797e0b3"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/sun_spirit.json"
+hash = "9d94c31a2fd5cf3d25c8e7c401884f3d0f999df73a36c4d623178d2a962d3293"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/the_gatekeeper.json"
+hash = "dbbc722d0bae9e683201891011f961f5e9dbb2f8ad42fc6e7fddffbf840ef85a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/the_harbinger.json"
+hash = "5b10828ac9994c09644c1a903d7fc876d5f109e341a697d0c7629ba2b8cdf995"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/the_hollow_man.json"
+hash = "428ada8f931cef7b786b54587d98136ea3a3485179be2f354235aea5277ab9e3"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/the_leviathan.json"
+hash = "6508fccf1cce1be5d140b7afac4439bec60ca86bbd7c5ff9dc9ccef4a21758bc"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/the_obliterator.json"
+hash = "daf2275c7f0025116483cec8d313c6586591c06181d00dd395a7df5295dc4ebc"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/twilight_lich.json"
+hash = "3875061a12af9653a444454998bf83cb1ce204a0dec268ae32c94601374223e0"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/umvuthi.json"
+hash = "07a6bb63a44c3dea8aed2adde9312a6b5f8d7015712e45fa3b709bbdb85e4e95"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/ur_ghast.json"
+hash = "d7924ed153f02891e3b5e19361ef56fbf3790f26c8fb4ce824a5fc8c2dcc74bf"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/valamon.json"
+hash = "723707642d65311140c2d3888a319446b00df4ccc6b7429abd05d7c157c76996"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/valkyrie_queen.json"
+hash = "b61ca4226bd472d3a363f6195fc16f44f18d44c0f7a60b776ed684ec1d140b87"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/void_blossom.json"
+hash = "67d86e86798d691d317613957a22519ffe4f4e838101c7352173374df07507f6"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/warden.json"
+hash = "60a75159be3f8edc881b037ad321b8512ad2e9d558992b60cfbc1cb184d9905a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/wither.json"
+hash = "9dc23a97136b2491fff748f1f70e3b4ee5427a3c32a6d2c58d281db3ecb74836"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/gems/boss/withered_abomination.json"
+hash = "8be0a0fc7c56c8883d7096532f12f96cffa02691ce47b0653b3bdd514e08330d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/loot_table/blocks/awakened_spike.json"
+hash = "1f8b61dd4848b0cb0ba223698ee15716a009e34a61b4707b5bc89c63fc4734f6"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/loot_table/blocks/chaotic_spike.json"
+hash = "24a424941749daf715f56b96f1bc22c17267c53a9f6d9c63f5080ad8a056edb2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/loot_table/blocks/draconium_spike.json"
+hash = "e38b67467f1e1dc71657f3d7c6088a400a263ec496474d9de02c24f4e033d096"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/loot_table/hyper/artifact.json"
+hash = "c37ec3028581a666d8fdae2fb5bb4b31aaa6d07528da774de51b00327116bb96"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/loot_table/hyper/esoteric.json"
+hash = "23a306b17ae4aa445bc7a7d4ae0086e2f85940e9065bb89fd077568dbbfdb563"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/loot_table/hyper/heirloom.json"
+hash = "23ba1b4dacaca91392992eefc433496dbdd78540ab969d93f7600b90d5b6b93f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/nuclear_radiation/armor_protection/chaotic_chestpiece.json"
+hash = "41ad163c0a86d8b92c5316b2c718cd777192d10d63371b80247e2b2da7c1ab7f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/nuclear_radiation/armor_protection/draconic_chestpiece.json"
+hash = "cc1b2c4bbdecae04609e79da0da2036d84c367c09512bde868d38961b3a0f433"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/nuclear_radiation/armor_protection/mekasuit_bodyarmor.json"
+hash = "288ccb13d132160ebd5019b6a5564b455b9f14acfe2c71b23dbd8e17edf3658e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/nuclear_radiation/armor_protection/mekasuit_boots.json"
+hash = "44f647b0ec21fbe6d6f60dac76da93478112817f42b4e9b844040d78396ee3a5"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/nuclear_radiation/armor_protection/mekasuit_helmet.json"
+hash = "97f7c19d0b67bd0bca541204883b4f74a37c99aed342b90f0e89ca2fd7466dda"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/nuclear_radiation/armor_protection/mekasuit_pants.json"
+hash = "69bdc3c22dc339c49b2b742e15c8ee26761a023926b968cca5f509d747fc58e9"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/nuclear_radiation/armor_protection/wyvern_chestpiece.json"
+hash = "546d4fec64286d03c25400104ae9b335cf99baa4f81422097be56ecd433f394e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/rarities/artifact.json"
+hash = "a467ceee0de3a27c8b075778ef38813253ce0542347eef5063b553a7ba105aa6"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/rarities/esoteric.json"
+hash = "329ac3bac7f66eedfca7992e3058857cd7ad6261fb3ce467e18382ed75c8816b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/rarities/heirloom.json"
+hash = "2d8f43eee8cb3bc9602ea766e1811f799aef496d1c968fd9ff6356b4a7ee9ba1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/artifact_reforging_table.json"
+hash = "23028c397651ecbfbc03020aa8a15431801b50ce94e1ac365646b2df26854df1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/awakened_spike.json"
+hash = "7531becac8d0464290f8e33c442d3be5114236c421a0238adead8f84b5b3bebb"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/alpha_yeti.json"
+hash = "2d8414b6f0574aa1cadef8806c382746c1989603e481f985da24a90e58cbaa0f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ancient_guardian.json"
+hash = "bf8ba4b9bef6f3cbd55211a1106aef5a66729aa7430a6c86757920f101d106f4"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ancient_remnant.json"
+hash = "55aec8766417f1f33781bcf2ee235098d40d55a2682ced7839057b675892c8a4"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/annihilation_pursuer.json"
+hash = "f75f161fd1a5a89d3444f21eab8f6dc8880f652d52a409670c1c8fa439eefc7a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/baal.json"
+hash = "69bf0c2e8b3c4fccd2fee352701b656b8939f7b01c86dfb03a7f909fa4e2204a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/captain_cornelia.json"
+hash = "8f94bda2fa5dd253c54acd4be3652f113697d04cea5bba90ca2e1140b2fce206"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/cloud_golem.json"
+hash = "1dac1fadcbc340fa3ec53d4cdf64e0bc6e26f99819f5c136fdb0a1aca63c2047"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/draconic_guardian.json"
+hash = "e71499aa93bbe918d5bfc4f2f2c19b073964887dac20a428b6c1e54bc84b10b1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/eldritch_golem.json"
+hash = "a3994baf5c1a246a86f04f1de335d95f7f41c86e42f7d0509f92e4a11d1ac06c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/eldritch_hierophant.json"
+hash = "2a968bd7557795d5dface5152c9dec82abd2a0ddb9fe2d589ad435e107581ee5"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/eldritch_warden.json"
+hash = "96cb6d360343e7def5a6a1b762201e44e03cc6e5fee3d7249b076a36838d6e98"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ender_dragon.json"
+hash = "0dd29cb9c98879ea057acb53e67df839b56f70c58ed9d080ff0319738bc6e0c0"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ender_guardian.json"
+hash = "6100e1541fb9a2d834dbb3f7d2842307da2661db39afeb421bdb145d7edfbf22"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/endersent.json"
+hash = "b742e646bf21b6029ccba182444c4b30c5289b364784af2e08b1a7b820f3dd8d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/feral_ghoul_boss.json"
+hash = "31abc08c8fa276a72a0e4f0e5521eb0f3dc3971a58e06407437cf350b2198877"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ferrous_wroughtnaut.json"
+hash = "13ac8009585115533c3d10e743141b2ed9bfcdcd0f5f81a06f68ab0c9b1e0beb"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/fire_dragon.json"
+hash = "6eaa887bfae8ef1b4a3d3c546a57d15a26efc3be437d81b1b836b9ff850359e7"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/frostbitten_golem.json"
+hash = "fb98b05fa294d1ff59595ff901f5558a60150765d45e82823aa61189d35a7efa"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/frostmaw.json"
+hash = "524634df4f393561cb575a269afc063bcf47d75ac191c91f94faef43c71306fb"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/gaia_guardian.json"
+hash = "6d482db0c414322ef99cd434178f6ef295985805b100c3ad67908d3ac43fc1fb"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/gargamaw.json"
+hash = "5c4b78d624953e573d848faa5d838263596a3c7aab4b401441d942ea38a408e2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/gauntlet.json"
+hash = "d2363049395603692317e8a0a05cbf419a35798fb3881ca0b62b246995de7d4e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/gomoria.json"
+hash = "185a235821c8dd23cda253924f53fe03d32660793a015a0c5d624505dc5b0905"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/hydra.json"
+hash = "64048d4167b4e4232a1e59115accadd812c9ddb63b0a87e5d32066201c48e431"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ice_dragon.json"
+hash = "7fd4ef9cc0fe07723b26ab81d759ca71c099fa15245f2320098be81fbfa98c91"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ignis.json"
+hash = "b9102d5f8fcb555fed8a0e412b44035cf1d5e4d595081c805cce2a930a936214"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/invoker.json"
+hash = "79d99adffad14028db5c01e793b6cd7450cac7fb3d786b390ad7366ee5314064"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/knight_phantom.json"
+hash = "54ce0e62277aa40afa19707008bfb780e6e4d5c0d87096245245b79202577599"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/lava_eater.json"
+hash = "6332584f4d589489da0fbbd98915c1b8258b72af444ce37ae6ca5d5bbab28719"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/lich.json"
+hash = "76c11acda3341e9eb74062bf19f9a25884f444adc8e5b94e099351c32b4a7601"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/lightning_dragon.json"
+hash = "7056bd339f9c1d7d4696efb5c3289280a7e87dda49ca74b3ae241daa73be0a4d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/lord_pumpkinhead.json"
+hash = "026a137822e24c63c5a0832d77df0269961c9eecc979aae7566f8e649fe6ad8e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/lord_the_headless.json"
+hash = "dd8493dcbcfb7a19317c0d5384c76d92b0bce96745608e6ebaa780c7dd967489"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/lunar_monstrosity.json"
+hash = "9417b1094ff21223767b8197be29c91d4e7969b669cf1fbf41091d2cc7680ea2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/maledictus.json"
+hash = "4657011bfd397d0528f8fe19320bc8342b10c0fc6b3835c95c9e94fcd606a21d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/maze_mother.json"
+hash = "0c139fd8fea33f3704294bde1072fce472875f9e5a818bbb619ede787604841b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/minoshroom.json"
+hash = "39f55134e0007228b1399da2d31c9428a6b1900befad8070ec694740ab1773f6"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/morphegor.json"
+hash = "5634a7678863460f49efda888e9d3ef712c077ba0c96ddd7b67ce29e514720ba"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/naga.json"
+hash = "5d40892250cd65ec6eb45f84c1688ec8e5557aba528f1f800b7148e43d03285d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/netherite_monstrosity.json"
+hash = "f37dcaf7f785ad518559b47f3aa39fa6d5ddc01fa524811ccaf638f30db68ec8"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/obsidilith.json"
+hash = "6e2d3ef8ac0383b9d3bef602ce78f088a85d00edef37be053f5a121eae3188b4"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/overgrown_colossus.json"
+hash = "fc288bafe614e610222367e10017b0dc6bbd591c6b6baffea654d62c9f78a6ac"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/posessed_paladin.json"
+hash = "8839ff0f2adb400e573f8ce368939b97d696c390977247b024356410f44ede6e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ruler_of_the_land.json"
+hash = "b0b3bce3eb1afb64c98e88d7f9df378c46a0d41eb49c9e5201ca31b3fe7b8240"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/sculptor.json"
+hash = "b76a2c14dc13e5857218ab7f0996ec0a770e84e48c514d3bf7b3e5f653e549a1"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/scylla.json"
+hash = "868dc27621799a6e230527f8d22b56e68b83344b42c99082030e899eecc7ec1a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/slider.json"
+hash = "3bc63e094276b91652f2617f2d1cae3893fcb3764e45fdcf80a23f34a2dcbd6b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/snow_queen.json"
+hash = "10a5df10fdb357f339070c937f963b12f9a290d52d35d49fd0697d51f8136322"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/starlight_golem.json"
+hash = "118d60a8acc9d1cec676e1131f332f703939ff633d57d4122628620e6718b0f2"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/sun_spirit.json"
+hash = "02a45c02291a5da2a110b0ef1f6afeccd4c9f45f47e9547500e08d948634c51d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/the_gatekeeper.json"
+hash = "99b5757c0e267b7f6dc85911f30fcf0c5f56ccef0505321b07ec9601693cc30d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/the_harbinger.json"
+hash = "522285682df5e9d92879a60d8fd844e2ea30c36c820f5e2247e1510b3f0349d0"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/the_hollow_man.json"
+hash = "96cc1c0e5bf33f0cc9e9758421d347f8a3e1bcf1356a01b036671edb43a4b23a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/the_leviathan.json"
+hash = "3ac67d53ffa42358211f26dc85da5fd6927329600d0b674ffabee7563aab9e1c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/the_obliterator.json"
+hash = "b126c8d5993d0f33cf22e3aacfe665cbbfbfe826c98c9c4d34296b72467919c0"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/twilight_lich.json"
+hash = "360066ff17d7dd7f5a1bfe8371108fdce8caeadfaca1c3910e7c93360705839c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/umvuthi.json"
+hash = "88ce8322606f0d70c5a61ed477ff4e7c5299ff408428652778210a3b976b1f64"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/ur_ghast.json"
+hash = "2c925d29efe0ad389ce57da645413711de891c596b3b21e126f47d42a5832704"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/valamon.json"
+hash = "5359ee3ab6e269195bc3e215e45fc841082b1bab343f28e49259caa1cea26472"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/valkyrie_queen.json"
+hash = "8123b75789e94cade6d781e67e5cfa2bcbe28e2cb596f23f4f90fa3cf39667b9"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/void_blossom.json"
+hash = "63bb47c71874260679b04eebf4f215d9ccb6499ef1b772126e5ccd110d05fa8a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/warden.json"
+hash = "673aad59827f7cfbe2e54ec8023e613845b1194e1566f2fc826fe66096da6cd9"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/wither.json"
+hash = "9bcc244e78b2653743780f079cf8f7d9218f94ccf5c544cddeb16605b4f6cae0"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/boss_gems/withered_abomination.json"
+hash = "a253fabbfa4720b76e2e8444b4ddd4d822f293d565942d146af02411453ab5f4"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/chaotic_spike.json"
+hash = "4fb95e4746cd8d2b4f7fb366f9de4fa732d6298bdaa4bffff20adb4b046410c9"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/draconium_spike.json"
+hash = "54dded849f6d81c5b5ebe55d7ec16fc081cafff4da89d86b97f754984c797765"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/esoteric_material_from_heirloom.json"
+hash = "b417a6a1f3067294081c3e27707bf1229a7af73f1ee5a5d7bffe05d548f8229e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/esoteric_reforging_table.json"
+hash = "abfd6a860c3c36d430e5486fbbbade44472ecea5fd193b70c7cea1e9b20b37fe"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/gem_ascension.json"
+hash = "9e8cfd9a564128db2bf0b2c5b3268f4ca182f6dc0ea94227c9417bd87ebcd69d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/heirloom_material_from_artifact.json"
+hash = "d06e2356b33c2a3778b472fd2ea1a583ff553721bbba384f8ddc07c3ee13a3da"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/heirloom_reforging_table.json"
+hash = "cd4282a66bbe452ef5d42c1aeab3d32548c2e59d326f35b36b2943c431138ceb"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/reforging/artifact.json"
+hash = "988e70faf072aa1a830160c4d8a5e5f32dd6be603953b0887c35cf33d3f20752"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/reforging/artifact_table_ancient.json"
+hash = "97fe5ba2beb95cb96144c1407d8283b1648b98506fd1432c908019542f86fc30"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/reforging/esoteric.json"
+hash = "155302e66664b59e63a3b9ff73df625127a6be59e90122bdb24099ce59593d4a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/reforging/esoteric_table_heirloom.json"
+hash = "bc9e419d403f3752f991cf7a5d696346a007836fd5595791476a832f54865573"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/reforging/heirloom.json"
+hash = "413e31438454cb566768f548d6be6a767ca769e6bf3b9a7606084b3ee8a0fbc9"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/reforging/heirloom_table_artifact.json"
+hash = "b9ee4862d4389237ace35dbf08c8aa232ea4e54d99cdb748a494421d38f5473a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/salvaging/artifact.json"
+hash = "6607e1ebc840e25027abb5297983f4c637a65f81bb7f1560ab83d33fcbfec910"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/salvaging/esoteric.json"
+hash = "de71b7879970ddfdefd38e9d8ff5df31438500931d1766407c701d20e33a1c9c"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/salvaging/heirloom.json"
+hash = "24f39ea7e4df518edd676e264a5f338f35ac1a741218737cafc6d672e54cd7fc"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/recipe/sigil_of_awakening.json"
+hash = "ae4c658a278869c88af91b0ad9109419b15bd441da79842fe14526659e10c6d1"
+
+[[files]]
 file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_2.json"
 hash = "83cdd4841cf2131ce36f49cc54083479aaf90b94527da0271dfc383a439c5a86"
 
@@ -19473,6 +21925,14 @@ file = "kubejs/data/minecraft/recipe/mixing/cei_rare_ink_recipe.json"
 hash = "5e426bfdcbbf6b7b3513794cc22028e5ce2c6d673d0b547192d1fe57ee9c2f9b"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/block/mineable/pickaxe.json"
+hash = "4aa0d97479b8e399030b26431e2c20245852ceaf52e6a1f95423d814a37470a7"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/needs_diamond_tool.json"
+hash = "4aa0d97479b8e399030b26431e2c20245852ceaf52e6a1f95423d814a37470a7"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
 hash = "2a61764f2e76238e1353aa2c4b2dfda51dcd254cebc71c5d37b934f643447e7d"
 
@@ -19519,6 +21979,22 @@ hash = "06775e129e7c7695f605acd3d31cb74dca3a92542d270459f7ee2efadcc1228c"
 [[files]]
 file = "kubejs/data/minecraft/tags/entity_type/undead.json"
 hash = "7377050c457be7209734bcde6f9b3d95c94d78da94598369fbd05c9df4b2c1e2"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/enchantable/fire_aspect.json"
+hash = "9e8baf529cf1a773bae411928e22373e92eeebbc4cb8cc6267c49ec4298524d7"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/enchantable/sharp_weapon.json"
+hash = "9e8baf529cf1a773bae411928e22373e92eeebbc4cb8cc6267c49ec4298524d7"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/enchantable/sword.json"
+hash = "9e8baf529cf1a773bae411928e22373e92eeebbc4cb8cc6267c49ec4298524d7"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/enchantable/weapon.json"
+hash = "9e8baf529cf1a773bae411928e22373e92eeebbc4cb8cc6267c49ec4298524d7"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/worldgen/biome/is_overworld.json"
@@ -36918,7 +39394,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/mob_scaling.js"
-hash = "c01a889bb08556934eded271aaf1ca2b07d466170d0193176dd6e614baee8ce0"
+hash = "96a2577eb022991ed93222bf8a1f296b5136d7b0184b266fcfdfc8ccf72f65b1"
 
 [[files]]
 file = "kubejs/server_scripts/perf_log.js"
@@ -36966,7 +39442,7 @@ hash = "3fcfe71ce82a9e7a2c6dd81f56034bc8b4c922bfa588d26febd60bf7448931d4"
 
 [[files]]
 file = "kubejs/server_scripts/world_tier_unlocks.js"
-hash = "6703da9b34e678ef74806788bad230f947ddb311a395f2ab7b85a881c8c7390b"
+hash = "1eda72235ff3a6376bdd1b882458bdbf7e14f0184b459daa43cac7ec32edfd0f"
 
 [[files]]
 file = "kubejs/startup_scripts/apotheosis_guns.js"
@@ -37131,11 +39607,6 @@ metafile = true
 [[files]]
 file = "mods/antos.pw.toml"
 hash = "de9d29d406809f38d9a56be5c2a9add0322ac70a56bcb5bf10d13336cdf73d8c"
-metafile = true
-
-[[files]]
-file = "mods/ao-apotheotic-port-prototype.pw.toml"
-hash = "f700022a8029e8f13b840e5b15e585b22e5ca05371d9f01e0c5eb5521ebedf1b"
 metafile = true
 
 [[files]]
@@ -38505,7 +40976,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "b0bfd8075267e34bf63314fc2bf4d4747e54d7e89a6392e8ffcda3be8b2d1cfb"
+hash = "c285c02b3f47c073df3db801d81f84ee44eae4a65f149c41b7de5fc96096ffe5"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

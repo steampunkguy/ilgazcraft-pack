@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "entity": "iceandfire:troll",
+  "variants": [],
+  "name_color": "#7A7A6A",
+  "display": {
+    "scale": 0.7
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.iceandfire.troll",
+  "fabricator_drops": [
+    {
+      "id": "iceandfire:troll_leather_forest",
+      "count": 1
+    },
+    {
+      "id": "iceandfire:troll_leather_frost",
+      "count": 1
+    },
+    {
+      "id": "iceandfire:troll_leather_mountain",
+      "count": 1
+    },
+    {
+      "id": "iceandfire:troll_tusk",
+      "count": 1
+    }
+  ]
+}

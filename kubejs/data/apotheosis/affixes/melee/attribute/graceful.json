@@ -1,0 +1,51 @@
+{
+  "type": "apotheosis:attribute",
+  "attribute": "minecraft:generic.attack_speed",
+  "categories": [
+    "apotheosis:melee_weapon",
+    "apotheosis:trident"
+  ],
+  "definition": {
+    "affix_type": "stat",
+    "exclusive_set": [],
+    "weights": {
+      "quality": 0.1,
+      "weight": 25
+    }
+  },
+  "operation": "add_multiplied_total",
+  "values": {
+    "apotheosis:common": {
+      "min": 0.15,
+      "max": 0.25
+    },
+    "apotheosis:uncommon": {
+      "min": 0.2,
+      "max": 0.3
+    },
+    "apotheosis:rare": {
+      "min": 0.2,
+      "max": 0.35
+    },
+    "apotheosis:epic": {
+      "min": 0.25,
+      "max": 0.5
+    },
+    "apotheosis:mythic": {
+      "min": 0.4,
+      "max": 0.85
+    },
+    "lidgazcraft:artifact": {
+      "min": 0.65,
+      "max": 1.3812
+    },
+    "lidgazcraft:heirloom": {
+      "min": 0.78,
+      "max": 1.6575
+    },
+    "lidgazcraft:esoteric": {
+      "min": 1.04,
+      "max": 2.21
+    }
+  }
+}

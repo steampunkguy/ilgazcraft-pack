@@ -7,15 +7,27 @@
 
 var WTU_TIERS = [['frontier', 2], ['ascent', 4], ['summit', 5], ['pinnacle', 7]]
 
+// Skipping tiers (NamelessIllega1, 2026-12-16: "if you skip tiers in the quests, the world tiers stay bugged ... you get
+// stuck at the one you were at"): Path quests give one tier stage each, so a skipped quest left a gap (tier_5 without
+// tier_4) and the exact-stage check below never unlocked the tiers after it. Now the highest stage held fills in every
+// stage under it, a world tier unlocks for any stage at or above its own, and the grant is repeated every check (a
+// no-op once done), so a grant that failed once can't leave the flag set and the tier locked for good.
+function wtuHighest(player) {
+  for (var t = 9; t >= 2; t--) if (player.stages.has('tier_' + t)) return t
+  return 1
+}
+
 function wtuCheck(player, server) {
   var id
   try { id = String(player.getStringUuid()) } catch (e) { id = String(player.getStringUUID()) }   // KubeJS renames it
+  var top = wtuHighest(player)
+  for (var t = 2; t < top; t++) if (!player.stages.has('tier_' + t)) player.stages.add('tier_' + t)
   for (var i = 0; i < WTU_TIERS.length; i++) {
     var name = WTU_TIERS[i][0], tier = WTU_TIERS[i][1]
+    if (top < tier) break
+    server.runCommandSilent('advancement grant ' + id + ' only apotheosis:progression/' + name)
     var flag = 'packtweaks_world_tier_' + name
     if (player.persistentData.getBoolean(flag)) continue
-    if (!player.stages.has('tier_' + tier)) continue
-    server.runCommandSilent('advancement grant ' + id + ' only apotheosis:progression/' + name)
     player.persistentData.putBoolean(flag, true)
     player.tell(Text.gold('World tier ' + name.charAt(0).toUpperCase() + name.substring(1) + ' unlocked. Press Ctrl+T to switch to it, if you want it harder (better loot).'))
   }

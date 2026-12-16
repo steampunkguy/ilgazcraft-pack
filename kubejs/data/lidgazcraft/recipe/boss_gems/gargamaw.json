@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "macabre"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "lidgazcraft:artifact_material"
+    },
+    "H": {
+      "item": "lidgazcraft:heirloom_material"
+    },
+    "S": {
+      "item": "lidgazcraft:sigil_of_awakening"
+    },
+    "T": {
+      "type": "neoforge:components",
+      "items": "lidgazcraft:boss_trophy",
+      "components": {
+        "lidgazcraft:boss": "macabre:gargamaw"
+      }
+    }
+  },
+  "pattern": [
+    "ASA",
+    "HTH",
+    "AHA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "apotheosis:gem",
+    "components": {
+      "apotheosis:gem": "lidgazcraft:boss/gargamaw",
+      "apotheosis:purity": "perfect"
+    }
+  }
+}

@@ -2683,6 +2683,50 @@
 	quest.426DE39662459C3A.quest_desc: ["&6Tier 5&r: Crafted."]
 	quest.07A68EB476187CB2.quest_desc: ["&6Tier 5&r: Crafted."]
 	chapter.606FF61F44A11D80.title: "Storage"
+	chapter.09EB4123E0C0ADEF.title: "Bragging Rights"
+	chapter.09EB4123E0C0ADEF.chapter_subtitle: ["Optional end goals, after the Ultimate Table"]
+	quest.2D7C8BFB141BC3C8.title: "Bragging Rights"
+	quest.2D7C8BFB141BC3C8.quest_subtitle: "You beat the pack. Now show off."
+	quest.2D7C8BFB141BC3C8.quest_desc: ["You made the Ultimate Table. The pack is done.", "", "Everything in this chapter is optional and hard on purpose: the strongest gear, the worst bosses, the endless Mythic Gateways. None of it unlocks anything. It is just for showing off."]
+	quest.0C994F5B6A191AA0.title: "Mythic I"
+	quest.0C994F5B6A191AA0.quest_subtitle: "Hold wave 10 of Mythic Gateway I"
+	quest.0C994F5B6A191AA0.quest_desc: ["Mythic Gateways are endless boss waves. Every wave brings the bosses back stronger, and another boss joins after waves 3, 6 and 10.", "", "Gateway I is Tier 3 bosses: the Ferrous Wroughtnaut, the Frostbitten Golem, Frostmaw and Lord Pumpkinhead. Its pearl takes a Wroughtnaut trophy.", "", "Clear wave 10 for the &6Mythic Sigil I&r. Three lives for the whole team."]
+	quest.1A29275C45063676.title: "Mythic II"
+	quest.1A29275C45063676.quest_subtitle: "Hold wave 10 of Mythic Gateway II"
+	quest.1A29275C45063676.quest_desc: ["Tier 5 bosses: the Overgrown Colossus, the Cloud Golem, the Yeti and the Lava Eater. Its pearl takes an Overgrown Colossus trophy."]
+	quest.768EBCCF79742801.title: "Mythic III"
+	quest.768EBCCF79742801.quest_subtitle: "Hold wave 10 of Mythic Gateway III"
+	quest.768EBCCF79742801.quest_desc: ["Tier 7 bosses: Ignis, the Netherite Monstrosity, the Possessed Paladin and the Withered Abomination. Its pearl takes an Ignis trophy."]
+	quest.775D3F51C300FDEA.title: "Cataclysm cleared"
+	quest.775D3F51C300FDEA.quest_subtitle: "Beat every late Cataclysm boss"
+	quest.775D3F51C300FDEA.quest_desc: ["The Harbinger, the Leviathan, the Ancient Remnant and Maledictus."]
+	quest.028791105C1E0437.title: "The worst of them"
+	quest.028791105C1E0437.quest_subtitle: "Beat the hardest bosses in the pack"
+	quest.028791105C1E0437.quest_desc: ["The Chaos Guardian, the Obliterator, the Annihilation Pursuer, the Ruler of the Land and Baal."]
+	quest.4698DC3F76C47E57.title: "Trophy hall"
+	quest.4698DC3F76C47E57.quest_subtitle: "Hold 30 boss trophies"
+	quest.4698DC3F76C47E57.quest_desc: ["Every boss drops a trophy. Any 30 count, duplicates too, so a gateway farm works. Twilight Forest trophies are their own item and don't count."]
+	quest.1A532EB17EC252D0.title: "Chaotic arsenal"
+	quest.1A532EB17EC252D0.quest_subtitle: "Chaotic chestpiece, sword and pickaxe"
+	quest.1A532EB17EC252D0.quest_desc: ["Draconic Evolution's top gear, from Chaos Guardian shards."]
+	quest.3180F16A02862864.title: "Cursium"
+	quest.3180F16A02862864.quest_subtitle: "A full cursium set"
+	quest.3180F16A02862864.quest_desc: ["Cataclysm's top armour, from Maledictus."]
+	quest.17C49142FE34A6F9.title: "Contained star"
+	quest.17C49142FE34A6F9.quest_subtitle: "A Draconic reactor core"
+	quest.17C49142FE34A6F9.quest_desc: ["Build it. Running it without blowing up the base is on you."]
+	quest.3E760DACB15B48E0.title: "Fireite"
+	quest.3E760DACB15B48E0.quest_subtitle: "A block of fireite"
+	quest.3E760DACB15B48E0.quest_desc: ["ElementalCraft's last material, nine ingots of it."]
+	quest.4EF2F95CE4E9C247.title: "Ultimate automation"
+	quest.4EF2F95CE4E9C247.quest_subtitle: "An Ultimate Auto Table"
+	quest.4EF2F95CE4E9C247.quest_desc: ["The capstone table, but it crafts by itself."]
+	quest.03BC77505AA88BB0.title: "Dragon's hoard"
+	quest.03BC77505AA88BB0.quest_subtitle: "Hold 2 netherite coins"
+	quest.03BC77505AA88BB0.quest_desc: ["Two of Lightman's Currency's biggest coin, in your inventory (not the wallet or the bank). Coins come from quests, chests and trading with other players."]
+	quest.51A653FC80C6EA55.title: "Bragging rights"
+	quest.51A653FC80C6EA55.quest_subtitle: "Everything above"
+	quest.51A653FC80C6EA55.quest_desc: ["You did all of it. Tell everyone."]
 	chapter_group.202B2D1AB2A6772E.title: "Tech: Create and Engineering"
 	chapter.7979EC665A9ACC09.title: "Create"
 	chapter.7979EC665A9ACC09.chapter_subtitle: ["Tiers 0-2: rotation, processing, fluids, brass, trains"]
@@ -6510,7 +6554,7 @@
 	quest.4A21003F8AFCAA38.quest_desc: ["&cThis pack's recipe:&r the &eWings&r ability for a Tinkers chestplate takes an elytra, &eGolden Thread&r (Witchery) and &eHallowed Gold&r (Malum), and 2 ability slots.", "", "Golden thread and hallowed gold are &6Tier 4 materials&r, so this is a Tier 4 gate."]
 	quest.4A21003F8AFCAA38.quest_subtitle: "Tier 4 gate"
 	chapter.1BB7361FA571472A.title: "Apotheosis"
-	chapter.1BB7361FA571472A.chapter_subtitle: ["Tiers 0-5: affix loot, gems, world tiers, reforging"]
+	chapter.1BB7361FA571472A.chapter_subtitle: ["Tiers 0-8: affix loot, gems, world tiers, reforging, Artifact to Esoteric"]
 	image.31FAADBCE1C4C19F.title: "&l&fAffix Loot and Gems"
 	image.76A788C721645790.title: "&7Tiers 0-1"
 	image.5E65ACDCB1407402.title: "&l&fSalvaging"
@@ -6521,6 +6565,8 @@
 	image.05301FD442B1B8BC.title: "&7World Tiers 4-5"
 	image.3EFD9F6834E907BB.title: "&l&fAugmenting"
 	image.6B64F585F743D0F4.title: "&7Tier 5"
+	image.407CA435C4FA9F75.title: "&l&fBeyond Mythic"
+	image.6588AAC6D465689F.title: "&7Tiers 6-8"
 	image.368C384FDECBEAB9.title: "&l&fTiered Gateways"
 	image.4BDF89ACCB84CBA0.title: "&7Optional"
 	image.458C03D3251569FC.title: "&l&fSpawner Runes"
@@ -6529,7 +6575,7 @@
 	image.73C7F4FB88EC6EC0.title: "&7Optional"
 	image.0364237FA8B23B29.title: "&lApotheosis"
 	quest.26F5253CA8592C38.title: "About Apotheosis"
-	quest.26F5253CA8592C38.quest_desc: ["Apotheosis turns gear into loot: &eaffix items&r with a rarity and random bonuses, &egems&r to socket into them, and five &6World Tiers&r that make the world harder and the loot better.", "", "Left to right: your first affix item and gems, salvaging and rarity materials (&6Tier 2&r), reforging and gem cutting (&6Tier 3&r), the high world tiers, and the Augmenting Table (&6Tier 5&r).", "", "Underneath: Apotheosis's tiered gateways, spawner runes (Apothic Spawners), and a few extras.", "", "Press &eCTRL+T&r to open the World Tier screen. Enchanting (the Apothic enchanting table, shelves and infusion) has its own chapter."]
+	quest.26F5253CA8592C38.quest_desc: ["Apotheosis turns gear into loot: &eaffix items&r with a rarity and random bonuses, &egems&r to socket into them, and five &6World Tiers&r that make the world harder and the loot better.", "", "Left to right: your first affix item and gems, salvaging and rarity materials (&6Tier 2&r), reforging and gem cutting (&6Tier 3&r), the high world tiers, the Augmenting Table (&6Tier 5&r), and past Mythic: &6Artifact&r, &cHeirloom&r and &5Esoteric&r gear from hyper bosses (&6Tiers 6-8&r).", "", "Underneath: Apotheosis's tiered gateways, spawner runes (Apothic Spawners), and a few extras.", "", "Press &eCTRL+T&r to open the World Tier screen. Enchanting (the Apothic enchanting table, shelves and infusion) has its own chapter."]
 	quest.7F730EC772060B95.title: "Your First Affix Item"
 	quest.7F730EC772060B95.quest_desc: ["Monsters, chests and traders sometimes give &eaffix items&r: gear with a rarity and extra bonuses. Rarities run &7Common&r, &aUncommon&r, &9Rare&r, &5Epic&r, &6Mythic&r: higher always means stronger.", "Open the World Tier screen (&eCTRL+T&r) once: until a tier has been activated, affix items show as Unidentified. Finishing its tutorial activates &6Haven&r."]
 	quest.6D3EC022AA93CB05.title: "Apothic Gems"
@@ -6585,6 +6631,28 @@
 	quest.7E80A834B68B0CEC.quest_desc: ["Pick one affix of an item and either &eupgrade&r it (stronger) or &ereroll&r it into another of the same type, leaving the rest alone. Both cost sigils and a lot of levels.", "Worth it on Mythic items, maybe on Epic ones."]
 	quest.7AE1D6CAC9A00221.title: "Sigil of Malice"
 	quest.7AE1D6CAC9A00221.quest_desc: ["No recipe: Invaders drop it. It overcharges one affix and resets another. The Pinnacle gateway and the Mountaineer's spawner rune also use it."]
+	quest.77328965E2D0A627.title: "Hyper Bosses"
+	quest.77328965E2D0A627.quest_desc: ["From &6Tier 6&r on, real bosses can return as &cHyper Invaders&r: Artifact (Tier 6), Heirloom (Tier 7) and Esoteric (Tier 8) versions with thousands of extra health, far more damage and heavy armour. They come from the same Invader spawns, only rarer.", "Each drops its rarity's material, often a Sigil of Awakening or a gem, and materials of the tier below."]
+	quest.06C30D4043E92E9E.title: "Artifact Shards"
+	quest.06C30D4043E92E9E.quest_desc: ["The &6Artifact&r rarity material. Hyper bosses drop it, and salvaging Artifact gear gives it back."]
+	quest.67CE45E2C0846B07.title: "Artifact Reforging Table"
+	quest.67CE45E2C0846B07.quest_desc: ["Made from an Ancient Reforging Table, a nether star and a netherite block, ringed by Artifact Shards. Reforges up to Artifact (and the rarity below) with that rarity's material and Sigils of Rebirth; it costs a lot of levels."]
+	quest.6F5514304EEA2026.title: "Core of the Family"
+	quest.6F5514304EEA2026.quest_desc: ["The &cHeirloom&r material. Heirloom bosses drop it; or craft nine Artifact Shards around a nether star."]
+	quest.010A2CAE19BE84F9.title: "Heirloom Reforging Table"
+	quest.010A2CAE19BE84F9.quest_desc: ["Made from the Artifact table, a Wyvern Core and Cores of the Family. Reforges up to Heirloom (and the rarity below) with that rarity's material and Sigils of Rebirth; it costs a lot of levels."]
+	quest.0F2DF0253C5E587C.title: "Galactic Core"
+	quest.0F2DF0253C5E587C.quest_desc: ["The &5Esoteric&r material. Esoteric bosses drop it; or craft nine Cores of the Family around an Awakened Core."]
+	quest.390D870556E0948B.title: "Esoteric Reforging Table"
+	quest.390D870556E0948B.quest_desc: ["Made from the Heirloom table, an Awakened Core and Galactic Cores. Reforges up to Esoteric (and the rarity below) with that rarity's material and Sigils of Rebirth; it costs a lot of levels."]
+	quest.30B03C84CD427892.title: "Sigil of Awakening"
+	quest.30B03C84CD427892.quest_desc: ["Four Artifact Shards, four Sigils of Rebirth and a nether star make two. Hyper bosses also drop them."]
+	quest.746AE6C2569DFD01.title: "Hearts of the Bosses"
+	quest.746AE6C2569DFD01.quest_desc: ["Every big boss has its own gem, always Perfect: Artifact Shards, the Sigil of Awakening, Godforged Pearls and that boss's trophy (or Boss Trophy). JEI lists all 64.", "Each gem fits weapons, armour and magic gear (staffs and spellbooks get that boss's spell school)."]
+	quest.70364374333DFF99.title: "Gem Ascension"
+	quest.70364374333DFF99.quest_desc: ["A &ePerfect&r gem goes further: the gem, four materials of the next rarity and a Sigil of Awakening in a crafting grid. &6Artifact&r gives every stat bonus x1.25, &cHeirloom&r x1.5, &5Esoteric&r x2.", "Any Perfect gem works, not only boss gems."]
+	quest.6F359226EF73959C.title: "Signature Affixes"
+	quest.6F359226EF73959C.quest_desc: ["Artifact, Heirloom and Esoteric items roll more sockets (5 to 9) and stronger versions of every affix, plus ten affixes that only these rarities have: Worldrending (armour shred), Titanic (crit damage), Starpiercing (arrows), Undying (health), Omniscient (crit chance), Voidstriding (speed), Bastion (shield toughness), Archmage's, Boundless and Timeless (spell power, mana, cooldowns)."]
 	quest.680D21D24EAA4832.title: "Gateway of the First Frontier"
 	quest.680D21D24EAA4832.quest_desc: ["A gate pearl that opens waves of affixed monsters. &cThis pack's recipe:&r spider eyes, a Forgotten Ingot, bones, rotten flesh, an ender pearl and Soul-Stained Steel or a Soul Crystal.", "Rewards: affix items, gems, gem dust, timeworn fabric and sigils of socketing."]
 	quest.1C1BC94EB2DBC087.title: "Gateway of the Sunlit Ascent"
@@ -6612,6 +6680,8 @@
 	quest.6F47F8D1001AD1CB.quest_desc: ["The Rune of Stupor: mobs spawn with no AI but can still be pushed. Much lighter on the server: use it on every farm."]
 	quest.7469D764E8909813.title: "The Ultimate Spawner"
 	quest.7469D764E8909813.quest_desc: ["Minimal delays, redstone control, no AI, ignores spawn conditions and ignores players, all on one spawner."]
+	quest.20CC395E9BD6570F.title: "Killer Spikes"
+	quest.20CC395E9BD6570F.quest_desc: ["Excessive Utilities' diamond and netherite spikes, and our Draconium, Awakened and Chaotic spikes (20, 50 and 120 damage), can be &eenchanted&r and &ereforged&r and take &egems&r like a sword. Looting, fire aspect and every affix work, and kills count as a player's, so mob farms drop player loot. They keep their enchantments when broken and placed again."]
 	quest.07D26E29A3BF57D5.title: "Worth a Look"
 	quest.07D26E29A3BF57D5.quest_desc: ["Apotheosis gives the &eWandering Trader&r better trades, including random affix items priced in emeralds plus their repair material. Traders come more often and can spawn underground."]
 	chapter_group.6ACDD12D7C00E75C.title: "Food and Farming"
@@ -10024,48 +10094,4 @@
 	quest.6A9D886B818A6B47.quest_desc: ["Once you have beaten a boss, its &eGlimmer Sigil&r (a Faded Memory, rockite and one of its drops) calls a Glimmer version of it: hold use in the right world.", "Glimmer bosses drop &eTiger's Eye&r, for the Tigers Eye armour."]
 	quest.5A8B104C74793AB4.title: "Rainbow Sugar"
 	quest.5A8B104C74793AB4.quest_desc: ["Every &eRainbow Ant&r holds a world of its own; Rainbow Sugar opens them, and eaten inside one it takes you home.", "&cThis pack: rainbow ant worlds are locked until Tier 7.&r"]
-	chapter.09EB4123E0C0ADEF.title: "Bragging Rights"
-	chapter.09EB4123E0C0ADEF.chapter_subtitle: ["Optional end goals, after the Ultimate Table"]
-	quest.2D7C8BFB141BC3C8.title: "Bragging Rights"
-	quest.2D7C8BFB141BC3C8.quest_subtitle: "You beat the pack. Now show off."
-	quest.2D7C8BFB141BC3C8.quest_desc: ["You made the Ultimate Table. The pack is done.", "", "Everything in this chapter is optional and hard on purpose: the strongest gear, the worst bosses, the endless Mythic Gateways. None of it unlocks anything. It is just for showing off."]
-	quest.0C994F5B6A191AA0.title: "Mythic I"
-	quest.0C994F5B6A191AA0.quest_subtitle: "Hold wave 10 of Mythic Gateway I"
-	quest.0C994F5B6A191AA0.quest_desc: ["Mythic Gateways are endless boss waves. Every wave brings the bosses back stronger, and another boss joins after waves 3, 6 and 10.", "", "Gateway I is Tier 3 bosses: the Ferrous Wroughtnaut, the Frostbitten Golem, Frostmaw and Lord Pumpkinhead. Its pearl takes a Wroughtnaut trophy.", "", "Clear wave 10 for the &6Mythic Sigil I&r. Three lives for the whole team."]
-	quest.1A29275C45063676.title: "Mythic II"
-	quest.1A29275C45063676.quest_subtitle: "Hold wave 10 of Mythic Gateway II"
-	quest.1A29275C45063676.quest_desc: ["Tier 5 bosses: the Overgrown Colossus, the Cloud Golem, the Yeti and the Lava Eater. Its pearl takes an Overgrown Colossus trophy."]
-	quest.768EBCCF79742801.title: "Mythic III"
-	quest.768EBCCF79742801.quest_subtitle: "Hold wave 10 of Mythic Gateway III"
-	quest.768EBCCF79742801.quest_desc: ["Tier 7 bosses: Ignis, the Netherite Monstrosity, the Possessed Paladin and the Withered Abomination. Its pearl takes an Ignis trophy."]
-	quest.775D3F51C300FDEA.title: "Cataclysm cleared"
-	quest.775D3F51C300FDEA.quest_subtitle: "Beat every late Cataclysm boss"
-	quest.775D3F51C300FDEA.quest_desc: ["The Harbinger, the Leviathan, the Ancient Remnant and Maledictus."]
-	quest.028791105C1E0437.title: "The worst of them"
-	quest.028791105C1E0437.quest_subtitle: "Beat the hardest bosses in the pack"
-	quest.028791105C1E0437.quest_desc: ["The Chaos Guardian, the Obliterator, the Annihilation Pursuer, the Ruler of the Land and Baal."]
-	quest.4698DC3F76C47E57.title: "Trophy hall"
-	quest.4698DC3F76C47E57.quest_subtitle: "Hold 30 boss trophies"
-	quest.4698DC3F76C47E57.quest_desc: ["Every boss drops a trophy. Any 30 count, duplicates too, so a gateway farm works. Twilight Forest trophies are their own item and don't count."]
-	quest.1A532EB17EC252D0.title: "Chaotic arsenal"
-	quest.1A532EB17EC252D0.quest_subtitle: "Chaotic chestpiece, sword and pickaxe"
-	quest.1A532EB17EC252D0.quest_desc: ["Draconic Evolution's top gear, from Chaos Guardian shards."]
-	quest.3180F16A02862864.title: "Cursium"
-	quest.3180F16A02862864.quest_subtitle: "A full cursium set"
-	quest.3180F16A02862864.quest_desc: ["Cataclysm's top armour, from Maledictus."]
-	quest.17C49142FE34A6F9.title: "Contained star"
-	quest.17C49142FE34A6F9.quest_subtitle: "A Draconic reactor core"
-	quest.17C49142FE34A6F9.quest_desc: ["Build it. Running it without blowing up the base is on you."]
-	quest.3E760DACB15B48E0.title: "Fireite"
-	quest.3E760DACB15B48E0.quest_subtitle: "A block of fireite"
-	quest.3E760DACB15B48E0.quest_desc: ["ElementalCraft's last material, nine ingots of it."]
-	quest.4EF2F95CE4E9C247.title: "Ultimate automation"
-	quest.4EF2F95CE4E9C247.quest_subtitle: "An Ultimate Auto Table"
-	quest.4EF2F95CE4E9C247.quest_desc: ["The capstone table, but it crafts by itself."]
-	quest.03BC77505AA88BB0.title: "Dragon's hoard"
-	quest.03BC77505AA88BB0.quest_subtitle: "Hold 2 netherite coins"
-	quest.03BC77505AA88BB0.quest_desc: ["Two of Lightman's Currency's biggest coin, in your inventory (not the wallet or the bank). Coins come from quests, chests and trading with other players."]
-	quest.51A653FC80C6EA55.title: "Bragging rights"
-	quest.51A653FC80C6EA55.quest_subtitle: "Everything above"
-	quest.51A653FC80C6EA55.quest_desc: ["You did all of it. Tell everyone."]
 }
