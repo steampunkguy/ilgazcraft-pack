@@ -10,12 +10,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Use the skill with the $(l)Class Skill$() key (Z). Its cooldown is kept through death and relogging.$(br2)Upsides grow 8% for each tier you reach; downsides don't.$(br2)$(l)/class$() opens the class screen if you haven't chosen yet."
+      "text": "Use the skill with the $(l)Class Skill$() key (Z). Its cooldown is kept through death and relogging.$(br2)$(l)Class levels$(): every route quest of The Path you finish (tech, magic and explore, Tiers 1-7) gives a level, and the Capstone gives three: 24 in all."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each level is a point for your $(l)skill tree$() (Class Tree key, Alt+M, or the button on the Stats screen, K): three branches of four and two keystones, 14 unlocks per class. Upgrades make your skill stronger and faster.$(br2)At level 10 you can add a $(l)second class$(): its branches, and its skill on the Second Skill key (Alt+F). Not its stats or kit."
     },
     {
       "type": "patchouli:spotlight",
       "item": "lidgazcraft:rebirth_tome",
-      "text": "The $(item)Tome of Rebirth$() (book, eye of ender, diamond, two Tier 3 gate materials) clears your class so you can pick again. No second kit."
+      "text": "The $(item)Tome of Rebirth$() (book, eye of ender, diamond, two Tier 3 gate materials) clears your class, second class and unlocks so you can pick again. No second kit."
     }
   ]
 }

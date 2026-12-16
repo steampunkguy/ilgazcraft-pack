@@ -239,12 +239,18 @@ ItemEvents.rightClicked(function (event) {
   }
 })
 
-// Right-clicking a block: locked held items (chalk, brooms...) and locked blocks.
+// Held locked items (chalk, brooms...) on blocks: startup_scripts/tier_locks_native.js turns off only the item's use, so
+// chests, beds and doors still open while you hold one (practice run 2026-12-16: cancelling the whole click here made
+// a held locked broom block every chest). It reads these lists through global; this cancel is only the fallback for
+// when that hook didn't register.
+global.tlHeldLocks = { onBlocks: LOCKED_ON_BLOCKS, items: LOCKED_ITEMS }
+
+// Right-clicking a block: locked held items (fallback, see above) and locked blocks.
 BlockEvents.rightClicked(function (event) {
   var player = event.player
   if (!player || player.isCreative()) return
   var held = String(event.item.id)
-  var tier = LOCKED_ON_BLOCKS[held] || LOCKED_ITEMS[held]
+  var tier = global.tlNativeHeld ? 0 : (LOCKED_ON_BLOCKS[held] || LOCKED_ITEMS[held])
   if (tier && !hasTier(player, tier)) {
     lockMessage(player, event.item.hoverName.string, tier)
     event.cancel()

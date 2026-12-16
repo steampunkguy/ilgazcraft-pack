@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "49815588ab9a67487f1f27073c13144e2d054b88c4700319c259ccc9858c0b17"
+hash = "3084ad49fd7439af071fb484c5d4e071e2ead16fdf37b9f36bfa14b1fa439955"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "dedd818d8fdce1c15fbc98847abc480d9b1c6f7719b3b889d1d90352da1c67c4"
+hash = "4d0d7c57237c60d85ca747a9d8a749f18aee3d094cbf464d4314e0c13925735a"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -8418,7 +8418,7 @@ hash = "16baa8231c5a69bb5145d6a4c02dfb7978c0cc6aa6c5d98ea872237ce5643d96"
 
 [[files]]
 file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/getting_started/classes.json"
-hash = "bdd085dc6796ccf20d3dd148a08c516259cf4eb3ff8cf2c54be58c77475ebbd3"
+hash = "5b1fc2a2a091c108dfefbb60e71061a3ebdecc04a825701f32ef4d90e31db532"
 
 [[files]]
 file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/getting_started/first_steps.json"
@@ -10807,6 +10807,10 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 [[files]]
 file = "kubejs/data/chancecubes/recipe/chance_cube_crafting.json"
 hash = "e0abdf07adff4628866c284c5845eeadda9c7ddaf04dbec66d89bbe586d314cf"
+
+[[files]]
+file = "kubejs/data/chancecubes/tags/item/blacklist.json"
+hash = "cb1b8bac4d1946908b30147422666793c9ae35949fb1b36fdb37fba69091cee7"
 
 [[files]]
 file = "kubejs/data/chemlib/recipe/aluminum_ingot_from_blasting_aluminum_dust.json"
@@ -31685,6 +31689,10 @@ file = "kubejs/data/packtweaks/tags/item/modifiable/hoes.json"
 hash = "65c3e768e7d09018554bc60dbff7c9a7dffcf092e07d3a1b4684c2565e6bd00f"
 
 [[files]]
+file = "kubejs/data/packtweaks/tags/item/no_villager_trade.json"
+hash = "cb1b8bac4d1946908b30147422666793c9ae35949fb1b36fdb37fba69091cee7"
+
+[[files]]
 file = "kubejs/data/packtweaks/tags/item/pit_hearts.json"
 hash = "871c3441262279037f6362a3eae16a5e3f753cbf82cab15161be11c30e92ef09"
 
@@ -35206,7 +35214,7 @@ hash = "deed8fda6e7e153578dd18007e38dcc0d40d6bbe686b488862410b0f4c2431ea"
 
 [[files]]
 file = "kubejs/server_scripts/tier_locks.js"
-hash = "0c01ef438110d24202da511d1c6f7c156ef27e85b31ebdd178f9421b50be35b8"
+hash = "8812e58b14a8b5397a17c459e632d7b7ed2f7669572c4079a7d6282e111a14f5"
 
 [[files]]
 file = "kubejs/server_scripts/tinkers_leveling.js"
@@ -35262,7 +35270,7 @@ hash = "fe10c500b8eeaec3a8fc193925fe74e698bf0a35c137c6fa6e43d65b75733faf"
 
 [[files]]
 file = "kubejs/startup_scripts/tier_locks_native.js"
-hash = "698551d9c64b7ad934303bccab9a2f615491d75e81fbdc50e20e0836c785483f"
+hash = "a416dc98114e58095f7654ccbe1f6d151296e1a7f489504b9b5f0eaf8b18a9a3"
 
 [[files]]
 file = "kubejs/startup_scripts/unified_radiation.js"
@@ -36699,7 +36707,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "19249c68bb805e862cdbb032a379fa16bb7b80c5fa91fabe5b9d79e0f1b7c175"
+hash = "b788400118cf2c1927b1f689fc1d8fe75a1d8ea8f8588b6a23c0911cc45a5ee5"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

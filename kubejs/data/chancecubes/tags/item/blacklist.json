@@ -1,0 +1,2277 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:circuits/advanced",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/arcane_gold",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/brass",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/dark_steel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/deorum",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/energetic_alloy",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/manasteel",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/steel",
+      "required": false
+    },
+    {
+      "id": "#c:plates/steel",
+      "required": false
+    },
+    {
+      "id": "#iceandfire:scales/dragon",
+      "required": false
+    },
+    {
+      "id": "#packtweaks:pit_hearts",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:atomic_reconstructor",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:empowered_restonia_crystal",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:lens_of_the_miner",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:teleport_staff",
+      "required": false
+    },
+    {
+      "id": "actuallyadditions:wings_of_the_bats",
+      "required": false
+    },
+    {
+      "id": "adamsarsplus:thread_cloudsteps",
+      "required": false
+    },
+    {
+      "id": "advanced_ae:flight_card",
+      "required": false
+    },
+    {
+      "id": "advanced_ae:quantum_alloy",
+      "required": false
+    },
+    {
+      "id": "advanced_ae:quantum_processor",
+      "required": false
+    },
+    {
+      "id": "advancedperipherals:me_bridge",
+      "required": false
+    },
+    {
+      "id": "advancedperipherals:peripheral_casing",
+      "required": false
+    },
+    {
+      "id": "ae2:cell_component_256k",
+      "required": false
+    },
+    {
+      "id": "ae2:cell_component_64k",
+      "required": false
+    },
+    {
+      "id": "ae2:controller",
+      "required": false
+    },
+    {
+      "id": "ae2:engineering_processor",
+      "required": false
+    },
+    {
+      "id": "ae2:inscriber",
+      "required": false
+    },
+    {
+      "id": "ae2:logic_processor",
+      "required": false
+    },
+    {
+      "id": "ae2:quantum_ring",
+      "required": false
+    },
+    {
+      "id": "ae2:singularity",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_anchor",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_io_port",
+      "required": false
+    },
+    {
+      "id": "aether:enchanted_gravitite",
+      "required": false
+    },
+    {
+      "id": "aether:zanite_gemstone",
+      "required": false
+    },
+    {
+      "id": "alchemistry:combiner",
+      "required": false
+    },
+    {
+      "id": "alchemistry:dissolver",
+      "required": false
+    },
+    {
+      "id": "alexscaves:candy_cane_hook",
+      "required": false
+    },
+    {
+      "id": "alexscaves:nuclear_bomb",
+      "required": false
+    },
+    {
+      "id": "alexscaves:nuclear_furnace_component",
+      "required": false
+    },
+    {
+      "id": "alexscaves:rainbounce_boots",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:flying_fish_boots",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:roadrunner_boots",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:squid_grapple",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:straddle_saddle",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:tarantula_hawk_elytra",
+      "required": false
+    },
+    {
+      "id": "antarchy:brutalfly_elytra",
+      "required": false
+    },
+    {
+      "id": "antarchy:manticore_wings",
+      "required": false
+    },
+    {
+      "id": "antarchy:portal_gun",
+      "required": false
+    },
+    {
+      "id": "antarchy:springy_boots",
+      "required": false
+    },
+    {
+      "id": "apotheosis:augmenting_table",
+      "required": false
+    },
+    {
+      "id": "apotheosis:gem_cutting_table",
+      "required": false
+    },
+    {
+      "id": "apotheosis:reforging_table",
+      "required": false
+    },
+    {
+      "id": "apotheosis:salvaging_table",
+      "required": false
+    },
+    {
+      "id": "apotheosis:sigil_of_socketing",
+      "required": false
+    },
+    {
+      "id": "apotheosis:simple_reforging_table",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:dormant_deepshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:draconic_endshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:echoing_deepshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:echoing_sculkshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:endshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:hellshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:library",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:pearl_endshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:seashelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:soul_touched_deepshelf",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:soul_touched_sculkshelf",
+      "required": false
+    },
+    {
+      "id": "ars_additions:ritual_chunk_loading",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:apprentice_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archmage_spell_book",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:basic_spell_turret",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:enchanting_apparatus",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:glyph_blink",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:glyph_launch",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:glyph_leap",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:ritual_flight",
+      "required": false
+    },
+    {
+      "id": "ars_zero:archmage_spell_staff",
+      "required": false
+    },
+    {
+      "id": "ars_zero:mage_spell_staff",
+      "required": false
+    },
+    {
+      "id": "ars_zero:spellcasting_circlet",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:astrolabe",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:resonating_gem",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:tome",
+      "required": false
+    },
+    {
+      "id": "bhc:blue_heart_canister",
+      "required": false
+    },
+    {
+      "id": "bhc:green_heart_canister",
+      "required": false
+    },
+    {
+      "id": "bhc:red_heart_canister",
+      "required": false
+    },
+    {
+      "id": "bhc:yellow_heart_canister",
+      "required": false
+    },
+    {
+      "id": "botania:alfheim_portal",
+      "required": false
+    },
+    {
+      "id": "botania:apothecary_blackstone",
+      "required": false
+    },
+    {
+      "id": "botania:apothecary_deepslate",
+      "required": false
+    },
+    {
+      "id": "botania:apothecary_default",
+      "required": false
+    },
+    {
+      "id": "botania:flight_tiara",
+      "required": false
+    },
+    {
+      "id": "botania:gaia_pylon",
+      "required": false
+    },
+    {
+      "id": "botania:life_essence",
+      "required": false
+    },
+    {
+      "id": "botania:rune_mana",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:cursium_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:essence_of_the_storm",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignitium_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:monstrous_horn",
+      "required": false
+    },
+    {
+      "id": "cbc_enhanced_shells:h_bomb_mini_shell",
+      "required": false
+    },
+    {
+      "id": "cbc_enhanced_shells:h_bomb_shell",
+      "required": false
+    },
+    {
+      "id": "cbc_enhanced_shells:nuke_shell",
+      "required": false
+    },
+    {
+      "id": "cbc_enhanced_shells:nuke_shell_mk2",
+      "required": false
+    },
+    {
+      "id": "computercraft:computer_advanced",
+      "required": false
+    },
+    {
+      "id": "computercraft:computer_normal",
+      "required": false
+    },
+    {
+      "id": "computercraft:pocket_computer_advanced",
+      "required": false
+    },
+    {
+      "id": "computercraft:pocket_computer_normal",
+      "required": false
+    },
+    {
+      "id": "computercraft:turtle_advanced",
+      "required": false
+    },
+    {
+      "id": "computercraft:turtle_normal",
+      "required": false
+    },
+    {
+      "id": "create:brass_casing",
+      "required": false
+    },
+    {
+      "id": "create:electron_tube",
+      "required": false
+    },
+    {
+      "id": "create:precision_mechanism",
+      "required": false
+    },
+    {
+      "id": "create:sturdy_sheet",
+      "required": false
+    },
+    {
+      "id": "create_enchantment_industry:blaze_enchanter",
+      "required": false
+    },
+    {
+      "id": "create_enchantment_industry:printer",
+      "required": false
+    },
+    {
+      "id": "create_high_seas:seaglide",
+      "required": false
+    },
+    {
+      "id": "create_radar:auto_pitch_controller",
+      "required": false
+    },
+    {
+      "id": "create_radar:auto_yaw_controller",
+      "required": false
+    },
+    {
+      "id": "create_radar:fire_controller",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:cannon_builder",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:cannon_carriage",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:cannon_drill",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:cannon_loader",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:cannon_mount",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:fixed_cannon_mount",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_sliding_breechblock",
+      "required": false
+    },
+    {
+      "id": "cyclic:anvil_magma",
+      "required": false
+    },
+    {
+      "id": "cyclic:battery",
+      "required": false
+    },
+    {
+      "id": "cyclic:beacon",
+      "required": false
+    },
+    {
+      "id": "cyclic:beacon_redstone",
+      "required": false
+    },
+    {
+      "id": "cyclic:beacon_sponge",
+      "required": false
+    },
+    {
+      "id": "cyclic:breaker",
+      "required": false
+    },
+    {
+      "id": "cyclic:carrot_emerald",
+      "required": false
+    },
+    {
+      "id": "cyclic:carrot_prismarine",
+      "required": false
+    },
+    {
+      "id": "cyclic:carrot_quartz",
+      "required": false
+    },
+    {
+      "id": "cyclic:carrot_redstone",
+      "required": false
+    },
+    {
+      "id": "cyclic:charm_antigravity",
+      "required": false
+    },
+    {
+      "id": "cyclic:charm_speed",
+      "required": false
+    },
+    {
+      "id": "cyclic:chorus_flight",
+      "required": false
+    },
+    {
+      "id": "cyclic:collector",
+      "required": false
+    },
+    {
+      "id": "cyclic:collector_fluid",
+      "required": false
+    },
+    {
+      "id": "cyclic:crafter",
+      "required": false
+    },
+    {
+      "id": "cyclic:crusher",
+      "required": false
+    },
+    {
+      "id": "cyclic:disenchanter",
+      "required": false
+    },
+    {
+      "id": "cyclic:fisher",
+      "required": false
+    },
+    {
+      "id": "cyclic:flippers",
+      "required": false
+    },
+    {
+      "id": "cyclic:forester",
+      "required": false
+    },
+    {
+      "id": "cyclic:generator_fluid",
+      "required": false
+    },
+    {
+      "id": "cyclic:generator_food",
+      "required": false
+    },
+    {
+      "id": "cyclic:generator_fuel",
+      "required": false
+    },
+    {
+      "id": "cyclic:generator_item",
+      "required": false
+    },
+    {
+      "id": "cyclic:generator_solar",
+      "required": false
+    },
+    {
+      "id": "cyclic:glove_climb",
+      "required": false
+    },
+    {
+      "id": "cyclic:harvester",
+      "required": false
+    },
+    {
+      "id": "cyclic:melter",
+      "required": false
+    },
+    {
+      "id": "cyclic:miner",
+      "required": false
+    },
+    {
+      "id": "cyclic:placer",
+      "required": false
+    },
+    {
+      "id": "cyclic:placer_fluid",
+      "required": false
+    },
+    {
+      "id": "cyclic:solidifier",
+      "required": false
+    },
+    {
+      "id": "cyclic:uncrafter",
+      "required": false
+    },
+    {
+      "id": "cyclic:user",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:soul_crystal",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:soul_elytra",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:awakened_core",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:basic_crafting_injector",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:dislocator",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:draconium_core",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:item_wyvern_flight",
+      "required": false
+    },
+    {
+      "id": "draconicevolution:wyvern_core",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:auto_trader",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:breeder",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:converter",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:farmer",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:iron_farm",
+      "required": false
+    },
+    {
+      "id": "easy_villagers:trader",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:lesser_soul_gem",
+      "required": false
+    },
+    {
+      "id": "eidolon_repraised:pewter_ingot",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:drenched_iron_ingot",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:fireite_ingot",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:infuser",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:pure_infuser",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:purifier",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:rudimentary_element_extractor",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:springaline_shard",
+      "required": false
+    },
+    {
+      "id": "elementalcraft:swift_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "embers:dawnstone_ingot",
+      "required": false
+    },
+    {
+      "id": "enderio:alloy_smelter",
+      "required": false
+    },
+    {
+      "id": "enderio:basic_capacitor",
+      "required": false
+    },
+    {
+      "id": "enderio:ensouled_chassis",
+      "required": false
+    },
+    {
+      "id": "enderio:staff_of_travelling",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:earth_heart",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:majestic_elytra",
+      "required": false
+    },
+    {
+      "id": "enigmaticlegacyplus:spellstone_table",
+      "required": false
+    },
+    {
+      "id": "envirotech:litherite_void_miner_ccu",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:aethersent_ingot",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:orb_of_prophecy",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:starcore",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:tenacious_petal",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:thermal_springstone",
+      "required": false
+    },
+    {
+      "id": "etlunar:lunar_cont_1",
+      "required": false
+    },
+    {
+      "id": "evilcraft:blood_infuser",
+      "required": false
+    },
+    {
+      "id": "evilcraft:blood_pearl_of_teleportation",
+      "required": false
+    },
+    {
+      "id": "evilcraft:corrupted_tear",
+      "required": false
+    },
+    {
+      "id": "evilcraft:sanguinary_environmental_accumulator",
+      "required": false
+    },
+    {
+      "id": "evilcraft:sanguinary_pedestal_0",
+      "required": false
+    },
+    {
+      "id": "evilcraft:spirit_reanimator",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:alloyer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:creative_tier_installer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:dense_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:fluid_alloyer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:multiversal_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:overclocked_control_circuit",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:quantum_control_circuit",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:ender_quarry",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:ender_thermic_pump",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:furnace_generator",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:heated_redstone_generator",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:machine_block",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:magic_infuser",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:magmatic_generator",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:nether_star_generator",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:quantum_quarry_actuator",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:rainbow_generator",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:resonator",
+      "required": false
+    },
+    {
+      "id": "excessive_utilities:ring_of_the_flying_squid",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:advanced_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:elite_table",
+      "required": false
+    },
+    {
+      "id": "extendedcrafting:ultimate_table",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:clibano_core",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:mundabitur_dust",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:quantum_core",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:soul_extractor",
+      "required": false
+    },
+    {
+      "id": "gateways:gate_pearl",
+      "required": false
+    },
+    {
+      "id": "goety:cursed_infuser",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_blackstone",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_crypt_stone",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_deepslate",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_end_stone",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_highrock",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_marble",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_nether_brick",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_ominous_stone",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_prismarine",
+      "required": false
+    },
+    {
+      "id": "goety:dark_altar_stone",
+      "required": false
+    },
+    {
+      "id": "goety:flying_focus",
+      "required": false
+    },
+    {
+      "id": "goety:haunted_broom",
+      "required": false
+    },
+    {
+      "id": "goety_mastery_of_magic:gobletof_flight",
+      "required": false
+    },
+    {
+      "id": "hbm:anvil_iron",
+      "required": false
+    },
+    {
+      "id": "hbm:anvil_lead",
+      "required": false
+    },
+    {
+      "id": "hbm:circuit_advanced",
+      "required": false
+    },
+    {
+      "id": "hbm:jetpack_boost",
+      "required": false
+    },
+    {
+      "id": "hbm:jetpack_break",
+      "required": false
+    },
+    {
+      "id": "hbm:jetpack_fly",
+      "required": false
+    },
+    {
+      "id": "hbm:jetpack_glider",
+      "required": false
+    },
+    {
+      "id": "hbm:jetpack_vector",
+      "required": false
+    },
+    {
+      "id": "hbm:missile_doomsday",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_boy",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_custom",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_fleija",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_fstbmb",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_gadget",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_man",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_mike",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_n2",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_prototype",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_solinium",
+      "required": false
+    },
+    {
+      "id": "hbm:nuke_tsar",
+      "required": false
+    },
+    {
+      "id": "hbm:pa_source",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_desh",
+      "required": false
+    },
+    {
+      "id": "hbm:rocket_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_asat",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_death_ray",
+      "required": false
+    },
+    {
+      "id": "hbm:satellite_precision_laser",
+      "required": false
+    },
+    {
+      "id": "hbm:struct_torus_core",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_mirv",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_nuclear",
+      "required": false
+    },
+    {
+      "id": "hbm:warhead_volcano",
+      "required": false
+    },
+    {
+      "id": "hostilenetworks:loot_fabricator",
+      "required": false
+    },
+    {
+      "id": "hostilenetworks:sim_chamber",
+      "required": false
+    },
+    {
+      "id": "icys-better-horses:upgraded_saddle",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:component_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:glider",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:skyhook",
+      "required": false
+    },
+    {
+      "id": "immersivepetroleum:speedboat",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:nuclear_engineering",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:fluid_laser_base",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:infinity_charger",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:machine_frame_pity",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:machine_frame_simple",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:mob_duplicator",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:ore_laser_base",
+      "required": false
+    },
+    {
+      "id": "industrialforegoing:pink_slime_ingot",
+      "required": false
+    },
+    {
+      "id": "industrialization_overdrive:multi_processing_array",
+      "required": false
+    },
+    {
+      "id": "insanetnt:chungus_nuke",
+      "required": false
+    },
+    {
+      "id": "insanetnt:kraken_nuke",
+      "required": false
+    },
+    {
+      "id": "insanetnt:mega_nuke",
+      "required": false
+    },
+    {
+      "id": "insanetnt:mini_nuke",
+      "required": false
+    },
+    {
+      "id": "insanetnt:nuke",
+      "required": false
+    },
+    {
+      "id": "insanetnt:titan_nuke",
+      "required": false
+    },
+    {
+      "id": "insanetnt:ultra_nuke",
+      "required": false
+    },
+    {
+      "id": "integrateddynamics:drying_basin",
+      "required": false
+    },
+    {
+      "id": "integrateddynamics:logic_director",
+      "required": false
+    },
+    {
+      "id": "integrateddynamics:squeezer",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_anvil",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_biome",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_black_hole",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_blaze",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_brewing_stand",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_cheetah",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_cloud",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_creeper",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_dingot",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_enchanting_table",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_end_portal",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_enderman",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_flying_saddle",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_ghast",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_house",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_illuminati",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_juggernaut",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_loot",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_magma_cube",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_100",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_25",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_50",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_75",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_aoe",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_fan",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_mob",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_peaceful",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_special",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_utility",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_meta_youtuber",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_mickerson",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_moon",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_nether_portal",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_pacman",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_pingot",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_pixie",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_pufferfish",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_purplicious_cow",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_qcm",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_silverfish",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_slime",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_sun",
+      "required": false
+    },
+    {
+      "id": "inventorypets:pet_wither",
+      "required": false
+    },
+    {
+      "id": "ironjetpacks:elite_coil",
+      "required": false
+    },
+    {
+      "id": "ironjetpacks:strap",
+      "required": false
+    },
+    {
+      "id": "ironjetpacks:ultimate_coil",
+      "required": false
+    },
+    {
+      "id": "irons_artifice:clockwork_components",
+      "required": false
+    },
+    {
+      "id": "irons_artifice:mechanical_components",
+      "required": false
+    },
+    {
+      "id": "irons_jewelry:jewelcrafting_station",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:arcane_anvil",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:blood_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ender_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:evocation_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:fire_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:holy_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:inscription_table",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:lightning_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:mana_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:nature_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "justdirethings:generatorfluidt1",
+      "required": false
+    },
+    {
+      "id": "justdirethings:gooblock_tier1",
+      "required": false
+    },
+    {
+      "id": "justdirethings:gooblock_tier2",
+      "required": false
+    },
+    {
+      "id": "justdirethings:gooblock_tier3",
+      "required": false
+    },
+    {
+      "id": "justdirethings:gooblock_tier4",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_elytra",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_flight",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_jumpboost",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_runspeed",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_stepheight",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_swimspeed",
+      "required": false
+    },
+    {
+      "id": "justdirethings:upgrade_walkspeed",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:hammer",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:mana_circuit",
+      "required": false
+    },
+    {
+      "id": "mahoutsukai:mortar_and_pestle",
+      "required": false
+    },
+    {
+      "id": "malum:hallowed_gold_ingot",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "malum:spirit_altar",
+      "required": false
+    },
+    {
+      "id": "mekanism:alloy_infused",
+      "required": false
+    },
+    {
+      "id": "mekanism:antiprotonic_nucleosynthesizer",
+      "required": false
+    },
+    {
+      "id": "mekanism:boiler_casing",
+      "required": false
+    },
+    {
+      "id": "mekanism:dimensional_stabilizer",
+      "required": false
+    },
+    {
+      "id": "mekanism:hdpe_elytra",
+      "required": false
+    },
+    {
+      "id": "mekanism:hdpe_sheet",
+      "required": false
+    },
+    {
+      "id": "mekanism:induction_casing",
+      "required": false
+    },
+    {
+      "id": "mekanism:jetpack",
+      "required": false
+    },
+    {
+      "id": "mekanism:jetpack_armored",
+      "required": false
+    },
+    {
+      "id": "mekanism:meka_tool",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_bodyarmor",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_boots",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_helmet",
+      "required": false
+    },
+    {
+      "id": "mekanism:mekasuit_pants",
+      "required": false
+    },
+    {
+      "id": "mekanism:metallurgic_infuser",
+      "required": false
+    },
+    {
+      "id": "mekanism:modification_station",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_elytra_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_gravitational_modulating_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:module_jetpack_unit",
+      "required": false
+    },
+    {
+      "id": "mekanism:pellet_polonium",
+      "required": false
+    },
+    {
+      "id": "mekanism:sps_casing",
+      "required": false
+    },
+    {
+      "id": "mekanism:teleportation_core",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_control_circuit",
+      "required": false
+    },
+    {
+      "id": "mekanism:upgrade_anchor",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fission_reactor_casing",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:fusion_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "mekanismgenerators:turbine_casing",
+      "required": false
+    },
+    {
+      "id": "mffs:interdiction_matrix",
+      "required": false
+    },
+    {
+      "id": "mffs:projector",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:absorption_hopper",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:entity_spawner",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:fan",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:mob_swab",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:saw",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:spikes",
+      "required": false
+    },
+    {
+      "id": "mob_grinding_utils:xpsolidifier",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:advanced_machine_hull",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:analog_circuit",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:bronze_boiler",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:diesel_jetpack",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:electronic_circuit",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:fusion_reactor",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:gravichestplate",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:highly_advanced_machine_hull",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:motor",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:nuclear_reactor",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:quantum_machine_hull",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:quantum_upgrade",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:turbo_machine_hull",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:dubious_dust",
+      "required": false
+    },
+    {
+      "id": "nameless_trinkets:ethereal_wings",
+      "required": false
+    },
+    {
+      "id": "naturesaura:infused_iron",
+      "required": false
+    },
+    {
+      "id": "naturesaura:sky_ingot",
+      "required": false
+    },
+    {
+      "id": "neovitae:ara_vitae",
+      "required": false
+    },
+    {
+      "id": "neovitae:master_ritual_stone",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_acceleration",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_capacity",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_capacity_augmented",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_charging",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_dislocation",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_efficiency",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_orb",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_sacrifice",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_sacrifice_self",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_2_speed",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_acceleration",
+      "required": false
+    },
+    {
+      "id": "neovitae:rune_capacity_augmented",
+      "required": false
+    },
+    {
+      "id": "neovitae:spiritus_gem_lesser",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_aetherea",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_animata",
+      "required": false
+    },
+    {
+      "id": "ntmspace:dyson_launcher",
+      "required": false
+    },
+    {
+      "id": "ntmspace:dyson_receiver",
+      "required": false
+    },
+    {
+      "id": "ntmspace:nuke_antimatter",
+      "required": false
+    },
+    {
+      "id": "ntmspace:raw_australium",
+      "required": false
+    },
+    {
+      "id": "ntmspace:raw_lanthanium",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:alloy_smelter",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:basic_processor",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:extreme_ingot",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:fission_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:fusion_reactor_casing",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:linear_accelerator_controller",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:manufactory",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:msr_controller",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:plate_advanced",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:pu_239_bomb",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:ring_accelerator_controller",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:thermoconducting_ingot",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:tough_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "occultism:afrit_essence",
+      "required": false
+    },
+    {
+      "id": "occultism:golden_sacrificial_bowl",
+      "required": false
+    },
+    {
+      "id": "oritech:accelerator_controller",
+      "required": false
+    },
+    {
+      "id": "oritech:assembler_block",
+      "required": false
+    },
+    {
+      "id": "oritech:atomic_forge_block",
+      "required": false
+    },
+    {
+      "id": "oritech:deep_drill_block",
+      "required": false
+    },
+    {
+      "id": "oritech:exo_jetpack",
+      "required": false
+    },
+    {
+      "id": "oritech:jetpack",
+      "required": false
+    },
+    {
+      "id": "oritech:jetpack_elytra",
+      "required": false
+    },
+    {
+      "id": "oritech:jetpack_exo_elytra",
+      "required": false
+    },
+    {
+      "id": "oritech:processing_unit",
+      "required": false
+    },
+    {
+      "id": "powergrid:conductive_casing",
+      "required": false
+    },
+    {
+      "id": "quarryplus:quarry",
+      "required": false
+    },
+    {
+      "id": "quarryplus:solid_fuel_quarry",
+      "required": false
+    },
+    {
+      "id": "reliquary:alkahestry_altar",
+      "required": false
+    },
+    {
+      "id": "reliquary:alkahestry_tome",
+      "required": false
+    },
+    {
+      "id": "reliquary:ender_staff",
+      "required": false
+    },
+    {
+      "id": "reliquary:glacial_staff",
+      "required": false
+    },
+    {
+      "id": "reliquary:harvest_rod",
+      "required": false
+    },
+    {
+      "id": "reliquary:hero_medallion",
+      "required": false
+    },
+    {
+      "id": "reliquary:ice_magus_rod",
+      "required": false
+    },
+    {
+      "id": "reliquary:lantern_of_paranoia",
+      "required": false
+    },
+    {
+      "id": "reliquary:mercy_cross",
+      "required": false
+    },
+    {
+      "id": "reliquary:pyromancer_staff",
+      "required": false
+    },
+    {
+      "id": "reliquary:rending_gale",
+      "required": false
+    },
+    {
+      "id": "reliquary:rod_of_lyssa",
+      "required": false
+    },
+    {
+      "id": "reliquary:serpent_staff",
+      "required": false
+    },
+    {
+      "id": "reliquary:sojourner_staff",
+      "required": false
+    },
+    {
+      "id": "rftoolsbase:machine_base",
+      "required": false
+    },
+    {
+      "id": "rftoolsbase:machine_frame",
+      "required": false
+    },
+    {
+      "id": "rftoolsdim:dimension_builder",
+      "required": false
+    },
+    {
+      "id": "rftoolsutility:charged_porter",
+      "required": false
+    },
+    {
+      "id": "rftoolsutility:dialing_device",
+      "required": false
+    },
+    {
+      "id": "rftoolsutility:matter_receiver",
+      "required": false
+    },
+    {
+      "id": "rftoolsutility:matter_transmitter",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_omega_tier",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_2",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedbackpacks:stack_upgrade_tier_4",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:controller",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_omega_tier",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_3",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_4",
+      "required": false
+    },
+    {
+      "id": "sophisticatedstorage:stack_upgrade_tier_5",
+      "required": false
+    },
+    {
+      "id": "summoningrituals:altar",
+      "required": false
+    },
+    {
+      "id": "tconstruct:wings",
+      "required": false
+    },
+    {
+      "id": "tfmg:capacitor",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_mechanism",
+      "required": false
+    },
+    {
+      "id": "tfmg:transistor",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:arcane_bore",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:infusion_matrix",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:mechanism_simple",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:table_wood",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumometer",
+      "required": false
+    },
+    {
+      "id": "theurgy:calcination_oven",
+      "required": false
+    },
+    {
+      "id": "theurgy:distiller",
+      "required": false
+    },
+    {
+      "id": "theurgy:mercury_shard",
+      "required": false
+    },
+    {
+      "id": "theurgy:sulfuric_flux_emitter",
+      "required": false
+    },
+    {
+      "id": "toms_peripherals:gpu",
+      "required": false
+    },
+    {
+      "id": "toms_storage:inventory_connector",
+      "required": false
+    },
+    {
+      "id": "toms_storage:wireless_terminal",
+      "required": false
+    },
+    {
+      "id": "twilightforest:carminite",
+      "required": false
+    },
+    {
+      "id": "twilightforest:fiery_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:ironwood_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:lich_trophy",
+      "required": false
+    },
+    {
+      "id": "twilightforest:naga_scale",
+      "required": false
+    },
+    {
+      "id": "twilightforest:travellers_wings",
+      "required": false
+    },
+    {
+      "id": "undergarden:forgotten_ingot",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_ingot",
+      "required": false
+    },
+    {
+      "id": "wariumce:assembly_furnace",
+      "required": false
+    },
+    {
+      "id": "wariumce:assembly_machine",
+      "required": false
+    },
+    {
+      "id": "wariumce:blast_furnace",
+      "required": false
+    },
+    {
+      "id": "wariumce:breeder_reactor_core",
+      "required": false
+    },
+    {
+      "id": "wariumce:empty_missile_hardpoint",
+      "required": false
+    },
+    {
+      "id": "wariumce:fission_bomb",
+      "required": false
+    },
+    {
+      "id": "wariumce:fusion_bomb",
+      "required": false
+    },
+    {
+      "id": "wariumce:grenade_launcher",
+      "required": false
+    },
+    {
+      "id": "wariumce:heavy_machine_gun",
+      "required": false
+    },
+    {
+      "id": "wariumce:light_machine_gun",
+      "required": false
+    },
+    {
+      "id": "wariumce:machine_carbine",
+      "required": false
+    },
+    {
+      "id": "wariumce:machine_gun",
+      "required": false
+    },
+    {
+      "id": "wariumce:mechanical_press",
+      "required": false
+    },
+    {
+      "id": "wariumce:radar_spear_missile",
+      "required": false
+    },
+    {
+      "id": "wariumce:reactor_casing",
+      "required": false
+    },
+    {
+      "id": "wariumce:strike_spear_missile",
+      "required": false
+    },
+    {
+      "id": "witchery:blood_crucible",
+      "required": false
+    },
+    {
+      "id": "witchery:broom",
+      "required": false
+    },
+    {
+      "id": "witchery:cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:copper_cauldron",
+      "required": false
+    },
+    {
+      "id": "witchery:copper_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:deepslate_altar_block",
+      "required": false
+    },
+    {
+      "id": "witchery:distillery",
+      "required": false
+    },
+    {
+      "id": "witchery:golden_thread",
+      "required": false
+    },
+    {
+      "id": "witchery:iron_witches_oven",
+      "required": false
+    },
+    {
+      "id": "witchery:werewolf_altar",
+      "required": false
+    }
+  ]
+}

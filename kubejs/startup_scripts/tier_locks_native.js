@@ -107,6 +107,31 @@ try {
   console.error('[packtweaks] early item lock not registered: ' + e)
 }
 
+// Locked held items used on a block (2026-12-16): deny only the item's use, never the block's, so a chest or bed still
+// opens while you hold a locked broom; where the block does nothing, the item's use is refused and the right-click
+// item check in server_scripts/tier_locks.js shows the lock message. Lists come from that script via global.
+var TL_TriState = Java.loadClass('net.neoforged.neoforge.common.util.TriState')
+try {
+  NativeEvents.onEvent(TL_EventPriority.HIGHEST, 'net.neoforged.neoforge.event.entity.player.PlayerInteractEvent$RightClickBlock', function (event) {
+    try { heldItemLock(event) } catch (e) { console.error('[packtweaks] held item lock error: ' + e) }
+  })
+  global.tlNativeHeld = true
+} catch (e) {
+  console.error('[packtweaks] held item lock not registered, the server script cancels the whole click instead: ' + e)
+}
+
+function heldItemLock(event) {
+  if (event.getSide().isClient()) return
+  var locks = global.tlHeldLocks
+  if (!locks) return
+  var player = event.getEntity()
+  if (!player || player.isCreative()) return
+  var id = tlItemId(event.getItemStack())
+  var tier = locks.onBlocks[id] || locks.items[id]
+  if (!tier || player.stages.has('tier_' + tier)) return
+  event.setUseItem(TL_TriState.FALSE)
+}
+
 function tlItemId(stack) {
   try { return String(stack.getItem().builtInRegistryHolder().key().location()) } catch (x) {}
   try { return String(stack.getId()) } catch (x) {}
