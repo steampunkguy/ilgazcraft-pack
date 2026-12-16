@@ -106,7 +106,7 @@
 	#Disable Sponge Pet absorb water (default:false)
 	disableSpongeWaterAbsorb = false
 	#Disable Illuminati Pet gives items ability (default:false)
-	disableIlluminatiGiveItems = false
+	disableIlluminatiGiveItems = true
 	#Illuminati Pet only gives craftable items (default:true)
 	illuminatiCraftedOnly = true
 	#Illuminati cooldown duration in minutes (default: 1)

@@ -111,6 +111,7 @@ try {
 // opens while you hold a locked broom; where the block does nothing, the item's use is refused and the right-click
 // item check in server_scripts/tier_locks.js shows the lock message. Lists come from that script via global.
 var TL_TriState = Java.loadClass('net.neoforged.neoforge.common.util.TriState')
+global.tlHeldLocks = new (Java.loadClass('java.util.HashMap'))() // filled by server_scripts/tier_locks.js
 try {
   NativeEvents.onEvent(TL_EventPriority.HIGHEST, 'net.neoforged.neoforge.event.entity.player.PlayerInteractEvent$RightClickBlock', function (event) {
     try { heldItemLock(event) } catch (e) { console.error('[packtweaks] held item lock error: ' + e) }
@@ -123,11 +124,11 @@ try {
 function heldItemLock(event) {
   if (event.getSide().isClient()) return
   var locks = global.tlHeldLocks
-  if (!locks) return
+  if (!locks || !locks.get('items')) return
   var player = event.getEntity()
   if (!player || player.isCreative()) return
   var id = tlItemId(event.getItemStack())
-  var tier = locks.onBlocks[id] || locks.items[id]
+  var tier = locks.get('onBlocks')[id] || locks.get('items')[id]
   if (!tier || player.stages.has('tier_' + tier)) return
   event.setUseItem(TL_TriState.FALSE)
 }

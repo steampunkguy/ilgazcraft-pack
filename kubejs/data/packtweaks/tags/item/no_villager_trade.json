@@ -358,6 +358,10 @@
       "required": false
     },
     {
+      "id": "botania:elementium_to_terrasteel_tier_upgrade",
+      "required": false
+    },
+    {
       "id": "botania:flight_tiara",
       "required": false
     },
@@ -370,11 +374,207 @@
       "required": false
     },
     {
+      "id": "botania:manasteel_axe",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_backpack",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_barrel",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_block",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_boots",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_chest",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_chestplate",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_helmet",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_helmet_revealing",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_hoe",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_item_platform",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_leggings",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_nugget",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_pick",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_shears",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_shovel",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_stack_upgrade",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_sword",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_tank",
+      "required": false
+    },
+    {
+      "id": "botania:manasteel_to_elementium_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "botania:netherite_to_manasteel_tier_upgrade",
+      "required": false
+    },
+    {
       "id": "botania:rune_mana",
       "required": false
     },
     {
+      "id": "botania:terrasteel_backpack",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_barrel",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_block",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_boots",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_chest",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_chestplate",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_helmet",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_helmet_revealing",
+      "required": false
+    },
+    {
       "id": "botania:terrasteel_ingot",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_item_platform",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_leggings",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_nugget",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_spreader",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_stack_upgrade",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_tank",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_to_gaia_tier_upgrade",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:steel_toe_stout",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_axe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_block",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_fence",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_hoe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_nugget",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_shovel",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_sword",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_targe",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_wall",
       "required": false
     },
     {
@@ -394,11 +594,255 @@
       "required": false
     },
     {
+      "id": "cbc_at:built_up_nethersteel_rifled_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:built_up_nethersteel_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:built_up_steel_rifled_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:built_up_steel_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:nethersteel_fume_extractor",
+      "required": false
+    },
+    {
+      "id": "cbc_at:nethersteel_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:nethersteel_rifled_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:nethersteel_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_autocannon_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_fume_extractor",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_heavy_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_heavy_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_heavy_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_heavy_autocannon_qfbreech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_heavy_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_heavy_autocannon_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_rifled_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_rocket_pod_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_rocket_pod_rail",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_twin_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_twin_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_twin_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_twin_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_twin_autocannon_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_vert_twin_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_vert_twin_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_vert_twin_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_vert_twin_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "cbc_at:steel_vert_twin_autocannon_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_nethersteel_fume_extractor",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_nethersteel_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_nethersteel_rifled_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_nethersteel_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_autocannon_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_fume_extractor",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_heavy_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_heavy_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_heavy_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_heavy_autocannon_qfbreech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_heavy_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_heavy_autocannon_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_rifled_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_rocket_pod_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_rocket_pod_rail",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_twin_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_twin_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_twin_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_twin_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_twin_autocannon_silencer",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_vert_twin_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_vert_twin_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_vert_twin_autocannon_muzzle_brake",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_vert_twin_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "cbc_at:unbored_steel_vert_twin_autocannon_silencer",
+      "required": false
+    },
+    {
       "id": "cbc_enhanced_shells:h_bomb_mini_shell",
       "required": false
     },
     {
       "id": "cbc_enhanced_shells:h_bomb_shell",
+      "required": false
+    },
+    {
+      "id": "cbc_enhanced_shells:nose_cone_steel",
       "required": false
     },
     {
@@ -446,6 +890,14 @@
       "required": false
     },
     {
+      "id": "create:shadow_steel",
+      "required": false
+    },
+    {
+      "id": "create:shadow_steel_casing",
+      "required": false
+    },
+    {
       "id": "create:sturdy_sheet",
       "required": false
     },
@@ -474,6 +926,26 @@
       "required": false
     },
     {
+      "id": "create_submarine:steel_cable",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:built_up_nethersteel_cannon_barrel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:built_up_nethersteel_cannon_chamber",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:built_up_steel_cannon_barrel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:built_up_steel_cannon_chamber",
+      "required": false
+    },
+    {
       "id": "createbigcannons:cannon_builder",
       "required": false
     },
@@ -498,7 +970,235 @@
       "required": false
     },
     {
+      "id": "createbigcannons:incomplete_nethersteel_screw_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:incomplete_steel_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:incomplete_steel_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:incomplete_steel_screw_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:incomplete_steel_sliding_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:large_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:large_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:medium_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:medium_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:molten_nethersteel_bucket",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:molten_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:nethersteel_block",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:nethersteel_cannon_barrel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:nethersteel_cannon_chamber",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:nethersteel_ingot",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:nethersteel_nugget",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:nethersteel_screw_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:nethersteel_screw_lock",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:partial_steel_autocannon_breech_extractor",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:small_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:small_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_autocannon_breech_extractor",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_block",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_cannon_barrel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_cannon_chamber",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_quickfiring_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_scrap",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_screw_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_screw_lock",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_sliding_breech",
+      "required": false
+    },
+    {
       "id": "createbigcannons:steel_sliding_breechblock",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:thick_nethersteel_cannon_chamber",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:thick_steel_cannon_chamber",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_large_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_large_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_medium_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_medium_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_nethersteel_screw_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_small_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_small_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_steel_autocannon_barrel",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_steel_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_steel_autocannon_recoil_spring",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_steel_screw_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_steel_sliding_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_very_large_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_very_large_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_very_small_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:unbored_very_small_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:very_large_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:very_large_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:very_small_nethersteel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:very_small_steel_cannon_layer",
+      "required": false
+    },
+    {
+      "id": "createmetalwork:molten_golem_steel_bucket",
       "required": false
     },
     {
@@ -750,11 +1450,91 @@
       "required": false
     },
     {
+      "id": "enderio:dark_steel_bars",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_block",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_door",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_grinding_ball",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_ladder",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_nugget",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_sword",
+      "required": false
+    },
+    {
+      "id": "enderio:dark_steel_trapdoor",
+      "required": false
+    },
+    {
+      "id": "enderio:end_steel_bars",
+      "required": false
+    },
+    {
+      "id": "enderio:end_steel_block",
+      "required": false
+    },
+    {
+      "id": "enderio:end_steel_grinding_ball",
+      "required": false
+    },
+    {
+      "id": "enderio:end_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "enderio:end_steel_nugget",
+      "required": false
+    },
+    {
       "id": "enderio:ensouled_chassis",
       "required": false
     },
     {
+      "id": "enderio:silent_dark_steel_pressure_plate",
+      "required": false
+    },
+    {
       "id": "enderio:staff_of_travelling",
+      "required": false
+    },
+    {
+      "id": "enderio_endergy:crude_steel_block",
+      "required": false
+    },
+    {
+      "id": "enderio_endergy:crude_steel_grinding_ball",
+      "required": false
+    },
+    {
+      "id": "enderio_endergy:crude_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "enderio_endergy:crude_steel_nugget",
       "required": false
     },
     {
@@ -778,11 +1558,119 @@
       "required": false
     },
     {
+      "id": "eternal_starlight:chiseled_golem_steel_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_bars",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_crate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_grate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_greatsword",
+      "required": false
+    },
+    {
       "id": "eternal_starlight:golem_steel_ingot",
       "required": false
     },
     {
+      "id": "eternal_starlight:golem_steel_jet",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_nugget",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_pillar",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_tile_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:golem_steel_tiles",
+      "required": false
+    },
+    {
       "id": "eternal_starlight:orb_of_prophecy",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_chiseled_golem_steel_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_bars",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_grate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_jet",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_nugget",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_pillar",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_tile_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:oxidized_golem_steel_tiles",
       "required": false
     },
     {
@@ -795,6 +1683,50 @@
     },
     {
       "id": "eternal_starlight:thermal_springstone",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_chiseled_golem_steel_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_bars",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_block",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_grate",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_jet",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_pillar",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_tile_slab",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_tile_stairs",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:waxed_golem_steel_tiles",
       "required": false
     },
     {
@@ -843,6 +1775,46 @@
     },
     {
       "id": "evolvedmekanism:fluid_alloyer",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_alfsteel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_crude_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_dark_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_end_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_gaiasteel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_manasteel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_slimesteel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_soulsteel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "evolvedmekanism:molten_terrasteel_bucket",
       "required": false
     },
     {
@@ -906,6 +1878,46 @@
       "required": false
     },
     {
+      "id": "extended_industrialization:steel_alloy_smelter",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_bending_machine",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_brewery",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_canning_machine",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_combine",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_composter",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_honey_extractor",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_plated_bricks",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_solar_boiler",
+      "required": false
+    },
+    {
+      "id": "extended_industrialization:steel_waste_collector",
+      "required": false
+    },
+    {
       "id": "extendedcrafting:advanced_table",
       "required": false
     },
@@ -923,6 +1935,14 @@
     },
     {
       "id": "forbidden_arcanus:mundabitur_dust",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:obsidiansteel_block",
+      "required": false
+    },
+    {
+      "id": "forbidden_arcanus:obsidiansteel_ingot",
       "required": false
     },
     {
@@ -994,6 +2014,14 @@
       "required": false
     },
     {
+      "id": "goety:pale_steel_block",
+      "required": false
+    },
+    {
+      "id": "goety:pale_steel_ingot",
+      "required": false
+    },
+    {
       "id": "goety_mastery_of_magic:gobletof_flight",
       "required": false
     },
@@ -1006,7 +2034,155 @@
       "required": false
     },
     {
+      "id": "hbm:anvil_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:balefire_and_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:barrel_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:blades_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_combine_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:block_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:bolt_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:bolt_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:casing_large_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:casing_small_steel",
+      "required": false
+    },
+    {
       "id": "hbm:circuit_advanced",
+      "required": false
+    },
+    {
+      "id": "hbm:cm_block_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:cm_port_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:cm_sheet_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:cm_tank_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:crate_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_rusty_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:deco_toaster_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:drillbit_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:drillbit_steel_diamond",
+      "required": false
+    },
+    {
+      "id": "hbm:filing_cabinet_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:fins_big_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:fins_small_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:fins_tri_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:furnace_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:gear_large_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:generator_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_chainsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_combine_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_steel_dusted",
+      "required": false
+    },
+    {
+      "id": "hbm:ingot_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:insert_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:item_expensive_steel_plating",
+      "required": false
+    },
+    {
+      "id": "hbm:item_secret_selenium_steel",
       "required": false
     },
     {
@@ -1027,6 +2203,14 @@
     },
     {
       "id": "hbm:jetpack_vector",
+      "required": false
+    },
+    {
+      "id": "hbm:ladder_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:machine_stirling_steel",
       "required": false
     },
     {
@@ -1082,11 +2266,167 @@
       "required": false
     },
     {
+      "id": "hbm:part_barrel_heavy_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_barrel_heavy_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_barrel_heavy_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_barrel_light_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_barrel_light_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_barrel_light_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_grip_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_grip_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_grip_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_mechanism_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_receiver_heavy_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_receiver_heavy_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_receiver_light_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_receiver_light_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_receiver_light_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:part_stock_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:pedestal_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:pipe_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:pipe_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:pipes_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:piston_set_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_cast_combine_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_cast_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_cast_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_cast_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_combine_steel",
+      "required": false
+    },
+    {
       "id": "hbm:plate_desh",
       "required": false
     },
     {
+      "id": "hbm:plate_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_welded_combine_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:plate_welded_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_combine_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_dura_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:powder_steel_tiny",
+      "required": false
+    },
+    {
+      "id": "hbm:red_pylon_medium_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:red_pylon_medium_steel_transformer",
+      "required": false
+    },
+    {
+      "id": "hbm:red_pylon_steel",
+      "required": false
+    },
+    {
       "id": "hbm:rocket_fuel",
+      "required": false
+    },
+    {
+      "id": "hbm:rotor_steel",
       "required": false
     },
     {
@@ -1102,7 +2442,123 @@
       "required": false
     },
     {
+      "id": "hbm:shell_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:shell_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:sphere_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:stamp_steel_circuit",
+      "required": false
+    },
+    {
+      "id": "hbm:stamp_steel_flat",
+      "required": false
+    },
+    {
+      "id": "hbm:stamp_steel_plate",
+      "required": false
+    },
+    {
+      "id": "hbm:stamp_steel_wire",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_axe",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_beam",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_boots",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_corner",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_grate",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_grate_wide",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_helmet",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_hoe",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_legs",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_plate",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_poles",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_roof",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_scaffold",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_scaffold_red",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_scaffold_white",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_scaffold_yellow",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_shovel",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_sword",
+      "required": false
+    },
+    {
+      "id": "hbm:steel_wall",
+      "required": false
+    },
+    {
       "id": "hbm:struct_torus_core",
+      "required": false
+    },
+    {
+      "id": "hbm:tank_steel",
+      "required": false
+    },
+    {
+      "id": "hbm:trapdoor_steel",
       "required": false
     },
     {
@@ -1118,6 +2574,30 @@
       "required": false
     },
     {
+      "id": "hbm:weapon_mod_generic_steel_damage",
+      "required": false
+    },
+    {
+      "id": "hbm:weapon_mod_generic_steel_dura",
+      "required": false
+    },
+    {
+      "id": "hbm:weapon_mod_generic_wsteel_damage",
+      "required": false
+    },
+    {
+      "id": "hbm:weapon_mod_generic_wsteel_dura",
+      "required": false
+    },
+    {
+      "id": "hbm:weapon_mod_special_drill_weaponsteel",
+      "required": false
+    },
+    {
+      "id": "hbm:wire_fine_steel",
+      "required": false
+    },
+    {
       "id": "hostilenetworks:loot_fabricator",
       "required": false
     },
@@ -1126,7 +2606,215 @@
       "required": false
     },
     {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_fire_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_ice_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_body",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_head",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_neck",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonarmor_dragon_steel_lightning_tail",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_axe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_block",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_boots",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_chestplate",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_helmet",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_hoe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_leggings",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_pickaxe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_shovel",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_fire_sword",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_axe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_block",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_boots",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_chestplate",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_helmet",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_hoe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_leggings",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_pickaxe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_shovel",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_ice_sword",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_axe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_block",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_boots",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_chestplate",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_helmet",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_hoe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_ingot",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_leggings",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_pickaxe",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_shovel",
+      "required": false
+    },
+    {
+      "id": "iceandfire:dragonsteel_lightning_sword",
+      "required": false
+    },
+    {
       "id": "icys-better-horses:upgraded_saddle",
+      "required": false
+    },
+    {
+      "id": "immersiveconvergence:barrel_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:armor_steel_boots",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:armor_steel_chestplate",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:armor_steel_helmet",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:armor_steel_leggings",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:axe_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:chute_steel",
       "required": false
     },
     {
@@ -1134,7 +2822,51 @@
       "required": false
     },
     {
+      "id": "immersiveengineering:drillhead_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:dust_steel",
+      "required": false
+    },
+    {
       "id": "immersiveengineering:glider",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:heavy_engineering",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:hoe_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:ingot_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:metal_ladder_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:nugget_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:pickaxe_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:plate_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sheetmetal_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:shovel_steel",
       "required": false
     },
     {
@@ -1142,11 +2874,159 @@
       "required": false
     },
     {
+      "id": "immersiveengineering:slab_sheetmetal_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_steel_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_steel_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_steel_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:slab_storage_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_steel_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_steel_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stairs_steel_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_catwalk",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_catwalk_stairs",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_door",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_fence",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_fence_gate",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_post",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_scaffolding_grate_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_scaffolding_standard",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_scaffolding_wooden_top",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_sign",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_slope",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_trapdoor",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_wallmount",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:steel_window",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:stick_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:storage_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:sword_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wire_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wirecoil_steel",
+      "required": false
+    },
+    {
+      "id": "immersiveengineering:wirecoil_structure_steel",
+      "required": false
+    },
+    {
       "id": "immersivepetroleum:speedboat",
       "required": false
     },
     {
+      "id": "immersivetechnology:dust_stainless_steel",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:ingot_stainless_steel",
+      "required": false
+    },
+    {
       "id": "immersivetechnology:nuclear_engineering",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:nugget_stainless_steel",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:plate_stainless_steel",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:sheetmetal_stainless_steel",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:steel_sheetmetal_tank",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:stick_stainless_steel",
+      "required": false
+    },
+    {
+      "id": "immersivetechnology:storage_stainless_steel",
       "required": false
     },
     {
@@ -1418,6 +3298,10 @@
       "required": false
     },
     {
+      "id": "irons_artifice:steel_core_modifier",
+      "required": false
+    },
+    {
       "id": "irons_jewelry:jewelcrafting_station",
       "required": false
     },
@@ -1530,11 +3414,67 @@
       "required": false
     },
     {
+      "id": "malum:block_of_soul_stained_steel",
+      "required": false
+    },
+    {
       "id": "malum:hallowed_gold_ingot",
       "required": false
     },
     {
+      "id": "malum:soul_stained_steel_axe",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_boots",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_chestplate",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_helmet",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_hoe",
+      "required": false
+    },
+    {
       "id": "malum:soul_stained_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_knife",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_leggings",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_nugget",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_plating",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_scythe",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_shovel",
+      "required": false
+    },
+    {
+      "id": "malum:soul_stained_steel_sword",
       "required": false
     },
     {
@@ -1550,11 +3490,19 @@
       "required": false
     },
     {
+      "id": "mekanism:block_steel",
+      "required": false
+    },
+    {
       "id": "mekanism:boiler_casing",
       "required": false
     },
     {
       "id": "mekanism:dimensional_stabilizer",
+      "required": false
+    },
+    {
+      "id": "mekanism:dust_steel",
       "required": false
     },
     {
@@ -1567,6 +3515,10 @@
     },
     {
       "id": "mekanism:induction_casing",
+      "required": false
+    },
+    {
+      "id": "mekanism:ingot_steel",
       "required": false
     },
     {
@@ -1618,11 +3570,19 @@
       "required": false
     },
     {
+      "id": "mekanism:nugget_steel",
+      "required": false
+    },
+    {
       "id": "mekanism:pellet_polonium",
       "required": false
     },
     {
       "id": "mekanism:sps_casing",
+      "required": false
+    },
+    {
+      "id": "mekanism:steel_casing",
       "required": false
     },
     {
@@ -1650,11 +3610,63 @@
       "required": false
     },
     {
+      "id": "mekanismtools:steel_axe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_boots",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_chestplate",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_helmet",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_hoe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_leggings",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_paxel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_shield",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_shovel",
+      "required": false
+    },
+    {
+      "id": "mekanismtools:steel_sword",
+      "required": false
+    },
+    {
       "id": "mffs:interdiction_matrix",
       "required": false
     },
     {
       "id": "mffs:projector",
+      "required": false
+    },
+    {
+      "id": "mffs:steel_compound",
+      "required": false
+    },
+    {
+      "id": "mffs:steel_ingot",
       "required": false
     },
     {
@@ -1698,6 +3710,10 @@
       "required": false
     },
     {
+      "id": "modern_industrialization:clean_stainless_steel_machine_casing",
+      "required": false
+    },
+    {
       "id": "modern_industrialization:diesel_jetpack",
       "required": false
     },
@@ -1734,7 +3750,243 @@
       "required": false
     },
     {
+      "id": "modern_industrialization:stainless_steel_barrel",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_blade",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_block",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_bolt",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_curved_plate",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_double_ingot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_drill",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_drill_head",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_dust",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_gear",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_hot_ingot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_large_plate",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_machine_casing_pipe",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_nugget",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_plate",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_ring",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_rod",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_rod_magnetic",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_rotor",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_tank",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:stainless_steel_tiny_dust",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_barrel",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_block",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_boiler",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_bolt",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_compressor",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_curved_plate",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_cutting_machine",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_double_ingot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_drill",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_drill_head",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_dust",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_fluid_input_hatch",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_fluid_output_hatch",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_furnace",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_gear",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_hammer",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_item_input_hatch",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_item_output_hatch",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_large_plate",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_macerator",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_machine_casing",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_machine_casing_pipe",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_mixer",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_nugget",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_packer",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_plate",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_ring",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_rod",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_rod_magnetic",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_tank",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_tiny_dust",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_unpacker",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_upgrade",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_water_pump",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:steel_wiremill",
+      "required": false
+    },
+    {
       "id": "modern_industrialization:turbo_machine_hull",
+      "required": false
+    },
+    {
+      "id": "modern_industrialization:uncooked_steel_dust",
       "required": false
     },
     {
@@ -1862,11 +4114,35 @@
       "required": false
     },
     {
+      "id": "nuclearcraft:hsla_steel_dust",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hsla_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:hsla_steel_plate",
+      "required": false
+    },
+    {
       "id": "nuclearcraft:linear_accelerator_controller",
       "required": false
     },
     {
       "id": "nuclearcraft:manufactory",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:molten_hsla_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:molten_stainless_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:molten_steel_bucket",
       "required": false
     },
     {
@@ -1886,11 +4162,43 @@
       "required": false
     },
     {
+      "id": "nuclearcraft:stainless_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:steel_block",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:steel_dust",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:steel_frame",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:steel_nugget",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:steel_plate",
+      "required": false
+    },
+    {
       "id": "nuclearcraft:thermoconducting_ingot",
       "required": false
     },
     {
       "id": "nuclearcraft:tough_alloy_ingot",
+      "required": false
+    },
+    {
+      "id": "nuclearcraft:turbine_steel_rotor_blade",
       "required": false
     },
     {
@@ -1911,6 +4219,18 @@
     },
     {
       "id": "oritech:atomic_forge_block",
+      "required": false
+    },
+    {
+      "id": "oritech:biosteel_block",
+      "required": false
+    },
+    {
+      "id": "oritech:biosteel_dust",
+      "required": false
+    },
+    {
+      "id": "oritech:biosteel_ingot",
       "required": false
     },
     {
@@ -1935,6 +4255,18 @@
     },
     {
       "id": "oritech:processing_unit",
+      "required": false
+    },
+    {
+      "id": "oritech:steel_block",
+      "required": false
+    },
+    {
+      "id": "oritech:steel_dust",
+      "required": false
+    },
+    {
+      "id": "oritech:steel_ingot",
       "required": false
     },
     {
@@ -2006,6 +4338,10 @@
       "required": false
     },
     {
+      "id": "reliquified_twilight_forest:steel_cape",
+      "required": false
+    },
+    {
       "id": "rftoolsbase:machine_base",
       "required": false
     },
@@ -2031,6 +4367,50 @@
     },
     {
       "id": "rftoolsutility:matter_transmitter",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_axe",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_block",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_boots",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_chestplate",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_helmet",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_hoe",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_ingot",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_leggings",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_shovel",
+      "required": false
+    },
+    {
+      "id": "skarrier_mobs:resisteel_sword",
       "required": false
     },
     {
@@ -2074,6 +4454,70 @@
       "required": false
     },
     {
+      "id": "tconstruct:molten_slimesteel_bucket",
+      "required": false
+    },
+    {
+      "id": "tconstruct:molten_soulsteel_bucket",
+      "required": false
+    },
+    {
+      "id": "tconstruct:molten_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "tconstruct:molten_steeleaf_bucket",
+      "required": false
+    },
+    {
+      "id": "tconstruct:slimesteel_block",
+      "required": false
+    },
+    {
+      "id": "tconstruct:slimesteel_ingot",
+      "required": false
+    },
+    {
+      "id": "tconstruct:slimesteel_nugget",
+      "required": false
+    },
+    {
+      "id": "tconstruct:slimesteel_reinforcement",
+      "required": false
+    },
+    {
+      "id": "tconstruct:soulsteel_block",
+      "required": false
+    },
+    {
+      "id": "tconstruct:soulsteel_ingot",
+      "required": false
+    },
+    {
+      "id": "tconstruct:soulsteel_nugget",
+      "required": false
+    },
+    {
+      "id": "tconstruct:steel_block",
+      "required": false
+    },
+    {
+      "id": "tconstruct:steel_cluster",
+      "required": false
+    },
+    {
+      "id": "tconstruct:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "tconstruct:steel_nugget",
+      "required": false
+    },
+    {
+      "id": "tconstruct:steel_shard",
+      "required": false
+    },
+    {
       "id": "tconstruct:wings",
       "required": false
     },
@@ -2082,11 +4526,187 @@
       "required": false
     },
     {
+      "id": "tfmg:heavy_encased_large_steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:heavy_encased_steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:industrial_encased_large_steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:industrial_encased_steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:large_steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:molten_steel_bucket",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_axe",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_bars",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_block",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_cable_hub",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_casing",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_casing_cable_hub",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_chemical_vat",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_distillation_controller",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_distillation_output",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_door",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_encased_aluminum_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_encased_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_encased_large_aluminum_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_encased_large_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_encased_large_steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_encased_shaft",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_encased_steel_cogwheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_fluid_tank",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_fluid_valve",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_flywheel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_frame",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_gearbox",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_hoe",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_ladder",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_mechanical_pump",
+      "required": false
+    },
+    {
       "id": "tfmg:steel_mechanism",
       "required": false
     },
     {
+      "id": "tfmg:steel_nugget",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_pipe",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_scaffolding",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_shovel",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_smart_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_sword",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_trapdoor",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_truss",
+      "required": false
+    },
+    {
+      "id": "tfmg:steel_vertical_gearbox",
+      "required": false
+    },
+    {
       "id": "tfmg:transistor",
+      "required": false
+    },
+    {
+      "id": "tfmg:unfinished_steel_mechanism",
       "required": false
     },
     {
@@ -2138,6 +4758,18 @@
       "required": false
     },
     {
+      "id": "twilight_spellbooks:steeleaf_katana",
+      "required": false
+    },
+    {
+      "id": "twilight_spellbooks:steeleaf_spell_book",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:steeleaf_knife",
+      "required": false
+    },
+    {
       "id": "twilightforest:carminite",
       "required": false
     },
@@ -2158,6 +4790,50 @@
       "required": false
     },
     {
+      "id": "twilightforest:steeleaf_axe",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_block",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_boots",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_chestplate",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_helmet",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_hoe",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_leggings",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_pickaxe",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_shovel",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_sword",
+      "required": false
+    },
+    {
       "id": "twilightforest:travellers_wings",
       "required": false
     },
@@ -2166,7 +4842,63 @@
       "required": false
     },
     {
+      "id": "undergarden:froststeel_axe",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_block",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_boots",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_chestplate",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_helmet",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_hoe",
+      "required": false
+    },
+    {
       "id": "undergarden:froststeel_ingot",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_leggings",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_nugget",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_shovel",
+      "required": false
+    },
+    {
+      "id": "undergarden:froststeel_sword",
+      "required": false
+    },
+    {
+      "id": "undergarden:raw_froststeel",
+      "required": false
+    },
+    {
+      "id": "undergarden:raw_froststeel_block",
+      "required": false
+    },
+    {
+      "id": "undergarden:shiverstone_froststeel_ore",
       "required": false
     },
     {
@@ -2227,6 +4959,74 @@
     },
     {
       "id": "wariumce:reactor_casing",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_block",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_component",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_crushing_wheel",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_cylinder",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_door",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_gear",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_optic",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_plating",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_plating_stairs",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_spring",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_trapdoor",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_truss",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_tube",
+      "required": false
+    },
+    {
+      "id": "wariumce:steel_wire",
+      "required": false
+    },
+    {
+      "id": "wariumce:steelplate",
       "required": false
     },
     {

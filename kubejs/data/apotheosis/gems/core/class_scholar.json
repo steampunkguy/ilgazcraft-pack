@@ -1,0 +1,32 @@
+{
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawless",
+  "weights": {
+    "summit": {
+      "quality": 0,
+      "weight": 4
+    },
+    "pinnacle": {
+      "quality": 0,
+      "weight": 6
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "lidgazcraft:class_points",
+      "gem_class": {
+        "key": "helmet",
+        "types": [
+          "apotheosis:helmet"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "flawless": 1.0,
+        "perfect": 1.0
+      }
+    }
+  ]
+}

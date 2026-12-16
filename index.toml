@@ -4170,7 +4170,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/evilcraft-common.toml"
-hash = "f932e5f2ed6756e261aec778ff40dab4dc2d65d65422ef48aaaab9de78477445"
+hash = "a23d921b62f51962f6ed189051376f03eaca6b46da2957799144dc99e4f41fa6"
 
 [[files]]
 file = "config/excessive_utilities-client.toml"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "1feeff8242b1feccbba5708591290e5b4932170a321ba4790755108d22a15444"
+hash = "139edb44ea37ffafddf632565829a666d7b96fac57cb814c81acab03fed0d6a5"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "59732b7378c8db3f72ca567fdd79e6ea517b935fadae0bb58c506702d59fee8b"
+hash = "a0d0369f825dafe33dfa71d9450a128c731e5334f45ad0ebb9c946ca24ec48ac"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -6166,7 +6166,7 @@ hash = "cd1d4ee0081e5c124a95976e5260af16b4cf28ccdc7f302159f477f9e9419fb8"
 
 [[files]]
 file = "config/inventorypets-common.toml"
-hash = "82868481c9253859ddd92f28c9483240216b9e0bad74d7f2c61841976d08d5be"
+hash = "0c9b5aa63661a703ef34f037f2496ce9424606486a46306f3124f128e4dca578"
 
 [[files]]
 file = "config/ironjetpacks-client.toml"
@@ -8109,6 +8109,10 @@ file = "config/valkyrielib/valkyrielib.json"
 hash = "0261e3e484ca9e1d854ef8538af0dfbed812ade63da1e923680a9e13654e95a3"
 
 [[files]]
+file = "config/watermedia.toml"
+hash = "a0168e81462336a048d5d448b73271b2748f1fa2d5e379dee8d57ba44a801e6c"
+
+[[files]]
 file = "config/witchery-common.toml"
 hash = "76e40ce574dcc93c9c26c92c9ea96973b111eedfe4f346e0cf1e02d00d5cd11e"
 
@@ -8238,7 +8242,39 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/apotheosis/lang/en_us.json"
-hash = "df8fa02167a5670f724d4045a79761d9526bd588ef7232e131bb79b6447ede4f"
+hash = "34ad4e118caa87b3314a0966478b7f9d19d9ba8532879ca69780b300434800b3"
+
+[[files]]
+file = "kubejs/assets/apotheosis/models/item/gems/core/class_haste.json"
+hash = "5d3a8ac593624f0eaa755d9d463125386fc503e7152273564e18ccf88c9a89ea"
+
+[[files]]
+file = "kubejs/assets/apotheosis/models/item/gems/core/class_mastery.json"
+hash = "ee4ba5f3b677d02e158d9023ed09dd8350857b62febdc52f3a59c7c52e67e5a1"
+
+[[files]]
+file = "kubejs/assets/apotheosis/models/item/gems/core/class_scholar.json"
+hash = "24cbd14451b7a2d1781129b446cd8ae3171b4b5f6c78f11b2387c4da88f02fa5"
+
+[[files]]
+file = "kubejs/assets/chancecubes/blockstates/chance_cube.json"
+hash = "aa873b8ba099750a31288946f95aa8692f834eaa69fd7f8a6d953d6dc734fba2"
+
+[[files]]
+file = "kubejs/assets/chancecubes/lang/en_us.json"
+hash = "bc9e97a3bd5bc5e494ef3dae78cab6e9b6b5606afdb5b73cb4d4fdd4ad4a513e"
+
+[[files]]
+file = "kubejs/assets/chancecubes/models/block/lucky_block.json"
+hash = "2b12285e3e05f042c00097c1c328692cea4dcd396d0c179908f4361e8e10e129"
+
+[[files]]
+file = "kubejs/assets/chancecubes/models/item/chance_cube.json"
+hash = "d3e01a89060889452e2d1d7057d385a03bda75dc903047bdaba5c53370838174"
+
+[[files]]
+file = "kubejs/assets/chancecubes/textures/block/lucky_block.png"
+hash = "47b6b054d283e9b68d29c26936bd6baa1240e161ac53aeaf915bc1c998b5044f"
 
 [[files]]
 file = "kubejs/assets/estrogen/splashes/splashes.json"
@@ -8881,6 +8917,10 @@ file = "kubejs/client_scripts/quest_frames.js"
 hash = "550f787df0a5a75cb6dde584fff896de89736673e06f851a5ee47321361bf6f6"
 
 [[files]]
+file = "kubejs/client_scripts/removed_blocks.js"
+hash = "f22a0952e14b38845ca53511ec4d9737021e77d48adceaa56352a60b43ffe9e1"
+
+[[files]]
 file = "kubejs/client_scripts/tier_tooltips.js"
 hash = "668eb177ba29f04faa85a0b7fc07e16ef84073b511ce7844592ce6e1dbd7a55b"
 
@@ -9157,6 +9197,10 @@ file = "kubejs/data/alexsmobs/recipe/tarantula_hawk_elytra.json"
 hash = "dd6aa1d7f698047bb2bef1ec0cda80cfd3db796e38c919e4ab935843edba0e56"
 
 [[files]]
+file = "kubejs/data/alexsmobs/recipe/transmutation_table.json"
+hash = "76c72d54298ec5435d1ae218f8aeb617388aea115383b006c8fb4556abf088b0"
+
+[[files]]
 file = "kubejs/data/alexsmobs/weapon_attributes/tendon_whip.json"
 hash = "85b903eb799b6e1708874c83389229ad2c7bdff05ef9af767657aeb6e2746594"
 
@@ -9283,6 +9327,18 @@ hash = "0b6a17bc00fb30f87a6b9d597f04825d3ab6c603dc59700ea9b2892651debe94"
 [[files]]
 file = "kubejs/data/apotheosis/gems/core/brawlers.json"
 hash = "71dd7f1306b6dffd7e0a9981fc1cc735d7bc7f6b7052fb187e82a1b26a94950f"
+
+[[files]]
+file = "kubejs/data/apotheosis/gems/core/class_haste.json"
+hash = "ecfb579ae040b1c2db3b94bf7e36466f56340438c438885075c2485f28cc2801"
+
+[[files]]
+file = "kubejs/data/apotheosis/gems/core/class_mastery.json"
+hash = "10173aa63d37b9bf61a3fbe7bc4094b8b3e896fee67d1f6807636c25e682dd5d"
+
+[[files]]
+file = "kubejs/data/apotheosis/gems/core/class_scholar.json"
+hash = "180ca3395ec05e96e4d450a72dbe37d9792c92ac4ff77703c798c2dfe65ab8b0"
 
 [[files]]
 file = "kubejs/data/apotheosis/gems/core/lightning.json"
@@ -9481,6 +9537,10 @@ file = "kubejs/data/apothic_spawners/recipe/spawner_modifiers/spawn_count.json"
 hash = "8977c75936b5219ae83fc02a5ea1bc1a63be45c3023feafa2ef902c2218c9d87"
 
 [[files]]
+file = "kubejs/data/apothic_spawners/tags/entity_type/blacklisted_from_spawners.json"
+hash = "52eb993302c083e71c76a08617ba17eeab6ef9680b8bba34f1df15bb712c9455"
+
+[[files]]
 file = "kubejs/data/aquaculture/recipe/neptunes_bounty.json"
 hash = "6e312bab72a1e0a2321eb5d684c28b7b596b055e0990dd30645f302ba0b66950"
 
@@ -9639,6 +9699,14 @@ hash = "4ef374619cf9c347f0469f34145fced58646cfc752100ff97bf4d239141d4e79"
 [[files]]
 file = "kubejs/data/ars_nouveau/recipe/warp_scroll.json"
 hash = "0b878447eaa2b7ef0209229726de9dc2919826978b55bdc16bf5dde8aace98e1"
+
+[[files]]
+file = "kubejs/data/ars_nouveau/tags/entity_type/drygmy_blacklist.json"
+hash = "52eb993302c083e71c76a08617ba17eeab6ef9680b8bba34f1df15bb712c9455"
+
+[[files]]
+file = "kubejs/data/ars_nouveau/tags/entity_type/jar_blacklist.json"
+hash = "52eb993302c083e71c76a08617ba17eeab6ef9680b8bba34f1df15bb712c9455"
 
 [[files]]
 file = "kubejs/data/ars_nouveau/worldgen/structure/guardian_wilden_den.json"
@@ -9983,6 +10051,14 @@ hash = "9bd7e7e9a68abb30da5f1ba47acdcea2c48b5ef80bb5e1fc122a551fe1f4fdc9"
 [[files]]
 file = "kubejs/data/born_in_chaos_v1/neoforge/biome_modifier/zombie_lumberjack_biome_modifier.json"
 hash = "ee93d12182bd7c201d6c659b9e3b3fc653c2286ca59c12586c252713ae794142"
+
+[[files]]
+file = "kubejs/data/born_in_chaos_v1/tags/item/rareloot.json"
+hash = "2eacb6326031a2d96991dec8d32725000f69449cd03d9fe955fd1afcf157ab94"
+
+[[files]]
+file = "kubejs/data/born_in_chaos_v1/tags/item/unusualloot.json"
+hash = "22b412b378380d64e9e87de1ea08f538b80de1a1e0933d4cbba2fe3551ea51f7"
 
 [[files]]
 file = "kubejs/data/born_in_chaos_v1/weapon_attributes/supreme_measure.json"
@@ -12701,6 +12777,10 @@ file = "kubejs/data/enderio/recipe/void_chassis.json"
 hash = "d32571ce2da735a49c009b0461202687ef88f307bc2c688f6226ddb344883c0e"
 
 [[files]]
+file = "kubejs/data/enderio/tags/entity_type/soul_vial_blacklist.json"
+hash = "52eb993302c083e71c76a08617ba17eeab6ef9680b8bba34f1df15bb712c9455"
+
+[[files]]
 file = "kubejs/data/enderio_endergy/recipe/basic_capacitor.json"
 hash = "f0729e8d807c68a7024a14ba0ea34be23a69c629627db17e77af257362b976b0"
 
@@ -13166,7 +13246,7 @@ hash = "f90f7ba796d5607b32eab49b631faf6c131a4dd24ca9564ca0a61dce1d850f1c"
 
 [[files]]
 file = "kubejs/data/evilcraft/recipe/crafting/spirit_reanimator.json"
-hash = "8f902b69adb0f22bc0584d1483161ecabb26344472b5726b1a7dd2331d2234e7"
+hash = "d00068dc9affb879eaa00ffe8488716a2666fc71d8644fc2b7f370a39aa98575"
 
 [[files]]
 file = "kubejs/data/evilcraft/tags/worldgen/biome/has_structure/dark_temple.json"
@@ -17233,6 +17313,10 @@ file = "kubejs/data/industrialforegoing/recipe/ore_laser_base.json"
 hash = "977b5c6664818a666dd9dd29d2c485398b7dea2810f4c0b2f567c9cd0b3949df"
 
 [[files]]
+file = "kubejs/data/industrialforegoing/tags/entity_type/mob_imprisonment_tool_blacklist.json"
+hash = "52eb993302c083e71c76a08617ba17eeab6ef9680b8bba34f1df15bb712c9455"
+
+[[files]]
 file = "kubejs/data/industrialforegoing/weapon_attributes/infinity_hammer.json"
 hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
 
@@ -17995,6 +18079,10 @@ hash = "75329986028579120e733839cdda1b08541383d980a437fcf37b9bce7e58e950"
 [[files]]
 file = "kubejs/data/justdirethings/recipe/upgrade_walkspeed.json"
 hash = "42b982da4e9c025b355cdeeec333bef50e74dea435f1800f8d51de294c099771"
+
+[[files]]
+file = "kubejs/data/justdirethings/tags/block/paradox_allow.json"
+hash = "16f2b99871ebc63bb7a08aceb22d2a83b3811955e1fece48da7d503a40160270"
 
 [[files]]
 file = "kubejs/data/l2complements/recipe/craft/diffusion_wand.json"
@@ -19005,6 +19093,14 @@ file = "kubejs/data/mob_grinding_utils/recipe/recipe_spikes.json"
 hash = "6a5a72d88d1217bea47d91e67654769af6ba1d400bfbb41ac690eb36711907f2"
 
 [[files]]
+file = "kubejs/data/mob_grinding_utils/tags/entity_type/no_spawn.json"
+hash = "52eb993302c083e71c76a08617ba17eeab6ef9680b8bba34f1df15bb712c9455"
+
+[[files]]
+file = "kubejs/data/mob_grinding_utils/tags/entity_type/no_swab.json"
+hash = "52eb993302c083e71c76a08617ba17eeab6ef9680b8bba34f1df15bb712c9455"
+
+[[files]]
 file = "kubejs/data/modern_industrialization/data_maps/fluid/fluid_fuels.json"
 hash = "d115ed6b5efea4e31212a8feca266611637e7335af831937704516d90f996056"
 
@@ -19319,6 +19415,10 @@ hash = "be72337c9040afcb9df2eefb08054ab0f05296553d8827fd8dbda29d6fc80e07"
 [[files]]
 file = "kubejs/data/modern_industrialization/recipe/steam_age/steel/machine_casing_asbl.json"
 hash = "ff4c28f428c5b52303bbfe2246ff69fb326cffb0fc71f8ad5c338be7a9c21140"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/tags/item/replicator_blacklist.json"
+hash = "cb1b8bac4d1946908b30147422666793c9ae35949fb1b36fdb37fba69091cee7"
 
 [[files]]
 file = "kubejs/data/modern_industrialization/weapon_attributes/quantum_sword.json"
@@ -31690,7 +31790,7 @@ hash = "65c3e768e7d09018554bc60dbff7c9a7dffcf092e07d3a1b4684c2565e6bd00f"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/item/no_villager_trade.json"
-hash = "cb1b8bac4d1946908b30147422666793c9ae35949fb1b36fdb37fba69091cee7"
+hash = "a63b0081c99ad65087c9338138821b359b451954e76edd4e2371e01f06589a0d"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/item/pit_hearts.json"
@@ -35205,6 +35305,10 @@ file = "kubejs/server_scripts/planet_hazards.js"
 hash = "9a829f8871faddcb49548dc43ae1d6f08ded2303cf26e9a860c2f1a6072ab4a5"
 
 [[files]]
+file = "kubejs/server_scripts/removed_blocks.js"
+hash = "373d406af65a4ec42bf66d2b45c28a64580114ee84e08057307afefd9a92e57b"
+
+[[files]]
 file = "kubejs/server_scripts/starting_bank_card.js"
 hash = "345b84a6c57a486b3225ffc7ef0bca1ac9fcb52285522143333bea2c38359620"
 
@@ -35214,7 +35318,7 @@ hash = "deed8fda6e7e153578dd18007e38dcc0d40d6bbe686b488862410b0f4c2431ea"
 
 [[files]]
 file = "kubejs/server_scripts/tier_locks.js"
-hash = "8812e58b14a8b5397a17c459e632d7b7ed2f7669572c4079a7d6282e111a14f5"
+hash = "fe1b81f41437e2db6263f173b85faac607f9bbe6fe22693c730673b1e3b47b08"
 
 [[files]]
 file = "kubejs/server_scripts/tinkers_leveling.js"
@@ -35270,7 +35374,7 @@ hash = "fe10c500b8eeaec3a8fc193925fe74e698bf0a35c137c6fa6e43d65b75733faf"
 
 [[files]]
 file = "kubejs/startup_scripts/tier_locks_native.js"
-hash = "a416dc98114e58095f7654ccbe1f6d151296e1a7f489504b9b5f0eaf8b18a9a3"
+hash = "edc63b741801ba89da9631a3ae899a2532462f77df5690049c650bdc4337c522"
 
 [[files]]
 file = "kubejs/startup_scripts/unified_radiation.js"
@@ -36737,7 +36841,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "68c1210d95c9aa8568173873bb4182879f98897c6bd48ffbcf71b916d778aa70"
+hash = "19b90ad2eb65b059892f9002d670b876828c44cb459373af8dfbf7101554a302"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

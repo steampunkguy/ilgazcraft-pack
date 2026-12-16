@@ -151,7 +151,7 @@ var LOCKED_ITEMS = {
 // Spells are learned by right-clicking scrolls, so scrolls, staffs and Noble Phantasm weapons are use-locked.
 // T5 per the draft's tier table; the strongest spells T6. Must match MAHOUTSUKAI_* in client_scripts/tier_tooltips.js.
 var MAHOUTSUKAI_T6 = ['scroll_reality_marble', 'scroll_treasury_projection', 'treasury_projection_gauntlet',
-  'scroll_cup_of_heaven', 'scroll_death_collection', 'scroll_butterfly_effect', 'rhongomyniad']
+  'scroll_cup_of_heaven', 'scroll_death_collection', 'scroll_butterfly_effect']
 var MAHOUTSUKAI_T5 = ['scroll_ascension', 'scroll_black_flame', 'scroll_borrowed_authority', 'scroll_boundary_alarm',
   'scroll_boundary_displacement', 'scroll_boundary_drain_life', 'scroll_boundary_gravity', 'scroll_boundary_raise_enclosure',
   'scroll_boundary_tangible', 'scroll_damage_exchange', 'scroll_damage_replication', 'scroll_fallen_down',
@@ -243,7 +243,10 @@ ItemEvents.rightClicked(function (event) {
 // chests, beds and doors still open while you hold one (practice run 2026-12-16: cancelling the whole click here made
 // a held locked broom block every chest). It reads these lists through global; this cancel is only the fallback for
 // when that hook didn't register.
-global.tlHeldLocks = { onBlocks: LOCKED_ON_BLOCKS, items: LOCKED_ITEMS }
+// Server scripts may not assign to global (KubeJS stopped this file here, 2026-12-16: every lock below was off), so the
+// startup script makes the shared map and this only fills it.
+var tlShared = global.tlHeldLocks
+if (tlShared) { tlShared.put('onBlocks', LOCKED_ON_BLOCKS); tlShared.put('items', LOCKED_ITEMS) }
 
 // Right-clicking a block: locked held items (fallback, see above) and locked blocks.
 BlockEvents.rightClicked(function (event) {

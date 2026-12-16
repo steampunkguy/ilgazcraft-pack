@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "texture=default": {
+      "model": "chancecubes:block/lucky_block"
+    },
+    "texture=valentines": {
+      "model": "chancecubes:block/lucky_block"
+    },
+    "texture=stpatricks": {
+      "model": "chancecubes:block/lucky_block"
+    },
+    "texture=easter": {
+      "model": "chancecubes:block/lucky_block"
+    },
+    "texture=halloween": {
+      "model": "chancecubes:block/lucky_block"
+    },
+    "texture=holidays": {
+      "model": "chancecubes:block/lucky_block"
+    }
+  }
+}

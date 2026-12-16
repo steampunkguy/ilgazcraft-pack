@@ -1,0 +1,36 @@
+{
+  "type": "apotheosis:gem",
+  "unique": true,
+  "min_purity": "flawless",
+  "weights": {
+    "ascent": {
+      "quality": 0,
+      "weight": 4
+    },
+    "summit": {
+      "quality": 0,
+      "weight": 6
+    },
+    "pinnacle": {
+      "quality": 0,
+      "weight": 8
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "lidgazcraft:skill_mastery",
+      "gem_class": {
+        "key": "chestplate",
+        "types": [
+          "apotheosis:chestplate"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "flawless": 1.0,
+        "perfect": 1.0
+      }
+    }
+  ]
+}

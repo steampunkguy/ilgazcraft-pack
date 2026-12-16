@@ -1,0 +1,49 @@
+{
+  "type": "apotheosis:gem",
+  "weights": {
+    "haven": {
+      "quality": 0.5,
+      "weight": 40
+    },
+    "frontier": {
+      "quality": 0.5,
+      "weight": 40
+    },
+    "ascent": {
+      "quality": 0.5,
+      "weight": 40
+    },
+    "summit": {
+      "quality": 0.5,
+      "weight": 40
+    },
+    "pinnacle": {
+      "quality": 0.5,
+      "weight": 40
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "attribute": "lidgazcraft:skill_haste",
+      "gem_class": {
+        "key": "class_armor",
+        "types": [
+          "apotheosis:helmet",
+          "apotheosis:chestplate",
+          "apotheosis:leggings",
+          "apotheosis:boots"
+        ]
+      },
+      "operation": "add_value",
+      "values": {
+        "cracked": 0.02,
+        "chipped": 0.03,
+        "flawed": 0.04,
+        "normal": 0.06,
+        "flawless": 0.08,
+        "perfect": 0.1
+      }
+    }
+  ]
+}
