@@ -266,7 +266,7 @@
 		#MiniBoss DamageCap
 		# Default: 21
 		# Range: 0 ~ 1000
-		"MiniBoss DamageCap" = 21
+		"MiniBoss DamageCap" = 1000
 		#Allow Bosses cancel eating
 		"Allow Bosses cancel eating" = true
 		#Allow Knight Summons Initiate Attack
@@ -684,7 +684,7 @@
 		#DamageCap
 		# Default: 20.0
 		# Range: 0.0 ~ 1000.0
-		DamageCap = 20.0
+		DamageCap = 1000.0
 		#ON/OFF Obliterator I Frame protection
 		"The Obliterator Invulnerability Time" = true
 		#Increases/Decreases Anti Cheese(Airborne Variation) distance which makes the Boss invulnerable when player has a high ground, default is -4 below the boss and 4 above. chaning the value will change both '-' and '+' values.

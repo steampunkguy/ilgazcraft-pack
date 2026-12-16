@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " EN",
+    "REN",
+    "B  "
+  ],
+  "key": {
+    "E": {
+      "item": "botania:rune_mana"
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:destined_death_fragment"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:maliketh_black_blade",
+    "count": 1
+  }
+}

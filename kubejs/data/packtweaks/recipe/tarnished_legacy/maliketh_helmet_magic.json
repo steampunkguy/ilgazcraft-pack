@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "RSM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:destined_death_fragment"
+    },
+    "S": {
+      "item": "botania:rune_mana"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:maliketh_helmet",
+    "count": 1
+  }
+}

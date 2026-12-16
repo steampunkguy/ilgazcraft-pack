@@ -10,8 +10,11 @@
 
 var DAMAGE_FLOOR = 0.13
 var ONE_HIT_LEFT = 1 // health a full-health player is left on after a would-be one-shot (half a heart)
-var MIN_FIGHT_SECONDS = 30
-var BURST_SECONDS = 3
+// 2026-12-16 (user: "why can you only deal like max 3% of hp to the boss a hit?"): was 30 s / 3 s, so a boss took ~3% a
+// second sustained. Now 5% a second with a 25% opening burst; the boss mods' own flat per-hit caps (Cataclysm, Goety,
+// Legendary Monsters, 20-25 damage) were raised out of the way in their configs, so this is the only limit.
+var MIN_FIGHT_SECONDS = 20
+var BURST_SECONDS = 5
 
 var DamageTypeTags = Java.loadClass('net.minecraft.tags.DamageTypeTags')
 var TagKey = Java.loadClass('net.minecraft.tags.TagKey')

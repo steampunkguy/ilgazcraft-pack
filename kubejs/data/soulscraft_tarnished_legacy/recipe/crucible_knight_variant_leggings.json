@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MRM",
+    "M M",
+    "MSM"
+  ],
+  "key": {
+    "M": {
+      "tag": "c:ingots/brass"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:crucible_scale"
+    },
+    "S": {
+      "item": "tfmg:capacitor"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:crucible_knight_variant_leggings",
+    "count": 1
+  }
+}

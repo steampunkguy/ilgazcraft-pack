@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "RSM"
+  ],
+  "key": {
+    "M": {
+      "item": "eidolon_repraised:pewter_ingot"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:royal_wolf_shard"
+    },
+    "S": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:blaidd_helmet",
+    "count": 1
+  }
+}

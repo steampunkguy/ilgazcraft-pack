@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MRM",
+    "M M",
+    "MSM"
+  ],
+  "key": {
+    "M": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:crucible_scale"
+    },
+    "S": {
+      "tag": "c:ingots/deorum"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:crucible_knight_leggings",
+    "count": 1
+  }
+}

@@ -17,6 +17,9 @@ var GR_RULES = [
   ['born_in_chaos_v1:dark_metal_armor_', { 'generic.armor_toughness': 0.5 }, 'T2: 24/20 -> 24/10'],
   ['soulscraft_tarnished_legacy:radahn_', { 'generic.armor': 0.8, 'generic.armor_toughness': 0.75 }, 'T0 (mineshaft loot): 25/16 -> 20/12'],
   ['soulscraft_tarnished_legacy:maliketh_', { 'generic.armor_toughness': 0.625 }, 'T2-3: 24/16 -> 24/10'],
+  // recipes gated to Tier 3 (2026-12-16): bring both sets to the T3 curve (34)
+  ['soulscraft_tarnished_legacy:crucible_', { 'generic.armor_toughness': 0.72 }, 'T3: 24/14 -> 24/10'],
+  ['soulscraft_tarnished_legacy:tree_sentinel_', { 'generic.armor_toughness': 0.84 }, 'T3: 24/12 -> 24/10'],
   ['ars_technica:machinaguard_', { 'generic.armor_toughness': 0.5 }, 'T2 mage armour: toughness 4 -> 2 a piece'],
   ['antarchy:blood_gods_blade', { 'generic.attack_damage': 0.46 }, 'T2-3 chest loot: 25 -> 12 damage'],
   // early-weapon leaks (damage audit 2026-12-16): weapons reachable at Tier 0-2 that hit like Tier 3-7

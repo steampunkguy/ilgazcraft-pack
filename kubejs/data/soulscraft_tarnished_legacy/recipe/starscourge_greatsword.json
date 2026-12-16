@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " AN",
+    "ARN",
+    "B  "
+  ],
+  "key": {
+    "A": {
+      "tag": "c:plates/steel"
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:fallingstar_remnant"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:starscourge_greatsword",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "M M",
+    "MBM",
+    "MSM"
+  ],
+  "key": {
+    "M": {
+      "item": "eidolon_repraised:pewter_ingot"
+    },
+    "B": {
+      "item": "soulscraft_tarnished_legacy:soul_in_a_bottle"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:ronin_chestplate",
+    "count": 1
+  }
+}

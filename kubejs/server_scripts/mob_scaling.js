@@ -33,6 +33,11 @@ function msOldDamage(d) {
   return MS_OLD_CURVE[i] + (t - i) * (MS_OLD_CURVE[i + 1] - MS_OLD_CURVE[i])
 }
 var MS_DMG_PER_TIER = 0.2
+// Boss armour (2026-12-16, user: "should we increase boss armour not just health? so armour shred and what not becomes
+// useful"): bosses get +MS_BOSS_ARMOR armour and +MS_BOSS_TOUGH toughness per tier above 1 (T8: +21 / +14). Against
+// ~200-damage hits vanilla armour cuts armour/5 x 4%, so a T8 boss shrugs off ~20-25% until it's shredded or pierced.
+var MS_BOSS_ARMOR = 3, MS_BOSS_TOUGH = 2
+var MS_ARMOR_ID = null, MS_TOUGH_ID = null
 // Damage audit (2026-12-16, user: "raise mob damage scaling from T5 so ordinary mobs still matter": health grew x28 by
 // Tier 8 but damage only x2.4, so from Tier 5 common mobs dealt 1-5 through armour). Damage factor per tier, from Tier 5
 // steeper: T2 x1.3 ... T5 x3.2, T8 x10. L2 Hostility's level floors came off Cataclysm and BOMD bosses at the same time
@@ -219,4 +224,14 @@ EntityEvents.spawned(function (event) {
     if (dmg != null && dmg.getModifier(MS_DMG_ID) == null)
       dmg.addPermanentModifier(new MS_Modifier(MS_DMG_ID, MS_DMG_FACTOR[Math.min(8, tier)] - 1, MS_Op.ADD_MULTIPLIED_BASE))
   } catch (e) { msWarn('damage', e) }
+  try {
+    if (msIsBoss(entity)) {
+      if (MS_ARMOR_ID == null) { MS_ARMOR_ID = MS_RL.parse('packtweaks:tier_boss_armor'); MS_TOUGH_ID = MS_RL.parse('packtweaks:tier_boss_toughness') }
+      var steps = Math.min(8, tier) - 1
+      var ar = entity.getAttribute(MS_Attributes.ARMOR)
+      if (ar != null && ar.getModifier(MS_ARMOR_ID) == null) ar.addPermanentModifier(new MS_Modifier(MS_ARMOR_ID, MS_BOSS_ARMOR * steps, MS_Op.ADD_VALUE))
+      var tg = entity.getAttribute(MS_Attributes.ARMOR_TOUGHNESS)
+      if (tg != null && tg.getModifier(MS_TOUGH_ID) == null) tg.addPermanentModifier(new MS_Modifier(MS_TOUGH_ID, MS_BOSS_TOUGH * steps, MS_Op.ADD_VALUE))
+    }
+  } catch (e) { msWarn('boss armour', e) }
 })

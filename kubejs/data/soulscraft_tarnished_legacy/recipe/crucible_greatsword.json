@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " NG",
+    "RNG",
+    "BG "
+  ],
+  "key": {
+    "N": {
+      "item": "tfmg:capacitor"
+    },
+    "G": {
+      "tag": "c:storage_blocks/brass"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:crucible_scale"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:crucible_greatsword",
+    "count": 1
+  }
+}

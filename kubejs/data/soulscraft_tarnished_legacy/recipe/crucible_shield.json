@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GNG",
+    "GRG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "tag": "c:ingots/brass"
+    },
+    "N": {
+      "item": "tfmg:capacitor"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:crucible_scale"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:crucible_shield",
+    "count": 1
+  }
+}

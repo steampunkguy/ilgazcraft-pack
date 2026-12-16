@@ -1596,7 +1596,7 @@
 			#The maximum amount of damage an Redstone Monstrosities can attain per hit, Default: 25.0
 			# Default: 25.0
 			# Range: 1.0 ~ 1.7976931348623157E308
-			redstoneMonstrosityDamageCap = 25.0
+			redstoneMonstrosityDamageCap = 999999.0
 			#How much Max Health Redstone Cubes have, Default: 10.0
 			# Default: 10.0
 			# Range: 1.0 ~ 1.7976931348623157E308
@@ -1642,7 +1642,7 @@
 			#The maximum amount of damage an Grave Monstrosities can attain per hit, Default: 25.0
 			# Default: 25.0
 			# Range: 1.0 ~ 1.7976931348623157E308
-			graveMonstrosityDamageCap = 25.0
+			graveMonstrosityDamageCap = 999999.0
 			#How much Max Health Grave Cubes have, Default: 10.0
 			# Default: 10.0
 			# Range: 1.0 ~ 1.7976931348623157E308
@@ -1752,7 +1752,7 @@
 			#The maximum amount of damage a Vizier can attain per hit, Default: 20.0
 			# Default: 20.0
 			# Range: 1.0 ~ 1.7976931348623157E308
-			vizierDamageCap = 20.0
+			vizierDamageCap = 999999.0
 
 		[Attributes.Bosses."Ender Keeper"]
 			#How much Max Health Ender Keeper have, Default: 320.0
@@ -1766,7 +1766,7 @@
 			#The maximum amount of damage an Ender Keeper can attain per hit, Default: 20.0
 			# Default: 20.0
 			# Range: 1.0 ~ 1.7976931348623157E308
-			enderKeeperDamageCap = 20.0
+			enderKeeperDamageCap = 999999.0
 			#How much damage Ender Keeper deals, Default: 14.0
 			# Default: 14.0
 			# Range: 1.0 ~ 1.7976931348623157E308
@@ -1796,7 +1796,7 @@
 			#The maximum amount of damage an Apostle can attain per hit, Default: 20.0
 			# Default: 20.0
 			# Range: 1.0 ~ 1.7976931348623157E308
-			apostleDamageCap = 20.0
+			apostleDamageCap = 999999.0
 			#Multiplies Apostle's Bow damage, Default: 2
 			# Default: 2
 			# Range: > 1

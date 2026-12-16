@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " II",
+    " RI",
+    "B  "
+  ],
+  "key": {
+    "I": {
+      "tag": "c:storage_blocks/pewter"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:night_cavalry_insignia"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:night_rider_glaive",
+    "count": 1
+  }
+}

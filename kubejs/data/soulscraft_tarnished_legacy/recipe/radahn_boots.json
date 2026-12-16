@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "G G",
+    "RIG"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:ingots/brass"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:fallingstar_remnant"
+    },
+    "I": {
+      "tag": "c:ingots/steel"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:radahn_boots",
+    "count": 1
+  }
+}

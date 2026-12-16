@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GGG",
+    "GRG",
+    " I "
+  ],
+  "key": {
+    "G": {
+      "tag": "c:ingots/arcane_gold"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:fallingstar_remnant"
+    },
+    "I": {
+      "item": "eidolon_repraised:pewter_ingot"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:radahn_helmet",
+    "count": 1
+  }
+}

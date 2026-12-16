@@ -3386,7 +3386,7 @@ hash = "60a93fbbdd17a6775241f8227b34dbfa71da706bc905444fc3f8c6de0dcbaa4c"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "28e350817aa4fe46c351b1f785b402f67f3220ccbf35a8344d771878a3222fe8"
+hash = "5bf8341830fddb7ff9f24aaeb1a32dd08a5b6929940819b51e40599a8ea3c8bd"
 
 [[files]]
 file = "config/cataclysm_spellbooks-server.toml"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "9413a521ce79ce4716ab8351ce60aacfc4f396b8db3a45b02412b1ee3b365acd"
+hash = "6326ca1db1eec9fbde126c70e508a436f4969cefe9048ea45add85765269e53e"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "49d6de0d57dbba095a07be800b238f8ade9d7122e855e27a782536f8a7107a13"
+hash = "8fe280308798a37b5c5cf7d1a50b8de6420cfe923f0896ffcdb3d8ce3de93641"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4970,7 +4970,7 @@ hash = "18edd8e125dfa8d085b308df0a4a7ef3c29eb0e8c2e4a3956c4214a281737256"
 
 [[files]]
 file = "config/goety/goety-attributes.toml"
-hash = "ac8d93b9817161721ba67a64f3a093d5da98bf1943b3ab31d5dacb0091c22c12"
+hash = "148c2b5f37da89be9856df02736de530757442c0fc92b6c8483f07f9ccf70ee5"
 
 [[files]]
 file = "config/goety/goety-brews.toml"
@@ -6414,7 +6414,7 @@ hash = "1e15df3add8a04de72276ab6827bc1ec242b5eae961780cec6fe1024a59dad19"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
-hash = "46e03e01016c43c6b109ccc80a7e0accc9236509c3f3038539055aa7ca4e199e"
+hash = "20b6e5792d45766ebe4f7791f2ee6b625fc2c7e9abe01b3bb956cb63900be358"
 
 [[files]]
 file = "config/legendary_spellbooks.toml"
@@ -31125,6 +31125,170 @@ file = "kubejs/data/packtweaks/recipe/summoning/undergarden_forgotten_guardian.j
 hash = "60dde810a3fc03a841062c9d0d4eab06d10b4317b65bd8599868bbba0f7492e9"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/blaidd_boots_magic.json"
+hash = "ebdde3d64684b57640b3a2afbb966d99812198e7124dc48e090c845f1c0706aa"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/blaidd_chestplate_magic.json"
+hash = "43e44325d648708e583cf42caa2ff9e68c3363b8857cc5147758db425018287c"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/blaidd_helmet_magic.json"
+hash = "2b77e95c92346f242798b371f0b16ea8949eab9d9b6f3cecc6727a41f135399f"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/blaidd_leggings_magic.json"
+hash = "dda0e0d1564bf5b59fb882f6d46b07d0f4e6887ecc61b823c9b6a4be8762e17b"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/blaidd_royal_greatsword_magic.json"
+hash = "83183027c25ea0cfee80e5241711b69f7b4c0911cd725c25ff960bddb10bfd62"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_greatsword_magic.json"
+hash = "235aa58c5efac6081edc4902c4f41663a80c5809759466d8c35b692a51ca741e"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_boots_magic.json"
+hash = "69bdc047227db06b5add1ab542bd205bba761a2ae74794bfa3a7d41697d19a9b"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_chestplate_magic.json"
+hash = "5dbdf1435a725ed4513e2e0ee2e23bdcb956cea4591cd68471d0ed13cf7a8505"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_helmet_magic.json"
+hash = "61ef4c558aa6401c7cec424e94de5bd8d0242ed3ce1f6155b7bdd06ff47a9bc8"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_leggings_magic.json"
+hash = "d3dde0dcf9fa2cbba32c097965612e15f37e55b78481f8064a3930fdbf662626"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_variant_boots_magic.json"
+hash = "948629260d12fd7c2fc6347ef54794c31990f600549c55c153fbf8a8af2d7fac"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_variant_chestplate_magic.json"
+hash = "c03b5f8a51313ed7f6f86ba470727b7f06078d0126a8571605337cba39b827cf"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_variant_helmet_magic.json"
+hash = "f5ecfb699cd6aece3d2552c4be139d326447f7a1174e66db66c309e42e894f01"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_knight_variant_leggings_magic.json"
+hash = "5f654cbdd82c6648a8b7a79ddd436f6b88a18e027db6dd6e1df559e2516d5697"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/crucible_shield_magic.json"
+hash = "8117349627d1a3519227eb765af091e286aa97eb99faacf2c5662e4aaf7f8b37"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/maliketh_black_blade_magic.json"
+hash = "65c47d4901f0fc6b8b60e9e1097c1527e1e05ecc2932a55abd94e5f526163aaf"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/maliketh_boots_magic.json"
+hash = "9e2f1fee8d5e22d86e459aa4c22ece3f9f1bedba237a05ab9cb224cf3250ac15"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/maliketh_chestplate_magic.json"
+hash = "1a6b13a819c283e2e9ff352e1bd53a5c76ca59a2c27a7e7143ed443186d1d971"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/maliketh_helmet_magic.json"
+hash = "83a1d6b026bb0ca2731ef888fe60cd04797ef84869a75f2d352cc2780b654d74"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/maliketh_leggings_magic.json"
+hash = "c9d418bb10e4c88f91d0d1d64cefe11b58339ed3c9be07f30b1ab82970d14fb2"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/nagakiba_magic.json"
+hash = "6ff914ee2158ccf97eb911424014661958ead6c89a2e28d54d32ff5bec3b99f5"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/night_rider_boots_magic.json"
+hash = "c59adfeb28218d6fda96f546959a77144597ba9e1d4130be160b5f89a0636175"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/night_rider_chestplate_magic.json"
+hash = "e1bb93440e4c519c1186eb8fbc849ddb7f4e9d7a0e688a40e729ee4e768d1d95"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/night_rider_glaive_magic.json"
+hash = "883c8dab746b905b9d799dbcc1abc3165b490e39aa12046ec4f7e3e3d5ce1439"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/night_rider_helmet_magic.json"
+hash = "096ee4380c3e859526d00ac87dcdb9800be21b4091eb5773d34ae419f93817ed"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/night_rider_leggings_magic.json"
+hash = "c5253a3f82a5bbcd6e8b8b857485ea76731509cefdb95d34231254e2214b6f30"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/radahn_boots_magic.json"
+hash = "75efeb823c6e99a7db6476a38922cfe9bff7c7dbac36164a0a4006488661e53a"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/radahn_chestplate_magic.json"
+hash = "8c9f0fd61995ce006984d1f998167ddc9069e2ac19c2c0e5dc51b3be9430bdd4"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/radahn_helmet_magic.json"
+hash = "b19975f1cd22ea534a19d26b3fa383d212319fbb218e1cdf4a4bf4c4e18d621e"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/radahn_leggings_magic.json"
+hash = "b4507c09ebb5a306645f3ece91c436f938be17d1c5d39babb0b3e6b8a0ab15a8"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/ronin_boots_magic.json"
+hash = "de2d1c9727b0ad521ede730fa16898c1dc4cc4cdd9000e8537ae612e06d416b2"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/ronin_chestplate_magic.json"
+hash = "aaeca7cd61e26a8126d430ada34e601812f7dad5ab3185ab5b71779a8b371491"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/ronin_helmet_magic.json"
+hash = "9a52be36edcf618c4cf7cf221a74ab0f797f4504cf109feac6f8fc88ac1edc25"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/ronin_leggings_magic.json"
+hash = "ae08124f0a5dc70949d214a191dda1034e67a7ed682a41c679aab74fb9279795"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/starscourge_greatsword_magic.json"
+hash = "10ac2922224c3965419334aebfc9559f12b920c5a18d697ce899e2b2aeb4145d"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/tree_sentinel_boots_magic.json"
+hash = "b167d9bb95bfc9c8239364a025fdc3d8716b2c50905c072567bc3be9c648d0c1"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/tree_sentinel_chestplate_magic.json"
+hash = "0c62b7e8d1255b9aa3b81ee5e35e71f55d572baa41a9af7fbc96e07c1994e71e"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/tree_sentinel_halberd_magic.json"
+hash = "757b60a62a8ad6789b470ab251d2dcd4b35e0d11d367d2e2235ee7a9e5c305e0"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/tree_sentinel_helmet_magic.json"
+hash = "3e86eea9cc6df0cd30ad8a745938e0201c98d13e685c164590ac4e83de9a4a49"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/tree_sentinel_leggings_magic.json"
+hash = "cffc9c5c7be691d8d0d7334d08f9160444a7b13dc82f712cf2b001876a2c4bda"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tarnished_legacy/tree_sentinel_shield_magic.json"
+hash = "a62abe4190a1ff484b1135f75df1bf3e8141834809e0aafffe012307e6c50ff2"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/apothic/berserkers_fury.json"
 hash = "1bc6ab4d3d59b4d33e37336fd37071e53b5eef0d1f34cb6e19b72c0b1329bf08"
 
@@ -34477,6 +34641,170 @@ file = "kubejs/data/sophisticatedstorage/recipe/stack_upgrade_tier_5.json"
 hash = "0ad3ae826b3c1693bcb80780931dbe5b33bb9a70aaae1e9fe0185a3b797de131"
 
 [[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/blaidd_boots.json"
+hash = "391d0bc9f68aff35055d009cfd2f08ea7393f67c6fd7baba85021e928206f950"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/blaidd_chestplate.json"
+hash = "f7f116e8ccb3fd0a977304a3d42a895f70f51bed0303212d06ca0f02b871cb36"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/blaidd_helmet.json"
+hash = "ab8eb740b88fce34e9b3508b67357c7e2dac0c00b6121187e85019327bff6e25"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/blaidd_leggings.json"
+hash = "6e9130bbb827cc582f95daa8bc0d6a201bf430e3ff28c9e1e5260831164a6f07"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/blaidd_royal_greatsword.json"
+hash = "37d36ea7b7276100c96a6df1f0b8d4c46ba16f9d50b74163ea8582d566f3c9ee"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_greatsword.json"
+hash = "601738f484a3d5e00d0dae632ffcd33c496596e7c36274badd57f1d8887eddef"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_boots.json"
+hash = "23d151faec78a3cd05a0ff526b07b86d3b89776598899bef14b8c022acea2d93"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_chestplate.json"
+hash = "fcf952ee17f97694a40812270664681ddaadb2f4fa8df39b4bb3f2ccf502a8d3"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_helmet.json"
+hash = "80ca04f804aa7a0fbca99f7162994c4beba865881139f785ddcb86d3c2550aa7"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_leggings.json"
+hash = "32319baef32b46a88e5cf8a5f01264adcf6c668a8b2f83d42d7711a8bac21079"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_variant_boots.json"
+hash = "916eab23ad7c93e86aae9332c1e8826a22ac053e07ec2234a8a4272e75682c54"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_variant_chestplate.json"
+hash = "b778b808694574f298478a5971271527850faaf4e90f8bdfee412b1f4fa1c5c7"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_variant_helmet.json"
+hash = "e81a97d1da6b376b193d0b3d298b67b6adff3043fae012d5f15b29e7e256cabb"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_knight_variant_leggings.json"
+hash = "9f43dd2bced6384e36f2518969e2216e3b8471c3737236f1d9f93804cafc5d29"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/crucible_shield.json"
+hash = "14a5b88c6df72b0614010cdbe557410fc2fe52854140c96b822c66140b31fa26"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/maliketh_black_blade.json"
+hash = "95149ccf061962bdc0acb16cbfac0f3155b39e6967a4653f7ade2c83d487061d"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/maliketh_boots.json"
+hash = "3a598caa88bb4676c1104e8b2cef6ee1331cbed4ec5660afc8f0000beb3bf853"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/maliketh_chestplate.json"
+hash = "7bc97b9396fff710a28690804c770569fd8c89de8b83680bc9cb35c2e68c65a9"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/maliketh_helmet.json"
+hash = "945c0b726d36f4e7217b6dbfc42752f274b459a801de051298b1a9a87f8e0ca4"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/maliketh_leggings.json"
+hash = "31b8d75bb8f81ae41e21dcd9f54e1b907c111a0ec30f7d59a23f48c7b69422c4"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/nagakiba.json"
+hash = "d6fcbc1d19d62c0bd6d67c4cc2b28765248db4a1b02b407fb3bde9acdd873d79"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/night_rider_boots.json"
+hash = "3912ca4b1333aca07927c489eb81350a419c3b167df4af3a916da1af769094b3"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/night_rider_chestplate.json"
+hash = "448fd3881467c4fb7e859baf73059056dc0ba195953714e32c2b6ec4c941475b"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/night_rider_glaive.json"
+hash = "9df4e9c1d08b312af81b3dc4c9df9a9e4451f6714b95dec020b56c789de39af4"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/night_rider_helmet.json"
+hash = "194d3f3f7ed1837292d8bd77efa5155e602b32bfca3011365a7582dd2ba33ae9"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/night_rider_leggings.json"
+hash = "f6dda90aa7e1515571a7da118746cb65ae1ac7137b5f8d79c67c2d541c452385"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/radahn_boots.json"
+hash = "3503c6174723789567ab6a906db5a6fa307baa5aef845807908ac77dfaa97bec"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/radahn_chestplate.json"
+hash = "c2ac67953984576ab60092b5b4d0adf39014b607d7e1053b0412a51d12d2aec3"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/radahn_helmet.json"
+hash = "29cfb06bb6973112dc393a7eb3fbf283a569ed312c6fe58ed007aa68dbc35e03"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/radahn_leggings.json"
+hash = "12d7c71d54e90be64fb679e382f991e0d8aa853cad180039e38962789bf2957a"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/ronin_boots.json"
+hash = "a122cee5fefb12e601efcf8359d02d003e6be06adbaf4c26ea0ae62eddef5ca7"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/ronin_chestplate.json"
+hash = "736539b420ac454e6d21021398d6aa6ba1290c72d93c0541638ac14289ec994e"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/ronin_helmet.json"
+hash = "c0e4a25c573bcf6ef2d8b0f8573032bc06e10d21bc22457da4a9855198579ff8"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/ronin_leggings.json"
+hash = "a62b71bd0ac271665af377c52ea61b70ef035db4a62aba75f51fd0171599cc2b"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/starscourge_greatsword.json"
+hash = "30f8baaafaeaccf859b8db582595ce48515cebaf330cbc713501a54d16d6d581"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/tree_sentinel_boots.json"
+hash = "06f820306f6284f614a82837c7e878e9bd739c91c4415d2244515363368a3b8a"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/tree_sentinel_chestplate.json"
+hash = "05c2f82af88d6d260ee34b97ffe42c804c910d1d90839618ea10d873313c4318"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/tree_sentinel_halberd.json"
+hash = "f33249f7b01e622b4907a4ed033e1431fbaa334749e442682efb8fcd1d95ccf9"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/tree_sentinel_helmet.json"
+hash = "90f27840a4706fe99af87e99fe8f4b2e3aca8024e0bfcaa83d0eac4801fde7de"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/tree_sentinel_leggings.json"
+hash = "bc835427eb83156cbd7dcc3a225154987610a6599f8f4af0eefe7dcf7dbe783c"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/recipe/tree_sentinel_shield.json"
+hash = "0a9af51d72fb9fbde402933a85055eb9fcba104bd3aa844a9522804f97998c9c"
+
+[[files]]
 file = "kubejs/data/structory/worldgen/structure/swamp_ruin.json"
 hash = "32d8e236630fbbfc67fed6a3dbe04dc3aaa1d6d058331b74ddf672128fc96204"
 
@@ -35482,7 +35810,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/mob_scaling.js"
-hash = "d1f8064befcf661924ff9379aef186bd8b2dbd6c5f10b2c7fb7d2bf71a7569b2"
+hash = "3ea760bb24715a8c9d00737a692dac4f69064dd5110ca4e9f4353011aed6ea83"
 
 [[files]]
 file = "kubejs/server_scripts/perf_log.js"
@@ -35538,11 +35866,11 @@ hash = "0375927daf3307eeb5a32e6f2896096a29fd849f3ce895d97fbabe09a3de5c12"
 
 [[files]]
 file = "kubejs/startup_scripts/combat_rules.js"
-hash = "93fd1ebb5f594256c3eb386c6dd59e3a2adedca4277ce45ed77f4593481655a2"
+hash = "7b0f81098193fc57088326ce022f0a6d4749bc5624a7d34c32802caee29c41a0"
 
 [[files]]
 file = "kubejs/startup_scripts/gear_rebalance.js"
-hash = "be3a39465c8e9a6fec4b389ac4c93d7e2141077269523e68e14fa6e094604e7c"
+hash = "26ff63d2cf0547d43011dd3e780db42f095ec30e93fd21d4101f818ad8840046"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

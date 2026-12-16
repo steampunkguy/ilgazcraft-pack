@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " GD",
+    " RG",
+    "B  "
+  ],
+  "key": {
+    "G": {
+      "tag": "c:storage_blocks/brass"
+    },
+    "D": {
+      "item": "tfmg:capacitor"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:erdtree_crest"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:tree_sentinel_halberd",
+    "count": 1
+  }
+}

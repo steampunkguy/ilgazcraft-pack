@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "M M",
+    "RSM"
+  ],
+  "key": {
+    "M": {
+      "tag": "c:ingots/steel"
+    },
+    "R": {
+      "item": "soulscraft_tarnished_legacy:night_cavalry_insignia"
+    },
+    "S": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "id": "soulscraft_tarnished_legacy:night_rider_boots",
+    "count": 1
+  }
+}
