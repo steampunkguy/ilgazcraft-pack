@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "12984f89c34adb1f4d3b424128d882a00ed223ea96e33ebe15b2618ffe76e82b"
+hash = "53df460ec400289a5dd986be01db44151cbd1aa0f568b197562adc2b8570a061"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "7bda185538327a46434b471e48386f51beb2af395c6d1e889c3ec938fafe5d1e"
+hash = "98d4d8727eb600541097b2a44473085d90e0d687a55c001a828e14d40b33bc70"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -21701,6 +21701,26 @@ file = "kubejs/data/lidgazcraft/weapon_attributes/claws.json"
 hash = "687394f63c586f4a5eb2bda340bce363e6feed29bff56fa86d3cb5966069dd7d"
 
 [[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/er_colossal_sword.json"
+hash = "e7c8cbcb5216ef8b8c1456b99e6e11ecd330bdb1966498adf0bbdce62c8a33a8"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/er_greatsword.json"
+hash = "b1d5e84e1af39cf71a4ba39621001aa28c72e2b6494f9e9e8ef45943c5798d76"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/er_halberd.json"
+hash = "ffa65ded2218ebd77cd2fa555d8cbb3c5977624a02dff390dab277002fb2414e"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/er_katana.json"
+hash = "6893405bfb1257b1adf7223f776f79998349b01c70d6cae97d8a5d1d939b8fba"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/er_paired_greatswords.json"
+hash = "690f1581eeea53b59aba24abe16d25a779d5326a6883be347dd55e197a8955e9"
+
+[[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/flail.json"
 hash = "5e85cab604e202e8bdfab5c7fa706eae8b35c99fb74e29f6ade91cd40a2169da"
 
@@ -38759,6 +38779,34 @@ hash = "bc835427eb83156cbd7dcc3a225154987610a6599f8f4af0eefe7dcf7dbe783c"
 [[files]]
 file = "kubejs/data/soulscraft_tarnished_legacy/recipe/tree_sentinel_shield.json"
 hash = "0a9af51d72fb9fbde402933a85055eb9fcba104bd3aa844a9522804f97998c9c"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/weapon_attributes/blaidd_royal_greatsword.json"
+hash = "fef4462c6f8db73290760b9a9eb958dfe9da00b58c892c8799148f4e38331a2d"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/weapon_attributes/crucible_greatsword.json"
+hash = "6ec44fa0c26922a12469b235a1e78ed067f75fcc78ee842193af8bb58a9b963a"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/weapon_attributes/maliketh_black_blade.json"
+hash = "fef4462c6f8db73290760b9a9eb958dfe9da00b58c892c8799148f4e38331a2d"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/weapon_attributes/nagakiba.json"
+hash = "6539350983f42fa73af738a836483313cf8378c65c8e218ba9bb70bffb1dae0c"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/weapon_attributes/night_rider_glaive.json"
+hash = "d0bc19c2ceeb7211c70df13d1e4a1f86756dc888f2d23b49ac7b47fba0148561"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/weapon_attributes/starscourge_greatsword.json"
+hash = "94f55ed0306410f972a57f173db2c03b718350842f9c29813f823eb10d62c975"
+
+[[files]]
+file = "kubejs/data/soulscraft_tarnished_legacy/weapon_attributes/tree_sentinel_halberd.json"
+hash = "d0bc19c2ceeb7211c70df13d1e4a1f86756dc888f2d23b49ac7b47fba0148561"
 
 [[files]]
 file = "kubejs/data/starbunclemania/curios/slots/head.json"
