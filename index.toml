@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "abcb810e49f23dbf2f95402729160445317f7e77e21a39889e1914331c3ff7b6"
+hash = "afeecfa955a6de30c52191101e811519e25abf90c2af4eec27e389bcd27a27ba"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "c709b84f6729b6d81b7764f5ff776deeb3c81b984243c27a648c65ad6ed84d3a"
+hash = "7e0f0c7ffc06e4d217b0c9e912490bd53f7ecfd5856fb8c2bf7905d8195a4437"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -8595,6 +8595,14 @@ hash = "d1869ce36079b38f6f1f635ecd8ba9725935e976d19cb24010168d697080fe90"
 [[files]]
 file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tips/tips_start.json"
 hash = "e40684d3cf3f35b19829ed07b6466005aa90b989933a23b89223ed6933d651c7"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/claw_cross.json"
+hash = "b1421db402330882b05d2dc8d6e3150e67c1f4298628ac28f14d0e19756c82aa"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/claw_uncross.json"
+hash = "ed6797e9c1e3d3540d488ad65905c34d43e2875c41e15ff016a6127243edb1dd"
 
 [[files]]
 file = "kubejs/assets/lidgazcraft/player_animations/fist_punch_left.json"
@@ -21774,7 +21782,7 @@ hash = "584242e3ce6d21341aa20e8847e4774701db2a15be14b02901ed2104055f164f"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/claws.json"
-hash = "687394f63c586f4a5eb2bda340bce363e6feed29bff56fa86d3cb5966069dd7d"
+hash = "cb0c9fcb481c65d6d4f252ec114916571c78f30a3eb5fffe934e374226f97436"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/er_colossal_sword.json"
@@ -41552,7 +41560,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "ed5c92f5d103cb54824926c89320db2424897656291b3c50a3e48290cab74e84"
+hash = "866195979ac974fbb63a931f523454742867dbbd26906688309b695fc7685f14"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
