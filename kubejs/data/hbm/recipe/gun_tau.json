@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:pipes/copper"
+    },
+    "D": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    },
+    "G": {
+      "tag": "c:grips/any_hardplastic"
+    },
+    "M": {
+      "tag": "c:mechanisms/saturnite"
+    },
+    "R": {
+      "tag": "c:receivers_light/saturnite"
+    },
+    "S": {
+      "tag": "c:stocks/any_hardplastic"
+    },
+    "T": {
+      "item": "hbm:coil_copper_torus"
+    }
+  },
+  "pattern": [
+    " RD",
+    "CTT",
+    "GMS"
+  ],
+  "result": {
+    "id": "hbm:gun_tau"
+  }
+}

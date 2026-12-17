@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:barrels_heavy/weaponsteel"
+    },
+    "G": {
+      "tag": "c:grips/weaponsteel"
+    },
+    "M": {
+      "tag": "c:mechanisms/weaponsteel"
+    },
+    "P": {
+      "item": "modern_industrialization:quantum_circuit"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "PGM"
+  ],
+  "result": {
+    "id": "hbm:gun_stinger"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "icon": {
+    "item": "tconstruct:war_pick"
+  },
+  "input_slots": [
+    {
+      "filter": {
+        "item": "tconstruct:pick_head"
+      },
+      "icon": "tconstruct:pick_head",
+      "translation_key": "item.tconstruct.pick_head",
+      "x": 48,
+      "y": 26
+    },
+    {
+      "filter": {
+        "item": "tconstruct:bow_limb"
+      },
+      "icon": "tconstruct:bow_limb",
+      "translation_key": "item.tconstruct.bow_limb",
+      "x": 30,
+      "y": 44
+    },
+    {
+      "filter": {
+        "item": "tconstruct:bowstring"
+      },
+      "icon": "tconstruct:bowstring",
+      "translation_key": "item.tconstruct.bowstring",
+      "x": 12,
+      "y": 62
+    }
+  ],
+  "sortIndex": 3,
+  "translation_key": "item.tconstruct.war_pick"
+}

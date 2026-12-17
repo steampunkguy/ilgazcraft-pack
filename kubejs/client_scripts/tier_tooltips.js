@@ -669,7 +669,7 @@ var LATE_TIERS = {
   'morerelics:mass_gauntlet': 8, 'morerelics:tyrant_mask': 8, 'morerelics:king_crimson': 8,
   'morerelics:slumbering_amulet': 8, 'morerelics:whispering_amulet': 8, 'morerelics:made_in_heaven': 8,
   'morerelics:converging_orb': 8, 'morerelics:wonder_of_u': 8,
-  'lidgazcraft:tool_candy': 3, 'lidgazcraft:rare_tool_candy': 7   // Tinkers level candies (2026-12-17)
+  'lidgazcraft:tool_candy': 3, 'lidgazcraft:rare_tool_candy': 7, 'lidgazcraft:superior_sigil_of_socketing': 6, 'hbm:gun_tau': 7, 'hbm:gun_stinger': 7, 'hbm:gun_tesla_cannon': 8, 'hbm:gun_amat': 8, 'mekaweapons:module_attackamplification_unit': 7   // Tinkers level candies (2026-12-17)
 }
 Object.keys(LATE_TIERS).forEach(function (k) { if (!CRAFT_TIERS[k]) CRAFT_TIERS[k] = LATE_TIERS[k] })
 

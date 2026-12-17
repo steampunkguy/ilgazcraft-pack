@@ -19,31 +19,31 @@
       "melee_damage": 5.0
     },
     "tconstruct:limb": {
-      "accuracy": 0.0,
-      "draw_speed": 0.0,
+      "accuracy": 0.1,
+      "draw_speed": 0.15,
       "durability": 2000,
       "velocity": 0.3
     },
     "tconstruct:maille": {},
     "tconstruct:plating_helmet": {
-      "armor": 3.0,
+      "armor": 4.4,
       "durability": 820,
-      "toughness": 4.0
+      "toughness": 5.8
     },
     "tconstruct:plating_chestplate": {
-      "armor": 9.0,
+      "armor": 13.1,
       "durability": 1200,
-      "toughness": 4.0
+      "toughness": 5.8
     },
     "tconstruct:plating_leggings": {
-      "armor": 7.0,
+      "armor": 10.2,
       "durability": 1120,
-      "toughness": 4.0
+      "toughness": 5.8
     },
     "tconstruct:plating_boots": {
-      "armor": 3.0,
+      "armor": 4.4,
       "durability": 980,
-      "toughness": 4.0
+      "toughness": 5.8
     },
     "tconstruct:plating_shield": {
       "durability": 1350

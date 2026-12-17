@@ -1,0 +1,9 @@
+{
+  "order": 120,
+  "icon": "curios:slot/empty_bracelet_slot",
+  "validators": [
+    "curios:tag"
+  ],
+  "size": 2,
+  "operation": "SET"
+}

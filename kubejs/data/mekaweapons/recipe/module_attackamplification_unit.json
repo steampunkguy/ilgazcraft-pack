@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekaweapons:module_attackamplification_unit"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "mekaweapons:module_attackamplification_unit"
+  },
+  "pattern": [
+    "psp",
+    "ama",
+    "lgl"
+  ],
+  "key": {
+    "m": {
+      "item": "mekanism:module_attack_amplification_unit"
+    },
+    "a": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "p": {
+      "item": "mekanism:pellet_plutonium"
+    },
+    "s": {
+      "item": "minecraft:netherite_sword"
+    },
+    "l": {
+      "tag": "c:ingots/lead"
+    },
+    "g": {
+      "item": "evolvedmekanism:quantum_control_circuit"
+    }
+  }
+}

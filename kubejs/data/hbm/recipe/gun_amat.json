@@ -1,0 +1,49 @@
+{
+  "type": "hbm:component_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "items": [
+        "#c:grips/wood"
+      ]
+    },
+    "B": {
+      "items": [
+        "#c:barrels_heavy/ferrouranium"
+      ]
+    },
+    "R": {
+      "items": [
+        "#c:receivers_heavy/ferrouranium"
+      ]
+    },
+    "M": {
+      "items": [
+        "#c:mechanisms/weaponsteel"
+      ]
+    },
+    "C": {
+      "items": [
+        "hbm:weapon_mod_special_scope"
+      ]
+    },
+    "S": {
+      "items": [
+        "#c:stocks/wood"
+      ]
+    },
+    "W": {
+      "items": [
+        "draconicevolution:wyvern_core"
+      ]
+    }
+  },
+  "pattern": [
+    " C ",
+    "BRS",
+    "WMG"
+  ],
+  "result": {
+    "id": "hbm:gun_amat"
+  }
+}

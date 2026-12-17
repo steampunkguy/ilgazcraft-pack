@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:barrels_heavy/any_resistant_alloy"
+    },
+    "C": {
+      "item": "hbm:coil_copper"
+    },
+    "E": {
+      "item": "draconicevolution:awakened_core"
+    },
+    "G": {
+      "tag": "c:grips/any_plastic"
+    },
+    "M": {
+      "tag": "c:mechanisms/weaponsteel"
+    },
+    "R": {
+      "tag": "c:receivers_heavy/any_resistant_alloy"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "BRB",
+    "MGE"
+  ],
+  "result": {
+    "id": "hbm:gun_tesla_cannon"
+  }
+}

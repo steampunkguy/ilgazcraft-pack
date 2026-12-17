@@ -1,0 +1,9 @@
+{
+  "size": 1,
+  "add_cosmetic": true,
+  "validators": [
+    "curios:tag",
+    "goetydelight:doll_item"
+  ],
+  "operation": "SET"
+}

@@ -1,0 +1,36 @@
+{
+  "icon": {
+    "item": "tconstruct:minotaur_axe"
+  },
+  "input_slots": [
+    {
+      "filter": {
+        "item": "tconstruct:small_axe_head"
+      },
+      "icon": "tconstruct:small_axe_head",
+      "translation_key": "item.tconstruct.small_axe_head",
+      "x": 48,
+      "y": 26
+    },
+    {
+      "filter": {
+        "item": "tconstruct:broad_axe_head"
+      },
+      "icon": "tconstruct:broad_axe_head",
+      "translation_key": "item.tconstruct.broad_axe_head",
+      "x": 30,
+      "y": 44
+    },
+    {
+      "filter": {
+        "item": "tconstruct:tool_handle"
+      },
+      "icon": "tconstruct:tool_handle",
+      "translation_key": "item.tconstruct.tool_handle",
+      "x": 12,
+      "y": 62
+    }
+  ],
+  "sortIndex": 3,
+  "translation_key": "item.tconstruct.minotaur_axe"
+}

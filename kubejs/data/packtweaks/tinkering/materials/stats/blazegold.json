@@ -20,30 +20,30 @@
     },
     "tconstruct:limb": {
       "accuracy": 0.0,
-      "draw_speed": 0.0,
+      "draw_speed": 0.05,
       "durability": 700,
       "velocity": 0.1
     },
     "tconstruct:maille": {},
     "tconstruct:plating_helmet": {
-      "armor": 2.0,
+      "armor": 4.4,
       "durability": 287,
-      "toughness": 1.0
+      "toughness": 2.2
     },
     "tconstruct:plating_chestplate": {
-      "armor": 7.0,
+      "armor": 15.5,
       "durability": 420,
-      "toughness": 1.0
+      "toughness": 2.2
     },
     "tconstruct:plating_leggings": {
-      "armor": 5.0,
+      "armor": 11.1,
       "durability": 392,
-      "toughness": 1.0
+      "toughness": 2.2
     },
     "tconstruct:plating_boots": {
-      "armor": 2.0,
+      "armor": 4.4,
       "durability": 343,
-      "toughness": 1.0
+      "toughness": 2.2
     },
     "tconstruct:plating_shield": {
       "durability": 472
