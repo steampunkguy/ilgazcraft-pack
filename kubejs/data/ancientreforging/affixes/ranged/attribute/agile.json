@@ -19,7 +19,8 @@
     },
     "lidgazcraft:artifact": {
       "min": 1.25,
-      "max": 1.875
+      "max": 1.875,
+      "step": 0.0100806
     },
     "lidgazcraft:heirloom": {
       "min": 1.5,

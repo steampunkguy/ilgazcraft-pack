@@ -38,11 +38,13 @@
     },
     "lidgazcraft:artifact": {
       "min": 0.4062,
-      "max": 0.8938
+      "max": 0.8938,
+      "step": 0.009951
     },
     "lidgazcraft:heirloom": {
       "min": 0.4875,
-      "max": 1.0725
+      "max": 1.0725,
+      "step": 0.0100862
     },
     "lidgazcraft:esoteric": {
       "min": 0.65,

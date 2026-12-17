@@ -132,16 +132,18 @@ if (UM_SEHelper) UM_POOLS.push({
     return Math.max(0, UM_SEHelper.getSoulAmountInt(p) - before)
   }
 })
+// getAnima has UUID, Player, Binding and String overloads, and Rhino can't pick one for a ServerPlayer
+// (2026-12-17 live log: 'is ambiguous', so the pool was skipped): name the Player one.
 if (UM_AnimaHelper && UM_AnimaTicket) UM_POOLS.push({
   key: 'neovitae',
   take: (p, n) => {
-    var a = UM_AnimaHelper.getAnima(p)
+    var a = UM_AnimaHelper['getAnima(net.minecraft.world.entity.player.Player)'](p)
     if (!a) return 0
     var got = Math.min(n, a.getCurrentEV())
     return got > 0 ? a.syphon(UM_AnimaTicket.create(got)) : 0
   },
   give: (p, n) => {
-    var a = UM_AnimaHelper.getAnima(p)
+    var a = UM_AnimaHelper['getAnima(net.minecraft.world.entity.player.Player)'](p)
     if (!a || a.getCurrentEV() <= 0) return 0 // only once you've started with blood magic
     return a.add(UM_AnimaTicket.create(n), UM_LP_FILL_CAP)
   }
