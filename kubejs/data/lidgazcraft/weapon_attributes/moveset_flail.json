@@ -1,0 +1,52 @@
+{
+  "attributes": {
+    "range_bonus": 0.5,
+    "category": "flail",
+    "attacks": [
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 0.9,
+        "angle": 170,
+        "upswing": 0.6,
+        "animation": "bettercombat:one_handed_slash_horizontal_right",
+        "swing_sound": {
+          "id": "bettercombat:mace_slash",
+          "pitch": 0.8
+        }
+      },
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 0.9,
+        "angle": 170,
+        "upswing": 0.6,
+        "animation": "bettercombat:one_handed_slash_horizontal_left",
+        "swing_sound": {
+          "id": "bettercombat:mace_slash",
+          "pitch": 0.75
+        }
+      },
+      {
+        "hitbox": "VERTICAL_PLANE",
+        "damage_multiplier": 1.6,
+        "angle": 45,
+        "upswing": 0.7,
+        "animation": "bettercombat:one_handed_slam",
+        "swing_sound": {
+          "id": "bettercombat:mace_slam",
+          "pitch": 0.7
+        },
+        "trail_particles": [
+          {
+            "particle_type": "slash270",
+            "x_addition": 0.0,
+            "y_addition": -0.1,
+            "z_addition": 0.0,
+            "local_yaw": 45.0,
+            "pitch_addition": 0.0,
+            "roll_set": -85.0
+          }
+        ]
+      }
+    ]
+  }
+}

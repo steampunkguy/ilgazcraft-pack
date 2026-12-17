@@ -1,0 +1,30 @@
+{
+  "attributes": {
+    "range_bonus": 0,
+    "category": "war_pick",
+    "attacks": [
+      {
+        "hitbox": "VERTICAL_PLANE",
+        "damage_multiplier": 1.2,
+        "angle": 50,
+        "upswing": 0.5,
+        "animation": "bettercombat:one_handed_slam",
+        "swing_sound": {
+          "id": "bettercombat:pickaxe_swing",
+          "pitch": 0.9
+        }
+      },
+      {
+        "hitbox": "HORIZONTAL_PLANE",
+        "damage_multiplier": 0.9,
+        "angle": 110,
+        "upswing": 0.45,
+        "animation": "bettercombat:one_handed_slash_horizontal_right",
+        "swing_sound": {
+          "id": "bettercombat:axe_slash",
+          "pitch": 1.1
+        }
+      }
+    ]
+  }
+}

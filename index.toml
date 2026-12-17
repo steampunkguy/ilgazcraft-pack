@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "0ef6da87463184dc05730039201318152510e80ffaba802bd2e96bb9f5d5a5a8"
+hash = "2241a1a3ce16ebd9213be5e987daa5891e6620c32f50595692f159cb1545a141"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "08202fe61ea9eeb36c300e6e4d4de3e4ab6ca22688e71c27f9f67211c10a35de"
+hash = "4f232957cc79ef07c977fbb63745f5ca708ac02c3440c0cc679ada8206278854"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -21347,6 +21347,34 @@ hash = "584242e3ce6d21341aa20e8847e4774701db2a15be14b02901ed2104055f164f"
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/great_club.json"
 hash = "c2d7823dabfa3ab9331912451eb00cfe6f8e3882ba81836db8e984019bf9cce8"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/mace.json"
+hash = "7af5bbf6fa2ba85a87288b8eef5493cb3d4d7fc43067baf8f185a3909226b16b"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/moveset_claws.json"
+hash = "687394f63c586f4a5eb2bda340bce363e6feed29bff56fa86d3cb5966069dd7d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/moveset_fists.json"
+hash = "700856bac7ed7c49d34c9511fa0e5d3451d64a3ac2e8c9f658e0142b53528c07"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/moveset_flail.json"
+hash = "fd6ec3fe236246a68ceaf7cd0f192b0ded2eda8395ae8af1172381f2a1618c0f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/rapier.json"
+hash = "a71cffa1a5d8279704d7d45e3cc629b869863b0ab91dd3fb1ce4894a3c3a2c3a"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/spear.json"
+hash = "ab9dc117dc68178fbf834162c4f4e54e0c8d7745b995438ac58a48d673cc37e8"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/war_pick.json"
+hash = "955dbc2b5474728e2bd9efbae59233efedac63f33628939768e99a82a0772c3d"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/whip.json"
@@ -38674,7 +38702,7 @@ hash = "480fe53110b8575c0cfaf84370fed669cf016c77e1902120c402ec775046098b"
 
 [[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/minotaur_axe.json"
-hash = "10a2e7a99e3280f91e988536fb8c993cfaa23328e1a82ee77b2189be10f18dc9"
+hash = "21da7f10e30e20de0b9a727cad10b43e5be55c0aeb39c06573a382e65dc2d7f5"
 
 [[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/scythe.json"
@@ -38695,6 +38723,10 @@ hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
 [[files]]
 file = "kubejs/data/tconstruct/weapon_attributes/vein_hammer.json"
 hash = "318baff56f80321840daf021aeae90a6f55c709152d4fd9871569de3993b20ca"
+
+[[files]]
+file = "kubejs/data/tconstruct/weapon_attributes/war_pick.json"
+hash = "31f4125d98799cb169001372845cd3c916f93351fa44c58e5b9e8101a14d6639"
 
 [[files]]
 file = "kubejs/data/tfmg/neoforge/biome_modifier/bauxite.json"
