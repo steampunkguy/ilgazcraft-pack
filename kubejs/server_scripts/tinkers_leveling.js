@@ -2,9 +2,8 @@
 // levels up. No modifier needed; ammo (arrows, shurikens) is left out. Tooltip: client_scripts/tinkers_leveling_tooltips.js.
 //
 //   XP from level L to L+1: 100 * (L+1)^2   (100, 400, 900 ... 14400; 1,400 to reach 3, 65,000 to reach 12)
-//   Level cap from the player's tier (tier_N stages, server_scripts/tier_locks.js):
-//     Haven T0-T1: 3   Frontier T2-T3: 5   Ascent T4: 7   Summit T5-T6: 9   Pinnacle T7-T8: 12
-//   At the cap, XP fills the bar once and waits there; the next XP after the cap rises gives the level.
+//   No level cap (2026-12-17, user: "remove level cap for tinkers"): the tier caps (3/5/7/9/12) and the max level
+//   of 12 are gone; the growing XP requirement is the only limit.
 //
 //   Mining (harvest tools; only blocks the tool is right for, nothing for instant-break blocks):
 //     1 (hardness < 1.5) / 2 (stone, logs) / 3 (hardness 3+), +3 for ores (#c:ores)
@@ -49,7 +48,7 @@ var TKL_KEY_LEVEL = TKL_RL.parse('packtweaks:tl_level')
 var TKL_KEY_XP = TKL_RL.parse('packtweaks:tl_xp')
 var TKL_KEY_PICKS = TKL_RL.parse('packtweaks:tl_picks')
 var TKL_VETERAN = new TKL_ModifierId('packtweaks', 'veteran')
-var TKL_MAX_LEVEL = 12
+var TKL_MAX_LEVEL = 1000000
 var TKL_ABILITY_LEVELS = { 5: true, 10: true }
 var TKL_BOSS_WINDOW_MS = 5 * 60 * 1000
 var TKL_ARMOR_HIT_MS = 1000
@@ -137,6 +136,7 @@ function tklNeed(level) {
 }
 
 function tklCap(player) {
+  return TKL_MAX_LEVEL
   try {
     var stages = player.stages
     if (stages.has('tier_7')) return 12
@@ -148,6 +148,7 @@ function tklCap(player) {
 }
 
 function tklNextCapText(cap) {
+  return ''
   if (cap < 5) return 'Tier 2 raises it to 5.'
   if (cap < 7) return 'Tier 4 raises it to 7.'
   if (cap < 9) return 'Tier 5 raises it to 9.'
@@ -556,4 +557,28 @@ ServerEvents.basicCommand('tinkerlevel_test', function (event) {
     tklWarn('testcommand', e)
     event.respond(Text.red('Failed: ' + e))
   }
+})
+
+// Level candies (2026-12-17, user: "add like lvl candy for you tool"; items in lidgazcraft): use a candy from the main
+// hand on the Tinkers item in the off hand. Tool Candy +1,000 XP, Rare Tool Candy exactly one level.
+var TKL_CANDY = { 'lidgazcraft:tool_candy': 1000, 'lidgazcraft:rare_tool_candy': -1 }
+Object.keys(TKL_CANDY).forEach(function (id) {
+  ItemEvents.rightClicked(id, function (event) {
+    try {
+      var player = event.player
+      if (!player || String(event.hand) !== 'MAIN_HAND') return
+      var tool = player.getOffhandItem()
+      if (!tklEligible(tool)) {
+        player.setStatusMessage(Text.red('Hold a Tinkers tool, weapon or armor piece in your off hand.'))
+        return
+      }
+      var data = TKL_ToolStack.from(tool).getPersistentData()
+      var xp = TKL_CANDY[id] > 0 ? TKL_CANDY[id]
+        : Math.max(1, tklNeed(data.getInt(TKL_KEY_LEVEL)) - data.getInt(TKL_KEY_XP))
+      tklApply({ player: player, stack: tool, slot: 'offhand', xp: xp, boss: 0 })
+      if (!player.isCreative()) event.item.shrink(1)
+      player.setStatusMessage(Text.green('+' + xp + ' tool XP'))
+      event.cancel()
+    } catch (e) { tklWarn('candy', e) }
+  })
 })

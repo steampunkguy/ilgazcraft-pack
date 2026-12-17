@@ -668,7 +668,8 @@ var LATE_TIERS = {
   'morerelics:opal_necklace': 7, 'morerelics:whims_of_fate': 7, 'morerelics:gravitum_glove': 7,
   'morerelics:mass_gauntlet': 8, 'morerelics:tyrant_mask': 8, 'morerelics:king_crimson': 8,
   'morerelics:slumbering_amulet': 8, 'morerelics:whispering_amulet': 8, 'morerelics:made_in_heaven': 8,
-  'morerelics:converging_orb': 8, 'morerelics:wonder_of_u': 8
+  'morerelics:converging_orb': 8, 'morerelics:wonder_of_u': 8,
+  'lidgazcraft:tool_candy': 3, 'lidgazcraft:rare_tool_candy': 7   // Tinkers level candies (2026-12-17)
 }
 Object.keys(LATE_TIERS).forEach(function (k) { if (!CRAFT_TIERS[k]) CRAFT_TIERS[k] = LATE_TIERS[k] })
 

@@ -38,6 +38,49 @@ var MS_DMG_PER_TIER = 0.2
 // ~200-damage hits vanilla armour cuts armour/5 x 4%, so a T8 boss shrugs off ~20-25% until it's shredded or pierced.
 var MS_BOSS_ARMOR = 3, MS_BOSS_TOUGH = 2
 var MS_ARMOR_ID = null, MS_TOUGH_ID = null
+// Mob armour and Protection gear (2026-12-17, user: "give enemies up to 100 armour and add more protection enchanted
+// enemies as you level up"). Every scaled mob gets MS_TIER_ARMOR[tier] armour (Tier 8: 100). With Apothic's armour
+// formula (damage taken = a / (a + armour + toughness), a = 10, or 10 + (hit - 20) / 2 above 20) a curve-sized hit
+// loses about 30-50%, which Armor Shred / Pierce cut back down. Humanoid mobs also roll MS_PROT_CHANCE[tier] to wear
+// a full set (iron T2-3, diamond T4-5, netherite T6+) with Protection MS_PROT_LEVEL[tier] on every piece; that gear
+// never drops (no free netherite).
+var MS_TIER_ARMOR = [0, 0, 4, 8, 15, 25, 40, 65, 100]
+var MS_PROT_CHANCE = [0, 0, 0.15, 0.2, 0.25, 0.35, 0.45, 0.55, 0.65]
+var MS_PROT_LEVEL = [0, 0, 1, 2, 2, 3, 4, 5, 6]
+var MS_TIER_ARMOR_ID = null   // set on first use: MS_RL is defined further down
+var MS_GEARED = { 'minecraft:zombie': 1, 'minecraft:husk': 1, 'minecraft:drowned': 1, 'minecraft:zombie_villager': 1,
+  'minecraft:skeleton': 1, 'minecraft:stray': 1, 'minecraft:bogged': 1, 'minecraft:wither_skeleton': 1,
+  'minecraft:zombified_piglin': 1, 'minecraft:piglin': 1, 'minecraft:piglin_brute': 1, 'minecraft:vindicator': 1,
+  'minecraft:pillager': 1 }
+var MS_EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+var MS_ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
+var MS_PROT = null
+function msProtection(level) {
+  if (MS_PROT == null) {
+    var reg = level.registryAccess().registryOrThrow(MS_Registries.ENCHANTMENT)
+    MS_PROT = reg.getHolderOrThrow(MS_ResourceKey.create(MS_Registries.ENCHANTMENT, MS_RL.parse('minecraft:protection')))
+  }
+  return MS_PROT
+}
+function msGear(entity, level, tier) {
+  var t = Math.min(8, tier)
+  var id = String(MS_BuiltIn.ENTITY_TYPE.getKey(entity.getType()))
+  if (!MS_GEARED[id] || Math.random() >= MS_PROT_CHANCE[t]) return
+  var mat = t >= 6 ? 'netherite' : (t >= 4 ? 'diamond' : 'iron')
+  var prot = msProtection(level)
+  var slots = [[MS_EquipmentSlot.HEAD, 'helmet'], [MS_EquipmentSlot.CHEST, 'chestplate'],
+               [MS_EquipmentSlot.LEGS, 'leggings'], [MS_EquipmentSlot.FEET, 'boots']]
+  slots.forEach(function (sl) {
+    var stack = entity.getItemBySlot(sl[0])
+    if (stack.isEmpty()) {
+      stack = Item.of('minecraft:' + mat + '_' + sl[1])
+      entity.setItemSlot(sl[0], stack)
+      entity.setDropChance(sl[0], 0)
+      stack = entity.getItemBySlot(sl[0])
+    }
+    stack.enchant(prot, MS_PROT_LEVEL[t])
+  })
+}
 // Damage audit (2026-12-16, user: "raise mob damage scaling from T5 so ordinary mobs still matter": health grew x28 by
 // Tier 8 but damage only x2.4, so from Tier 5 common mobs dealt 1-5 through armour). Damage factor per tier, from Tier 5
 // steeper: T2 x1.3 ... T5 x3.2, T8 x10. L2 Hostility's level floors came off Cataclysm and BOMD bosses at the same time
@@ -328,6 +371,13 @@ EntityEvents.spawned(function (event) {
     if (dmg != null && dmg.getModifier(MS_DMG_ID) == null)
       dmg.addPermanentModifier(new MS_Modifier(MS_DMG_ID, MS_DMG_FACTOR[Math.min(8, tier)] - 1, MS_Op.ADD_MULTIPLIED_BASE))
   } catch (e) { msWarn('damage', e) }
+  try {
+    if (MS_TIER_ARMOR_ID == null) MS_TIER_ARMOR_ID = MS_RL.parse('packtweaks:tier_armor')
+    var tar = entity.getAttribute(MS_Attributes.ARMOR)
+    if (tar != null && tar.getModifier(MS_TIER_ARMOR_ID) == null && MS_TIER_ARMOR[Math.min(8, tier)] > 0)
+      tar.addPermanentModifier(new MS_Modifier(MS_TIER_ARMOR_ID, MS_TIER_ARMOR[Math.min(8, tier)], MS_Op.ADD_VALUE))
+  } catch (e) { msWarn('tier armour', e) }
+  try { msGear(entity, level, tier) } catch (e) { msWarn('protection gear', e) }
   try {
     if (msIsBoss(entity)) {
       if (MS_ARMOR_ID == null) { MS_ARMOR_ID = MS_RL.parse('packtweaks:tier_boss_armor'); MS_TOUGH_ID = MS_RL.parse('packtweaks:tier_boss_toughness') }

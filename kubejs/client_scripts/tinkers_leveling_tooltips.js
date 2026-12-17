@@ -11,7 +11,7 @@ var TKLC_MODIFIABLE = TKLC_TagKey.create(Java.loadClass('net.minecraft.core.regi
 var TKLC_KEY_LEVEL = TKLC_RL.parse('packtweaks:tl_level')
 var TKLC_KEY_XP = TKLC_RL.parse('packtweaks:tl_xp')
 var TKLC_KEY_PICKS = TKLC_RL.parse('packtweaks:tl_picks')
-var TKLC_MAX_LEVEL = 12
+var TKLC_MAX_LEVEL = 1000000   // no level cap since 2026-12-17
 var TKLC_WARNED = false
 
 function tklcNeed(level) {
@@ -20,6 +20,7 @@ function tklcNeed(level) {
 
 // Same bands as the server script; -1 when the stages can't be read (then no cap note is shown).
 function tklcCap() {
+  return -1   // no tier cap since 2026-12-17
   try {
     var stages = Client.player.stages
     if (stages.has('tier_7')) return 12
