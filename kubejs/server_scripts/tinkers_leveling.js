@@ -119,6 +119,11 @@ function tklWarn(key, e) {
   console.error('[packtweaks] Tinkers levelling hook "' + key + '" failed and will keep being skipped silently: ' + e)
 }
 
+// Some mods' player-like entities (EvilCraft Vengeance Spirit) say isPlayer() but have no isFake(): count them as fake
+function tklFake(e) {
+  try { return typeof e.isFake !== 'function' || e.isFake() } catch (x) { return true }
+}
+
 function tklIs(stack, tag) {
   return !stack.isEmpty() && stack['is(net.minecraft.tags.TagKey)'](tag)
 }
@@ -309,7 +314,7 @@ function tklKillXp(victim, killer) {
 BlockEvents.broken(function (event) {
   try {
     var player = event.player
-    if (!player || player.isFake()) return
+    if (!player || tklFake(player)) return
     var stack = player.getItemBySlot(TKL_Slot.MAINHAND)
     if (!tklEligible(stack) || !tklIs(stack, TKL_TAG.harvest)) return
     var block = event.block
@@ -329,7 +334,7 @@ var TKL_LAST_SHIELD_HIT = {}
 
 function tklBossHit(boss, source) {
   var attacker = source.getActual()
-  if (!attacker || !attacker.isPlayer() || attacker.isFake()) return
+  if (!attacker || !attacker.isPlayer() || tklFake(attacker)) return
   var id = String(boss.getStringUuid())
   var rec = TKL_BOSS_HITS[id]
   if (!rec) {
@@ -361,7 +366,7 @@ function tklBossDeath(boss, source) {
   }
   var killer = null
   try { killer = source.getActual() } catch (e) {}
-  if (killer && killer.isPlayer() && !killer.isFake()) {
+  if (killer && killer.isPlayer() && !tklFake(killer)) {
     var kid = String(killer.getStringUuid())
     if (!seen[kid]) list.push({ player: killer, weapon: tklWeapon(killer, source), t: now })
   }
@@ -374,7 +379,7 @@ function tklBossDeath(boss, source) {
 }
 
 function tklPlayerHurt(player, source, damage) {
-  if (player.isFake()) return
+  if (tklFake(player)) return
   var attacker = source.getActual()
   if (!attacker || !attacker.isLiving() || attacker.isPlayer()) return
   var mult = tklPlace(player) * tklWorldTier(player)
@@ -425,7 +430,7 @@ EntityEvents.death(function (event) {
       return
     }
     var killer = source.getActual()
-    if (!killer || !killer.isPlayer() || killer.isFake()) return
+    if (!killer || !killer.isPlayer() || tklFake(killer)) return
     var xp = tklKillXp(victim, killer)
     if (xp <= 0) return
     var weapon = tklWeapon(killer, source)

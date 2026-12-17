@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "afeecfa955a6de30c52191101e811519e25abf90c2af4eec27e389bcd27a27ba"
+hash = "492583ee2f3025d5fef26ad540b1b5fcbd417223fb8653795a48c3863ec26c6d"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "7e0f0c7ffc06e4d217b0c9e912490bd53f7ecfd5856fb8c2bf7905d8195a4437"
+hash = "c2bbe9e0b967bc08ee1ee5b21db72dc9ba747932ab32948702ae6cbeaff75351"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -7810,7 +7810,7 @@ hash = "a82ee49a27ca42e4882157579bf4c506d6b70923ecefe5b318643bb770cb6265"
 
 [[files]]
 file = "config/smallships-server.toml"
-hash = "f536f91b850b44f144913251e8f5a0398fbf049f54d086dcd0a6d69a7fe73839"
+hash = "a09463f3fb7d95722e8ea6a7c3ead6a1783acb16c81037112c1303374a6f34a8"
 
 [[files]]
 file = "config/smoothchunk.json"
@@ -7958,7 +7958,7 @@ hash = "2ee97319675efce47f449069af7a2031a02adfd8a1a0231ee8432c282a53a34a"
 
 [[files]]
 file = "config/thaumaturge-common.toml"
-hash = "6d93cce2a12dfe3e3233fc3bf3e3f37dab314d680280e7d8cb3a4d7f8d96d6dc"
+hash = "3fc8727b3756e56bb437e0e02c998a39f3dcf8c75122c8219c7f0f6164eda84e"
 
 [[files]]
 file = "config/thaumaturge-server.toml"
@@ -38793,12 +38793,112 @@ file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/uranium/raw_block.j
 hash = "f5bf2d8b92a63f7cfdfabd3d95b947e0f347dd1558622c1fda7a0ea01d372c31"
 
 [[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/ability/luck_level_4.json"
+hash = "b4088f130484345548c3598d9d1858f19a2db15462ac2ef210202f5a78ea7397"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/ability/luck_level_5.json"
+hash = "1b959fbbae09ce49a72084d72f1fbe4b2043748bab0849b09d0ec2251b05d478"
+
+[[files]]
 file = "kubejs/data/tconstruct/recipe/tools/modifiers/ability/wings.json"
 hash = "b81687d5df2bd727d07747a9d6e1fc1892f2bcca22851e96927f96a76ffca2bc"
 
 [[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/antiaquatic.json"
+hash = "f7767f65191c1372cd251343b7fb18bab7db82e3a0a50a21c1d71c6ee771b017"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/bane_of_sssss.json"
+hash = "800ab02900a73990a69fe6574e591f4281977813b5ebf63565abefc1b2e17d9f"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/cooling.json"
+hash = "12bcf0ddfdfb16b016673f060dbb747ed7b85952bc9d041384bb399e73435ed3"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/depth_strider.json"
+hash = "a5a597140194317aef8f23f96f2ed22f98b36670972581f9d622238dfed3e95e"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/fiery.json"
+hash = "16e12f107a1a9730d452d449c0085b0628e19755e1dfc7d96189bd2d5462ca58"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/haste_from_block.json"
+hash = "229c832b1589d528bbb886581ce70902cdf42fec125c8131d9f98626cd6a96d3"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/haste_from_dust.json"
+hash = "bbb81eeac983b800c0fd7eb71f26949e161082e57103606fba44a0213bb0865d"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/impaling.json"
+hash = "3c63a7adf7e67ef33bbf216d6b7587d63de1af3cfd322cd1b9e0e52a2e5bc364"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/killager_from_block.json"
+hash = "e708549bf6e1c64d2bac659d7210c3771db93a3f73858c270500ef13426d39ab"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/killager_from_dust.json"
+hash = "6a64f90f392677b44854c79244554a75bf524af0112aac51d147552d5e284482"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/knockback.json"
+hash = "78f2c4b30c027f2887fd21a618c58c0033ad280ba1426d32149d52a2b2a475e4"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/lure.json"
+hash = "96ceed1c3ba89cc748f1f210c799e2294cd4ac34313a05c1d5d9c6398a582aee"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/pierce.json"
+hash = "fde90494bf86ad8efc7b32cbd05bc13fd8976a1457e0551535732430ba28c013"
+
+[[files]]
 file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/power.json"
 hash = "e673a5a55104610a95e42a3d32223ce754262532d97dd134696c501f1d63ed15"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/punch.json"
+hash = "38890e16252b2d022198b2369e07035e11f313c08ef2413b4cfe49c0cfe5c49e"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/quick_charge.json"
+hash = "84add9158905e48fc78bc138d12f61e121dc6d0ef7577e6f0625f6eca70c34cf"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/respiration.json"
+hash = "1341aaca8fdbfcf59ac6b12815135d6111a024b181fb0a148cff2587827f44ef"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/sharpness_from_block.json"
+hash = "80f586e45b6f02da33b24ccbfc3133ab31932570b2515df726653fbbf84a8c38"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/sharpness_from_shard.json"
+hash = "d7f391d7c3fb4626bd14df5975925218074fa9121b4df08bd263c9d66d4a27fe"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/smite.json"
+hash = "855ea5f8d3aabf1d9ae18d6199da30b860de24bae4a997fc2e8277002e371fcb"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/soulspeed.json"
+hash = "0daa7a9b57ddb38979f6516f1e4e5fcb6d6b52a8417eec425809bfa37b590f7f"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/sweeping_edge.json"
+hash = "eaf10437e78ef3078779a1e41b394fa9c2cc92b95654efe6b00dc0b9dc0fbf32"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/swift_sneak.json"
+hash = "1a07e9866e50832ab4008f72a31d22ca1ede325319ec4e89bc23d5a65257040c"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/tools/modifiers/upgrade/thorns.json"
+hash = "da7a3403507b8f3564ec7acade384edcb394a81ce71a9fe95492e4f0d384a71f"
 
 [[files]]
 file = "kubejs/data/tconstruct/tags/enchantment/modifier_like/autosmelt.json"
@@ -39986,7 +40086,7 @@ hash = "cd502faf6771a6a338a92eae08b5ad13004ae7bb2feb66ad3c5fe5d07b752c05"
 
 [[files]]
 file = "kubejs/server_scripts/tinkers_leveling.js"
-hash = "7349df16bf97d2b284cb48e4c019bad9ea1032b26cfd39d58227155ca7db34ba"
+hash = "cbe35eeb46e3c3126e57b5cc7788865693cd23558f205bbc42a1d5768a6b67dc"
 
 [[files]]
 file = "kubejs/server_scripts/tinkers_magic_hooks.js"

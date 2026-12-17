@@ -68,9 +68,9 @@
 	#Allows hungry nodes to pull in and consume entities, including dropped items.
 	hungryNodeEatsEntities = true
 	#Allows hungry nodes to pull players toward them. Disabling this does not prevent damage to players who enter the maw.
-	hungryNodePullsPlayers = true
+	hungryNodePullsPlayers = false
 	#Allows hungry nodes to damage and consume players that reach the maw. Creative and spectator players are excluded. Does not control player pulling.
-	hungryNodeDamagesPlayers = true
+	hungryNodeDamagesPlayers = false
 	#Maximum range in blocks for hungry node block eating and entity pulling. Dropped items are pulled from this range plus half a block.
 	# Default: 16
 	# Range: 1 ~ 64
