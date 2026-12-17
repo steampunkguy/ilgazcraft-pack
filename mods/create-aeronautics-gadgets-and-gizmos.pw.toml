@@ -4,11 +4,11 @@ side = "both"
 pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/5qRPqMbp/gadgets-and-gizmos-bundled-2.2.3.jar"
-hash-format = "sha512"
-hash = "ad3f7dd1aa430f01d0a35d4d0afd0241deb53e66140b582a92f30750e390ba97bd373c2af8c9fee66c821928d86daa0d2fb577e2f60b956aab17f8c761e2e412"
+hash-format = "sha1"
+hash = "2c96693e59132561d6b29231a9b8e027add1eb62"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "Sza3GgEL"
-version = "5qRPqMbp"
+[update.curseforge]
+file-id = 10338651
+project-id = 1537945

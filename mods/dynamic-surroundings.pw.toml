@@ -1,0 +1,19 @@
+name = "Dynamic Surroundings"
+filename = "dynamicsurroundings-neoforge-1.21.1-0.4.9.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "4749b3b71788d1fed79964a73a2244da39263189"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9428116
+project-id = 238891
+
+[option]
+optional = true
+default = false
+description = "Dynamic Surroundings: biome ambient sounds, footstep sounds and small effects. More sound than graphics."

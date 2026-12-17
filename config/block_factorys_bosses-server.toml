@@ -4,7 +4,7 @@
 	"Yeti Health" = 250.0
 	"Dragon Health" = 250.0
 	"Knight Health" = 280.0
-	"Kraken Health" = 500.0
+	"Kraken Health" = 250.0
 
 ["Boss Armor"]
 	#Max Armor : 30
@@ -17,8 +17,8 @@
 ["Base Boss Damages"]
 	#Not all damages sources depends on this variable !
 	"Sandworm Damage" = 10.0
-	"Yeti Damage" = 18.0
-	"Dragon Damage" = 15.0
+	"Yeti Damage" = 12.0
+	"Dragon Damage" = 11.0
 	"Knight Damage" = 13.0
 	"Kraken Damage" = 10.0
 

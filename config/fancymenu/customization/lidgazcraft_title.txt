@@ -256,13 +256,13 @@ element {
 
 element {
   element_type = text_v2
-  instance_identifier = lgz_outdated
+  instance_identifier = lgz_build_status
   fade_in = every_time
   fade_in_speed = 1.0
   appearance_delay = every_time
   appearance_delay_seconds = 0.8
   source_mode = direct
-  source = §c§lYour pack is out of date! §cClose the game and relaunch to update.
+  source = {"placeholder":"switch_case","values":{"value":"{"placeholder":"math_sign","values":{"num":"{"placeholder":"calc","values":{"expression":"{"placeholder":"split_text","values":{"input":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}} 0 0","regex":" ","max_parts":"3","split_index":"1"}} - {"placeholder":"split_text","values":{"input":"{"placeholder":"file_text","values":{"path_or_url":"/config/fancymenu/assets/lidgazcraft/version.txt","mode":"all","separator":"\\n","last_lines":"1"}}","regex":" ","max_parts":"4","split_index":"2"}}","decimal":"false"}}"}}","cases":"1:§c§lYour pack is out of date! §cClose the game and relaunch to update.,-1:§e§lThe server is on an older build. §eIt updates when the server restarts.","default":" "}}
   case_mode = normal
   auto_line_wrapping = false
   remove_html_breaks = true
@@ -275,39 +275,10 @@ element {
   height = 12
   stay_on_screen = true
   is_hidden = false
-  element_loading_requirement_container_identifier = lgz_outdated_req
-  [loading_requirement_container_meta:lgz_outdated_req] = [groups:][instances:lgz_od_online;lgz_od_motd;lgz_od_same;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][container:lgz_outdated_req][req_id:lgz_od_online] = 185.206.150.36:25577
-  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][container:lgz_outdated_req][req_id:lgz_od_motd] = ["mode":"starts-with","text":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}","compare_with":"build "]$
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][container:lgz_outdated_req][req_id:lgz_od_same] = ["mode":"bigger-than","number":"{"placeholder":"split_text","values":{"input":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}","regex":" ","max_parts":"3","split_index":"1"}}","compare_with":"{"placeholder":"split_text","values":{"input":"{"placeholder":"file_text","values":{"path_or_url":"/config/fancymenu/assets/lidgazcraft/version.txt","mode":"all","separator":"\\n","last_lines":"1"}}","regex":" ","max_parts":"4","split_index":"2"}}"]$
-}
-
-element {
-  element_type = text_v2
-  instance_identifier = lgz_server_behind
-  fade_in = every_time
-  fade_in_speed = 1.0
-  appearance_delay = every_time
-  appearance_delay_seconds = 0.8
-  source_mode = direct
-  source = §e§lThe server is on an older build. §eIt updates when the server restarts.
-  case_mode = normal
-  auto_line_wrapping = false
-  remove_html_breaks = true
-  enable_scrolling = false
-  interactable = false
-  anchor_point = top-left
-  x = 10
-  y = 94
-  width = 260
-  height = 12
-  stay_on_screen = true
-  is_hidden = false
-  element_loading_requirement_container_identifier = lgz_server_behind_req
-  [loading_requirement_container_meta:lgz_server_behind_req] = [groups:][instances:lgz_sb2_online;lgz_sb2_motd;lgz_sb2_same;]
-  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][container:lgz_server_behind_req][req_id:lgz_sb2_online] = 185.206.150.36:25577
-  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][container:lgz_server_behind_req][req_id:lgz_sb2_motd] = ["mode":"starts-with","text":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}","compare_with":"build "]$
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][container:lgz_server_behind_req][req_id:lgz_sb2_same] = ["mode":"smaller-than","number":"{"placeholder":"split_text","values":{"input":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}","regex":" ","max_parts":"3","split_index":"1"}}","compare_with":"{"placeholder":"split_text","values":{"input":"{"placeholder":"file_text","values":{"path_or_url":"/config/fancymenu/assets/lidgazcraft/version.txt","mode":"all","separator":"\\n","last_lines":"1"}}","regex":" ","max_parts":"4","split_index":"2"}}"]$
+  element_loading_requirement_container_identifier = lgz_build_status_req
+  [loading_requirement_container_meta:lgz_build_status_req] = [groups:][instances:lgz_bs_online;lgz_bs_motd;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][container:lgz_build_status_req][req_id:lgz_bs_online] = 185.206.150.36:25577
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][container:lgz_build_status_req][req_id:lgz_bs_motd] = ["mode":"starts-with","text":"{"placeholder":"servermotd","values":{"ip":"185.206.150.36:25577","line":"2"}}","compare_with":"build "]$
 }
 
 element {

@@ -22,7 +22,7 @@
 		# Range: > 0
 		better_goldShieldDurability = 3360
 		#Attack damage modifier of Better Gold swords. Must be less than or equal to Base Damage.
-		better_goldSwordDamage = 14.0
+		better_goldSwordDamage = 12.0
 		#Attack speed of Better Gold swords.
 		better_goldSwordAtkSpeed = -2.4000000953674316
 		#Attack damage modifier of Better Gold shovels. Must be greater than or equal to negative Base Damage.
@@ -42,7 +42,7 @@
 		#Attack speed of Better Gold hoes.
 		better_goldHoeAtkSpeed = -1.0
 		#Attack damage modifier of Better Gold paxels. Must be greater than or equal to negative Base Damage.
-		better_goldPaxelDamage = 17.0
+		better_goldPaxelDamage = 12.0
 		#Attack speed of Better Gold paxels.
 		better_goldPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Better Gold paxels.
@@ -117,7 +117,7 @@
 		# Range: > 0
 		plaslitheriteShieldDurability = 3360
 		#Attack damage modifier of Plaslitherite swords. Must be less than or equal to Base Damage.
-		plaslitheriteSwordDamage = 16.0
+		plaslitheriteSwordDamage = 12.0
 		#Attack speed of Plaslitherite swords.
 		plaslitheriteSwordAtkSpeed = -2.4000000953674316
 		#Attack damage modifier of Plaslitherite shovels. Must be greater than or equal to negative Base Damage.
@@ -137,7 +137,7 @@
 		#Attack speed of Plaslitherite hoes.
 		plaslitheriteHoeAtkSpeed = -1.0
 		#Attack damage modifier of Plaslitherite paxels. Must be greater than or equal to negative Base Damage.
-		plaslitheritePaxelDamage = 19.0
+		plaslitheritePaxelDamage = 12.0
 		#Attack speed of Plaslitherite paxels.
 		plaslitheritePaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Plaslitherite paxels.
@@ -232,7 +232,7 @@
 		#Attack speed of Refined Redstone hoes.
 		refined_redstoneHoeAtkSpeed = -3.0
 		#Attack damage modifier of Refined Redstone paxels. Must be greater than or equal to negative Base Damage.
-		refined_redstonePaxelDamage = 8.0
+		refined_redstonePaxelDamage = 3.0
 		#Attack speed of Refined Redstone paxels.
 		refined_redstonePaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Refined Redstone paxels.
@@ -327,7 +327,7 @@
 		#Attack speed of Noctis Rozuli hoes.
 		noctis_rozuliHoeAtkSpeed = -2.0
 		#Attack damage modifier of Noctis Rozuli paxels. Must be greater than or equal to negative Base Damage.
-		noctis_rozuliPaxelDamage = 5.0
+		noctis_rozuliPaxelDamage = 3.0
 		#Attack speed of Noctis Rozuli paxels.
 		noctis_rozuliPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Noctis Rozuli paxels.

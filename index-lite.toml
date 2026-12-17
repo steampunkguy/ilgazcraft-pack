@@ -38,7 +38,7 @@ hash = "606b1eb0417ad5a272b384b356385f6d72dd099b95f32c16279f29f30d9aab8a"
 
 [[files]]
 file = "config/EvolvedMekanism/tools-materials-startup.toml"
-hash = "916d807ca7b3449ca2aa991112a11a9a0bce5c7db66b0dfebdea7f518ad0d18b"
+hash = "634951c66a69b9218a7862737caa0ae755920695c422dd64d609c4398f20fc9e"
 
 [[files]]
 file = "config/EvolvedMekanism/tools.toml"
@@ -134,7 +134,7 @@ hash = "930a87ad60bf0bc93d7afa274386175a99488e4ba935d36eb62ae56f9ca6e08c"
 
 [[files]]
 file = "config/Mekanism/tools-materials-startup.toml"
-hash = "64f91c5928dfcd59262fa0225438d3257faf4d4646642c1221bf16e330e9ae3b"
+hash = "e52a9bb8c897852a4a18246e94be2c0bae4e0535360cebe3317ba6dbc46fb497"
 
 [[files]]
 file = "config/Mekanism/tools.toml"
@@ -190,7 +190,7 @@ hash = "6634e4a4205f67beb282c447c526affdafc98e5bd5cffe6b5cafca0d2eabc596"
 
 [[files]]
 file = "config/adamsarsplus-common.toml"
-hash = "cbb034e47138d4da7259b0fbc2d65a8d54264ea7afa926370c5276c502dd082f"
+hash = "971b70197e0caff55de0ff51a87a636167cc3a9c465eb757be599b55d867d33a"
 
 [[files]]
 file = "config/adv_rocketry/AsteroidConfig.json"
@@ -814,7 +814,7 @@ hash = "7658fedf5f1ca08ea1263a2881be2569b03e43bda0b4b972a44d616653cf7de5"
 
 [[files]]
 file = "config/antarchy/antarchy_mobs.toml"
-hash = "e1cf7f2dbe71da72b5ee9991f749dee5d41a0d2badfdd32d1e70d8a3777a1305"
+hash = "bc4a0c64830e938e17f2d93fe4a4b745671b0b10a3da816ef3da287c07a9e551"
 
 [[files]]
 file = "config/antarchy/antarchy_tools.toml"
@@ -3302,11 +3302,11 @@ hash = "a9aed9c05d7ad2be6d6155769bb633cb1a4f5097e2f6bb03a53bdde3b9b57fdf"
 
 [[files]]
 file = "config/block_factorys_bosses-server.toml"
-hash = "38d8b232f39cafe536469d6160ad37118df7ad6adc8117a6b6ff15a82024527b"
+hash = "745e0bb82b25f5fd5cb54f2678978a24ad575b66e4011542f8a74e94ff27611c"
 
 [[files]]
 file = "config/bosses_of_mass_destruction.json5"
-hash = "bcfbd74e898d4a97672b5e8a79bb90d93a373a1323174cc818176621332ec5ab"
+hash = "22e8f068f27851148bdf54063a98ab2d078ea0579a17d0704fc9bf6b518a985e"
 
 [[files]]
 file = "config/botania-client.toml"
@@ -3386,7 +3386,7 @@ hash = "60a93fbbdd17a6775241f8227b34dbfa71da706bc905444fc3f8c6de0dcbaa4c"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "038b8d46a6304c3be15967a7455287e72410607b9f9075c06febd987acfdca76"
+hash = "df0cf2b987b1509bee9566a6b09f9d0a90d8fde5414b79cbed4a00ef776bd0aa"
 
 [[files]]
 file = "config/cataclysm_spellbooks-server.toml"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "53df460ec400289a5dd986be01db44151cbd1aa0f568b197562adc2b8570a061"
+hash = "34d3f45104a32f84da6bffccc4438db920a83062f6f5f77145a470bdd4ced41d"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "98d4d8727eb600541097b2a44473085d90e0d687a55c001a828e14d40b33bc70"
+hash = "c41f9524993006d5c7c85f884becc2c94c2f0306eeeca7727300024169ec5a1b"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4338,7 +4338,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/lidgazcraft_title.txt"
-hash = "ad11a5c0c8b4d141eddbe4a2af52234385fee483cb8e6d58fe72302ca8951660"
+hash = "c2820d860cd0782f396612c5e2dfa5502a6de997ba76264f932aa38181ba5885"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -4466,7 +4466,7 @@ hash = "623e18f011ac1884d06278b91ef659a326fc93b7fae1f514018d339f403ae2c9"
 
 [[files]]
 file = "config/fancymenu/slideshows/lidgazcraft/properties.txt"
-hash = "cdee407aa6ff26ef53d49a235c36ff46ed599745d99e148e632c9ebee7d63c60"
+hash = "731ef1d7a217222478da16d5e36f2544a179b80b0cfb6c96857c2fc5068de79b"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -5014,7 +5014,7 @@ hash = "18edd8e125dfa8d085b308df0a4a7ef3c29eb0e8c2e4a3956c4214a281737256"
 
 [[files]]
 file = "config/goety/goety-attributes.toml"
-hash = "148c2b5f37da89be9856df02736de530757442c0fc92b6c8483f07f9ccf70ee5"
+hash = "196d0452fe0fab6ab31cffc58d33cd929e5ca3690cbcf603353acb54ac3048ef"
 
 [[files]]
 file = "config/goety/goety-brews.toml"
@@ -6462,7 +6462,7 @@ hash = "1e15df3add8a04de72276ab6827bc1ec242b5eae961780cec6fe1024a59dad19"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
-hash = "20b6e5792d45766ebe4f7791f2ee6b625fc2c7e9abe01b3bb956cb63900be358"
+hash = "5537f169d1b5a7b250260cade26336c1abd04667973fa833c1b0f9147fd9142f"
 
 [[files]]
 file = "config/legendary_spellbooks.toml"
@@ -6494,7 +6494,7 @@ hash = "17c2cde797b237d6828d9be73f7e822d84d3e5c31d9b6f3f5265ca307cd116c3"
 
 [[files]]
 file = "config/macabre-common.toml"
-hash = "247942ab4c67f9dabdbac0aeb304fca7f12f14485f5d172a013f114f23bc3607"
+hash = "bb5727e7e47f5408f57d33cd5c7bd856bad4fc457756c10627ae52b0cad52efc"
 
 [[files]]
 file = "config/mahoutsukai-client.toml"
@@ -6726,7 +6726,7 @@ hash = "a22a8cf21927e7031e9860c3df89526aaf3db9183c439be217e0578ee5e98c0d"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
-hash = "2a4e3b7f322ab8ed2992a716c7206171a2666abcc81af78ef41539008e3608d2"
+hash = "f50abe0b7a3fbfb4a36fa566404901a84469516b2f2af9cc07b934f8d4ddcbc5"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
@@ -7338,7 +7338,7 @@ hash = "052a7c7dcd2003c1eaf95b5750199584897fdd5e7c1f3d544e44e0bfe26778be"
 
 [[files]]
 file = "config/obscuria/aquamirae-common.toml"
-hash = "fda89dd1ed2f7814152d448cfb8d2ccf7457ae5a6e6ba7d87bf974cfd1581daf"
+hash = "1a27878c4e463d5c2f714f469dea8bcfd9cd4aa900fe6cd61feec0df8445d3a2"
 
 [[files]]
 file = "config/occultengineering-client.toml"
@@ -10310,7 +10310,7 @@ hash = "658aaba9eaf1c7f6f392ff64bc7485d3a7e9457781f6bbd8b0ebfa9b8ff7f17d"
 
 [[files]]
 file = "kubejs/data/apotheosis/data_maps/item/loot_category_overrides.json"
-hash = "5051c570ebb30cd5abd4f97b5dac238417aba91f934cadc96f631823eb6c7fa4"
+hash = "2eda4e0203f75ea9941fb3a8635d993a1b2263bf9f48d5456814ccefcd12624d"
 
 [[files]]
 file = "kubejs/data/apotheosis/gems/core/brawlers.json"
@@ -20489,6 +20489,10 @@ file = "kubejs/data/l2complements/recipe/vanilla/renew/elytra.json"
 hash = "ba833b96bb9e73ccee6aed9b88248cee2ca7f995c75ebe8b5b54f2a44116ac18"
 
 [[files]]
+file = "kubejs/data/l2hostility/l2hostility_config/entity/bosses.json"
+hash = "7175b741311053b3488479dc6532babb786e2688e2cd0073279fbd00b43427b4"
+
+[[files]]
 file = "kubejs/data/l2hostility/loot_modifiers/tank_drop_diamond.json"
 hash = "0a1d1c2dabb4f8e4018eb637c6f71b893da439313178f8a7d62ad9da8b98d054"
 
@@ -26713,20 +26717,12 @@ file = "kubejs/data/packtweaks/loot_table/chests/remnants/bunker.json"
 hash = "e30d24f3aee70db6ed2f46751dd054ae4f6cf94ad0845886c5fe607a9e308d22"
 
 [[files]]
-file = "kubejs/data/packtweaks/loot_table/chests/remnants/cache.json"
-hash = "8d736836077fbecf6c121f1c76cde9b6c0faf7849fab4f0ad6760055b7c0b2c2"
-
-[[files]]
 file = "kubejs/data/packtweaks/loot_table/chests/remnants/car.json"
 hash = "bdce26fb7b03a01a6f5db22f1330198992c7705448caedfeb3927f7fd1167c50"
 
 [[files]]
 file = "kubejs/data/packtweaks/loot_table/chests/remnants/shelter.json"
 hash = "6f5cc95915cbbf9330a6d65289ec3becbbee91be557bb3fc9271d6b7826207e3"
-
-[[files]]
-file = "kubejs/data/packtweaks/loot_table/chests/remnants/shrine.json"
-hash = "c047a7cd21776b152478a36cd4f96fede0aa2911a75f2770942250e1646d8bbe"
 
 [[files]]
 file = "kubejs/data/packtweaks/loot_table/chests/remnants/truck.json"
@@ -35578,7 +35574,7 @@ hash = "7201d826ba9c4e6aa579c3b8af8cd6994c76e27db6b28059ce1f369b06bb555c"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/entity_type/bosses.json"
-hash = "113a52a044df04f53d54a05b09d8c3585aa86385268abc86474de431903a88a7"
+hash = "8bbed9ce6f9aaac212fff986d1ee2744b0580510365153272a2f3cbd3158f249"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/item/apotheosis_guns.json"
@@ -36070,7 +36066,7 @@ hash = "8edd4956fa46457a64da2424a5625166c5c79a507f3d24e75c97879286f3c552"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/worldgen/structure/not_in_veil.json"
-hash = "4a2fa0186829273c8aaf3046943d6fbefbb359240781388ef68933511cc74736"
+hash = "d2ed9a233d5629876444b953888a35df212c2dcab96827faa7da87645d41e0ab"
 
 [[files]]
 file = "kubejs/data/packtweaks/tags/worldgen/structure/veil_only.json"
@@ -36406,7 +36402,7 @@ hash = "b570e5726c8304d52710a276a343c9903ee26ddea848823295adaca22b5a7b24"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/aethersent.json"
-hash = "2f501e7ba5a504bd4545e6ebb374c2b956959c9f8acba1d2595b78b2c43340a6"
+hash = "e44dfe729381fae584abcff4e76e8a623b4df38043a656a367fbcfeb7f6bc1f9"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/alexandrite.json"
@@ -36418,7 +36414,7 @@ hash = "906d30d5e513e92354ad9ec7a487e8945c92ec64425745421dda29297d0ec7dc"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/arcane_gold.json"
-hash = "fdc65806012cea98e88570f9362a3e7ebfd9ebc5d05ea8c6fb18856de3e81a6d"
+hash = "905d22e1222edcd83a82e5a3ebfd06e3a62d31f5fb716da79cb0f97bb6c7e862"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/archwood.json"
@@ -36426,15 +36422,15 @@ hash = "3e3153556cbad3fde25acae3ed76379486de6a41eede0417b8ef842ad0deb54e"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/australium.json"
-hash = "798e565ac6e846a4d9ec4f499a06164acec0e8d209b48492f939a79df76379be"
+hash = "1f979f00acb408052d2404bd70d1b55386a5fd59a48a00ea8f1327b87ec5c130"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/awakened_draconium.json"
-hash = "6bff1abbeec079cf5ccd4497d0f74c731ceec5ef48cad95da75c1a07aecd7abf"
+hash = "28660f78a13955646304a0bff865afbd64386303b91851cb3de405e1196cf6c3"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/biosteel.json"
-hash = "d896b21f67bdad5df83bae71aa9fb13ae1e4c31fe8f5436bd53f75a341d466ef"
+hash = "ef58bd40bdbfb10ce268f90180ce4fac5938de41cf95eb45a377ed424056f96f"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/black_quartz.json"
@@ -36442,11 +36438,11 @@ hash = "b310af8b0b9594843a9f908cdd6319ed00bcecfb7e1b7c22d4314df895194f6a"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/blazegold.json"
-hash = "f02a303479ea0623ca6443c69eed9e32e34c34ccf9bf21f032c8f1ee22607331"
+hash = "12e834cd917aea5ac62848d0d05d546a2a6d2c97c33895015f08b48fbc558877"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/brass.json"
-hash = "f02a303479ea0623ca6443c69eed9e32e34c34ccf9bf21f032c8f1ee22607331"
+hash = "12e834cd917aea5ac62848d0d05d546a2a6d2c97c33895015f08b48fbc558877"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/carminite.json"
@@ -36454,15 +36450,15 @@ hash = "6081a7e64dd072723ce0f334c6fe9b71bef0023d123ea7290b0a1c5d43d55e7b"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/cast_iron.json"
-hash = "7643d431ed1db51fefcef6c875785d06434795c95a69b63eb80f0b14604ec67a"
+hash = "d313707f5989bb47aea3ec1091134015b9bde55ab0ad0611e85d69e92fdbf5bf"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/cloggrum.json"
-hash = "98c80b339d1982e314fb8b5414c5bd84034cbdd59b550b68fc4b5dfc6f661aff"
+hash = "3085be0d6b3df8b7baf206fbfa371cb98abf64dea11b1aaf90ec55f42aeea31b"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/combine_steel.json"
-hash = "1a7e95ea4e4cab27ac6939448be41e508252e305c34d731b2db6e5351eb57134"
+hash = "d31351ef8ff2dedaac4fba56a655cbad4eaf06a1aa84417d42fda72166da0fb3"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/dark_gem.json"
@@ -36470,27 +36466,27 @@ hash = "b310af8b0b9594843a9f908cdd6319ed00bcecfb7e1b7c22d4314df895194f6a"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/dark_steel.json"
-hash = "a6b89ccefe432930a2c9f6146fcaab32c674eaeb11ab36f2047dba42350ad075"
+hash = "ba6a444f2597329403ce2e09cbd0d660a11eb6627c40cef7b2d8e6882d2044e4"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/dawnstone.json"
-hash = "ee1b34e093e1829563d787324bb820822e3aeef9daac473b0c9162fe43238252"
+hash = "a580fe42b62e0b9c74602e2f8aaa9d3ad131756d8f90cfe6a022f6a2816fd938"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/deepsilver.json"
-hash = "e8842ae12cc45990c92a3295b50292e16f65f8acbd8fb29ad294a43774a01d04"
+hash = "66e2e68fbd7e8d32620bb853f082c828f63bbeb57b9c352a633b6a5a96716643"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/deorum.json"
-hash = "a3d5d2b5f05cc2d5e4099383106bc20bd00ab2718abc648880544767b7d26649"
+hash = "3bbde6b4edfaa35927e3f15c41e92ab3218655f967ffa393d7b43af90f645e8d"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/desh.json"
-hash = "be088cb47eccfa6238b0a7fd0f9a58fb03a14998034f723278e9f01f36463589"
+hash = "73c3d5f2ef0ef99e8c0e7a70e27e026f11bff55e60920a8f941740b361fcc2a5"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/draconium.json"
-hash = "00575d99fd124c8c00b77a867383459662fe0d998cfdf60962580500edf4388c"
+hash = "ef3ef3562083f55e236fd4919b9bcb03b01da3c4a7755bf109a7a93e678a59e9"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/dragonstone.json"
@@ -36506,15 +36502,15 @@ hash = "20161afaf8dbf8b81a0570f82a8d6a56d31cdca1795845c34409e9fb053c73f6"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/drenched_iron.json"
-hash = "798e565ac6e846a4d9ec4f499a06164acec0e8d209b48492f939a79df76379be"
+hash = "1f979f00acb408052d2404bd70d1b55386a5fd59a48a00ea8f1327b87ec5c130"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/dura_steel.json"
-hash = "4874f31677dc823bc15d6a98955d41ba3946463373ed0e8bfa5552bb65518a37"
+hash = "19cc22f4986b5e89d8d4ed7a3afb27e7ede35b5a69a9a284d14bbee659ab5882"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/eclipsealloy.json"
-hash = "cd90696d473a0a5e9b49a0d748620909174c709cf9e212ef285ea96374d4975c"
+hash = "0fa302217d523a9ff7263cd0f8978db5e9a038b775ec6f6d165e1f4d4db510d7"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/edelwood.json"
@@ -36522,15 +36518,15 @@ hash = "3e3153556cbad3fde25acae3ed76379486de6a41eede0417b8ef842ad0deb54e"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/elementium.json"
-hash = "470cafe93aedc2cf3980a082b6ffb01dea4d4a39bfbfb78ff705adf2a6f623c5"
+hash = "6b1fda1cc0b4305d33801999b9add8c87d428afe10e8332a71e77c3c9a1ac1fb"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/end_steel.json"
-hash = "f3cd7b02f23f278c5f74aea0015e2c64323308b7dbb5f5afc998003980fb8727"
+hash = "1cd6c8fa8e98df8aae1b983d30e7ffa34eea4fcf371f81655d56b08b487941a5"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/ferricore.json"
-hash = "7643d431ed1db51fefcef6c875785d06434795c95a69b63eb80f0b14604ec67a"
+hash = "d313707f5989bb47aea3ec1091134015b9bde55ab0ad0611e85d69e92fdbf5bf"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/fireite.json"
@@ -36542,11 +36538,11 @@ hash = "906d30d5e513e92354ad9ec7a487e8945c92ec64425745421dda29297d0ec7dc"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/forgotten_metal.json"
-hash = "a6b89ccefe432930a2c9f6146fcaab32c674eaeb11ab36f2047dba42350ad075"
+hash = "ba6a444f2597329403ce2e09cbd0d660a11eb6627c40cef7b2d8e6882d2044e4"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/froststeel.json"
-hash = "cd90696d473a0a5e9b49a0d748620909174c709cf9e212ef285ea96374d4975c"
+hash = "0fa302217d523a9ff7263cd0f8978db5e9a038b775ec6f6d165e1f4d4db510d7"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/garnet.json"
@@ -36554,19 +36550,19 @@ hash = "de622c0d844ac0083d6843b65ebfa3491006ad6b1466c11f3ed7c779eea4f0e2"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/golem_steel.json"
-hash = "d8a916a690be4506101a13c1c9cfb041e534792913f253311efab679595e6569"
+hash = "8f2b5a35027cbd05c88d10802f0641a3adac266f7c729dfb2d250de513e3b652"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/hellforged.json"
-hash = "96dcaa1d9a7fd7ef9e33777729cd423f96ac67ab1d11966c5d0b40d601e02fca"
+hash = "f557a2cd226adaa8398566f2b2cfa4c1041bbbee4786ac16524ade4519a8825c"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/hsla_steel.json"
-hash = "4874f31677dc823bc15d6a98955d41ba3946463373ed0e8bfa5552bb65518a37"
+hash = "19cc22f4986b5e89d8d4ed7a3afb27e7ede35b5a69a9a284d14bbee659ab5882"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/iesnium.json"
-hash = "f7148c6adc9476c4f99159357e008bfed02de1ba6d0ca23a798091c90ef19460"
+hash = "0af86d975a34be989efa025f9181d42c2e5cf0f3de2066f7aa3344c9f213d823"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/illwood.json"
@@ -36586,7 +36582,7 @@ hash = "0fc19b9fc049570950fb60017ddb88fbc17bb1461ef64ce9f0a4e455e150a7c6"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/manasteel.json"
-hash = "c85b68a6ee9ea22a457d62a8d5a9db0a6a0486e666569d623d6cb6f456172ef6"
+hash = "b1b2ff4f063898b806911bb8632f548e6a477c24b62c838abc31dcef9faf8c25"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/menril.json"
@@ -36594,7 +36590,7 @@ hash = "3e3153556cbad3fde25acae3ed76379486de6a41eede0417b8ef842ad0deb54e"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/mithril.json"
-hash = "63c443d2a731df20c8dbd7df56e1352a30f7fca6265acc5c58181fdc8f362ee0"
+hash = "4404ba88a395e3cb67866dd03471e2cb603dadc1dd99af51c49bbedeb9db13fc"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/moonstone.json"
@@ -36602,15 +36598,15 @@ hash = "a6e262e25f57418342b4c9132ffb4b84f35ca935ad69bd472261526c6bd8b37d"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/naga_scale.json"
-hash = "b2b82d2f688ef495295e26ff2666779ce2bdc679ef7806fd1553c435deb9e97f"
+hash = "31188737b3f946c892e4495a516142f5e5aab44646750d756c8fa796a996c1b2"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/neutronium.json"
-hash = "41898379ec7662bbf4671c44af94a6424963672b6e79c2575d6b109267b726b8"
+hash = "7d9ca80f75457eedcf984796257c2efbabc2ef1307a24275f29256dde8b487f7"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/obsidiansteel.json"
-hash = "357ce32d524e2a3dd89a4a13628ffa3c3e39fea9e3c2d7f144c2cd77aaf2487c"
+hash = "31df9cd40b04c0c0959f4c8808ae9aba8f92309d842a78a90f7fc429fbb26a33"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/onyx.json"
@@ -36618,7 +36614,7 @@ hash = "de622c0d844ac0083d6843b65ebfa3491006ad6b1466c11f3ed7c779eea4f0e2"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/osmiridium.json"
-hash = "4874f31677dc823bc15d6a98955d41ba3946463373ed0e8bfa5552bb65518a37"
+hash = "19cc22f4986b5e89d8d4ed7a3afb27e7ede35b5a69a9a284d14bbee659ab5882"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/peridot.json"
@@ -36626,23 +36622,23 @@ hash = "b310af8b0b9594843a9f908cdd6319ed00bcecfb7e1b7c22d4314df895194f6a"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/pink_slime.json"
-hash = "798e565ac6e846a4d9ec4f499a06164acec0e8d209b48492f939a79df76379be"
+hash = "1f979f00acb408052d2404bd70d1b55386a5fd59a48a00ea8f1327b87ec5c130"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/prometheum.json"
-hash = "be088cb47eccfa6238b0a7fd0f9a58fb03a14998034f723278e9f01f36463589"
+hash = "73c3d5f2ef0ef99e8c0e7a70e27e026f11bff55e60920a8f941740b361fcc2a5"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/pyrium.json"
-hash = "96dcaa1d9a7fd7ef9e33777729cd423f96ac67ab1d11966c5d0b40d601e02fca"
+hash = "f557a2cd226adaa8398566f2b2cfa4c1041bbbee4786ac16524ade4519a8825c"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/refined_glowstone.json"
-hash = "2d9a061e6a95e9ad63768557aced91f0f9f1cfa1ce02c2f42077639e41265404"
+hash = "0bc6415626f49c5ddbfa8872227ec6131d7687fe19b4175969b4fa7b5c77ef13"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/refined_obsidian.json"
-hash = "98c80b339d1982e314fb8b5414c5bd84034cbdd59b550b68fc4b5dfc6f661aff"
+hash = "3085be0d6b3df8b7baf206fbfa371cb98abf64dea11b1aaf90ec55f42aeea31b"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/regalium.json"
@@ -36662,7 +36658,7 @@ hash = "b310af8b0b9594843a9f908cdd6319ed00bcecfb7e1b7c22d4314df895194f6a"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/schrabidium.json"
-hash = "e1c3b3e9c216952ea6894d4037f3346fbb33fdcb41fc4917cf931f09c5656c0c"
+hash = "07040a04870645cd28ac996585779ccb226c554dee15509983776cd3daadfcf1"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/shadow_gem.json"
@@ -36670,7 +36666,7 @@ hash = "6081a7e64dd072723ce0f334c6fe9b71bef0023d123ea7290b0a1c5d43d55e7b"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/soularium.json"
-hash = "67f90d4c5d5480fa4db58cef169597b8bb543626fbe509e280dbe0a1d0d3bd3a"
+hash = "63b8c9ac51b761d52b0bd2762300cd8c17d4f5e8c1216db8aa0f9d4fb9bd2594"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/soulwood.json"
@@ -36678,11 +36674,11 @@ hash = "20161afaf8dbf8b81a0570f82a8d6a56d31cdca1795845c34409e9fb053c73f6"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/source_gem.json"
-hash = "6b6c1af1f7af52227f5e4fabfee2aa1f99f5ea28ab2aa640654282939893b759"
+hash = "b399f4efd1bb22a4cab24be6c210b6f997a00c0ab8b4e83c215409dae9a9859a"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/stainless_steel.json"
-hash = "98c80b339d1982e314fb8b5414c5bd84034cbdd59b550b68fc4b5dfc6f661aff"
+hash = "3085be0d6b3df8b7baf206fbfa371cb98abf64dea11b1aaf90ec55f42aeea31b"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/starlit_diamond.json"
@@ -36690,11 +36686,11 @@ hash = "7ee475fd44ffe0ad00253ec8c11330552957b349cfdbf308d19a2d63855ce26a"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/starmetal.json"
-hash = "2710483458b775cf97a6fe31e3d1d9bec2390e0b7f9b982377cbf02be4973f94"
+hash = "29b3e1e948bae6e74447f32d7713e7c1189900d27a83fe1a198af0bae61a3241"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/swift_alloy.json"
-hash = "be088cb47eccfa6238b0a7fd0f9a58fb03a14998034f723278e9f01f36463589"
+hash = "73c3d5f2ef0ef99e8c0e7a70e27e026f11bff55e60920a8f941740b361fcc2a5"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/synthetic_string.json"
@@ -36702,15 +36698,15 @@ hash = "0fc19b9fc049570950fb60017ddb88fbc17bb1461ef64ce9f0a4e455e150a7c6"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/terrasteel.json"
-hash = "ceb9572f351096b6850abc478a054ac7d2a4a4f8326a06577f61063950ed1b1c"
+hash = "e8a2a67e197e925fd886f53006d90760c3fa5cea3efbc39efcf5bd70391300d4"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/thaumium.json"
-hash = "ffb2aefd1c5537857fc3d9e5e1f630e08b5c18c8a9e1fc7a7f44929a38db265a"
+hash = "9682a31f24fa9949d7d72e21d25ae4bb6ca9cd1554d0df452864206f6da8e448"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/titanium.json"
-hash = "2d9a061e6a95e9ad63768557aced91f0f9f1cfa1ce02c2f42077639e41265404"
+hash = "0bc6415626f49c5ddbfa8872227ec6131d7687fe19b4175969b4fa7b5c77ef13"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/topaz.json"
@@ -36718,7 +36714,7 @@ hash = "b310af8b0b9594843a9f908cdd6319ed00bcecfb7e1b7c22d4314df895194f6a"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/tough_alloy.json"
-hash = "e496896bb2fe9211fb864f72b1bd16cab8c7146f897f87c43d7ba3448ae1bc65"
+hash = "a4b8ad3d66b4e8b8e5658c59a6399dfcc3d64a2faecca0d5b9a08133245340f2"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/undead_wood.json"
@@ -36726,11 +36722,11 @@ hash = "20161afaf8dbf8b81a0570f82a8d6a56d31cdca1795845c34409e9fb053c73f6"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/uranium.json"
-hash = "d896b21f67bdad5df83bae71aa9fb13ae1e4c31fe8f5436bd53f75a341d466ef"
+hash = "ef58bd40bdbfb10ce268f90180ce4fac5938de41cf95eb45a377ed424056f96f"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/void_metal.json"
-hash = "cff1c03669caae6425942094c8bcca8a704614d933a1511ccc2e2a26fd38947c"
+hash = "3b6d0399e05f650796274902705482b68ca24f282304315d7df79d2ac6a8ec37"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/aethersent.json"
@@ -37569,134 +37565,6 @@ file = "kubejs/data/packtweaks/worldgen/placed_feature/veil_ores/theurgy__sal_am
 hash = "73575a545d0402bbebddcc8abc5b4dbb3f10f0ac191ad5ea7b034001748889d8"
 
 [[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/badaling.json"
-hash = "9e535f83f0952ba6cea8136ba2b8523a2382c770281f952bf0db16fe7f571e92"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/bayon.json"
-hash = "af694518466e5520365dd09c9098b2a0c3800c31afed94872562b58c517b27c6"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/big_ben.json"
-hash = "9b0bfda008dbd74d0d94eedadb1fb1216c612d7afaaf3ec854339ecddafbc226"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/brandenburg.json"
-hash = "f2b46fa60023305a437e44ab6d72c1d289ccbb6679085b5bbde0c352a30a9628"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/burj_spire.json"
-hash = "a2195b19f85680867ec089101416ee15ff8bacc41c926b028b3e0537b9336d5c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/chichen.json"
-hash = "85391c83ad419ce5f79c9e8e8795f0975fb252db00ca88a189f40b15e61c8fe5"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/christ_arm.json"
-hash = "81f5a489840065d0cdfe1a54e2aa2775fc5c7e902389e1581a5f232884fb8c63"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/cn_tower.json"
-hash = "db815e49633617a601a79f1f498128457bb8fc0afbfb3c064901c981ffa9cef7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/colosseum.json"
-hash = "395162b17182b89d30bb35f336ce59a1605fe507de61e4f1eb6477cd7251e0d5"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/djenne.json"
-hash = "cedbb22dfc4c631b983aa6cf40c0f83212c94dd5d21107d4b55217073d4d3e7c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/eiffel.json"
-hash = "8c18c72222e548a45bb1dd827b250f4cf388c8c86b4619c245e5d6d87ffe3091"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/fushimi.json"
-hash = "77e636a08b4917dabf4fffe7555e1ebaee3cc22d5be5ed1cfdd69f6f32cd2d5a"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/golden_gate.json"
-hash = "4854e9ec4d1cdfdf788899536aa055b2354a3e7f7fff28e26d8824b6e0230bab"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/hagia_minaret.json"
-hash = "2dce1943de56f30cd6fa780f25c1ac9bb4b82e5826f2a821d3535083395361d8"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/hollywood.json"
-hash = "a57ce010f951ece73ff6cbe97b0c8e392d61ac1001d6e7a66637df6d379b5e84"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/liberty.json"
-hash = "385f59b556e50b9ef22aaf5773f0473b1ed80ed67d48bbab885e83bad72f8ba3"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/machu.json"
-hash = "3b0176160d1bda453eaea6239d68772e6b68a7c1201424148e1c9bbdd86b387c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/merlion.json"
-hash = "380c5bdc912c35c41876b22f88b661ef0acb63caaaed8821198c5665a1657cd7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/moai.json"
-hash = "8d51ad6128aea73d4055d4bb654ff361b7317e8580b21e514defe243aace8b34"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/obelisco.json"
-hash = "ecd4c72508a8e2101ed832153242be8e002eb56ea97b12d7de938beefc46f0fa"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/opera.json"
-hash = "32d267302dd231f0b687e0751c02f2a7c02df22d89e92ab2f1b93e3a0bceaa0d"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/parthenon.json"
-hash = "15e75692ae2ab492559a24ca98371ebb4978865ec662e11dacf68a4f4e3f55f7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/pearl_tower.json"
-hash = "44490644bd90f8c1cc8f9e4e91c43571090cd940c4ef8e946c8971f165382f1c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/petra.json"
-hash = "3938346615d61555af36009c8907f0f0a24f5ddba4303e0e758d85cb5cc85499"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/petronas.json"
-hash = "6116453490079402b9cdb70edbf0784485fcec100afe8d3e4bff563fb47deb64"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/pyramid_cap.json"
-hash = "7e84b09d68513327f1069cb3fb39527c9a6194dbd35cb54a1aa4e3f7234a02f2"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/sphinx_head.json"
-hash = "bed8f7b978bb32994f588eb830db3e3f2ee96e0d2a69e28a1f2634109fb58284"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/st_basils.json"
-hash = "2ed5586e2e591022af34d3c2ceb0c36ab40bd6a91840bf7d31113ea89134da5e"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/table_cable.json"
-hash = "992fd70eb9fa253825a955a4f8b86f91a8d871c25266ebdd0cde3165e0fcb517"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/taj_dome.json"
-hash = "fa05452e5b0142503288d4e5709268a6c1aa247d98ea8a7a78005deddcb23174"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/tokyo_tower.json"
-hash = "5619801c2e606ec7cea7f88f5d2467c11393ee931d81facee6360c27fddc09dd"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/fragments/washington.json"
-hash = "3cc4cf09cb62d1570e8b93fe209658cf235f7036b09a9459fcc7e1735f338f92"
-
-[[files]]
 file = "kubejs/data/packtweaks/worldgen/structure/remnants/roadside/billboard_red.json"
 hash = "600c4eed98a391032c55908ec514fe479d06067429a382b3548d4870bf900e56"
 
@@ -37761,126 +37629,6 @@ file = "kubejs/data/packtweaks/worldgen/structure/remnants/roadside/truck.json"
 hash = "5b3f3ca373621b18a463f3c9a690d7b49468b475edd3cb9df2a4d02e147516ec"
 
 [[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_badaling.json"
-hash = "9caaea1886230d9e36206f12e1e546f0c1b6cd19dac30d33871d719e2b21912d"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_bayon.json"
-hash = "51f7f74e798f35f0368dbef9a31d949ca1fceeccd033a78eba72334d0e8c1bd3"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_big_ben.json"
-hash = "8d82db28e2607e377f154ec1621e6043ab809042d8e994e8fa9ad157d4d4f4d3"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_brandenburg.json"
-hash = "256948af07ef8b261d552e7bacd2d46700a9231f3178bb7ea45d528fb469bfd2"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_burj_spire.json"
-hash = "27a5fbf2c718743193c8b23940163cfecf9260d77886300ecb04ca94c4538b12"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_chichen.json"
-hash = "48a1361eb28131fedd2fccdaf572b1de52cfb217016e3d86591eaaa3e0138fe9"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_christ_arm.json"
-hash = "3cea58560703b2bb71b076a3ea8ebf5ccecd7297ecd0658b654ff56f729089f7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_cn_tower.json"
-hash = "e0c7cb357b360112bd97d2b6a2e3871385e496dc7f0066ba5b7715256100b6a9"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_colosseum.json"
-hash = "f4aea6fa484822f0df1673fe5ae9597e68a8675c575d74f9123044d729c453ac"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_djenne.json"
-hash = "61acc33350f2e9140bad5ca6332b724729c22519f061a5e0caad7e92e1a2f44a"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_eiffel.json"
-hash = "53d8c24a2ed04d12491929f094db8173adbfdff9414caab89ed61aa3846a775c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_fushimi.json"
-hash = "6e21788bb08d1064eb18b41de547832636794af44f1c0a2d7bef5b25d5ddccc2"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_golden_gate.json"
-hash = "5ceb538a989245249125f6d936653ef740711829973560a08e0230fb5c0692a9"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_hagia_minaret.json"
-hash = "ca0736253e4ee5aaefe1b36041868fa390a8c8c44e21f0f2442337d72156a9d3"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_hollywood.json"
-hash = "2a784c105b874558178ffd65da3dec05ad0733849fac252f7cb67a255057ffd8"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_liberty.json"
-hash = "3e50719ed17e6d16f0c6a491e9852e4dc103551d8f155bde30597fbdf1f93029"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_machu.json"
-hash = "fe4b2ea7490835f04baca0273f0821d7a28aeb0d7ede70eddb95cef09c7b1a2c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_merlion.json"
-hash = "38c7baf8e6bfecbc7a822ce59772f2059d0054f2ab2aa239b5f8fe8822d9097f"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_obelisco.json"
-hash = "236f485a32dd889c8aea36ec96a0acd6b2592f29e0fa8d1e0fa98809f77bab1b"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_opera.json"
-hash = "220880cac7e043342f930aed36fe59469ad60f1741f29495a9433de7442298a9"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_parthenon.json"
-hash = "ea3b185ae2c11e8baf1d26e094314205f827248e109ecd02972a64561dee1669"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_pearl_tower.json"
-hash = "95ecb828f10ac50d2a33d83d7104712653fcef48e5571ee503f7a749742661bc"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_petra.json"
-hash = "e43f3a3e68a6f8c7a4ee7cf03254883a70272c99eae518f31970a38cc021887d"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_petronas.json"
-hash = "662a9eb632d1011f5e5ea79cf80b94a1ccc2cda04bee595e90aeb44684304862"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_pyramid_cap.json"
-hash = "29f6b729efc8d841035ca516a4c2e8eab2ed2ea9980229f3e6226ad886734e5f"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_st_basils.json"
-hash = "5652555dd5529f6631fa9f39e6e4673bf70f14cc2af9a30e26e245cb13edd281"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_table_cable.json"
-hash = "57a8e610f255898d235785c84ae351f96203b9fa085208fbe0575a6168d8631c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_taj_dome.json"
-hash = "c4ab377e52f045fc7a32fa6846bb76b01eecb910facbef8a4ccce8b64a631e28"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_tokyo_tower.json"
-hash = "71946709dc7e63c50a96637f844dbc560e0f3184ac18eccea1ea3a6960738277"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure/remnants/signs/sign_washington.json"
-hash = "c67fdd5a7d042fdb03f64be2b41c8baf23f4f8927d7d1683fbf55e1cb2974e1f"
-
-[[files]]
 file = "kubejs/data/packtweaks/worldgen/structure/test/ash_shrine.json"
 hash = "9dcc6999d8de53cdb9bf4278609942d70a7c7ff86a168c822fb6e5c866c637d0"
 
@@ -37891,254 +37639,6 @@ hash = "fa5641457c61bc65b87751e78f1bd05cbc1943737a94c10592a081133e1b32a5"
 [[files]]
 file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/cellar.json"
 hash = "5aaec70a5d8f7449e44aa73c8f242763c961474c1327e1594cc8d269d0f0025c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/badaling.json"
-hash = "7ab401d3e2dfe701a2e56ef2ef183bbe2429033aa9d3d5858f4461ae87cd486e"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/bayon.json"
-hash = "9f788165c8fb5131a7a6041bb059e7fdc2ea1c75e9f940dff2ce4714edc890f7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/big_ben.json"
-hash = "37a0848b192b5a24bafb9036fe75750043a681c381e4e51af293f9ffb80bc5f4"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/brandenburg.json"
-hash = "ba4df46aa86a964268b462a4082b3eb86bbb17d438883d645a45c4111082155b"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/burj_spire.json"
-hash = "257b94044762e5281d5f8f3c6efa2fe001e2c088485d7f2eefab1cb2dddf582c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/chichen.json"
-hash = "d8e57df2205ebcde3b42792a8dc8d4c7c8653097d2884a528b505cec3d59aa21"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/christ_arm.json"
-hash = "7fd77787ef3f1dd3f62fbd26115fca1e713b59aa4c0893c24c704d2272cf4383"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/cn_tower.json"
-hash = "96fcc0864836c4906966cf1023436cce20df46422496a257593584339da3ab3a"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/colosseum.json"
-hash = "67a4f431108abd6dd5d8a4d2fdec3195d918bc330591aaa8407b8c781b8e3511"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/djenne.json"
-hash = "7595e402a97a5a1e7680f74b8cc715b7c070be26d5467a3fa9a0a6f79258db21"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/eiffel.json"
-hash = "c0547a70449c29dd6fef85661b5750f28c36ab1c47ca9550b6c56949d1d99b1c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/fushimi.json"
-hash = "3e509f0d8ab2812b98a7c8abd5bb13e2459bf9b017915b532efdf9e6edb03ac4"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/golden_gate.json"
-hash = "bd830a5dd322a9004cf342da8394181325cf72aff566154e404ff6b8572ac852"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/hagia_minaret.json"
-hash = "900ab68c7469cd9740f9a2e8d862f4adbccfb75c064d3380c59452f5f74f5016"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/hollywood.json"
-hash = "4df434dccf19de951198e916aa6f2fcfadda64428bb8ab606c5b1b93af8cf022"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/liberty.json"
-hash = "cd32d076b0d4db3035f9daa895b63b442281773ff17cd9ad05f3a9c7184fce46"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/machu.json"
-hash = "996f1234021fbaf9ffd61a8ee2584ec21a654ec6d468bee266850faa0252b59b"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/merlion.json"
-hash = "8a55311e7f367c2e03360149b5fe992ee408ec5e0a3f8f5982af8410afede24f"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/moai.json"
-hash = "ff1af494ead6008242e62335dee8787e6d52418f234d4765d1057e77d88c1c78"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/obelisco.json"
-hash = "d31ee2ed18cee71594168842cbb5a6d1d51b4405f73592edd69e2a035aed76e7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/opera.json"
-hash = "e85fd255ee4a523c2ca50c6244f4a45ed634d15049263ff06f8a0d0fcdba5717"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/parthenon.json"
-hash = "00a6ef152456dbb35f214db24ca263c96c7b70b4b5500e890fbfa61231c96145"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/pearl_tower.json"
-hash = "4beea82d6de187167a7b329175d4a8d36605d7ee0a78301a3718fb2da003cdbf"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/petra.json"
-hash = "9d31d1589971c6bd0784b0206be9a9e43d13d6a978e625dc34678f27414858e4"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/petronas.json"
-hash = "a9491c52afb3f8e812592c3df91c7835adf25a00ec997f3b86d2b95dfdcf2ee2"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/pyramid_cap.json"
-hash = "af77a5d67bc173c18df51b2149d87450956199b386ed200575c6e5fb15524e07"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/sphinx_head.json"
-hash = "c4f70634737f0d82a05be441b167d0ace39c03be2096b78659f9979e14e83a8c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/st_basils.json"
-hash = "3fb06e0b5fbe4b218b77c505bafafc78708505441bb2a5ae61df6842e45becde"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/table_cable.json"
-hash = "6004e15e864243054072e6575f012586ebdefc17b9da15bac2519b0af1399368"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/taj_dome.json"
-hash = "0f96b9698884537f65e62f7672d2a4b7f89fd87148d2a073f303fa7aa6ad81e3"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/tokyo_tower.json"
-hash = "02cd4efc90bac539a60aa36a319e65ca366f4f41a8fe3913b673cc81e39ac94f"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/fragments/washington.json"
-hash = "2035bad34fd44129a6944f9f437d3ae2c6cf35fcd717bcfa703d0d1d652aca5b"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_badaling.json"
-hash = "9c959928241abece8f1adcdf5f27119b61840305ae165f0b8ff8f27884a71ba5"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_bayon.json"
-hash = "c4255870d475d2719cbf443632c31f64fd0c65656472c7803ca5082c4acb945c"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_big_ben.json"
-hash = "c0fe9a43425397f2cf1181ddd07eac448a0a014222f80d1b32bf25d094c60733"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_brandenburg.json"
-hash = "b26294e43232e97c065cd679757522893800dcac6d1fb06e8af66974da88b955"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_burj_spire.json"
-hash = "203e3d183446b22c14ed2764457ff4997976aca857a985adb23f83da39cb45a9"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_chichen.json"
-hash = "19a7fd8682eb2d9c3000cff0eee489518b96c8423e55f7c7b72c6f36eefa74d4"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_christ_arm.json"
-hash = "03a4a2b9657b48b94ef92b166f068f61f816b056684ff6f4fdb8fc8b34813488"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_cn_tower.json"
-hash = "b710241c05d4828aab2fb498e82ff952a0d48aee5a8279790eaf2008c00de2c7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_colosseum.json"
-hash = "b1fbfd69f13933c7b934917ef01909f5e3653de023c7864bf65dce4341cea538"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_djenne.json"
-hash = "6e1b4b6185b1504e0a34415509a508e7305e0aa29617b705856a5f22ae5ce938"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_eiffel.json"
-hash = "8dd6f1e3df8ba1acf67148f67e15aa05c0cf8bc2970630920e5d738e03938006"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_fushimi.json"
-hash = "1c0555ed34cb35d4666a190013c06cbe385ea118e44226428f238fbb31dee5e0"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_golden_gate.json"
-hash = "bf15ed945577c3bb33ec768583d30d97a886bb3dee5f4f903ea416d4887c9c15"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_hagia_minaret.json"
-hash = "12e6500b04128eab1a23ad8d1f312331ca06250ea8f50ffce3dd2564e301f0a7"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_hollywood.json"
-hash = "0c0b264eefedbaec29b983f6ca106cf835459d1372ec8d0023db477b460f856d"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_liberty.json"
-hash = "d4bdd376596890cf2257e943f72d4bc29337203765eb0ed57d112e8c8e016ad6"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_machu.json"
-hash = "ce9411f5c85a4db97344641895571d5fdb4af87bdf986ec53488e466a455ed85"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_merlion.json"
-hash = "cf97259549ef5a5f6197615160136c4ee6919765fb06ed7251cca137d1b6c6d3"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_obelisco.json"
-hash = "740f5a7db121093988a5615609c4a20b4620e88cc7967fe611e03b9819fdf2f2"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_opera.json"
-hash = "ca13269ac876a802b553378923ce0f3afe3b2fa8944ba71c5942183489d173a3"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_parthenon.json"
-hash = "e2173c04c06c81e7455426adab8c0182b2b2954ff2976da5bdd907093f533638"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_pearl_tower.json"
-hash = "7d2bbf5fd33a6b3f5a46ba521fcb736aca09818c6976e6eabb630f804101d7ed"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_petra.json"
-hash = "5b935dbc3d56f42faa5c422d8bc238e36090a9e8908d6ad6f6ed18cf7a425511"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_petronas.json"
-hash = "8e07233ff5b5539060987cd2046d31fcc2a3960838057275e8d9b9f25c3690d1"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_pyramid_cap.json"
-hash = "2de0ccf6fa2db7b48b1070143c99839cd4efc85b99d153934056ca1deb84874b"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_st_basils.json"
-hash = "822ff5a7853e57ad6e3de47be6c7c555b7011bf5a2f07ff3f7d6d27f6bb5219f"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_table_cable.json"
-hash = "3d6df175a7218f8f3ae2c8955c4ee6743f0f74f4d2ec15b8b414aa45004e7eac"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_taj_dome.json"
-hash = "96ca3bf7d835af0cef6b42f9184eb02d50af40b2cd9d7c34dd2ab3c739f2a534"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_tokyo_tower.json"
-hash = "4f532b7c0e23af640e1a35a62f0339e79d3df2f88d46d2e889ea67a71ded0db8"
-
-[[files]]
-file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/signs/sign_washington.json"
-hash = "0dd802b09d4f6e54767076495bb5af7325fb603871ddeefb370b3f2f7548b488"
 
 [[files]]
 file = "kubejs/data/packtweaks/worldgen/structure_set/remnants/street.json"
@@ -39038,15 +38538,15 @@ hash = "f13287f83362a2049e2493ce88d15f7740944b34ce77e24f29d0010a8fc90560"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/aluminum.json"
-hash = "40d4966541d4d80c44f34379877e8efdd5cac4914d1a97c267dcafdfdbff5e75"
+hash = "999e905faebeda16382e613b7dcdd4d67af9f8450e1e401547b296106aa0fbfb"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/amethyst_bronze.json"
-hash = "e4e2850ee13980a8a801f764e4ab33774f2d123f68f9e8e2bf4fb3e1286504ef"
+hash = "a34437f4a0bfaaf2f269c74749537ffd4c4238ff65a8a2936aa560dde7b5f3fb"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/ancient.json"
-hash = "0ef2d502e946a426e09ba3750877a9258afe92f925e0bbc0e266af6680cd9a6c"
+hash = "f4d0172998d6a6f46a4bf79418f0d3a87e6eea6684430542dfd7cb47b0716168"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/blazing_bone.json"
@@ -39054,11 +38554,11 @@ hash = "98f96b9d88ce348918fe463e15f2a314b802ca66a33d0a34312124013582c180"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/bronze.json"
-hash = "eb30817731c8a21a251bb7bddf289c2d2ec72093408a42a3ce19cb074b1ab4f9"
+hash = "571cbcc6accf7484ed9ca17635c733d600366d56104b66f44d46ef2fb13d8d88"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/cinderslime.json"
-hash = "8f6e2df1661db87acc17830dcd2fcff7b90159bb1ecf62ae339542c8a3656aaf"
+hash = "0d5c402cd26a56890ededc185d6c73db00bfaf77967c12da48c01402fb7f3b0c"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/cobalt.json"
@@ -39066,23 +38566,23 @@ hash = "cc741e1b3778f0ac91586af17ee1cdd647c30d08907365c5ce5f117b400a2cfd"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/constantan.json"
-hash = "26e3ae193bdd26d59e4da5a3de563e88deb4887b5ee2bfadd8aef894d3b48654"
+hash = "dcfa6463a064d45398910f0633edbe3aadc72abd16804a029dbdaddbaaaffae7"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/copper.json"
-hash = "011339f9ad3dec993a9705ac63335e91d41b85b0256826df39cb7f39ac367a74"
+hash = "a19f2138dbd5badc58f0bf893e7b3be82cd333fcfbb1a6c02bf8ff21bce12cb1"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/electrum.json"
-hash = "f5c3a0c0766d043174641856a566adf317e566246bd0beebf91a7bcf2ee2776c"
+hash = "35da20f28cb6c9f8ad77b4d873b4f984239099cce6c2030cece41711cdb345b6"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/fiery.json"
-hash = "c62f9e2d7bc7c257a6024376ab5a9eb6625758d50b4b0d4d46e1848a5252cddf"
+hash = "5b7aec0cbba916fd43191ec5ae28098117214317076692999b536f1eb4a87c1a"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/gold.json"
-hash = "2fcf6f0d959ca11436476fffec1f17589a25273478b844789eb13ca862bfc80d"
+hash = "8a1eb6a4c7d919a5c7292bdc7f490997326ccdccd256110f15fb9be75d909a76"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/hepatizon.json"
@@ -39090,11 +38590,11 @@ hash = "05e6dc9e1373ad9347f07078a868d74f1a6c992376f145df135c86475d750445"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/invar.json"
-hash = "41977a66a700d209e446f8bbe944faa450e3304259fffe7c2bf012f471e81533"
+hash = "095e6b3838c4d5b34927ee64e5545fb6e5f8322a75e40f23dafd1ed324de8a9a"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/iron.json"
-hash = "d7cc0227badec193be16a5439369ce1737f9d5b3eaa549d4a24498274c55700a"
+hash = "627a6b3f0fff37f9aadfde4bec6d8aa3398925ac10765faa910905580d5943d1"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/ironwood.json"
@@ -39102,15 +38602,15 @@ hash = "fd8449a4218afb78050cac793f2a4833007ec811a0b3a96e36950efb319ddc91"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/knightmetal.json"
-hash = "c457376c1604787d2dfb4b6bacb620af10a3adefc2c98cc9fd172c7a663493fd"
+hash = "cb18b00f86e7c6e5de05c61dc1c1e6b4ac20f73cb34b56c674bc53428aff7454"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/knightslime.json"
-hash = "bcf9ee8ddfb92a5d8c6c9a3bdc534cbe473dbdb523ffccb67875c8c40b685da8"
+hash = "7bd696a5d682fda24d3af2f4c5c29f4dcfb2744c23fac5ccb7b0f971ed5ac381"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/lead.json"
-hash = "a1ed15bff03a15e649765754654639f6d04bb6256ba557e4d9530fdee301e6eb"
+hash = "bbf010a65c8f3bf4d93fac48cff5a6a1a590c3b357536e9dca9a15e5ce58fff0"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/manyullyn.json"
@@ -39126,23 +38626,23 @@ hash = "5c641253e39cb3f43b307403c7110f65ac3357e9ca8794c25a9c142370e106b6"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/nicrosil.json"
-hash = "e28461e88301ed37c5b5755627d83090beea0cd311301caf522eee8550cca1cd"
+hash = "90ce590b715500d41161bdd1e6347f9af36a15c8ca7ee532cea2e4ed032c925f"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/obsidian.json"
-hash = "3435d9f73324b87a641ee1725c5717ad4354d179fe8cfa27fd1a70195a218c63"
+hash = "7f3bcdffcb7eaf265a00756238b82d71edbbdbe74b19359382710abee964f12c"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/osmium.json"
-hash = "3b57313e89bdedeb055c3ffc947752cf67a6b8b04254d4b5748ba401b3fb0ebb"
+hash = "a57f59147a21c83789f3f96bb7f3f99acd36d0b9956c4d4e4c95f5d8a14f346d"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/pewter.json"
-hash = "ffd72648718969f9fa140db733e7d1164e595ef579a1dac7754c51b2b1696835"
+hash = "be156c8a258ef92091db87dbb31bccf6a8d2a02ad2f04a4f38007126ca822349"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/pig_iron.json"
-hash = "a0a4909b442c745431cced06f44566843a482e21ade5b7b6c1fd2f49a3389260"
+hash = "6abf09ae1e30f3e90edb1ffd852a518e066d0559593f55d7e729e8ead1b2cab7"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/queens_slime.json"
@@ -39150,31 +38650,31 @@ hash = "e9ddefe2c678571e7df164774883e84372e6157ad872e77fe6ca93cd968a0019"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/rose_gold.json"
-hash = "f6efc26489c2d38e9218b60922475d7db1c33a42a137df5ff84b8504eb41d5a6"
+hash = "f32df435c527fd6f10899464f5d9d206bdd840d2dea203ed03ed99dfd6724962"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/scorched_stone.json"
-hash = "40bb0a12dec791b8299cceb22fe0cd0d93a3f51a32e7eb9812cf9da7c8f35c66"
+hash = "2c8db8e174901e35507811fbf954f529ca29417f1317ed8c91ef97eed7c87eca"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/seared_stone.json"
-hash = "198a3a598ce90cbbaefbeb3835bebeb14625fbed3afca37b33bc9af1ef141629"
+hash = "ff459eb4e81686314300a4de7749842e93b463b37a0d40e809d81ba44bb74823"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/silver.json"
-hash = "7613ae448bcd16685c7e148819059b439c8c0a8062710409dbe79bcaa767df13"
+hash = "8be33bde84d5fbf1e3aad9dabe14c5cb590d89e28339f8809831eca8b5da9627"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/slimesteel.json"
-hash = "4ffa7608776d703b2e7478cda9959824d9ca0fe4647cd50c7e34012547beaa7f"
+hash = "b0ddd253c43b7006894e73529a3cc9ea8432a92889e351e1f36d981453aade6f"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/steel.json"
-hash = "96e40a08e5e912903a7c03c524fc9d4fc58bf193e8d2e5b6182b97da2ffc402b"
+hash = "e88e0a43e85292241551827857a15b75984588e81c270aa21095a54c5f60e145"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/stats/steeleaf.json"
-hash = "f4d4332a487fdcc8bf759904fb04b07bc0013fb242ee14885ec91d64e116a95c"
+hash = "54384249cedfeb20d266645936d214f3be6ddf2a3e2ecfbc5b2cbc62c0c22571"
 
 [[files]]
 file = "kubejs/data/tconstruct/tinkering/materials/traits/amethyst_bronze.json"
@@ -39681,6 +39181,38 @@ file = "kubejs/data/twilightdelight/weapon_attributes/steeleaf_knife.json"
 hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
 
 [[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/alpha_yeti.json"
+hash = "4cf8e6b17cda7e2109429712a662265cbc263677320bcef8a4e032fefb7d012c"
+
+[[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/hydra.json"
+hash = "658998b816bc5a93ca1395f42a5ef2589620d9c996918785d4987089f7ff8ea3"
+
+[[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/knight_phantom.json"
+hash = "c4c2995785a6a05003c2951219bb8f40ceceb63e87c6561d5a2d7f83637553f3"
+
+[[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/lich.json"
+hash = "d7d1779a92b934790acca6721b88a799032331feba5fe9608a20005bef6aabf8"
+
+[[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/minoshroom.json"
+hash = "58da97573b205562842c915108c42cbcc05315afa72f1ceb836fe598cf1b57db"
+
+[[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/naga.json"
+hash = "0fea6a7a1d6ac6d76f014df991193d75f8637f17d56648affd1c203836232a9b"
+
+[[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/snow_queen.json"
+hash = "9f1a93b64beaea274a17dbe380c2a90c73920783aa3eeca865b554490ebe19e7"
+
+[[files]]
+file = "kubejs/data/twilightforest/l2hostility_config/entity/ur_ghast.json"
+hash = "4e6b9bddd0bfe94ce5f30b247ad56f61c5986c764d18b14f67be51b1cde0468f"
+
+[[files]]
 file = "kubejs/data/twilightforest/recipe/equipment/travellers_wings.json"
 hash = "07c42e173b062b1934b7cb41df7eceb7de95a70496dd343cb1406bf85b49e302"
 
@@ -40114,7 +39646,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/mob_scaling.js"
-hash = "7f9281d4c06d02d62e6e9eef0f70aca4677bb789b63da07fc5289d2591cf5dff"
+hash = "93b9cb462a84b126007ffeaae04c8163cacc88e9f8dd3e00d55e0453ae3ccdba"
 
 [[files]]
 file = "kubejs/server_scripts/perf_log.js"
@@ -40170,11 +39702,11 @@ hash = "0375927daf3307eeb5a32e6f2896096a29fd849f3ce895d97fbabe09a3de5c12"
 
 [[files]]
 file = "kubejs/startup_scripts/combat_rules.js"
-hash = "03f850d8bdf7a6410fb5ae2326a516f0705df0da7b75cee2868e1e86ad6bd317"
+hash = "be8ccbffe76cb041df8bd1239dc0bf8097541109c28086728ea4d235ae359a4a"
 
 [[files]]
 file = "kubejs/startup_scripts/gear_rebalance.js"
-hash = "0723fe3d3f2e3ed8a32d2d2d3f994e594fe760644db0d6853e92886759494aad"
+hash = "f32477a7b9dd96f07ff3b743fef9a49c194160198e4e6016d72c74290c231ac8"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -40801,7 +40333,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-compatability.pw.toml"
-hash = "c34a8584e1d813f2144744f4df54f9116877ded01af32686d240236ebf7751b7"
+hash = "d6557bf716dae1a23031464de276505c3c66c38abdd13710204407d5b36f1409"
 metafile = true
 
 [[files]]
@@ -40811,12 +40343,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "c63249595e3dc546866ef700617cf6f21dfd2b955274bd3a829c2d26c6c636bb"
+hash = "dfe8967ac50b95234a1fdf02e6b0184da578e1c4343222b76ea4a8c7087c45f2"
 metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-lift-patch.pw.toml"
-hash = "2ec7b44cc8bb2986a505f94622ef163dbf394d36026f7ca9bdca4cf7f60508fb"
+hash = "ff17749415a98b2a436c585cd44ccbc60dd2316fc1b096fd76becb73b4320f98"
 metafile = true
 
 [[files]]
@@ -40911,7 +40443,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-offroad-narrow-roads.pw.toml"
-hash = "a74d4f619b6ce5fd8afa0fdac3ae940075005e16e4695ba4b58b4ec28ef0d69c"
+hash = "609c51272536a1bf9ec16bee2eec04f8c63d7ca462f9ff0d372fe7c1f3593ca6"
 metafile = true
 
 [[files]]
@@ -41556,7 +41088,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade-sable-compat.pw.toml"
-hash = "d1abaa195240bcadaec46292285794afebc47bd5bf8a71f99438387814f5c1b8"
+hash = "392b7df64b349595f5800b768da3d2c06f6f816800f703febc1d6550afe29ce0"
 metafile = true
 
 [[files]]
@@ -41666,7 +41198,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "6fc566aa77b31c63b968e7f26b36da77dcca33cec58db9f3cdf2319ad28550c6"
+hash = "85868f6a21fb041b5282f6e7958ee5ec1a36b89400129a444e2f988525fb0f23"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
@@ -42106,13 +41638,13 @@ hash = "32c05766c3abc2a4bd12fff948817b4ae645b450a9153a1c2d091acb57bf1e59"
 metafile = true
 
 [[files]]
-file = "mods/sable.pw.toml"
-hash = "a52cf3af6aca4bc28f04c10f800e93f7c3713f3da9e1d679075926e5a5df60ee"
+file = "mods/sable-physics-compat.pw.toml"
+hash = "4489bf66123815e84091e609f10760859a46bf27824f3e52f4a824b15ad04e86"
 metafile = true
 
 [[files]]
-file = "mods/sablecompat.pw.toml"
-hash = "d5a6655758469055489c4087e7d41c8f5f9878b5ce74fd9f6123933c91e7a5b2"
+file = "mods/sable.pw.toml"
+hash = "a52cf3af6aca4bc28f04c10f800e93f7c3713f3da9e1d679075926e5a5df60ee"
 metafile = true
 
 [[files]]

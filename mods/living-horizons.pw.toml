@@ -1,0 +1,19 @@
+name = "Living Horizons"
+filename = "livinghorizons-neoforge-1.14.3-1.21.1.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "5f07b74b397b6f7d192a8db2562d0b6f52ab1ac0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10020714
+project-id = 1770037
+
+[option]
+optional = true
+default = false
+description = "Living Horizons: shader-like light without a shader pack: soft shade, depth haze, sun glare, ripples and swaying plants."

@@ -1,0 +1,19 @@
+name = "Realistic Waves"
+filename = "whitecap-neoforge-1.21.1.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "05d60e9be3bdd30e5a889ec2f352139b011974cd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10180622
+project-id = 1616111
+
+[option]
+optional = true
+default = false
+description = "Realistic Waves: a rolling ocean swell and surf on every shore. Works with shader packs and Distant Horizons."

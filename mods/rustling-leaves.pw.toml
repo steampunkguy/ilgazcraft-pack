@@ -1,0 +1,19 @@
+name = "Rustling Leaves"
+filename = "rustling_leaves-neoforge-1.21.1-2.9.3.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "771305d3132edd16092be24ef004a3645ae1484b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10270410
+project-id = 1729578
+
+[option]
+optional = true
+default = false
+description = "Rustling Leaves: falling leaves that pile up on the ground, float on water and blow away in the wind."

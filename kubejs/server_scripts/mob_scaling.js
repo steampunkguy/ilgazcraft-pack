@@ -87,6 +87,23 @@ function msGear(entity, level, tier) {
 // (kubejs/data/*/l2hostility_config), so bosses land about where they were and get this curve instead.
 // Copied in startup_scripts/combat_rules.js (CR_DMG_FACTOR) for hits the attribute can't reach.
 var MS_DMG_FACTOR = [1, 1, 1.3, 1.7, 2.3, 3.2, 4.5, 6.5, 10]
+// Boss balance audit (2026-12-17, pack_tools/BOSS_BALANCE_AUDIT_2026-12-17.md): bosses (packtweaks:bosses) get a gentler
+// damage curve than ordinary mobs, so a base-12 boss needs ~12 geared hits to kill you at every tier instead of 4-5 at
+// T5 and 2 at T8. Ordinary mobs keep MS_DMG_FACTOR. Copied in startup_scripts/combat_rules.js (CR_BOSS_DMG_FACTOR).
+var MS_BOSS_DMG_FACTOR = [1, 1, 1.25, 1.5, 1.8, 2.1, 2.5, 2.9, 3.4]
+// A boss is scaled at least at the tier of what it drops, so an under-geared player meets the real fight.
+var MS_BOSS_MIN_TIER = {
+  'cataclysm:ignis': 5, 'cataclysm:netherite_monstrosity': 5, 'cataclysm:ender_guardian': 5,
+  'cataclysm:the_harbinger': 6, 'cataclysm:the_leviathan': 6, 'cataclysm:ancient_remnant': 6,
+  'cataclysm:maledictus': 7, 'cataclysm:scylla': 7, 'antarchy:king': 6, 'antarchy:queen': 6,
+  'iceandfire:fire_dragon': 4, 'iceandfire:ice_dragon': 4, 'iceandfire:lightning_dragon': 4,
+  'botania:doppleganger': 4, 'draconicevolution:draconic_guardian': 8, 'block_factorys_bosses:infernal_dragon': 7 }
+// Bosses whose mods have no health/attack config (same audit): fixed multipliers on spawn, before tier scaling.
+var MS_BOSS_HP_FIX = { 'irons_spellbooks:dead_king': 0.6, 'ars_nouveau:wilden_boss': 0.3, 'irons_spellbooks:fire_boss': 0.35,
+  'witchery:death': 0.5, 'born_in_chaos_v1:lord_pumpkinhead': 0.4, 'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': 0.4,
+  'born_in_chaos_v1:lord_pumpkinhead_head': 0.4 }
+var MS_BOSS_ATK_FIX = { 'nuclearcraft:feral_ghoul_boss': 0.7 }
+var MS_HP_FIX_ID = null, MS_ATK_FIX_ID = null
 // Mobs that aren't Enemy but fight like one: the pack's scaling skipped them (all Ice and Fire dragons, the Macabre
 // Pit bosses and its ~90 day variants, Mowzie's Sculptor, the Gaia Guardian). Bosses (packtweaks:bosses, c:bosses),
 // MONSTER-category mobs, and these ids/namespaces now scale too.
@@ -245,6 +262,14 @@ function msFightsLikeEnemy(entity) {
   return msIsBoss(entity)
 }
 
+function msEntityId(entity) {
+  try {
+    var type = entity.getEntityType ? entity.getEntityType() : null
+    if (type != null) return String(type.builtInRegistryHolder().key().location())
+  } catch (e) { msWarn('entity id', e) }
+  return ''
+}
+
 function msIsBoss(entity) {
   try {
     var type = entity.getEntityType ? entity.getEntityType() : null
@@ -353,8 +378,21 @@ EntityEvents.spawned(function (event) {
     if (!(entity instanceof MS_Enemy) && !msFightsLikeEnemy(entity)) return
   } catch (e) { msWarn('kind', e); return }
   var level = event.level
+  var id = msEntityId(entity)
+  try {
+    if (MS_HP_FIX_ID == null) { MS_HP_FIX_ID = MS_RL.parse('packtweaks:boss_health_fix'); MS_ATK_FIX_ID = MS_RL.parse('packtweaks:boss_attack_fix') }
+    var hf = MS_BOSS_HP_FIX[id], af = MS_BOSS_ATK_FIX[id]
+    var hfA = hf ? entity.getAttribute(MS_Attributes.MAX_HEALTH) : null
+    if (hfA != null && hfA.getModifier(MS_HP_FIX_ID) == null) {
+      hfA.addPermanentModifier(new MS_Modifier(MS_HP_FIX_ID, hf - 1, MS_Op.ADD_MULTIPLIED_TOTAL))
+      entity.setHealth(entity.getMaxHealth())
+    }
+    var afA = af ? entity.getAttribute(MS_Attributes.ATTACK_DAMAGE) : null
+    if (afA != null && afA.getModifier(MS_ATK_FIX_ID) == null)
+      afA.addPermanentModifier(new MS_Modifier(MS_ATK_FIX_ID, af - 1, MS_Op.ADD_MULTIPLIED_TOTAL))
+  } catch (e) { msWarn('boss fix', e) }
   var tier = Math.max(msDimTier(level), msNearestPlayerTier(entity, level))
-  tier = Math.max(tier, msOffMapTier(entity, level), msVeilTier(entity, level))
+  tier = Math.max(tier, msOffMapTier(entity, level), msVeilTier(entity, level), MS_BOSS_MIN_TIER[id] || 0)
   if (tier < 2) return
   try {
     var attr = entity.getAttribute(MS_Attributes.MAX_HEALTH)
@@ -368,8 +406,10 @@ EntityEvents.spawned(function (event) {
   try {
     // mobs without a melee attack (ghasts, creepers...) have no attack damage attribute and are left alone
     var dmg = entity.getAttribute(MS_Attributes.ATTACK_DAMAGE)
-    if (dmg != null && dmg.getModifier(MS_DMG_ID) == null)
-      dmg.addPermanentModifier(new MS_Modifier(MS_DMG_ID, MS_DMG_FACTOR[Math.min(8, tier)] - 1, MS_Op.ADD_MULTIPLIED_BASE))
+    if (dmg != null && dmg.getModifier(MS_DMG_ID) == null) {
+      var dmgCurve = msIsBoss(entity) ? MS_BOSS_DMG_FACTOR : MS_DMG_FACTOR
+      dmg.addPermanentModifier(new MS_Modifier(MS_DMG_ID, dmgCurve[Math.min(8, tier)] - 1, MS_Op.ADD_MULTIPLIED_BASE))
+    }
   } catch (e) { msWarn('damage', e) }
   try {
     if (MS_TIER_ARMOR_ID == null) MS_TIER_ARMOR_ID = MS_RL.parse('packtweaks:tier_armor')

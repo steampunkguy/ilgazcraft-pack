@@ -306,7 +306,7 @@
 		#Multiplies damage dealt by Endersent
 		# Default: 1.0
 		# Range: 0.0 ~ 1000.0
-		"Endersent Damage Multiplier" = 1.0
+		"Endersent Damage Multiplier" = 0.75
 		#Multiplies health of Endersent
 		# Default: 1.0
 		# Range: 0.0 ~ 1000.0
@@ -358,7 +358,7 @@
 		#Multiplies damage dealt by Ancient Guardian
 		# Default: 1.0
 		# Range: 0.0 ~ 1000.0
-		"Ancient Guardian Damage Multiplier" = 1.0
+		"Ancient Guardian Damage Multiplier" = 0.7
 		#Multiplies health of Ancient Guardian
 		# Default: 1.0
 		# Range: 0.0 ~ 1000.0
@@ -460,7 +460,7 @@
 		#Damage Cap
 		# Default: 21.0
 		# Range: 0.0 ~ 1000.0
-		"Damage Cap" = 21.0
+		"Damage Cap" = 1000.0
 		#Enables/Disables Projectile Immunity for Posessed Paladin
 		"Allow Posessed Paladin Projectile Immunity" = true
 		#Allow Possesed Paladin Invulnerability Time
@@ -532,7 +532,7 @@
 		#Maximum damage that can be dealt to Cloud Golem
 		# Default: 18.0
 		# Range: 0.0 ~ 1000.0
-		"Cloud Golem Damage Cap" = 18.0
+		"Cloud Golem Damage Cap" = 1000.0
 
 	["Mob Settings"."Cloud Golem's Falling Cloud Settings"]
 		#Multiplies damage dealt by Falling Cloud

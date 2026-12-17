@@ -13,6 +13,15 @@ A private modpack for playing with friends. Minecraft 1.21.1, NeoForge 21.1.265.
 The first launch downloads all the mods, so it takes a while. Updates install automatically every time you
 launch: nothing else to do.
 
+## Optional graphics mods
+
+Some purely visual mods are optional: 3D clouds, ocean waves, snowfall, falling leaves, swaying grass, rain on
+windows, extra particles and ambient sounds. On your first launch, and whenever a new one is added, the updater
+shows a list of them: tick the ones you want. They only change what you see and hear, so the server doesn't need
+them, but each one costs some FPS: pick what your PC can handle. To change your picks later, click
+**Optional mods...** in the small update window that shows for a few seconds after you press Play.
+The Lite version leaves them all out.
+
 ## One-time manual downloads
 
 A few mods don't allow other launchers to download them, so the first launch stops with a window listing them.

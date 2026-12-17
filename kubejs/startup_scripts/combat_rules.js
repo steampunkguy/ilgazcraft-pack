@@ -117,6 +117,8 @@ var CR_TIER_FAILED = false
 // Damage audit (2026-12-16): copy of mob_scaling.js MS_DMG_FACTOR (T5 x3.2, T8 x10); the mob's tier is read back from
 // its health modifier (0.3 per tier above 1)
 var CR_DMG_FACTOR = [1, 1, 1.3, 1.7, 2.3, 3.2, 4.5, 6.5, 10]
+// Boss balance audit (2026-12-17): bosses get the gentler boss curve, copy of mob_scaling.js MS_BOSS_DMG_FACTOR
+var CR_BOSS_DMG_FACTOR = [1, 1, 1.25, 1.5, 1.8, 2.1, 2.5, 2.9, 3.4]
 function crTierFactor(mob) {
   var hp = mob.getAttribute(CR_Attributes.MAX_HEALTH)
   var m = hp == null ? null : hp.getModifier(CR_TIER_HP)
@@ -125,8 +127,53 @@ function crTierFactor(mob) {
   // player-power factor set by mob_scaling.js (strong gem/reforge builds nearby when it spawned)
   var pw = 1
   try { pw = Number(mob.persistentData.getDouble('pt_power_dmg')) || 1 } catch (x) {}
-  return CR_DMG_FACTOR[tier] * Math.max(1, pw)
+  var curve = CR_DMG_FACTOR
+  try { if (crBossIds()[crEntityId(mob)] === true) curve = CR_BOSS_DMG_FACTOR } catch (x) {}
+  return curve[tier] * Math.max(1, pw)
 }
+
+// Boss hits on players far above their tier's defence (2026-12-17, user: "with apoth and enchants players can become
+// ridiculously strong"). The boss curve above is tuned for a player on the defence curve (boss balance audit: armour +
+// toughness 32 at T0 ... 58 at T8, 16-28 Protection points, 24-50 max health), and the power scaling in mob_scaling.js
+// only measures offence, so a tank with double armour, capped Protection and double health took ~20 hits from a typical
+// boss instead of ~10. A boss hit now grows with the square root of the player's surplus effective health against that
+// hit (this player's max health / the share of the hit they take, over an on-curve player's at the boss's tier, the
+// pack's armour and Protection formulas from config/apotheosis/apothic_attributes.cfg). A tank still lasts about
+// sqrt(surplus) times as long as an on-curve player. On-curve and weaker players are unchanged. Bosses only.
+var CR_DEF_AT = [32, 35, 38.5, 41.75, 45, 48.25, 51.5, 54.75, 58]
+var CR_DEF_HP = [20, 20, 24, 28, 32, 36, 40, 44, 50]
+var CR_DEF_EXP = 0.5, CR_DEF_CAP = 4
+var CR_DEF_FAILED = false
+function crMobTier(mob) {
+  var hp = mob.getAttribute(CR_Attributes.MAX_HEALTH)
+  var m = hp == null ? null : hp.getModifier(CR_TIER_HP)
+  if (m == null) return 0
+  return Math.max(0, Math.min(8, Math.round(1 + Number(m.amount()) / 0.3)))
+}
+// share of a hit an on-curve player takes: armour a / (a + armour + toughness), then Protection 1.5% a point (max 50%)
+function crShare(hit, armour, prot) {
+  var a = hit < 20 ? 10 : 10 + (hit - 20) / 2
+  return Math.max(DAMAGE_FLOOR, a / (a + armour) * (1 - Math.min(0.015 * prot, 0.5)))
+}
+// the hit as it reached armour: after the tier scaling (incoming event), before armour, Protection and effects
+// (NeoForge records each as the amount it took off; absorption and the damage event come after)
+function crPreArmour(c, dmg) {
+  if (Reduction == null) return dmg
+  try { return dmg + c.getReduction(Reduction.ARMOR) + c.getReduction(Reduction.ENCHANTMENTS) + c.getReduction(Reduction.MOB_EFFECTS) } catch (e) {}
+  return dmg
+}
+function crDefScale(player, source, hit, dmg) {
+  if (!(hit > 0) || !(dmg > 0)) return 1
+  var boss = crSourceEntity(source)
+  if (!boss || !boss.isLiving || !boss.isLiving() || boss.isPlayer() || crBossIds()[crEntityId(boss)] !== true) return 1
+  var t = crMobTier(boss)
+  if (t < 2) return 1
+  var mine = player.getMaxHealth() / Math.max(DAMAGE_FLOOR, dmg / hit)
+  var onCurve = CR_DEF_HP[t] / crShare(hit, CR_DEF_AT[t], 16 + 2 * (t - 2))
+  var d = mine / onCurve
+  return d > 1 ? Math.min(CR_DEF_CAP, Math.pow(d, 1 - CR_DEF_EXP)) : 1
+}
+
 try {
   NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', function (event) {
     try {
@@ -175,11 +222,18 @@ function crOnDamage(event) {
 
     if (entity.isPlayer()) {
       if (entity.isCreative() || entity.isSpectator()) return
-      // floor: part of the original hit always lands (absorption hearts still count as protection)
+      var hit = crPreArmour(c, dmg)
+      // floor: part of the hit always lands (absorption hearts still count as protection). Taken from the hit as it
+      // reached armour, so spells and projectiles raised by the tier factor above get a floor that scales with them
+      // (until 2026-12-17 it read the original hit, which the incoming event's scaling doesn't change)
       var absorbed = 0
       if (Reduction) { try { absorbed = c.getReduction(Reduction.ABSORPTION) } catch (e) {} }
-      var floor = Math.max(0, c.getOriginalDamage() * DAMAGE_FLOOR - absorbed)
+      var floor = Math.max(0, Math.max(c.getOriginalDamage(), hit) * DAMAGE_FLOOR - absorbed)
       if (dmg < floor) dmg = floor
+      // bosses keep up with defence far above the tier curve (crDefScale), on the hit as it would land
+      try { var ds = crDefScale(entity, source, hit, dmg); if (ds > 1) dmg = dmg * ds } catch (e) {
+        if (!CR_DEF_FAILED) { CR_DEF_FAILED = true; console.error('[packtweaks] boss defence scaling error (now silent): ' + e) }
+      }
       // one-shot guard: from full health, a lethal hit leaves half a heart (falls stay vanilla)
       var hp = entity.getHealth() // absorption is already taken off by this point (LivingDamageEvent.Pre)
       if (!source.is(DamageTypeTags.IS_FALL) && entity.getHealth() >= max - 0.01 && dmg >= hp)

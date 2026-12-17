@@ -338,19 +338,19 @@ antsStealFromChests = true
 	#Base max health for the King.
 	# Default: 3400.0
 	# Range: 1.0 ~ 32768.0
-	kingHealth = 3400.0
+	kingHealth = 450.0
 	#Base max health for the Queen.
 	# Default: 4300.0
 	# Range: 1.0 ~ 32768.0
-	queenHealth = 4300.0
+	queenHealth = 550.0
 	#Base attack damage for the King.
 	# Default: 8.0
 	# Range: 0.0 ~ 1024.0
-	kingAttackDamage = 50.0
+	kingAttackDamage = 12.0
 	#Base attack damage for the Queen.
 	# Default: 9.0
 	# Range: 0.0 ~ 1024.0
-	queenAttackDamage = 45.0
+	queenAttackDamage = 11.0
 	#Base armor value shared by King and Queen.
 	# Default: 20.0
 	# Range: 0.0 ~ 1024.0
@@ -415,7 +415,7 @@ antsStealFromChests = true
 	royalBoundaryGraceTicks = 60
 	# Default: 14.0
 	# Range: 0.0 ~ 1024.0
-	queenBeamDamage = 45.0
+	queenBeamDamage = 12.0
 	# Default: 100.0
 	# Range: 1.0 ~ 256.0
 	queenBeamRange = 100.0
@@ -464,7 +464,7 @@ antsStealFromChests = true
 	queenBeamPhaseThreeMaxVolleyChance = 0.2
 	# Default: 10.0
 	# Range: 0.0 ~ 1024.0
-	kingBeamDamage = 50.0
+	kingBeamDamage = 12.0
 	# Default: 100.0
 	# Range: 1.0 ~ 256.0
 	kingBeamRange = 100.0
@@ -535,7 +535,7 @@ antsStealFromChests = true
 	queenBlackHoleBlockSuctionCap = 160
 	# Default: 10.0
 	# Range: 0.0 ~ 1024.0
-	kingFireballDamage = 48.0
+	kingFireballDamage = 12.0
 	# Default: 4.5
 	# Range: 0.5 ~ 32.0
 	kingFireballRadius = 4.5
@@ -544,7 +544,7 @@ antsStealFromChests = true
 	kingFireballCooldownTicks = 150
 	# Default: 12.0
 	# Range: 0.0 ~ 1024.0
-	kingIceballDamage = 18.0
+	kingIceballDamage = 12.0
 	# Default: 5.0
 	# Range: 0.5 ~ 32.0
 	kingIceballRadius = 5.0
@@ -553,7 +553,7 @@ antsStealFromChests = true
 	kingIceballCooldownTicks = 190
 	# Default: 12.0
 	# Range: 0.0 ~ 1024.0
-	kingIceSpikeDamage = 24.0
+	kingIceSpikeDamage = 12.0
 	# Default: 240
 	# Range: 1 ~ 2400
 	kingIceSpikeCooldownTicks = 240

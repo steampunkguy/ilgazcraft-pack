@@ -53,8 +53,30 @@ var GR_RULES = [
   ['twilightforest:naga_', { 'generic.armor': 1.25, 'generic.armor_toughness': 2.0 }, 'T3 half set: 13/1 -> 16/2'],
   ['twilightforest:phantom_', { 'generic.armor': 1.2 }, 'T4 half set: 11/5 -> 13/5'],
   ['twilightforest:yeti_', { 'generic.armor': 1.2 }, 'T4 set: 20/12 -> 24/12'],
-  ['twilightforest:fiery_', { 'generic.armor': 1.25 }, 'T4 set: 24/6 -> 30/6']
+  ['twilightforest:fiery_', { 'generic.armor': 1.25 }, 'T4 set: 24/6 -> 30/6'],
+  // Weapon damage audit (2026-12-17, pack_tools/WEAPON_DAMAGE_AUDIT_2026-12-17.md worst problems 1-3 and 6). These run
+  // after Macabre's own handler (LOW priority below). lidgazcraft DamageCurve's tier map also holds every one of them
+  // to its tier's band; these keep the base number sane where the map can't reach (tooltips, other mods' reads).
+  ['macabre:hubris', { 'generic.attack_damage': 0.5 }, 'T5 boss weapon, 2x bossWeaponDamage (now 14.5): 29 -> 15'],
+  ['hbm:schrabidium_sword', { 'generic.attack_damage': 0.19 }, 'T5: 76 -> 15'],
+  ['hbm:cmb_sword', { 'generic.attack_damage': 0.4 }, 'T5: 36 -> 15'],
+  ['hbm:starmetal_sword', { 'generic.attack_damage': 0.56 }, 'T5: 26 -> 15'],
+  ['hbm:mese_gavel', { 'generic.attack_damage': 0.06 }, 'T5: 251 -> 15.5'],
+  ['hbm:meteorite_sword_baleful', { 'generic.attack_damage': 0.19 }, 'T5: 76 -> 15'],
+  ['hbm:meteorite_sword_fused', { 'generic.attack_damage': 0.28 }, 'T5: 51 -> 15'],
+  ['hbm:meteorite_sword_irradiated', { 'generic.attack_damage': 0.4 }, 'T5: 36 -> 15'],
+  ['hbm:meteorite_sword_bred', { 'generic.attack_damage': 0.47 }, 'T5: 31 -> 15'],
+  ['hbm:meteorite_sword_etched', { 'generic.attack_damage': 0.56 }, 'T5: 26 -> 15'],
+  ['hbm:meteorite_sword_treated', { 'generic.attack_damage': 0.62 }, 'T5: 23.5 -> 15'],
+  ['hbm:meteorite_sword_machined', { 'generic.attack_damage': 0.7 }, 'T5: 21 -> 15'],
+  ['hbm:meteorite_sword_alloyed', { 'generic.attack_damage': 0.8 }, 'T5: 18.5 -> 15'],
+  ['enigmaticdelicacy:voracious_pan', { 'generic.attack_damage': 0.5 }, 'Abyssal Heart + cursed recipe, T5: 27 -> 14']
 ]
+// Macabre dungeon weapons: a hard-coded 23 (MacabreGearRebalance DUNGEON_WEAPON_DAMAGE) on a Tier 4 dimension's loot
+var GR_MACABRE_DUNGEON = ['rageblade', 'bonecrusher', 'toothmace', 'fearmonger', 'carver', 'crippler', 'needle',
+  'doubleslit', 'sideye', 'moistdrinker', 'gorescythe']
+for (var gri = 0; gri < GR_MACABRE_DUNGEON.length; gri++)
+  GR_RULES.push(['macabre:' + GR_MACABRE_DUNGEON[gri], { 'generic.attack_damage': 0.55 }, 'T4 Pit dungeon weapon: 23 -> 13'])
 
 var GR_ITEMS = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
 var GR_Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
@@ -78,7 +100,10 @@ function grAttrPath(holder) {
   try { return String(holder.unwrapKey().get().location().getPath()) } catch (e) { return '' }
 }
 
-NativeEvents.onEvent('net.neoforged.neoforge.event.ItemAttributeModifierEvent', function (event) {
+// LOW priority (2026-12-17): after mods that write their stats in the same event at NORMAL (Macabre's gear ladder),
+// whose order against KubeJS isn't fixed; lidgazcraft DamageCurve still runs last (LOWEST).
+var GR_ITEM_EVENT = 'net.neoforged.neoforge.event.ItemAttributeModifierEvent'
+function grOnItem(event) {
   try {
     var stack = event.getItemStack()
     if (stack.isEmpty()) return
@@ -92,10 +117,17 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.ItemAttributeModifierEvent', 
       var f = factors[grAttrPath(en.attribute())]
       var m = en.modifier()
       if (f === undefined || m.operation() !== GR_ADD) continue
+      if (String(m.id().getNamespace()).indexOf('apoth') === 0) continue // Apotheosis affixes and gems stay as rolled
       todo.push([en.attribute(), new GR_Modifier(m.id(), Math.round(m.amount() * f * 2) / 2, GR_ADD), en.slot()])
     }
     for (var j = 0; j < todo.length; j++) event.replaceModifier(todo[j][0], todo[j][1], todo[j][2])
   } catch (e) {
     if (grErrors++ < 3) console.error('gear rebalance error: ' + e)
   }
-})
+}
+try {
+  NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOW, GR_ITEM_EVENT, grOnItem)
+} catch (e) {
+  console.error('gear rebalance: LOW priority failed (' + e + '), registering at NORMAL')
+  NativeEvents.onEvent(GR_ITEM_EVENT, grOnItem)
+}

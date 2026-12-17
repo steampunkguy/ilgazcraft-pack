@@ -37,7 +37,7 @@
 	"obsidilithConfig": {
 		"health": 300.0,
 		"armor": 14.0,
-		"attack": 16.0,
+		"attack": 12.0,
 		"idleHealingPerTick": 0.5,
 		"experienceDrop": 1000,
 		"spawnPillarOnDeath": true,
@@ -46,7 +46,7 @@
 	"gauntletConfig": {
 		"health": 250.0,
 		"armor": 8.0,
-		"attack": 16.0,
+		"attack": 12.0,
 		"idleHealingPerTick": 0.5,
 		"experienceDrop": 1000,
 		"spawnAncientDebrisOnDeath": true,

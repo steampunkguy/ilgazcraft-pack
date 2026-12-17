@@ -1,0 +1,19 @@
+name = "Hoarfrost: Snow & Blizzards"
+filename = "hoarfrost-neoforge-1.21.1-1.4.0.jar"
+side = "client"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "0a9209d712ef5ed2617b91e279f2025a6e460ed9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9340460
+project-id = 1736975
+
+[option]
+optional = true
+default = false
+description = "Hoarfrost: seven kinds of snowfall and blizzards, snow on the trees, footprints and a winter soundscape."

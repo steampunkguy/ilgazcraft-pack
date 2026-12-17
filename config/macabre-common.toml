@@ -16,11 +16,11 @@
 	#before weaponDamageMultiplier. Hubris hits for twice this.
 	# Default: 32.0
 	# Range: 1.0 ~ 1000.0
-	bossWeaponDamage = 32.0
+	bossWeaponDamage = 14.5
 	#Extra multiplier on the five boss armour sets only (on top of armorMultiplier).
 	# Default: 1.0
 	# Range: 0.1 ~ 10.0
-	bossArmorMultiplier = 1.33
+	bossArmorMultiplier = 0.75
 
 #Full-set armor bonuses (additive attribute modifier amounts).
 [armor_bonuses]
@@ -119,11 +119,11 @@
 	#Flat extra health every boss gets (half-hearts).
 	# Default: 320.0
 	# Range: 0.0 ~ 100000.0
-	bossHealthBonus = 320.0
+	bossHealthBonus = 0.0
 	#Multiplier on boss health, after the bonus (2.0 = a fight twice as long).
 	# Default: 1.0
 	# Range: 0.1 ~ 50.0
-	bossHealthMultiplier = 1.0
+	bossHealthMultiplier = 0.45
 	#Multiplier on damage bosses and their minions/projectiles deal to players.
 	# Default: 1.5
 	# Range: 0.0 ~ 1000.0

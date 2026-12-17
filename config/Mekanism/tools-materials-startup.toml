@@ -4,7 +4,7 @@
 	#Vanilla Material Paxel Settings for Wood.
 	[materials.wood]
 		#Attack damage modifier of Wood paxels. Must be greater than or equal to negative Base Damage.
-		woodPaxelDamage = 7.0
+		woodPaxelDamage = 3.0
 		#Attack speed of Wood paxels.
 		woodPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Wood paxels.
@@ -21,7 +21,7 @@
 	#Vanilla Material Paxel Settings for Stone.
 	[materials.stone]
 		#Attack damage modifier of Stone paxels. Must be greater than or equal to negative Base Damage.
-		stonePaxelDamage = 8.0
+		stonePaxelDamage = 3.0
 		#Attack speed of Stone paxels.
 		stonePaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Stone paxels.
@@ -38,7 +38,7 @@
 	#Vanilla Material Paxel Settings for Gold.
 	[materials.gold]
 		#Attack damage modifier of Gold paxels. Must be greater than or equal to negative Base Damage.
-		goldPaxelDamage = 7.0
+		goldPaxelDamage = 3.0
 		#Attack speed of Gold paxels.
 		goldPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Gold paxels.
@@ -55,7 +55,7 @@
 	#Vanilla Material Paxel Settings for Iron.
 	[materials.iron]
 		#Attack damage modifier of Iron paxels. Must be greater than or equal to negative Base Damage.
-		ironPaxelDamage = 7.0
+		ironPaxelDamage = 3.0
 		#Attack speed of Iron paxels.
 		ironPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Iron paxels.
@@ -72,7 +72,7 @@
 	#Vanilla Material Paxel Settings for Diamond.
 	[materials.diamond]
 		#Attack damage modifier of Diamond paxels. Must be greater than or equal to negative Base Damage.
-		diamondPaxelDamage = 6.0
+		diamondPaxelDamage = 3.0
 		#Attack speed of Diamond paxels.
 		diamondPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Diamond paxels.
@@ -89,7 +89,7 @@
 	#Vanilla Material Paxel Settings for Netherite.
 	[materials.netherite]
 		#Attack damage modifier of Netherite paxels. Must be greater than or equal to negative Base Damage.
-		netheritePaxelDamage = 6.0
+		netheritePaxelDamage = 3.0
 		#Attack speed of Netherite paxels.
 		netheritePaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Netherite paxels.
@@ -144,7 +144,7 @@
 		#Attack speed of Lapis Lazuli hoes.
 		lapis_lazuliHoeAtkSpeed = -2.0
 		#Attack damage modifier of Lapis Lazuli paxels. Must be greater than or equal to negative Base Damage.
-		lapis_lazuliPaxelDamage = 5.0
+		lapis_lazuliPaxelDamage = 3.0
 		#Attack speed of Lapis Lazuli paxels.
 		lapis_lazuliPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Lapis Lazuli paxels.
@@ -239,7 +239,7 @@
 		#Attack speed of Bronze hoes.
 		bronzeHoeAtkSpeed = -1.0
 		#Attack damage modifier of Bronze paxels. Must be greater than or equal to negative Base Damage.
-		bronzePaxelDamage = 8.0
+		bronzePaxelDamage = 3.0
 		#Attack speed of Bronze paxels.
 		bronzePaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Bronze paxels.
@@ -334,7 +334,7 @@
 		#Attack speed of Osmium hoes.
 		osmiumHoeAtkSpeed = 1.0
 		#Attack damage modifier of Osmium paxels. Must be greater than or equal to negative Base Damage.
-		osmiumPaxelDamage = 9.0
+		osmiumPaxelDamage = 3.0
 		#Attack speed of Osmium paxels.
 		osmiumPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Osmium paxels.
@@ -429,7 +429,7 @@
 		#Attack speed of Steel hoes.
 		steelHoeAtkSpeed = 0.0
 		#Attack damage modifier of Steel paxels. Must be greater than or equal to negative Base Damage.
-		steelPaxelDamage = 8.0
+		steelPaxelDamage = 3.0
 		#Attack speed of Steel paxels.
 		steelPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Steel paxels.
@@ -524,7 +524,7 @@
 		#Attack speed of Refined Glowstone hoes.
 		refined_glowstoneHoeAtkSpeed = -1.0
 		#Attack damage modifier of Refined Glowstone paxels. Must be greater than or equal to negative Base Damage.
-		refined_glowstonePaxelDamage = 7.0
+		refined_glowstonePaxelDamage = 3.0
 		#Attack speed of Refined Glowstone paxels.
 		refined_glowstonePaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Refined Glowstone paxels.
@@ -619,7 +619,7 @@
 		#Attack speed of Refined Obsidian hoes.
 		refined_obsidianHoeAtkSpeed = 5.0
 		#Attack damage modifier of Refined Obsidian paxels. Must be greater than or equal to negative Base Damage.
-		refined_obsidianPaxelDamage = 8.0
+		refined_obsidianPaxelDamage = 3.0
 		#Attack speed of Refined Obsidian paxels.
 		refined_obsidianPaxelAtkSpeed = -2.4000000953674316
 		#Efficiency of Refined Obsidian paxels.
