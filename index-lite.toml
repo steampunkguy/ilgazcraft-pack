@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "59326cb66f94b6fe88e0aec4dd5a408b995337775a58820798ef8a3d50959c26"
+hash = "abcb810e49f23dbf2f95402729160445317f7e77e21a39889e1914331c3ff7b6"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "084f2e2a6bade70a936e76903807f6b8504b6e949c65264efe00cd393cc7ab56"
+hash = "c709b84f6729b6d81b7764f5ff776deeb3c81b984243c27a648c65ad6ed84d3a"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4338,7 +4338,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/lidgazcraft_title.txt"
-hash = "c2820d860cd0782f396612c5e2dfa5502a6de997ba76264f932aa38181ba5885"
+hash = "b9344c596cb3195c412cdda542407bbfb39e1c20d5d240dbcbfe514f13339df3"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -9843,6 +9843,14 @@ hash = "61eb70189338dc3378e5ff4f579d734a7b785cb772420f4a8ebea8009a2113a8"
 [[files]]
 file = "kubejs/data/antarchy/loot_table/entities/alpha_mantis_glimmer.json"
 hash = "d1dfeb0cb392b610d9ba64828272925bc9d2f18b1c2e219984c140150c87dc2b"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/entities/enchanted_golden_apple_cow.json"
+hash = "32cba127805b14ba7f43bfeac67b2df98c86502a373b525004896d441e90577e"
+
+[[files]]
+file = "kubejs/data/antarchy/loot_table/entities/golden_apple_cow.json"
+hash = "2d39c5c5f0ddbe87186f03b135dcd6160d2d4d68a3bbe0558d6a8bf521e4e0da"
 
 [[files]]
 file = "kubejs/data/antarchy/neoforge/biome_modifier/ores_in_overworld.json"
@@ -15849,6 +15857,18 @@ file = "kubejs/data/goetyominus/worldgen/structure/sunken_ship.json"
 hash = "cea0d3857adf88a33776f3a9f2b463cedd0dd86281f6ef5479dea826e17b9553"
 
 [[files]]
+file = "kubejs/data/hbm/item_pool/pool_expensive.json"
+hash = "442a17bcc72b4b23290d1ce8e2af5cb1351bb079ea808eeda331b3f040074704"
+
+[[files]]
+file = "kubejs/data/hbm/item_pool/pool_generic.json"
+hash = "68f378396153da07e1ea514f6810394944a1aa4bb2ead6850c3bd086e027b4f8"
+
+[[files]]
+file = "kubejs/data/hbm/item_pool/pool_vertibird.json"
+hash = "c9554ffffa89b7a31bb5071e574bb87e4997f2a26c8410507631552168f9995d"
+
+[[files]]
 file = "kubejs/data/hbm/loot_table/chests/ammo.json"
 hash = "64dab51c788d1b91369cc2e0907b3e13db9798cf7f4848c8a362c88b71dea525"
 
@@ -16170,7 +16190,7 @@ hash = "f30943ba56f413425bf604d0d4125f2963fb71bc433e0346c28d9cdb37afb7c9"
 
 [[files]]
 file = "kubejs/data/hbm/loot_table/chests/generic.json"
-hash = "589da722197fb92207b6343996428f9a3db5fa64b35e16c17e788eb30d89dcaf"
+hash = "5afeba086a02372d847136f7ecb803922a559f61a5bfc6263e84baa7ddafbaf4"
 
 [[files]]
 file = "kubejs/data/hbm/loot_table/chests/machine_parts.json"
@@ -39925,6 +39945,10 @@ file = "kubejs/server_scripts/mob_scaling.js"
 hash = "93b9cb462a84b126007ffeaae04c8163cacc88e9f8dd3e00d55e0453ae3ccdba"
 
 [[files]]
+file = "kubejs/server_scripts/no_airdrops.js"
+hash = "7ae3e6caa68aaf9252bcd5dc3abb8159aeb9ac4002a6f927f891717f16b06a00"
+
+[[files]]
 file = "kubejs/server_scripts/perf_log.js"
 hash = "f84a135929291d3f3d05671c8ccdfd75749698f41be32be3f829f61f518a277d"
 
@@ -39935,6 +39959,10 @@ hash = "fe2a4458c58acd1fa1fa31d583874f9d0220b8af3ea6a20d0904acd88441ac56"
 [[files]]
 file = "kubejs/server_scripts/removed_blocks.js"
 hash = "373d406af65a4ec42bf66d2b45c28a64580114ee84e08057307afefd9a92e57b"
+
+[[files]]
+file = "kubejs/server_scripts/slow_join_protection.js"
+hash = "c9fe09f9b29a5c008d147afed905ca65a22c10764d702cb964cbece63dee6b03"
 
 [[files]]
 file = "kubejs/server_scripts/starting_bank_card.js"
@@ -39982,7 +40010,7 @@ hash = "be8ccbffe76cb041df8bd1239dc0bf8097541109c28086728ea4d235ae359a4a"
 
 [[files]]
 file = "kubejs/startup_scripts/gear_rebalance.js"
-hash = "f32477a7b9dd96f07ff3b743fef9a49c194160198e4e6016d72c74290c231ac8"
+hash = "0958c1341fd28b6da5a1dd3c1ea8906bd5c629a56b86ed08eae37c11353b89d4"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

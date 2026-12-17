@@ -70,7 +70,15 @@ var GR_RULES = [
   ['hbm:meteorite_sword_treated', { 'generic.attack_damage': 0.62 }, 'T5: 23.5 -> 15'],
   ['hbm:meteorite_sword_machined', { 'generic.attack_damage': 0.7 }, 'T5: 21 -> 15'],
   ['hbm:meteorite_sword_alloyed', { 'generic.attack_damage': 0.8 }, 'T5: 18.5 -> 15'],
-  ['enigmaticdelicacy:voracious_pan', { 'generic.attack_damage': 0.5 }, 'Abyssal Heart + cursed recipe, T5: 27 -> 14']
+  ['enigmaticdelicacy:voracious_pan', { 'generic.attack_damage': 0.5 }, 'Abyssal Heart + cursed recipe, T5: 27 -> 14'],
+  // Loot pass 2026-12-17: Macabre's Abhorrent gear (top of the Pit ladder, also in Pit ruin loot) sat at Tier 6 in a Tier 4
+  // dimension. Brought to the Tier 4 band with the damage audit's factors.
+  ['macabre:abhorrent_armor_', { 'generic.armor_toughness': 0.6 }, 'T4 Pit set: 21/24 -> 21/14 (45 -> 35)'],
+  ['macabre:abhorrent_sword', { 'generic.attack_damage': 0.75 }, 'T4: 17 -> 13'],
+  ['macabre:abhorrent_axe', { 'generic.attack_damage': 0.76 }, 'T4: 20 -> 15.4'],
+  ['macabre:abhorrent_mace', { 'generic.attack_damage': 0.76 }, 'T4: 21 -> 16'],
+  ['macabre:abhorrent_spear', { 'generic.attack_damage': 0.73 }, 'T4: 18 -> 13'],
+  ['macabre:abhorrent_dagger', { 'generic.attack_damage': 0.71 }, 'T4: 15 -> 11']
 ]
 // Macabre dungeon weapons: a hard-coded 23 (MacabreGearRebalance DUNGEON_WEAPON_DAMAGE) on a Tier 4 dimension's loot
 var GR_MACABRE_DUNGEON = ['rageblade', 'bonecrusher', 'toothmace', 'fearmonger', 'carver', 'crippler', 'needle',

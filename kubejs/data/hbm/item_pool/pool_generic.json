@@ -1,0 +1,183 @@
+{
+  "entries": [
+    {
+      "item": "minecraft:bread",
+      "min": 1,
+      "max": 5,
+      "weight": 8
+    },
+    {
+      "item": "hbm:twinkie",
+      "min": 1,
+      "max": 3,
+      "weight": 6
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "min": 2,
+      "max": 6,
+      "weight": 10
+    },
+    {
+      "item": "hbm:ingot_steel",
+      "min": 2,
+      "max": 5,
+      "weight": 7
+    },
+    {
+      "item": "hbm:ingot_beryllium",
+      "min": 1,
+      "max": 2,
+      "weight": 4
+    },
+    {
+      "item": "hbm:ingot_titanium",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:circuit_vacuum_tube",
+      "min": 1,
+      "max": 1,
+      "weight": 5
+    },
+    {
+      "item": "hbm:gun_light_revolver",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:ammo_standard_m357_sp",
+      "min": 2,
+      "max": 6,
+      "weight": 4
+    },
+    {
+      "item": "hbm:ammo_standard_g12_bp",
+      "min": 3,
+      "max": 6,
+      "weight": 3
+    },
+    {
+      "item": "hbm:gun_kit_1",
+      "min": 1,
+      "max": 3,
+      "weight": 4
+    },
+    {
+      "item": "hbm:gun_maresleg",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:casing_small",
+      "min": 4,
+      "max": 10,
+      "weight": 3
+    },
+    {
+      "item": "hbm:casing_shotshell",
+      "min": 4,
+      "max": 10,
+      "weight": 3
+    },
+    {
+      "item": "hbm:cordite",
+      "min": 4,
+      "max": 6,
+      "weight": 5
+    },
+    {
+      "item": "hbm:battery_redstone",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:scrap",
+      "min": 1,
+      "max": 3,
+      "weight": 10
+    },
+    {
+      "item": "hbm:dust",
+      "min": 2,
+      "max": 4,
+      "weight": 9
+    },
+    {
+      "item": "hbm:bottle_opener",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:bottle_nuka",
+      "min": 1,
+      "max": 3,
+      "weight": 4
+    },
+    {
+      "item": "hbm:bottle_cherry",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    },
+    {
+      "item": "hbm:stealth_boy",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:cap_nuka",
+      "min": 1,
+      "max": 15,
+      "weight": 7
+    },
+    {
+      "item": "hbm:canister_full",
+      "min": 1,
+      "max": 2,
+      "weight": 2,
+      "fluid": "DIESEL"
+    },
+    {
+      "item": "hbm:canister_full",
+      "min": 1,
+      "max": 2,
+      "weight": 3,
+      "fluid": "BIOFUEL"
+    },
+    {
+      "item": "hbm:gas_mask_m65",
+      "min": 1,
+      "max": 1,
+      "weight": 2,
+      "components": {
+        "minecraft:damage": 60
+      }
+    },
+    {
+      "item": "hbm:gas_mask_filter",
+      "min": 1,
+      "max": 1,
+      "weight": 3
+    },
+    {
+      "item": "hbm:blueprint_folder",
+      "min": 1,
+      "max": 1,
+      "weight": 1
+    },
+    {
+      "item": "hbm:coin_token",
+      "min": 1,
+      "max": 1,
+      "weight": 2
+    }
+  ]
+}
