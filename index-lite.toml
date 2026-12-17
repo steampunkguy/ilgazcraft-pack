@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "6085303e5753107de31588d09c12da2bb230ed24834ef747c485b26b1d869e26"
+hash = "59be89ea39bcd045de220c42e8e2bf520fd04c4181d321bfc411dba034090ad2"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "1f6ac39079222a0e92e55a839e984091f340f3f4e23e7c0b998e3b674f842dd1"
+hash = "ad6c700d3abd0548fc65d4f8f53a7a95304333b82718807431f9974ec3beb4eb"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -22419,6 +22419,10 @@ hash = "30f0374bb3672a8afdc3eadce9456e53444b470b61dc1d7c054094fed67ce6bc"
 [[files]]
 file = "kubejs/data/minecraft/enchantment/unbreaking.json"
 hash = "f307967806a9f4e5ad3de90d60558ffe485550ed188596a42e4300513c4309bb"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/lever.json"
+hash = "0dd8e9406d2571d56a15ccc71975d44bea72fee5978887b5bc4f24a0aacf8b75"
 
 [[files]]
 file = "kubejs/data/minecraft/recipe/mixing/cei_epic_ink_recipe.json"
