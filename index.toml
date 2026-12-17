@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "492583ee2f3025d5fef26ad540b1b5fcbd417223fb8653795a48c3863ec26c6d"
+hash = "d4995d6c54db27dc329e56396b8246c92c54d3e20653bf33c47b4c8667595ca4"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "c2bbe9e0b967bc08ee1ee5b21db72dc9ba747932ab32948702ae6cbeaff75351"
+hash = "b8d8b7933b577c82dfa6b00f127dc6ab371899300f9daa517007124ba1800cb0"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4570,7 +4570,7 @@ hash = "eb894c6b9c789b8720ac68303d1628551c988865d36e989ce2bb5768bd16d948"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
-hash = "25f53079cf1aed3b771180e6082ad582f4c21a604d111b4cbd55d7afb177849b"
+hash = "0ba8118036ac089bbff3162e8a58fddb0534e12f08c49d9e587dcd53480b3a57"
 
 [[files]]
 file = "config/ftbessentials.snbt"
@@ -40039,6 +40039,10 @@ hash = "be4e31c6a14e9057000fb91d1ff5dc0a5c5b933445792758a158dd3a857f5964"
 [[files]]
 file = "kubejs/server_scripts/boss_extras.js"
 hash = "4a73826597d0a6fe29a9305d9ecf8caadc2718e98adb445432f81cd3eea714de"
+
+[[files]]
+file = "kubejs/server_scripts/bot_pvp_shield.js"
+hash = "902bd21585960ab8520d2bb27d7ab80caff2d1edc460598c28f6b48d3ac8f3e2"
 
 [[files]]
 file = "kubejs/server_scripts/gear_stats_dump.js"
