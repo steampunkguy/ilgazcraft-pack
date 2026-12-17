@@ -1,0 +1,76 @@
+{
+  "attributes": {
+    "range_bonus": -0.6,
+    "category": "knuckles",
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "damage_multiplier": 1.0,
+        "angle": 0,
+        "upswing": 0.25,
+        "animation": "lidgazcraft:fist_punch_right",
+        "swing_sound": {
+          "id": "bettercombat:fist_punch",
+          "pitch": 1.1
+        }
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "damage_multiplier": 1.0,
+        "angle": 0,
+        "upswing": 0.25,
+        "animation": "lidgazcraft:fist_punch_left",
+        "swing_sound": {
+          "id": "bettercombat:fist_punch",
+          "pitch": 1.25
+        },
+        "conditions": [
+          "NOT_DUAL_WIELDING"
+        ]
+      },
+      {
+        "hitbox": "FORWARD_BOX",
+        "damage_multiplier": 1.0,
+        "angle": 0,
+        "upswing": 0.25,
+        "animation": "lidgazcraft:fist_punch_right",
+        "swing_sound": {
+          "id": "bettercombat:fist_punch",
+          "pitch": 1.15
+        },
+        "conditions": [
+          "NOT_DUAL_WIELDING"
+        ]
+      },
+      {
+        "hitbox": "VERTICAL_PLANE",
+        "damage_multiplier": 1.0,
+        "angle": 60,
+        "upswing": 0.3,
+        "animation": "lidgazcraft:fist_uppercut_left",
+        "swing_sound": {
+          "id": "bettercombat:fist_punch",
+          "pitch": 0.85
+        },
+        "conditions": [
+          "NOT_DUAL_WIELDING"
+        ]
+      },
+      {
+        "hitbox": "VERTICAL_PLANE",
+        "damage_multiplier": 1.0,
+        "angle": 60,
+        "upswing": 0.3,
+        "animation": "lidgazcraft:fist_uppercut_right",
+        "swing_sound": {
+          "id": "bettercombat:fist_punch",
+          "pitch": 0.85
+        },
+        "conditions": [
+          "DUAL_WIELDING_SAME_CATEGORY",
+          "OFF_HAND_ONLY"
+        ]
+      }
+    ]
+  }
+}

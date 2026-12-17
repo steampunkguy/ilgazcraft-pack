@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "2a6cec423808da8257e93edf252e7f0c3d9f812ecd6fed9611f2ce3d1eb6cbec"
+hash = "12984f89c34adb1f4d3b424128d882a00ed223ea96e33ebe15b2618ffe76e82b"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "526c6d27dc01d8684fe7f4698b71212af1fcdc9b17f34cce9b003a61ff47c630"
+hash = "7bda185538327a46434b471e48386f51beb2af395c6d1e889c3ec938fafe5d1e"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -8595,6 +8595,30 @@ hash = "d1869ce36079b38f6f1f635ecd8ba9725935e976d19cb24010168d697080fe90"
 [[files]]
 file = "kubejs/assets/lidgazcraft/patchouli_books/guide/en_us/entries/tips/tips_start.json"
 hash = "e40684d3cf3f35b19829ed07b6466005aa90b989933a23b89223ed6933d651c7"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/fist_punch_left.json"
+hash = "3f35e01a5231fffdac5d5c4cec4f8ce09b259b79eb0ac3542e44738cb189b91d"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/fist_punch_right.json"
+hash = "52688f1e91d83c459e0ac932d98a659b8a6dbf6a012abe5be30e8f92fea7462d"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/fist_uppercut_left.json"
+hash = "014c806b191aa3128876b79ca2088137af5fe89fb3ea326205272f8e90eaf31a"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/fist_uppercut_right.json"
+hash = "5d7c55f70f092211a476879b3e9e442a6cc2bc64b0377958367248d40899c492"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/flail_whirl_slam.json"
+hash = "f37eee65c4c8a0abc984916e02987451c302fad5043932ad2f02a479b54cefc9"
+
+[[files]]
+file = "kubejs/assets/lidgazcraft/player_animations/rapier_lunge.json"
+hash = "cd319589668e27385b894779908bf5129ce1b9999f233e4363873c5bb14070f3"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
@@ -21665,8 +21689,20 @@ file = "kubejs/data/lidgazcraft/tags/item/wandering/tier_6.json"
 hash = "0756f282c0f88c7bbb97e70d7134dec3e61fe61aeebd36b1b17f8b50e017257b"
 
 [[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/battle_fists.json"
+hash = "c6dae2db53fdf2ad88db3977271a3bda5f1d32e385c825040379b1a1a715fb4d"
+
+[[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/chainsaw.json"
 hash = "584242e3ce6d21341aa20e8847e4774701db2a15be14b02901ed2104055f164f"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/claws.json"
+hash = "687394f63c586f4a5eb2bda340bce363e6feed29bff56fa86d3cb5966069dd7d"
+
+[[files]]
+file = "kubejs/data/lidgazcraft/weapon_attributes/flail.json"
+hash = "5e85cab604e202e8bdfab5c7fa706eae8b35c99fb74e29f6ade91cd40a2169da"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/great_club.json"
@@ -21674,31 +21710,19 @@ hash = "c2d7823dabfa3ab9331912451eb00cfe6f8e3882ba81836db8e984019bf9cce8"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/mace.json"
-hash = "7af5bbf6fa2ba85a87288b8eef5493cb3d4d7fc43067baf8f185a3909226b16b"
-
-[[files]]
-file = "kubejs/data/lidgazcraft/weapon_attributes/moveset_claws.json"
-hash = "687394f63c586f4a5eb2bda340bce363e6feed29bff56fa86d3cb5966069dd7d"
-
-[[files]]
-file = "kubejs/data/lidgazcraft/weapon_attributes/moveset_fists.json"
-hash = "700856bac7ed7c49d34c9511fa0e5d3451d64a3ac2e8c9f658e0142b53528c07"
-
-[[files]]
-file = "kubejs/data/lidgazcraft/weapon_attributes/moveset_flail.json"
-hash = "fd6ec3fe236246a68ceaf7cd0f192b0ded2eda8395ae8af1172381f2a1618c0f"
+hash = "de4bc590621a154c4d5b8526459ffb3b37dd4fd9dc493110e5bc6272de040bde"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/rapier.json"
-hash = "a71cffa1a5d8279704d7d45e3cc629b869863b0ab91dd3fb1ce4894a3c3a2c3a"
+hash = "fc39e6545e2da37b803d132a1ead9fa7d7692a3a7f1cac19975d148472a88dc1"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/spear.json"
-hash = "ab9dc117dc68178fbf834162c4f4e54e0c8d7745b995438ac58a48d673cc37e8"
+hash = "37c8895e320952a12223d8ace5ce71746d48cf2fd4fefacf876f2f7a3bb788e4"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/war_pick.json"
-hash = "955dbc2b5474728e2bd9efbae59233efedac63f33628939768e99a82a0772c3d"
+hash = "e99cd8235912fe2bfa24ead562dd0758b696ebf7ac3738e5aff7c94260071a09"
 
 [[files]]
 file = "kubejs/data/lidgazcraft/weapon_attributes/whip.json"

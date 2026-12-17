@@ -5,8 +5,8 @@
     "attacks": [
       {
         "hitbox": "HORIZONTAL_PLANE",
-        "damage_multiplier": 0.9,
-        "angle": 170,
+        "damage_multiplier": 0.85,
+        "angle": 120,
         "upswing": 0.6,
         "animation": "bettercombat:one_handed_slash_horizontal_right",
         "swing_sound": {
@@ -16,8 +16,8 @@
       },
       {
         "hitbox": "HORIZONTAL_PLANE",
-        "damage_multiplier": 0.9,
-        "angle": 170,
+        "damage_multiplier": 0.85,
+        "angle": 120,
         "upswing": 0.6,
         "animation": "bettercombat:one_handed_slash_horizontal_left",
         "swing_sound": {
@@ -27,10 +27,10 @@
       },
       {
         "hitbox": "VERTICAL_PLANE",
-        "damage_multiplier": 1.6,
+        "damage_multiplier": 1.35,
         "angle": 45,
         "upswing": 0.7,
-        "animation": "bettercombat:one_handed_slam",
+        "animation": "lidgazcraft:flail_whirl_slam",
         "swing_sound": {
           "id": "bettercombat:mace_slam",
           "pitch": 0.7
