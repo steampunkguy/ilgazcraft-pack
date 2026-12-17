@@ -202,7 +202,9 @@ function msPlayerTier(player) {
   try {
     for (var s = 8; s >= 1; s--) if (player.stages.has('tier_' + s)) { t = s; break }
   } catch (e) { msWarn('stages', e) }
-  return Math.max(t, msGearTier(player), msTimeTier(player))
+  // Gear may lift the tier at most one above the progression stage (2026-12-17, user: "Yes, cap it", after a friend
+  // still in Tier 1 met ~50-health mobs: an iron kit alone counted as Tier 2, x1.8 health, before any progress).
+  return Math.max(t, Math.min(msGearTier(player), t + 1), msTimeTier(player))
 }
 
 function msOffMapTier(entity, level) {
