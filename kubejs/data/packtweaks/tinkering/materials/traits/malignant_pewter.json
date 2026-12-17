@@ -1,0 +1,28 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:magic_proficiency"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:blood_attuned"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:magic_proficiency"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:blood_attuned"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:venom"
+      }
+    ]
+  }
+}

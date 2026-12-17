@@ -1,0 +1,28 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:soul_ward"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:eldritch_attuned"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:soul_ward"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:eldritch_attuned"
+      },
+      {
+        "level": 2,
+        "name": "tconstruct:necrotic"
+      }
+    ]
+  }
+}

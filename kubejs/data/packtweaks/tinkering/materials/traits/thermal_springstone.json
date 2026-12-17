@@ -1,0 +1,28 @@
+{
+  "default": [
+    {
+      "level": 2,
+      "name": "packtweaks:fire_attuned"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:empowered"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "packtweaks:fire_attuned"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:empowered"
+      },
+      {
+        "level": 2,
+        "name": "packtweaks:heavy_head"
+      }
+    ]
+  }
+}

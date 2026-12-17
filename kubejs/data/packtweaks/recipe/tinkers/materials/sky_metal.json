@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "naturesaura"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "naturesaura:sky_ingot"
+  },
+  "material": "packtweaks:sky_metal",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,19 @@
+{
+  "level_display": "tconstruct:default",
+  "modules": [
+    {
+      "type": "tconstruct:attribute",
+      "attribute": "malum:arcane_resonance",
+      "each_level": 0.25,
+      "operation": "add_multiplied_base",
+      "slots": [
+        "mainhand",
+        "feet",
+        "legs",
+        "chest",
+        "head",
+        "body"
+      ]
+    }
+  ]
+}

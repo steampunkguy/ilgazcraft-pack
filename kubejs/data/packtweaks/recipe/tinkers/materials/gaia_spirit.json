@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botania"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "botania:gaia_ingot"
+  },
+  "material": "packtweaks:gaia_spirit",
+  "needed": 1,
+  "value": 1
+}

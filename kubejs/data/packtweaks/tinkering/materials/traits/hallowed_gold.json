@@ -1,0 +1,28 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:resonance"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:holy_attuned"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:resonance"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:holy_attuned"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:luck"
+      }
+    ]
+  }
+}

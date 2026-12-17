@@ -1,0 +1,36 @@
+{
+  "default": [
+    {
+      "level": 2,
+      "name": "packtweaks:arcane"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:empowered"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:mana_mending"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 2,
+        "name": "packtweaks:arcane"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:empowered"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:mana_mending"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:writable"
+      }
+    ]
+  }
+}

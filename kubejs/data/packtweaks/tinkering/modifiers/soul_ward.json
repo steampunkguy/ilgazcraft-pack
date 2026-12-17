@@ -1,0 +1,33 @@
+{
+  "level_display": "tconstruct:default",
+  "modules": [
+    {
+      "type": "tconstruct:attribute",
+      "attribute": "malum:soul_ward_capacity",
+      "each_level": 3,
+      "operation": "add_value",
+      "slots": [
+        "mainhand",
+        "feet",
+        "legs",
+        "chest",
+        "head",
+        "body"
+      ]
+    },
+    {
+      "type": "tconstruct:attribute",
+      "attribute": "malum:soul_ward_recovery_rate",
+      "each_level": 0.1,
+      "operation": "add_multiplied_base",
+      "slots": [
+        "mainhand",
+        "feet",
+        "legs",
+        "chest",
+        "head",
+        "body"
+      ]
+    }
+  ]
+}

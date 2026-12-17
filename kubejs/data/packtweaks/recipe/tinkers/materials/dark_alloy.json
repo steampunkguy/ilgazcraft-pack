@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "goety:dark_ingot"
+  },
+  "material": "packtweaks:dark_alloy",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "irons_spellbooks:arcane_ingot"
+  },
+  "material": "packtweaks:arcane_metal",
+  "needed": 1,
+  "value": 1
+}

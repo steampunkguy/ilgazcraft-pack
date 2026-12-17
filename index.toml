@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "34d3f45104a32f84da6bffccc4438db920a83062f6f5f77145a470bdd4ced41d"
+hash = "e2d6190fd56ac71157e26a125592ef59892953b144cb57d96eb721e04d48713a"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "c41f9524993006d5c7c85f884becc2c94c2f0306eeeca7727300024169ec5a1b"
+hash = "a3672c6d9ab945a0ebe5dbc2bf8939d0bc4e1b4a7a1d0c6012dfda473fb62c57"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -8630,7 +8630,7 @@ hash = "54e9f6ba782ba839de3e537cf57daf763496f8f42c53e81949bd4388451e4bb6"
 
 [[files]]
 file = "kubejs/assets/packtweaks/lang/en_us.json"
-hash = "dfa4eb269bc50cfbace309d8a645f7c072ffb8dc297c30d216453f83ff90103a"
+hash = "0b44e4e5337f3f9e47a3306554d18d12057de9bd6d2c47d0221c66c23a6346bc"
 
 [[files]]
 file = "kubejs/assets/packtweaks/textures/item/veil_key.png"
@@ -8773,12 +8773,20 @@ file = "kubejs/assets/packtweaks/tinkering/materials/alexandrite.json"
 hash = "7ae10758f3b014141e05f3758729daa2f09a0bd0fd59bf22077c39b516507bde"
 
 [[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/amaramber.json"
+hash = "7ba626f0bcec06442e85a3a5a9e91ac9b6fe63151a94893d7f7e78878ebc44d2"
+
+[[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/arcane_crystal.json"
 hash = "9febb352a09ac4f202d5f49e111b6e8cbf77f0c3e9c230f7d4a29350af10802f"
 
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/arcane_gold.json"
 hash = "6fff5066ab7d88285a4b94cedad26c067afaf60fe5c8a877a02e6d453087903e"
+
+[[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/arcane_metal.json"
+hash = "cc066f6aa9923e55c0396e79b0e3750943533de74c2ce15abc67c6c707c3ef38"
 
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/archwood.json"
@@ -8825,6 +8833,10 @@ file = "kubejs/assets/packtweaks/tinkering/materials/combine_steel.json"
 hash = "85130ba1b31216388f875a37a4066109281612602d7f78f2e9c3ae3d89df4601"
 
 [[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/dark_alloy.json"
+hash = "210f1b0b0288e933e5628960c43c8d01fbb9a1d7147c063a60ace308f4abbce9"
+
+[[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/dark_gem.json"
 hash = "00d9ed6321d0afa8720ea35aa3988fa084459a2573b7a83820d531aec0295196"
 
@@ -8843,6 +8855,10 @@ hash = "eb318ce3a4e579083890781142a5f25acb590cba7431e83b29618e874d8e9b99"
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/deorum.json"
 hash = "280949fedb720c6ea5bed7022f5c7359cfef935e4e6a84768dede713faa7bc63"
+
+[[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/depth_metal.json"
+hash = "083f9375929b3176f8c4c653a055526842a07ae6b141ec72b9e9e53c36a500ab"
 
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/desh.json"
@@ -8889,6 +8905,10 @@ file = "kubejs/assets/packtweaks/tinkering/materials/end_steel.json"
 hash = "592af07585aaa51dd8841fc85790b642ac63917ca2ead6d32165761c026f9ef3"
 
 [[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/etherium.json"
+hash = "0a376774e4a2d74e970f3c92626f8befafa95434bfccf7b31f4faaf7f6b384d3"
+
+[[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/ferricore.json"
 hash = "d3f1a2f87759b4ae485fea75493173f46292080e81683b42384490f66d011569"
 
@@ -8909,12 +8929,20 @@ file = "kubejs/assets/packtweaks/tinkering/materials/froststeel.json"
 hash = "a0c43196745d28965a1a19af2c05af7cb312913d697c4d8c2fd72d3d984a5b6c"
 
 [[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/gaia_spirit.json"
+hash = "5686685e307d5c3a1c90dbfceaa99d9783b5f0e6542f109fb47b525a992cb35d"
+
+[[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/garnet.json"
 hash = "9797ea5060dfe15e5ff5411d27591e7c0b127b92d2cfc99c9156eebc3edc7639"
 
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/golem_steel.json"
 hash = "c2fd835647620b7ccd2c1f13da735d4aa35c678f42f576369a74a85627f39fe7"
+
+[[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/hallowed_gold.json"
+hash = "f0228855dbd796361c1ce21e90a2a83362832cadbc3ddbde78e25e0f1a2f6cbc"
 
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/hellforged.json"
@@ -8933,8 +8961,16 @@ file = "kubejs/assets/packtweaks/tinkering/materials/illwood.json"
 hash = "aa528c803b565acb818f6944bd8d1af14740551a58ed76efaf39522db5049818"
 
 [[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/infused_iron.json"
+hash = "26a7b8a9a4369ef0c8ff0991a79e87f9315f7f27758489eea5f8c514b0c76c72"
+
+[[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/livingwood.json"
 hash = "c852c32f0025aa0d20c448551212d0862d4d92be30a25d303c90ac8a04c0dc35"
+
+[[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/malignant_pewter.json"
+hash = "27ae6bdd5e9c2ed12381b84beb2199209980ef262fd0e8b8981f8221294e0416"
 
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/mana_diamond.json"
@@ -9029,6 +9065,14 @@ file = "kubejs/assets/packtweaks/tinkering/materials/shadow_gem.json"
 hash = "6d3f48b584a695e5b4708de96df6d43bbcdc6ea34bb559da46d44727a8b58741"
 
 [[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/sky_metal.json"
+hash = "e4686a551f0fe0626d86541ea6727fe7f9659a1b9c66654f39e19090175e9bd1"
+
+[[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/soul_stained_steel.json"
+hash = "787cbd7919282f6ff851d9e4461e177ec3d5e15f9aeb496e7ed01c35b6db6ab6"
+
+[[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/soularium.json"
 hash = "3e93eb6046a4225b5b64b172b9fc2c94cf704245cce6339942063064a973b5b5"
 
@@ -9069,6 +9113,10 @@ file = "kubejs/assets/packtweaks/tinkering/materials/thaumium.json"
 hash = "aab618ed2d985f3b6dcd5d5d4ba3e297c7492401d3de2e6a990a221ae8b3291d"
 
 [[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/thermal_springstone.json"
+hash = "e5b814e0dcca6b21135bc26e39fd2ad1b3401a3f59300ef7f2757f29d80acd0e"
+
+[[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/titanium.json"
 hash = "4ed196364467e587c6582e81f8b7926d4a3cb519af34b854621c284d69070507"
 
@@ -9083,6 +9131,10 @@ hash = "a0128364f5741ce56a1220e1c54fe3b517fe508298dac7ddaca087ad6b5240d7"
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/undead_wood.json"
 hash = "8e23d2a5ad852abd41d639bdc2420664be5cb2fe8606d7537bc2b08a8cbc813f"
+
+[[files]]
+file = "kubejs/assets/packtweaks/tinkering/materials/unrealium.json"
+hash = "ced3777521e2f5160e040818def120be859f435e59fcea2c6a2e9a530a2989c9"
 
 [[files]]
 file = "kubejs/assets/packtweaks/tinkering/materials/uranium.json"
@@ -35025,12 +35077,20 @@ file = "kubejs/data/packtweaks/recipe/tinkers/materials/alexandrite.json"
 hash = "e432b25f6acdaf6c438b03fbe8df8f22198db4a36ffd08ec46e76c9feb63ebeb"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/amaramber.json"
+hash = "5dd65e6fffe0e0b81c25e50b67bc8609ce879e1cfa314daee0f26b17d09b3ebc"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/arcane_crystal.json"
 hash = "5f26471410422d4ecf341d571bec290cc824cf968b449f28140293c10931d9d4"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/arcane_gold.json"
 hash = "9ff9fc7a171d6bd231f1e00918da4236a72537b7fecf35188fa0f66ec5f6f357"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/arcane_metal.json"
+hash = "a7e6dc52ac9d0231993b17bb811e9e9ebd814094799b7e6f8317e0d6b5857469"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/archwood.json"
@@ -35077,6 +35137,10 @@ file = "kubejs/data/packtweaks/recipe/tinkers/materials/combine_steel.json"
 hash = "c632133f939144dcf22417c33c6a6a0b69572ba14f70e66a0c369650b9f35b61"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/dark_alloy.json"
+hash = "46f026af27d76010b71ee97d2896cee8ce6d36f537d1887362d243472d9330a7"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/dark_gem.json"
 hash = "ae708222434b07e1d3ed285869af63a4c80bf31f11784d5f521eddcaec0fa483"
 
@@ -35095,6 +35159,10 @@ hash = "6bbf62333f4e700c4e76e2448b778e18176d08d2aa64e731bfecb866e9342c3b"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/deorum.json"
 hash = "cdfbca8e20de79119f790e1e8b12f967aafa4495a762dd9e885082945916d2ac"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/depth_metal.json"
+hash = "283cbb8d9502341c4a844000c30db23106dff7da2b19da4f0db15de9b4d35667"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/desh.json"
@@ -35153,6 +35221,10 @@ file = "kubejs/data/packtweaks/recipe/tinkers/materials/end_steel.json"
 hash = "a7895830c9cf714c5c18554fdb8dc3c724062fc8fb493622ffae3162bfcbcf99"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/etherium.json"
+hash = "a120d1900a910dd4a84248dc9b0c34993d797f30eaa912aef401e6b7e8cedc98"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/ferricore.json"
 hash = "af511db236f1d29e8b5ebee9c77e35e098e33f924d8de7e3e1b811620e92f76c"
 
@@ -35173,12 +35245,20 @@ file = "kubejs/data/packtweaks/recipe/tinkers/materials/froststeel.json"
 hash = "e4279c8a74f419315313c89db6904b19cdcb1e53e7c110b41c1248a6c50777bd"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/gaia_spirit.json"
+hash = "684deac45b6c83fde3b4214a3346e984523cada3ae676faaa1b8caba400affc8"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/garnet.json"
 hash = "a47cc8ef4a95d6bc7bd39aeaf16c82b38e1b6709cb2a9f14b3ed1d409ee51b91"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/golem_steel.json"
 hash = "995b092e8d3d41921432a81af9136f5f88f595d0f077587e021985749f519edc"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/hallowed_gold.json"
+hash = "2a905fd106bcfe5c6f4347ca75fc7ffab43cf0e9e63a4b466e659e16a99f69fd"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/hellforged.json"
@@ -35201,12 +35281,20 @@ file = "kubejs/data/packtweaks/recipe/tinkers/materials/illwood_log.json"
 hash = "b2bb7e76d8f949399fdb1e08610482f31ba40f443989e38221a26edd8d36a280"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/infused_iron.json"
+hash = "eebea497332bde4c783af2df868b4de79bd5bbcd8c7a6b7e0ef352911838da93"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/livingwood.json"
 hash = "fc462aab33b680cada369f991c6e52fcc1eb07b313d0ef964ec5b112a7e11729"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/livingwood_log.json"
 hash = "fd233c12958e30bb6dc9a719e6a724d12092eb69cff8e61ab546dde74c9175c2"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/malignant_pewter.json"
+hash = "4aaa2f555d0696dd44c070e3c10eea7271f50ddee287f8022e0ef7c976f00569"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/mana_diamond.json"
@@ -35309,6 +35397,14 @@ file = "kubejs/data/packtweaks/recipe/tinkers/materials/shadow_gem.json"
 hash = "896fff6c4e89ac822298d79e0ea88fc06515402bd7afa6a78bb51712ed66ef39"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/sky_metal.json"
+hash = "e2c5b7a9d08416b720085d091965720a8265e94031ec817fa44e30bb01e5f27f"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/soul_stained_steel.json"
+hash = "33ca17be39c8f4abfcc46c1860d80a73a2f3bbf5b14258a551b45b6bbf95710f"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/soularium.json"
 hash = "7574f9f283557d82441e6dda361b784ec7fe8ad47dc99c583fd80debffc917f4"
 
@@ -35353,6 +35449,10 @@ file = "kubejs/data/packtweaks/recipe/tinkers/materials/thaumium.json"
 hash = "ab8980866659e819b08b28e1b4308f0e5e1c7c2333ab1d431b9ed19a0e7744b8"
 
 [[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/thermal_springstone.json"
+hash = "484fd53fb8e25b3934919908c43137f4bbeb3f3f5c58e21dd196417b84c99c2d"
+
+[[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/titanium.json"
 hash = "bae688439c4cf0f01a50af491609b3be2be6fc4bb50945630e4466587f393ed5"
 
@@ -35371,6 +35471,10 @@ hash = "f0ddd1b678cc296635e93b863e2380c86fe94120224164ab3e8cb63594dff31f"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/undead_wood_log.json"
 hash = "db7f3bcda498e779997d4ea3580f54981f00d3f261c1b6ad230e3e8e8dae0a7c"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/tinkers/materials/unrealium.json"
+hash = "353ff8947c5e8f07ba6221f148a6e2829082054bc64892347434e80f2ee910bd"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/tinkers/materials/uranium.json"
@@ -36081,12 +36185,20 @@ file = "kubejs/data/packtweaks/tinkering/materials/definition/alexandrite.json"
 hash = "c04ae11a2694577548445f457275290b717394680bacd8e901a2a8bfb1a07fd7"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/amaramber.json"
+hash = "8427578493a67aa14a9715456971cd36074020ffbabf11699b35c4a477d9c538"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/arcane_crystal.json"
 hash = "9b2098860ac4ce29dcf8ec01d443f2e1ae01e8fd8d5046d563c85bc15e2178a7"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/arcane_gold.json"
 hash = "7753bda8ee564873255782f9c27fc1c938c05339836bd021b03b86f3e9064cce"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/arcane_metal.json"
+hash = "8236f4cc39690fb73c4ffd5d429f8f06c981fa857fdc4b52821ba3d68eaa6b9d"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/archwood.json"
@@ -36133,6 +36245,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/definition/combine_steel.json
 hash = "830c486f61cdc7b49be0a6f3623cb24306b08d5dc5411d5107a73ea588a9f870"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/dark_alloy.json"
+hash = "539ac15e2820fac7c76cb45fb4b491fb4388a3ef398230e2f1f9a4c30e1b8c19"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/dark_gem.json"
 hash = "763380792582476c50e200a3ec703d5d44690e42ba359153e68315dadd836b0f"
 
@@ -36151,6 +36267,10 @@ hash = "e4ea9538c080fef1be3a4859d8914a4dd8c49ad5972c9fb3f38b5e9d4691670e"
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/deorum.json"
 hash = "682d71a35fa00d2eccb674ef61667466d9ea92b8655efa5cd4dc9c3275b013c2"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/depth_metal.json"
+hash = "466bc84e652e0552b6f14364814e5dbd4c2df2ea68c5d82f995ffe7a798b2c84"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/desh.json"
@@ -36197,6 +36317,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/definition/end_steel.json"
 hash = "b9da035fc602c0da4e4c064dd7ba48a7097183671d25625ebb76e8eba17e5e5b"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/etherium.json"
+hash = "bfffd0150416e98af469ff7f6a38882bb248de776e78a5d29030b74ea20b6009"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/ferricore.json"
 hash = "1806fe703fc668901213b735b8e913645acf519ee69471bb506983d59a350138"
 
@@ -36217,12 +36341,20 @@ file = "kubejs/data/packtweaks/tinkering/materials/definition/froststeel.json"
 hash = "870c680c56290632087b05c56d4b7bbc1202cc3325c0b22e773c32194f5e53ac"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/gaia_spirit.json"
+hash = "121a801cb43a1b5e28fb80c8e4eb20d43f4587b851ca476ab231b645dcd2ccca"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/garnet.json"
 hash = "3f2117c0a2ea7be2bb7ffa52a6046d88dd3b9273f406495781d158de779a2b22"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/golem_steel.json"
 hash = "f3e0c712574042ae63e1c569c5f063d6258f1a4901ce1295782ff1e94082ec6a"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/hallowed_gold.json"
+hash = "c1acdee238fa00eed49340cffad1fba7deb2b4fda9d11f070a7f48bf62cb9e47"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/hellforged.json"
@@ -36241,8 +36373,16 @@ file = "kubejs/data/packtweaks/tinkering/materials/definition/illwood.json"
 hash = "0074f47388b082766a5a101d227f94e9ee06af95862d302928187618196f1470"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/infused_iron.json"
+hash = "4148613b43015d9443859d5a49b6ac458c036a171a4b1108675dcc5671bb388d"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/livingwood.json"
 hash = "b2a094364703f8720ffd8503e301c40dd1cefcbe3cb1ce0b01582932ae9ffffe"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/malignant_pewter.json"
+hash = "f138400a204f546e0ffb715ba660e0627613b1a24aefaeb99eec9d60f0846375"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/mana_diamond.json"
@@ -36337,6 +36477,14 @@ file = "kubejs/data/packtweaks/tinkering/materials/definition/shadow_gem.json"
 hash = "88afd27a121bc512a3bc1871c5bb76fbea1c3a6be6949f8ef80a343616062b2d"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/sky_metal.json"
+hash = "eafcb1ed43115a7dec8967f3060ece38d760d207046c396adf1c6cf0b258916e"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/soul_stained_steel.json"
+hash = "e0ea4cb207c29cca1dd1f739858b1f0981405c790d53df5cac9c41c79e5f8edf"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/soularium.json"
 hash = "3df0e655ba28fff52ec862ecb4cefc01267281b848d24be1e3800388d7f259c2"
 
@@ -36377,6 +36525,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/definition/thaumium.json"
 hash = "7238ede6be445f5913ac0b02bf41f40f4dce09cce98b66dc155947bfcde690de"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/thermal_springstone.json"
+hash = "c3198cc9af51f9970c2cbf1b5b58b4f9728a3e1b5c08235db1c997e5254ce682"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/titanium.json"
 hash = "c40b4a06ecfc15d8fe64092306d0fce70ce08afa05ad05f79454a0a7e54aa0eb"
 
@@ -36391,6 +36543,10 @@ hash = "79ef51cf6d6e32ca5c2294533f195cd7f66faebd56be383275d19684f5e9af70"
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/undead_wood.json"
 hash = "4c1b6771ccae4bfba782e390f1f4613e4e6b5ab9291cfcf005945305f3c2da4b"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/definition/unrealium.json"
+hash = "f8c30fb7c7eea7e1b63a26ba7f827a2b19ed6642115e0c4da2412d0891818db9"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/definition/uranium.json"
@@ -36409,12 +36565,20 @@ file = "kubejs/data/packtweaks/tinkering/materials/stats/alexandrite.json"
 hash = "06b464283f508e8212d928f51e8ba0698156aa919ee0fcfc02160c3893c996e7"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/amaramber.json"
+hash = "d4b4a9321cb5b573e382a6e582f7ef1edfe1e0fe81e6b154896f2f75d2b23db5"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/arcane_crystal.json"
 hash = "906d30d5e513e92354ad9ec7a487e8945c92ec64425745421dda29297d0ec7dc"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/arcane_gold.json"
 hash = "905d22e1222edcd83a82e5a3ebfd06e3a62d31f5fb716da79cb0f97bb6c7e862"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/arcane_metal.json"
+hash = "43a47e45354af234639a3c25f400976bae70d05c4059d9127a22a92ec27fa437"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/archwood.json"
@@ -36461,6 +36625,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/stats/combine_steel.json"
 hash = "d31351ef8ff2dedaac4fba56a655cbad4eaf06a1aa84417d42fda72166da0fb3"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/dark_alloy.json"
+hash = "333b5491d0bb6fae952951166d94fdc38fdbe175467a0529440d5feb81ed556e"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/dark_gem.json"
 hash = "b310af8b0b9594843a9f908cdd6319ed00bcecfb7e1b7c22d4314df895194f6a"
 
@@ -36479,6 +36647,10 @@ hash = "66e2e68fbd7e8d32620bb853f082c828f63bbeb57b9c352a633b6a5a96716643"
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/deorum.json"
 hash = "3bbde6b4edfaa35927e3f15c41e92ab3218655f967ffa393d7b43af90f645e8d"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/depth_metal.json"
+hash = "84070b874e95420ae5821b160db67b3859386ee4612f980f28e55e03289d3f40"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/desh.json"
@@ -36525,6 +36697,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/stats/end_steel.json"
 hash = "1cd6c8fa8e98df8aae1b983d30e7ffa34eea4fcf371f81655d56b08b487941a5"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/etherium.json"
+hash = "c2e8307054a49da07df6098ce92eff084d0051091763e02b4bd4c7624e5c917e"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/ferricore.json"
 hash = "d313707f5989bb47aea3ec1091134015b9bde55ab0ad0611e85d69e92fdbf5bf"
 
@@ -36545,12 +36721,20 @@ file = "kubejs/data/packtweaks/tinkering/materials/stats/froststeel.json"
 hash = "0fa302217d523a9ff7263cd0f8978db5e9a038b775ec6f6d165e1f4d4db510d7"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/gaia_spirit.json"
+hash = "4ef08070bd82d88a2392606eb465c17718c2ea56213779f98f6e32b6b450dfed"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/garnet.json"
 hash = "de622c0d844ac0083d6843b65ebfa3491006ad6b1466c11f3ed7c779eea4f0e2"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/golem_steel.json"
 hash = "8f2b5a35027cbd05c88d10802f0641a3adac266f7c729dfb2d250de513e3b652"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/hallowed_gold.json"
+hash = "96046d5f0f2821eead180a14b6a5a37877fc247f81bb10b22f9f182600c70d6f"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/hellforged.json"
@@ -36569,8 +36753,16 @@ file = "kubejs/data/packtweaks/tinkering/materials/stats/illwood.json"
 hash = "20161afaf8dbf8b81a0570f82a8d6a56d31cdca1795845c34409e9fb053c73f6"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/infused_iron.json"
+hash = "2604e57cc35fdfccb78515f276367da2582edb7f9e87870ea861427ff1f0b0e0"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/livingwood.json"
 hash = "3e3153556cbad3fde25acae3ed76379486de6a41eede0417b8ef842ad0deb54e"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/malignant_pewter.json"
+hash = "ef58bd40bdbfb10ce268f90180ce4fac5938de41cf95eb45a377ed424056f96f"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/mana_diamond.json"
@@ -36665,6 +36857,14 @@ file = "kubejs/data/packtweaks/tinkering/materials/stats/shadow_gem.json"
 hash = "6081a7e64dd072723ce0f334c6fe9b71bef0023d123ea7290b0a1c5d43d55e7b"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/sky_metal.json"
+hash = "3f071d5f67cd5c29355db4c80d7d7fe06ed190072f9294f50595f4d81084f3d3"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/soul_stained_steel.json"
+hash = "0fe5b879859a1ec5bcd6afaa3f27e37d3b047fee178bcc35dd4f8bdaec4003f3"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/soularium.json"
 hash = "63b8c9ac51b761d52b0bd2762300cd8c17d4f5e8c1216db8aa0f9d4fb9bd2594"
 
@@ -36705,6 +36905,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/stats/thaumium.json"
 hash = "9682a31f24fa9949d7d72e21d25ae4bb6ca9cd1554d0df452864206f6da8e448"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/thermal_springstone.json"
+hash = "8f2b5a35027cbd05c88d10802f0641a3adac266f7c729dfb2d250de513e3b652"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/titanium.json"
 hash = "0bc6415626f49c5ddbfa8872227ec6131d7687fe19b4175969b4fa7b5c77ef13"
 
@@ -36719,6 +36923,10 @@ hash = "a4b8ad3d66b4e8b8e5658c59a6399dfcc3d64a2faecca0d5b9a08133245340f2"
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/undead_wood.json"
 hash = "20161afaf8dbf8b81a0570f82a8d6a56d31cdca1795845c34409e9fb053c73f6"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/stats/unrealium.json"
+hash = "5ada03058a72ee3b0fee21e42cb81f9ea2282895593c0b9cccf146b9d584cd29"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/stats/uranium.json"
@@ -36737,12 +36945,20 @@ file = "kubejs/data/packtweaks/tinkering/materials/traits/alexandrite.json"
 hash = "2267c4b0af16386fb5a56a77c46ff7cc992721a3cd0e66981994e485033dc458"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/amaramber.json"
+hash = "002b1dcad6dc8643279837a5b8ec4a4fd299063700c764c84aea575296394d09"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/arcane_crystal.json"
 hash = "194a807b41b0fa2fd00aef4fc774397b5c8bafb38a16cbfa44006622c77502cf"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/arcane_gold.json"
 hash = "4c12129d838131e32d6cf228ddc392585e23049e367cc5ea76ab978245a2303d"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/arcane_metal.json"
+hash = "7ff58e1378378a476ac954ed594cdbe1e5bb1e5582401beb2354713ef4279922"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/archwood.json"
@@ -36789,6 +37005,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/traits/combine_steel.json"
 hash = "21698fc7fac800d870e4580227d3fa4fe9f6b5e3d9e47b7016e912bd810bd855"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/dark_alloy.json"
+hash = "729f3fafa2508c15c1de01d8c7380cc093d17d71cb4a78ac6295b38e3f6ecd19"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/dark_gem.json"
 hash = "c108df3e49f58b6b2f0636fe5b425f5dcfaaf5ac238a140690e287981015215c"
 
@@ -36807,6 +37027,10 @@ hash = "6a174fb23a26b734ba8a87901cdb26131d7af49dd14deee9e6e6436871130997"
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/deorum.json"
 hash = "49ddefe341177d8c2d7bc616a5e4777dd56cfe15bd0fc222782b386dd3113bcc"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/depth_metal.json"
+hash = "1221b6e0263e953dfff7306114d92e223b5c1d9b91fe06160166d6c10cc2d593"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/desh.json"
@@ -36853,6 +37077,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/traits/end_steel.json"
 hash = "b11efd3008ec1859484c5e6bb0d7a7f628490f4088085687b5bb2c43ec400186"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/etherium.json"
+hash = "69fc98ac93fee6b26c4592788e46b48170531f5b308675c9a11148c444a0d383"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/ferricore.json"
 hash = "996c22ffe5c18474759af0d1f2b2f7dee1530e65af105f09a87088d9799a5475"
 
@@ -36873,12 +37101,20 @@ file = "kubejs/data/packtweaks/tinkering/materials/traits/froststeel.json"
 hash = "0c2c71d41a6d6bb8150cdf8d54927d8de3220c368faf2259901f4344624dcf05"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/gaia_spirit.json"
+hash = "0e93a263c5b58e0d9bcf51fda11c85d9d16998d7b481f0377c103152f88f98f6"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/garnet.json"
 hash = "21698fc7fac800d870e4580227d3fa4fe9f6b5e3d9e47b7016e912bd810bd855"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/golem_steel.json"
 hash = "b7ae08b3b1b0100e12c55634b1707110f189c295a0b2492f3e232f3bfec468f3"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/hallowed_gold.json"
+hash = "0f665bbfef0783787e7de823733a7a6c42da9074b74443508663bdb2455c9262"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/hellforged.json"
@@ -36897,8 +37133,16 @@ file = "kubejs/data/packtweaks/tinkering/materials/traits/illwood.json"
 hash = "c108df3e49f58b6b2f0636fe5b425f5dcfaaf5ac238a140690e287981015215c"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/infused_iron.json"
+hash = "078b901ce571c7359eb000f9bfa95cb5e38e721e70321e7f0a4a3cbd0fa89d1a"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/livingwood.json"
 hash = "915b845799611baa6eb20415088520124cb4ff5a1fc027ca3df3fcda1b83a38d"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/malignant_pewter.json"
+hash = "e6f93f4c596dc9b07c7ee60dd69736891ed3c521a89b8f041e02b340deba1d59"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/mana_diamond.json"
@@ -36978,7 +37222,7 @@ hash = "674216d2da6d7b9d134117e69a95e57e7d65357ce504221e8baca88d0369f6af"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/runewood.json"
-hash = "461cedf2a52c811b3eab97f9664198477a41489744cad014d1fce4f0e6f5657e"
+hash = "deb007dcadf6c1c07feb4729b72de448fab7c88118bb7ae91cab6bc57fcf17bb"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/sapphire.json"
@@ -36993,12 +37237,20 @@ file = "kubejs/data/packtweaks/tinkering/materials/traits/shadow_gem.json"
 hash = "b47149ea415cd09ca8563158ed0a9c4613b8edf195805f10c60538d1e2e7227d"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/sky_metal.json"
+hash = "f8a64557a65e3343ebe58aa5cb4cf1c496ee05f1bd149f692a9d99257b127598"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/soul_stained_steel.json"
+hash = "3dbca5907092a2a76bf7ee9b194f1d2014bde544ab71046928544088141602b3"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/soularium.json"
 hash = "0d7afe0fb1919a11baa3e33666781cdfce7326f333c917bdff07b57da466dfbc"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/soulwood.json"
-hash = "6d8b1abe9151137e7ecb34376f25763512d0cbbbc9f5f2a0bfd8c84d5c195333"
+hash = "1bc8d000c9187c56982a0b1ee332cf237885cfe6ac8fad7aa7fef857205ab8bb"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/source_gem.json"
@@ -37033,6 +37285,10 @@ file = "kubejs/data/packtweaks/tinkering/materials/traits/thaumium.json"
 hash = "11490528f82f469fa6f2ae2334607d77b23b81b318b0bf8542242c3046d5bfeb"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/thermal_springstone.json"
+hash = "601a45660aa0426186db32a74389f8c5b7a69193a5a2790b1f730143b223c5f7"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/titanium.json"
 hash = "6206c0d6c48c2da77ae64089bf328509c4b98710ce38930de925bd9d699643ee"
 
@@ -37047,6 +37303,10 @@ hash = "875b56624743b4a4aa8f62dbe5140bf00470268dfaeef4fad6eeb9cdfccd9536"
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/undead_wood.json"
 hash = "35f7b616e70e7c6d0c7f4de1b44adf6598e6490cd9e4be891aaa57140d097fc5"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/materials/traits/unrealium.json"
+hash = "64b0c64a6b8ce02f90102270c671897f81382873d4062f915ca484daf299af96"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/materials/traits/uranium.json"
@@ -37145,6 +37405,10 @@ file = "kubejs/data/packtweaks/tinkering/modifiers/desintegrate.json"
 hash = "e797ad727202da8822c41b5cea8fd71dc0083afa4b5682bdea3eb0a38aac5acf"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/modifiers/eldritch_attuned.json"
+hash = "1a753f96f93b10fd7c3d31314bdde910849b6c319b6b278a2f0964009cc16732"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/modifiers/empowered.json"
 hash = "5e923ac0f23bae5192bfb3e20492779545ada08182405d2d593308a3104a2f4c"
 
@@ -37241,6 +37505,10 @@ file = "kubejs/data/packtweaks/tinkering/modifiers/magic_immunity.json"
 hash = "90615ed3f8dfcc6270875a755faa1899d52ed586208916a74db59b98caacefbf"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/modifiers/magic_proficiency.json"
+hash = "d8a94946dea8ec5c8a26222f7e5c3eaeb389246ee22c3c5874b30aa15004ab3a"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/modifiers/mana_mending.json"
 hash = "d8bdb718067c6bdc3ec16eaa98fd2a245fe951d4cba37b062b37fe72dd7f510c"
 
@@ -37289,6 +37557,10 @@ file = "kubejs/data/packtweaks/tinkering/modifiers/reliquary_severing.json"
 hash = "f49c7cb38d62f5f78977a3fd633ea239b74acef4a82188cfdc356658c2e61fa5"
 
 [[files]]
+file = "kubejs/data/packtweaks/tinkering/modifiers/resonance.json"
+hash = "6255ccc1650bc900698da7b5dd5696973424a397438a186a8346b8a7470c4c5e"
+
+[[files]]
 file = "kubejs/data/packtweaks/tinkering/modifiers/scavenger.json"
 hash = "46a941210a50cbe1be357d37f92f8b832929bd104dd1c870440cabffcfd0ed62"
 
@@ -37335,6 +37607,10 @@ hash = "b7dc46625b584769875009bcab4eef5f70548320ad4ae3d1bf040185d21c1d7d"
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/modifiers/soul_mending.json"
 hash = "d8bdb718067c6bdc3ec16eaa98fd2a245fe951d4cba37b062b37fe72dd7f510c"
+
+[[files]]
+file = "kubejs/data/packtweaks/tinkering/modifiers/soul_ward.json"
+hash = "0e7f2cfcce92a4beb729e9621ed55e2121f1c1be27da7e58160980369cb6fc23"
 
 [[files]]
 file = "kubejs/data/packtweaks/tinkering/modifiers/source_flow.json"
@@ -41248,7 +41524,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "85868f6a21fb041b5282f6e7958ee5ec1a36b89400129a444e2f988525fb0f23"
+hash = "f22e6f3bca32e53fcfb7f34fa545e4a3a58c5b2de7a8e50d4ab9a3813193acf9"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

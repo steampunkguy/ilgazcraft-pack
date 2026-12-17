@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "malum"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "malum:soul_stained_steel_ingot"
+  },
+  "material": "packtweaks:soul_stained_steel",
+  "needed": 1,
+  "value": 1
+}

@@ -1,0 +1,28 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "packtweaks:ender_attuned"
+    },
+    {
+      "level": 1,
+      "name": "packtweaks:quickcast"
+    }
+  ],
+  "perStat": {
+    "tconstruct:head": [
+      {
+        "level": 1,
+        "name": "packtweaks:ender_attuned"
+      },
+      {
+        "level": 1,
+        "name": "packtweaks:quickcast"
+      },
+      {
+        "level": 1,
+        "name": "tconstruct:reach"
+      }
+    ]
+  }
+}

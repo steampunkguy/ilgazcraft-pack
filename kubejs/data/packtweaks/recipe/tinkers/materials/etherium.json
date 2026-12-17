@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enigmaticlegacyplus"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "enigmaticlegacyplus:etherium_ingot"
+  },
+  "material": "packtweaks:etherium",
+  "needed": 1,
+  "value": 1
+}

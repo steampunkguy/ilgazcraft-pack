@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:ingots/unrealium"
+    }
+  ],
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:ingots/unrealium"
+  },
+  "material": "packtweaks:unrealium",
+  "needed": 1,
+  "value": 1
+}
