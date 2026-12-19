@@ -2727,6 +2727,11 @@
 	quest.51A653FC80C6EA55.title: "Bragging rights"
 	quest.51A653FC80C6EA55.quest_subtitle: "Everything above"
 	quest.51A653FC80C6EA55.quest_desc: ["You did all of it. Tell everyone."]
+	image.218BACA6F2B4EDB4.title: "&l&6Tier 8"
+	image.4E360FE4AC3FA660.title: "&l&6Tier 7"
+	image.7E01669462B2947E.title: "&l&6Tier 8"
+	image.3FF70D56ED2F2F51.title: "&l&6Tier 8"
+	image.3F7ABD2F1DF11E01.title: "&l&6Tier 8"
 	chapter_group.202B2D1AB2A6772E.title: "Tech: Create and Engineering"
 	chapter.7979EC665A9ACC09.title: "Create"
 	chapter.7979EC665A9ACC09.chapter_subtitle: ["Tiers 0-2: rotation, processing, fluids, brass, trains"]
@@ -6547,7 +6552,7 @@
 	quest.6095792D11081562.title: "Enchanted Modifiers"
 	quest.6095792D11081562.quest_desc: ["&cThis pack:&r enchant a book (at the Apothic table, so enchanting power still counts), then turn it into &eModifier Crystals&r at the Modifier Worktable: a skyslime crystal and 3 lapis for an upgrade book, an ichor crystal and a diamond for an ability book.", "", "Each crystal adds one level in the Tinker Station. Over 70 mod enchantments work this way."]
 	quest.21BACE34BD643353.title: "More Slots"
-	quest.21BACE34BD643353.quest_desc: ["&cThis pack&r adds slot modifiers so Tinkers keeps up with enchanted gear, +1 upgrade slot per level:", "", "&eShelfbound&r (Apothic shelves, Tier 2 to 6), &eOverclocked&r (tech tier materials) and &eSpellwoven&r (magic tier materials, Tiers 3, 5, 7), &eTrophied&r (boss trophies and scales). &eAscendant&r gives +1 ability slot for Tier 8 materials. JEI/EMI shows each level's items."]
+	quest.21BACE34BD643353.quest_desc: ["&cThis pack&r adds slot modifiers so Tinkers keeps up with enchanted gear, +2 upgrade slots per level:", "", "&eShelfbound&r (Apothic shelves, Tier 2 to 6), &eOverclocked&r (tech tier materials) and &eSpellwoven&r (magic tier materials, Tiers 3, 5, 7), &eTrophied&r (boss trophies and scales). &eAscendant&r gives +1 ability slot for Tier 8 materials. JEI/EMI shows each level's items."]
 	quest.466A989605FDBA6A.title: "Self-Repair"
 	quest.466A989605FDBA6A.quest_desc: ["&cThis pack:&r four modifiers mend a held or worn tool over time: &eMana Mending&r (Botania mana), &eBloodbound&r (Neo Vitae LP), &eSoul Mending&r (Goety souls) and &eStarlit&r (free, at night under open sky). Manasteel, elementium, terrasteel, hellforged and starmetal have them as traits."]
 	quest.4A21003F8AFCAA38.title: "Tinkers Wings"
@@ -6585,7 +6590,7 @@
 	quest.29CDEA7BF60147B7.title: "Crush a Gem"
 	quest.29CDEA7BF60147B7.quest_desc: ["Your first &eGem Dust&r: drop a gem on the ground and let a falling &eanvil&r land on it.", "The Salvaging Table needs gem dust, and after that it makes all you need."]
 	quest.2EEDE53629173CEB.title: "World Tier: Frontier"
-	quest.2EEDE53629173CEB.quest_desc: ["Wear an affix item in every armor slot and hold an affix weapon to unlock &6Frontier&r, then activate it on the &eCTRL+T&r screen. Harder mobs, better loot; &eDetailed Info&r shows the drop chances.", "&cThis pack:&r a few of the hardest mob mods (Mutant Monsters and others) don't spawn naturally near world spawn while the nearest player is still in Haven."]
+	quest.2EEDE53629173CEB.quest_desc: ["&cThis pack:&r world tiers follow the pack's tiers, not Apotheosis' gear sets. &6Frontier&r unlocks when you reach &6Tier 2&r (hold any Tier 2 material). Then activate it on the &eCTRL+T&r screen. Harder mobs, better loot; &eDetailed Info&r shows the drop chances.", "&cThis pack:&r a few of the hardest mob mods (Mutant Monsters and others) don't spawn naturally near world spawn while the nearest player is still in Haven."]
 	quest.51E5E6E892366DDA.title: "Apothic Invaders"
 	quest.51E5E6E892366DDA.quest_desc: ["From Frontier on (never in Haven), a beacon beam and a loud noise mean an &cInvader&r has spawned: a named boss with one guaranteed affix item of its rarity, stronger than usual, and better odds of gems.", "Higher world tiers bring them more often."]
 	quest.2D36CCCDF6B886D9.title: "Elites and Caged Invaders"
@@ -6612,17 +6617,17 @@
 	quest.12FD9F79248489F0.title: "Reforge"
 	quest.12FD9F79248489F0.quest_desc: ["Put an item in the middle, &erarity materials&r of the rarity you want top-left and &eSigils of Rebirth&r bottom-right. You get three new versions to pick from; the 2nd and 3rd cost more.", "Any valid item works, affixed or not. The Simple table goes up to &9Rare&r."]
 	quest.3801BDF0B73886BB.title: "World Tier: Ascent"
-	quest.3801BDF0B73886BB.quest_desc: ["Equip a full set of &aUncommon&r gear (weapon included) and slay an Apothic Invader to unlock &6Ascent&r. Remember to activate it on the &eCTRL+T&r screen."]
+	quest.3801BDF0B73886BB.quest_desc: ["&cThis pack:&r &6Ascent&r unlocks when you reach &6Tier 4&r (hold any Tier 4 material), no gear set or Invader kill needed. Remember to activate it on the &eCTRL+T&r screen."]
 	quest.63E8E7BED80EBED2.title: "Cut a Gem"
 	quest.63E8E7BED80EBED2.quest_desc: ["Raises a gem one purity: it usually costs &egem dust&r, &erarity materials&r and a second gem of the same purity. Better purities cost more; JEI shows each cost. Perfect gems can't go higher."]
 	quest.34DD6DFB9AD494CB.title: "Gem Case"
 	quest.34DD6DFB9AD494CB.quest_desc: ["Basalt, glass, an ender chest and a Gem Cutting Table. It stores thousands of gems of each kind and purity, and with materials in its side slots it upgrades gems itself."]
 	quest.697BFDD3F4ACEB91.title: "World Tier: Summit"
-	quest.697BFDD3F4ACEB91.quest_desc: ["Slay the &cWither&r and equip a full set of &9Rare&r gear to unlock &6Summit&r. Monsters there take less damage, and higher rarities drop more often."]
+	quest.697BFDD3F4ACEB91.quest_desc: ["&cThis pack:&r &6Summit&r unlocks when you reach &6Tier 5&r (hold any Tier 5 material), no Wither or gear set needed. Monsters there take less damage, and higher rarities drop more often."]
 	quest.7097B2127FA9DA58.title: "Arcane Sands"
 	quest.7097B2127FA9DA58.quest_desc: ["From salvaging &5Epic&r items. Reforging at Epic and above needs the full &eReforging Table&r, and &cthis pack's recipe&r for it takes arcane sands (plus netherite, a Rune of Mana and a Deorum Ingot)."]
 	quest.7F995DD3F371BFF6.title: "World Tier: Pinnacle"
-	quest.7F995DD3F371BFF6.quest_desc: ["Free the End (slay the &cEnder Dragon&r) and equip a full set of &5Epic&r gear: the last world tier, &6Pinnacle&r. The best loot, and the hardest monsters."]
+	quest.7F995DD3F371BFF6.quest_desc: ["&cThis pack:&r &6Pinnacle&r, the last world tier, unlocks when you reach &6Tier 7&r (hold any Tier 7 material), no Ender Dragon or gear set needed. The best loot, and the hardest monsters."]
 	quest.72D7C0188F75BBB2.title: "Godforged Pearl"
 	quest.72D7C0188F75BBB2.quest_desc: ["From salvaging &6Mythic&r items. The Augmenting Table and its sigils need it."]
 	quest.79533940D680791A.title: "Sigil of Enhancement"
@@ -7502,20 +7507,100 @@
 	quest.2874DAAEF5C0E620.title: "Quantic Stability"
 	quest.2874DAAEF5C0E620.quest_desc: ["Infuse an amethyst block into &ebudding amethyst&r (&eEterna 60, Quanta 30-50, Arcana 50&r), then build the &eGeode-Encased Bookshelf&r. It gives &eQuantic Stability&r: Quanta can only make an enchant stronger."]
 	chapter.6F079DE57E404D34.title: "Nature's Aura"
-	chapter.6F079DE57E404D34.chapter_subtitle: ["Tiers 0-4"]
+	chapter.6F079DE57E404D34.chapter_subtitle: ["Tiers 0-4: gold leaf, the altar, the gods, making aura, the depths"]
+	image.20BF0E6912DE51ED.title: "&l&fGold Leaf and the Forest"
+	image.3D91996736BD81F4.title: "&7Tiers 0-1"
+	image.321536276CA0DAFF.title: "&l&fThe Natural Altar"
+	image.31AC45AB2EA16939.title: "&7Tier 2"
+	image.594CF8C8CC1C31C1.title: "&l&fOffering to the Gods"
+	image.4D2D52B52CAB27FA.title: "&7Tier 2"
+	image.5E51B087D869BAB3.title: "&l&fMaking Aura"
+	image.1B4F98C357325B61.title: "&7Tiers 2-3"
+	image.2117BFA3FF91490F.title: "&l&fThe Depths and the End"
+	image.43D46F918A150B61.title: "&7Tiers 3-4"
+	image.055E180FF46F6A7F.title: "&l&fDevices"
+	image.1FF6A57D4618C19D.title: "&7Optional"
 	image.49829C6CE8A7E6C8.title: "&lNature's Aura"
 	quest.4685D67DFF219E03.title: "About Nature's Aura"
-	quest.4685D67DFF219E03.quest_desc: ["Magic from the aura of the land: the natural altar, infused iron, and machines that spend or restore aura. Plant trees to keep it healthy.", "", "Nothing gated: it is open from the start.", "", "The bands left to right are the tiers. Quests with a gold edge are links to the Path or the Field Guide: they are the same quest, done once."]
-	image.26A598C0B206AC91.title: "&l&fTiers 0-1"
-	image.2D5D98BE7CFFCE0F.title: "&l&fTier 2"
-	image.5EEAD55AF2E33AD9.title: "&l&fTier 4"
-	quest.116C6343B3B00297.quest_desc: ["Makes Hand of Time, Ingot of the Skies, Token of Euphoria, Token of Grief and more."]
-	quest.0A41E0CE0FA00FB3.quest_desc: ["Made in the &eNatural Altar&r."]
-	quest.187A0651BCEAB8E5.quest_desc: ["Made in the &eNatural Altar&r."]
-	quest.5E9E37FB390D4B3D.title: "Depth Armor"
-	quest.5E9E37FB390D4B3D.quest_desc: ["The full set: Soulstrider's Headwear, Soulstrider's Chestplate, Soulstrider's Leggings, Soulstrider's Shoes."]
-	quest.2551DA4AC0522FBC.title: "Sky Armor"
-	quest.2551DA4AC0522FBC.quest_desc: ["The full set: Skyseeker's Headwear, Skyseeker's Chestplate, Skyseeker's Leggings, Skyseeker's Shoes."]
+	quest.4685D67DFF219E03.quest_desc: ["&dAura&r is everywhere in the world. Nature's Aura machines spend it, and other machines and trees put it back. Drain an area too far and bad things start happening there, so keep it balanced.", "", "Left to right: &eGold Leaf&r and the &eRitual of the Forest&r, the &eNatural Altar&r (&6Tier 2&r), the &eOffering to the Gods&r, making aura, and the Depths.", "", "Underneath: the devices, all optional.", "", "The &eBook of Natural Aura&r explains every structure: craft it from two paper, leather and a sapling."]
+	quest.08890B8F54A4D6E2.title: "Book of Natural Aura"
+	quest.08890B8F54A4D6E2.quest_desc: ["Two paper, leather and any sapling. It shows every structure in this chapter as a hologram you can build over."]
+	quest.4B12CB969F29B218.title: "Brilliant Fiber"
+	quest.4B12CB969F29B218.quest_desc: ["A gold nugget, grass and leaves. Place it in the &eleaves of a tree&r: over time the leaves around it turn into golden leaves."]
+	quest.61251E12F4D9307A.title: "Gold Leaf"
+	quest.61251E12F4D9307A.quest_desc: ["Break the golden leaves of your &eBrilliant Tree&r for &eGold Leaf&r. Almost everything in this mod starts here, so keep the tree and harvest it again later."]
+	quest.21D3145F8D20CA98.title: "Gold Powder"
+	quest.21D3145F8D20CA98.quest_desc: ["One Gold Leaf crushes into two powder. Placed on the ground, it marks out the &eRitual of the Forest&r."]
+	quest.12FB829D23EB7305.title: "Wooden Stands"
+	quest.12FB829D23EB7305.quest_desc: ["Gold Leaf on a log. The ritual's ingredients go on these stands around the sapling."]
+	quest.54B8E39DA5F4E915.title: "The Ritual of the Forest"
+	quest.54B8E39DA5F4E915.quest_desc: ["Lay out the Gold Powder and stands as the book shows, put the ingredients on the stands, then plant the &esapling&r in the middle and bone-meal it. When it grows, the tree is eaten and the result appears.", "Make a &eToken of Joy&r: Gold Leaf, a small flower, an apple, a torch and an iron ingot."]
+	quest.6094DEC30A67C41B.title: "Fear and Sorrow"
+	quest.6094DEC30A67C41B.quest_desc: ["Two more tokens from the ritual. &eFear&r: rotten flesh, a feather, a bone and soul sand. &eSorrow&r: a ghast tear, beef, glass and a fish. Both go into the Offering Table."]
+	quest.56F6467A46164759.title: "Token of Anger"
+	quest.56F6467A46164759.quest_desc: ["A magma block, blaze powder, gunpowder and an ender pearl. Used by the later machines."]
+	quest.75CB0E6A2C69957B.title: "Ancient Sapling"
+	quest.75CB0E6A2C69957B.quest_desc: ["A ritual on an oak sapling with a dandelion, a poppy, seeds, sugar cane and Gold Leaf gives two. Ancient trees slowly put aura back into the area as their leaves die, and give &eAncient Wood&r for the rods your tools and armour need. &cOverworld only.&r"]
+	quest.1061C8EE8A45169D.title: "Golden Stone Bricks"
+	quest.1061C8EE8A45169D.quest_desc: ["Stone bricks and Brilliant Fiber. The Natural Altar stands on these."]
+	quest.1536FE767710AFCF.title: "Bottled Sunlight"
+	quest.1536FE767710AFCF.quest_desc: ["A glass bottle and planks make a &eBottle and Cork&r. Right-click the air to fill it with aura. What you catch depends on the dimension: sunlight in the Overworld.", "A dispenser shoots empty ones out to fill them; catch them with a hopper."]
+	quest.4CE5CB8F982B6F2B.title: "Infused Iron"
+	quest.4CE5CB8F982B6F2B.quest_desc: ["Put an iron ingot on the altar and wait. Iron blocks work too.", "&6Holding Infused Iron reaches Tier 2.&r"]
+	quest.4CE5CB8F982B6F2B.quest_subtitle: "Tier 2 material"
+	quest.3988CFD9219B5A12.title: "Tainted Gold"
+	quest.3988CFD9219B5A12.quest_desc: ["Gold on the altar. It takes longer than iron but uses less aura."]
+	quest.6CC3D1179AF288DF.title: "Infused Rock"
+	quest.6CC3D1179AF288DF.quest_desc: ["Stone on the altar. Four make Infused Bricks, and many devices use it."]
+	quest.24EC1CD1A65EC6C5.title: "Botanist's Tools"
+	quest.24EC1CD1A65EC6C5.quest_desc: ["An Infused Iron pickaxe and blade, with Ancient Wood Rods. The pickaxe is also in the Mining chapter."]
+	quest.2629B9815D04BDF0.title: "Bottled Ghosts"
+	quest.2629B9815D04BDF0.quest_desc: ["Fill a Bottle and Cork in &cthe Nether&r. You need one from each of the two worlds for every Spirit of Calling."]
+	quest.54DC294FDEE4F81A.title: "Spirit of Calling"
+	quest.54DC294FDEE4F81A.quest_desc: ["Infused Iron, Tainted Gold, a diamond, and one Overworld and one Nether aura bottle. Throwing one next to the Offering Table starts an offering."]
+	quest.76437ED8F92DCB77.title: "The Offering Table"
+	quest.76437ED8F92DCB77.quest_desc: ["Stone, logs, Infused Iron and the tokens of Fear and Sorrow. Surround it with flowers as the book shows; any flowers work."]
+	quest.22F8AB5A794DFEE2.title: "Ingot of the Skies"
+	quest.22F8AB5A794DFEE2.quest_desc: ["Put Infused Iron in the table's bowl, then throw a Spirit of Calling next to it. The gods answer with Ingots of the Skies. Offering &eTainted Gold&r gives more.", "&6Holding one reaches Tier 2.&r"]
+	quest.22F8AB5A794DFEE2.quest_subtitle: "Tier 2 material"
+	quest.1C378E65292B315B.title: "Euphoria and Terror"
+	quest.1C378E65292B315B.quest_desc: ["Offer a token with a Spirit of Calling to get its stronger form. Joy becomes &eEuphoria&r, Fear becomes &eTerror&r, Anger becomes &eRage&r and Sorrow becomes &eGrief&r. The best machines need all four."]
+	quest.26C217115BA2471B.title: "Spending and Making Aura"
+	quest.26C217115BA2471B.quest_desc: ["The altar drains aura from the area around it. Drain too far and plants die and mobs get angry; too much aura has effects of its own.", "Aura generators refill an area, but most stop when the area is full: they show &cred sparks&r. Wear the &eEnvironmental Eye&r to see the level."]
+	quest.00FA488913A6A046.title: "Herbivorous Absorber"
+	quest.00FA488913A6A046.quest_desc: ["Eats small flowers nearby and turns them into aura. Feed it the same flower and it loses interest: about six different kinds keep it at full speed. &cOverworld only.&r"]
+	quest.373FD3457362D091.title: "Canopy Diminisher"
+	quest.373FD3457362D091.quest_desc: ["Within about 10 blocks, oak saplings grow into small oaks only, and the energy of the big trees they would have been becomes aura. Pair it with a tree farm. &cOverworld only.&r"]
+	quest.69DF767ACF3FAD40.title: "Swamp Homi"
+	quest.69DF767ACF3FAD40.quest_desc: ["Turns mossy blocks nearby back into plain ones and makes aura from the moss."]
+	quest.39CB374062E86C61.title: "Aura Detector"
+	quest.39CB374062E86C61.quest_desc: ["With a comparator attached it gives a redstone signal for the aura level. Use it to switch generators or drains on and off."]
+	quest.351A86C20AA25047.title: "Creational Catalyst"
+	quest.351A86C20AA25047.quest_desc: ["All four strong tokens, Infused Rock and Tainted Gold. Place it under a generator and it keeps making aura past the usual limit. Aura spread too far fizzles out, so it is not free power."]
+	quest.09CDF43DE51ED39A.title: "Energetic Aura Forge"
+	quest.09CDF43DE51ED39A.quest_desc: ["Turns spare aura into &eFE&r. Build the structure from the book around it. The more aura in the area, the faster it converts."]
+	quest.75872AEADBB84032.title: "Ingot of the Depths"
+	quest.75872AEADBB84032.quest_desc: ["An Ingot of the Skies, &enetherite scrap&r and Tainted Gold. The Soulstrider's tools and armour are the best this mod makes."]
+	quest.44FC032CBCDE9DDF.title: "Rose of Oblivion"
+	quest.44FC032CBCDE9DDF.quest_desc: ["Killing the &5Ender Dragon&r makes these grow on the End islands. Pick them for the Environmental Ocular, or drop an Eye of Ender next to one for a big burst of aura."]
+	quest.16348F18D7D013E9.title: "Bottled Darkness"
+	quest.16348F18D7D013E9.quest_desc: ["A Bottle and Cork filled in the End."]
+	quest.7DD8FADF79B921C1.title: "Extraneous Firestarter"
+	quest.7DD8FADF79B921C1.quest_desc: ["A ritual item. Next to a furnace it heats and speeds it up on aura, no fuel needed. It can drain the area into the negatives, so watch the level."]
+	quest.5407F4DDE2ABE8DF.title: "Armorer's Aid"
+	quest.5407F4DDE2ABE8DF.quest_desc: ["On top of a blast furnace it gives ores a chance to smelt into two ingots, using aura. Hoppers can feed ores into its sides."]
+	quest.29FB9C24413B1501.title: "Imperceptible Builder"
+	quest.29FB9C24413B1501.quest_desc: ["Places blocks from a chest on top of it, within about 5 blocks. Put a block in an item frame on it to choose what it builds on."]
+	quest.23AD3EFAD38408D5.title: "Automatic Constructor"
+	quest.23AD3EFAD38408D5.quest_desc: ["Build its structure from the book, then drop the ingredients on its Ancient Logs in their crafting-grid layout. It crafts them for you, using aura."]
+	quest.52CD06DA3A994284.title: "Altar of Birthing"
+	quest.52CD06DA3A994284.quest_desc: ["Spawns almost any creature from items related to it plus a &eSpirit of Birthing&r, thrown down next to it. Spirits come from breeding animals while the area has spare aura."]
+	quest.0ACADDBBEE794948.title: "Transmutation Catalyst"
+	quest.0ACADDBBEE794948.quest_desc: ["Place it on one of the lower Golden Stone Bricks of the altar: the altar now converts items, like charcoal into coal, rotten flesh into leather or amethyst into ender pearls."]
+	quest.0AAD5A51707E02AC.title: "Crumbling Catalyst"
+	quest.0AAD5A51707E02AC.quest_desc: ["The same, for crushing: the altar grinds items, like bone into bone meal."]
+	quest.54AF847DF1C0FB55.title: "Mystical Magnifier"
+	quest.54AF847DF1C0FB55.quest_desc: ["Hold it and right-click a device to show its range; right-click again to hide it."]
 	chapter.60159D1ECD04D94C.title: "Roots Classic"
 	chapter.60159D1ECD04D94C.chapter_subtitle: ["Tiers 0-1"]
 	image.775DE2CA14AE901C.title: "&lRoots Classic"
@@ -10094,9 +10179,4 @@
 	quest.6A9D886B818A6B47.quest_desc: ["Once you have beaten a boss, its &eGlimmer Sigil&r (a Faded Memory, rockite and one of its drops) calls a Glimmer version of it: hold use in the right world.", "Glimmer bosses drop &eTiger's Eye&r, for the Tigers Eye armour."]
 	quest.5A8B104C74793AB4.title: "Rainbow Sugar"
 	quest.5A8B104C74793AB4.quest_desc: ["Every &eRainbow Ant&r holds a world of its own; Rainbow Sugar opens them, and eaten inside one it takes you home.", "&cThis pack: rainbow ant worlds are locked until Tier 7.&r"]
-	image.218BACA6F2B4EDB4.title: "&l&6Tier 8"
-	image.4E360FE4AC3FA660.title: "&l&6Tier 7"
-	image.7E01669462B2947E.title: "&l&6Tier 8"
-	image.3FF70D56ED2F2F51.title: "&l&6Tier 8"
-	image.3F7ABD2F1DF11E01.title: "&l&6Tier 8"
 }
