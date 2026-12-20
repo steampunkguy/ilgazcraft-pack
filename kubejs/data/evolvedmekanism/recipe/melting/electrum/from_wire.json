@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/electrum",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_electrum",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}

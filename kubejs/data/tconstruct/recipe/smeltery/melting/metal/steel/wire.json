@@ -1,0 +1,12 @@
+{
+  "ingredient": {
+    "tag": "c:wires/steel"
+  },
+  "result": {
+    "tag": "c:molten_steel",
+    "amount": 10
+  },
+  "temperature": 950,
+  "time": 13,
+  "type": "tconstruct:melting"
+}

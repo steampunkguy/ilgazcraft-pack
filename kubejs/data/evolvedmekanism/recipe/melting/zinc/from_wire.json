@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/zinc",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_zinc",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}

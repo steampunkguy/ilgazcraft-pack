@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/aluminum",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_aluminum",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}

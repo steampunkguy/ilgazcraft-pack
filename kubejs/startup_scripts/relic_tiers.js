@@ -23,7 +23,32 @@ var RT = {
   'morerelics:opal_necklace': 7, 'morerelics:whims_of_fate': 7, 'morerelics:gravitum_glove': 7,
   'morerelics:mass_gauntlet': 8, 'morerelics:tyrant_mask': 8, 'morerelics:king_crimson': 8,
   'morerelics:slumbering_amulet': 8, 'morerelics:whispering_amulet': 8, 'morerelics:made_in_heaven': 8,
-  'morerelics:converging_orb': 8, 'morerelics:wonder_of_u': 8
+  'morerelics:converging_orb': 8, 'morerelics:wonder_of_u': 8,
+  // 2026-12-20 (user: "some relics still work even if you're the wrong tier like wing of wild stalker"): the two
+  // Reliquified addons had no tiers at all. Tiered by what they do, on the same scale: flight 4 (like the Elytra
+  // Booster), cheat-death / phasing / the Lich Crown 5, strong combat 4, utility and early combat 2-3.
+  // The Twilight crown gems and broken charms are inlay parts, not worn relics, so they stay open.
+  'reliquified_ars_nouveau:wing_of_the_wild_stalker': 4, 'reliquified_ars_nouveau:whirling_broom': 4,
+  'reliquified_ars_nouveau:whirlisprig_petals': 3,
+  'reliquified_ars_nouveau:ring_of_the_spectral_walker': 5, 'reliquified_ars_nouveau:ring_of_last_will': 5,
+  'reliquified_ars_nouveau:cloak_of_concealment': 4, 'reliquified_ars_nouveau:archmage_glove': 4,
+  'reliquified_ars_nouveau:emblem_of_devotion': 4,
+  'reliquified_ars_nouveau:quantum_bubble': 3, 'reliquified_ars_nouveau:illusionists_mantle': 3,
+  'reliquified_ars_nouveau:emblem_of_assault': 3, 'reliquified_ars_nouveau:emblem_of_defense': 3,
+  'reliquified_ars_nouveau:ballistarian_bracer': 3, 'reliquified_ars_nouveau:horn_of_the_wild_hunter': 3,
+  'reliquified_ars_nouveau:spiked_cloak': 3,
+  'reliquified_ars_nouveau:mana_ring': 2, 'reliquified_ars_nouveau:ring_of_thrift': 2,
+  'reliquified_ars_nouveau:flaming_bracer': 2, 'reliquified_ars_nouveau:architects_staff': 2,
+  'reliquified_twilight_forest:lich_crown': 5,
+  'reliquified_twilight_forest:hydra_heart': 4, 'reliquified_twilight_forest:twilight_feather': 4,
+  'reliquified_twilight_forest:giant_glove': 4, 'reliquified_twilight_forest:parasite_116': 4,
+  'reliquified_twilight_forest:minotaur_hoof': 3, 'reliquified_twilight_forest:parasite_115': 3,
+  'reliquified_twilight_forest:charm_backpack': 3, 'reliquified_twilight_forest:steel_cape': 3,
+  'reliquified_twilight_forest:scaled_cloak': 3, 'reliquified_twilight_forest:invisibility_cloak': 3,
+  'reliquified_twilight_forest:thorn_crown': 3, 'reliquified_twilight_forest:chromatic_cloak': 3,
+  'reliquified_twilight_forest:goblin_nose': 2, 'reliquified_twilight_forest:deer_antler': 2,
+  'reliquified_twilight_forest:firefly_queen': 2, 'reliquified_twilight_forest:cicada_bottle': 2,
+  'reliquified_twilight_forest:maple_syrup_bottle': 2
 }
 global.RELIC_TIERS = RT
 

@@ -1,0 +1,12 @@
+{
+  "ingredient": {
+    "tag": "c:wires/electrum"
+  },
+  "result": {
+    "tag": "c:molten_electrum",
+    "amount": 10
+  },
+  "temperature": 760,
+  "time": 12,
+  "type": "tconstruct:melting"
+}

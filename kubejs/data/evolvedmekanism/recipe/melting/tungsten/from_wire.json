@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/tungsten",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_tungsten",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}

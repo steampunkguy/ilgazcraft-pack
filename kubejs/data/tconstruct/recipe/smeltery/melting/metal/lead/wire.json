@@ -1,0 +1,12 @@
+{
+  "ingredient": {
+    "tag": "c:wires/lead"
+  },
+  "result": {
+    "tag": "c:molten_lead",
+    "amount": 10
+  },
+  "temperature": 330,
+  "time": 9,
+  "type": "tconstruct:melting"
+}

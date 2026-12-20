@@ -1,0 +1,12 @@
+{
+  "ingredient": {
+    "tag": "c:wires/aluminum"
+  },
+  "result": {
+    "tag": "c:molten_aluminum",
+    "amount": 10
+  },
+  "temperature": 425,
+  "time": 9,
+  "type": "tconstruct:melting"
+}

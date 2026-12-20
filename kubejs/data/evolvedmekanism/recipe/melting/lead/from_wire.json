@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/lead",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_lead",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}

@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/copper",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_copper",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}

@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/iron",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_iron",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}

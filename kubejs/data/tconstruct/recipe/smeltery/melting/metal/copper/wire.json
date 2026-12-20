@@ -1,0 +1,12 @@
+{
+  "ingredient": {
+    "tag": "c:wires/copper"
+  },
+  "result": {
+    "tag": "c:molten_copper",
+    "amount": 10
+  },
+  "temperature": 500,
+  "time": 10,
+  "type": "tconstruct:melting"
+}

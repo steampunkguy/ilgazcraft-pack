@@ -3754,7 +3754,7 @@ hash = "5d97581b9dd0c94b38b7ab8ab1bc6b36161b62cbe09ff5783dbcde4f2f9d90ea"
 
 [[files]]
 file = "config/cyclic-common.toml"
-hash = "87bed120912880cbf684b162f8d4d54c46e8404626c8730fa22ab3df180e5866"
+hash = "2911241dc5663daa25d5a97a3bcb30059d69dfb4b9ad9a9aafe28382dbf276ad"
 
 [[files]]
 file = "config/cyclic-loot.toml"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "2f5dbf8d777c884432740de3064a335a85764968faf67d1ea266d85165decec2"
+hash = "2f6207d2ca78eb4cc463ac0246803ed27dc7a785c1c7766cddd33f32ccb8c652"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "275a31cb639ac0a99b57a078b2e2ab521ad4da2871d35d6243dc54376f64d071"
+hash = "6b4b7d9039dbed4e1cfe981cf448a477adeaba2a66fea80c9cf199fae60b6fd4"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -5114,7 +5114,7 @@ hash = "86ad6c16f2290267eb51f3654ebd8410921118450617154f337bdd442af53c28"
 
 [[files]]
 file = "config/hbm.cfg"
-hash = "686d1b2440714ee14db9776e7000ad6b928398466cff3a553e2fd94ec8e87773"
+hash = "28e45977bd4ba44e10f6dc242fa74d13a085d12da49ff17f1b060a558ed814fc"
 
 [[files]]
 file = "config/hbmConfig/_hbmRadResist.json"
@@ -14907,6 +14907,46 @@ hash = "78687a5fb574f42e1398c877f94269c9f1a5381683b235db96ae841736cc6a00"
 [[files]]
 file = "kubejs/data/evolvedmekanism/recipe/lunar_generators/generator.json"
 hash = "522cea9093c116a46a2e71c318b28afee0fa2881f82c641c2d16c34a82f417c3"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/aluminum/from_wire.json"
+hash = "e2c751dff4d60b896395e406bbb9ba3cc57df982acc099a4c49748c1f2c473c0"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/constantan/from_wire.json"
+hash = "fcea14de86fd7dbf00e4421b0b3d61f734f623b4d482b32961041cb3f5480122"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/copper/from_wire.json"
+hash = "02e050f878a3ff53efbabb73eeb3474a3499d6557e17c55135e3dc11d5987dd5"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/electrum/from_wire.json"
+hash = "8a4cf65cefb3a375d0ecdaad1b3c8e7d146f21bc0cab3296205ad5f113c7f12b"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/gold/from_wire.json"
+hash = "e08d5f466225fbcb5641e227646b84df06dc66a3c1326d6aec60eadc145ee02e"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/iron/from_wire.json"
+hash = "b18153b0bc0fb68d96bd9efc76926713400e9ab9b5f6e9dd336311d8af7f93c5"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/lead/from_wire.json"
+hash = "9f2b6567045accc62524334fedc91aeede90d411bfc48e1c9ec422c32405eaeb"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/steel/from_wire.json"
+hash = "a80dc9823ca30d3e5a2c2b8dddbac7a8fb74d9371781ef0bfcef090a8db55657"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/tungsten/from_wire.json"
+hash = "5ca7e355e1264eb65336cc0b6f84c0141e7eb93ad46dd7ef08d91e45ae0c9dca"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/recipe/melting/zinc/from_wire.json"
+hash = "fbe8bc08280136a2354cc5945e94288cd190e571f8256ce5837be4f8ea3315af"
 
 [[files]]
 file = "kubejs/data/evolvedmekanism/recipe/portable_hazmat_suit.json"
@@ -38713,6 +38753,10 @@ file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/aluminum/raw_block.
 hash = "4f467a2be531a43cde9c322386b0b660e9470edcff30b836a872c8ce04fb8239"
 
 [[files]]
+file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/aluminum/wire.json"
+hash = "88b394b69fc8a54b3826fb646a44983eccef357d9865ab86ac37376c637bffb5"
+
+[[files]]
 file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/cadmium/ore_dense.json"
 hash = "ccdb532d0bd3e836c884a760b590d5016477dafae10e49b0902c8365f970caa2"
 
@@ -38753,12 +38797,24 @@ file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/cobalt/ore_singular
 hash = "23b667797bb3ff1f9e04ff9e59c9968885dcb1f108de799427ab8c4a2746876f"
 
 [[files]]
+file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/copper/wire.json"
+hash = "5590f80d783e36adb63b8a9913b915c3760d99077ba5cc35fd099da85991171a"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/electrum/wire.json"
+hash = "62fb322a83a8864bf65eb4f00f9f71ed4d3a238165239c40bfca7e324fa3accd"
+
+[[files]]
 file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/lead/ore_dense.json"
 hash = "e5f08da1cbe643a5c0dd48a61a0d859de5fc8e35700b830ad8106b2b2170df0b"
 
 [[files]]
 file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/lead/ore_singular.json"
 hash = "2a0733bc961d821689ed5981b90642d1bd3d57b539dc01e08811d8136b32dfff"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/lead/wire.json"
+hash = "f2933b493c73e518402d971806de697998974aa6f740776d9abda07c9a07a5e8"
 
 [[files]]
 file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/nickel/ore_dense.json"
@@ -38807,6 +38863,10 @@ hash = "982804b3ae702002e7170e75f79e0cab1f9ad2510a0b18701d12d3adb68598b4"
 [[files]]
 file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/silver/ore_singular.json"
 hash = "192af6cf5bf76464bda6d393240034b8d8f2c339ad4870fc8663992e9e431473"
+
+[[files]]
+file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/steel/wire.json"
+hash = "514ea12d720a6d285935264bb4dd4365509d837a3a77529b17f640be2d3e01fd"
 
 [[files]]
 file = "kubejs/data/tconstruct/recipe/smeltery/melting/metal/tungsten/dust.json"
@@ -40177,6 +40237,10 @@ file = "kubejs/startup_scripts/combat_rules.js"
 hash = "be8ccbffe76cb041df8bd1239dc0bf8097541109c28086728ea4d235ae359a4a"
 
 [[files]]
+file = "kubejs/startup_scripts/cyclic_heart_fix.js"
+hash = "8995120f96e46fb299b9b161735823c6ad2c54870260b9e55520023a29dd5a58"
+
+[[files]]
 file = "kubejs/startup_scripts/gear_rebalance.js"
 hash = "835d3b42bcd9dabe06802b240a09963fe113c100e64ede4f53127d9072452c03"
 
@@ -40194,7 +40258,7 @@ hash = "be16c995a55414420c2024ca8fd75dce7cc541b2f41d6016aafd28b738995b32"
 
 [[files]]
 file = "kubejs/startup_scripts/relic_tiers.js"
-hash = "9aba2ce772a44177786dfad699c22049844f4995a4c8bad5d74bc30d8f42b58f"
+hash = "d77b892dbc11d3731a76fcf3443ec0c2fcccfe5f71c7c5e86412e3a904fa587d"
 
 [[files]]
 file = "kubejs/startup_scripts/spawn_protection.js"
@@ -41724,7 +41788,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "da9a0cb171e448a8344a719cfa09c97ad980de9e213812d8c4e56fcb7ed6f615"
+hash = "8930f1809977c997fd5789b42ca768175034a1e8e60f92531cc2c0ab88e12a8b"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

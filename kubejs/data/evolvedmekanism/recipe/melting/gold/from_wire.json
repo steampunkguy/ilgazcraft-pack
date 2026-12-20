@@ -1,0 +1,11 @@
+{
+  "input": {
+    "tag": "c:wires/gold",
+    "count": 1
+  },
+  "output": {
+    "tag": "c:molten_gold",
+    "amount": 10
+  },
+  "type": "evolvedmekanism:melting"
+}
