@@ -23,6 +23,10 @@ var GR_RULES = [
   ['soulscraft_tarnished_legacy:tree_sentinel_', { 'generic.armor_toughness': 0.84 }, 'T3: 24/12 -> 24/10'],
   ['ars_technica:machinaguard_', { 'generic.armor_toughness': 0.5 }, 'T2 mage armour: toughness 4 -> 2 a piece'],
   ['antarchy:blood_gods_blade', { 'generic.attack_damage': 0.46 }, 'T2-3 chest loot: 25 -> 12 damage'],
+  ['hbm:cobalt_sword', { 'generic.attack_damage': 0.77 }, 'T0-1 in the graph, so not in the melee tier map; raw 13 rode the curve to ~42: 13 -> 10.2 (~20, the T2 band)'],
+  ['hbm:stopsign', { 'generic.attack_damage': 0.625 }, 'T5 tier map: raw 9 placed at ~80; raw 6 places at ~54 (user: 40-60)'],
+  ['hbm:sopsign', { 'generic.attack_damage': 0.625 }, 'same as the stop sign'],
+  ['hbm:chernobylsign', { 'generic.attack_damage': 0.625 }, 'same as the stop sign'],
   // early-weapon leaks (damage audit 2026-12-16): weapons reachable at Tier 0-2 that hit like Tier 3-7
   ['born_in_chaos_v1:darkwarblade', { 'generic.attack_damage': 0.5 }, 'T0 recipe: 20 -> 10'],
   ['born_in_chaos_v1:soulbane', { 'generic.attack_damage': 0.75 }, 'Lord Pumpkinhead drop (T0-1): 12 -> 9'],

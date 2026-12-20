@@ -17,18 +17,33 @@ function wtuHighest(player) {
   return 1
 }
 
+// The grant (2026-12-19, steampunk_guy: "why are world tiers not going up when we tier up"): it used to run
+// "advancement grant <uuid> only ...", which 1.21 refuses ("Only players may be affected by this command, but the
+// provided selector includes entities": a UUID is an entity selector), and runCommandSilent hid that, so nobody on the
+// server got a world tier while the chat still said "unlocked". Now the advancement's own criterion is awarded
+// directly. award() is true only when it newly completes, so the message comes once per tier, also for players whose
+// old flag says "unlocked" but who never got the tier.
+var WTU_RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+var WTU_warned = {}
+
+function wtuGrant(player, server, name) {
+  var holder = server.getAdvancements().get(WTU_RL.parse('apotheosis:progression/' + name))
+  if (holder == null) {
+    if (!WTU_warned[name]) console.warn('world_tier_unlocks: advancement apotheosis:progression/' + name + ' not found')
+    WTU_warned[name] = true
+    return false
+  }
+  return player.getAdvancements().award(holder, 'pack_tier')
+}
+
 function wtuCheck(player, server) {
-  var id
-  try { id = String(player.getStringUuid()) } catch (e) { id = String(player.getStringUUID()) }   // KubeJS renames it
   var top = wtuHighest(player)
   for (var t = 2; t < top; t++) if (!player.stages.has('tier_' + t)) player.stages.add('tier_' + t)
   for (var i = 0; i < WTU_TIERS.length; i++) {
     var name = WTU_TIERS[i][0], tier = WTU_TIERS[i][1]
     if (top < tier) break
-    server.runCommandSilent('advancement grant ' + id + ' only apotheosis:progression/' + name)
-    var flag = 'packtweaks_world_tier_' + name
-    if (player.persistentData.getBoolean(flag)) continue
-    player.persistentData.putBoolean(flag, true)
+    if (!wtuGrant(player, server, name)) continue
+    player.persistentData.putBoolean('packtweaks_world_tier_' + name, true)
     player.tell(Text.gold('World tier ' + name.charAt(0).toUpperCase() + name.substring(1) + ' unlocked. Press Ctrl+T to switch to it, if you want it harder (better loot).'))
   }
 }

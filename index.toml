@@ -830,7 +830,7 @@ hash = "62a170b22f9a05bc3cfed63efc534772288db7e9fe17a5df04e1ea6c0c8f8fac"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
-hash = "f70505841fe02240508b98d0273a6736e7246b1b69e60afcd1e16511e2f8ceee"
+hash = "fac6087c2e03e1dab404d13e28b499d67e4c485e215c55fee511a1c8963360a5"
 
 [[files]]
 file = "config/apotheosis/apothic_enchanting.cfg"
@@ -3378,7 +3378,7 @@ hash = "15fafb7fc5c19f7c59c7a3d56d70091195a10053454b3c7f54271df97b7e16d9"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "5854ac9302a792c538739d8a245b93372f4e5e9523529ffc7dd834aa0239d978"
+hash = "59a88df758ab8a1198691c8b41eaba59f38d5517cb532b181ab9197ce882964b"
 
 [[files]]
 file = "config/cataclysm-client.toml"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "228dbc837e9bebcd97f317f86a4a3f53cb0e98d66bda8dcf69c09616cf66a3ba"
+hash = "2f5dbf8d777c884432740de3064a335a85764968faf67d1ea266d85165decec2"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "d3e08719828c17ffaf5a31795f6f5b16b81181a1274249650661ddf45f066a68"
+hash = "275a31cb639ac0a99b57a078b2e2ab521ad4da2871d35d6243dc54376f64d071"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -9177,6 +9177,10 @@ file = "kubejs/client_scripts/quest_frames.js"
 hash = "550f787df0a5a75cb6dde584fff896de89736673e06f851a5ee47321361bf6f6"
 
 [[files]]
+file = "kubejs/client_scripts/relic_tier_tooltips.js"
+hash = "766603e52e31bfca5ef19458beeff38c612fcd131d715d5864d22757fd5c95f9"
+
+[[files]]
 file = "kubejs/client_scripts/removed_blocks.js"
 hash = "f22a0952e14b38845ca53511ec4d9737021e77d48adceaa56352a60b43ffe9e1"
 
@@ -13870,7 +13874,7 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "kubejs/data/eidolon_repraised/recipe/brazier.json"
-hash = "374b4b927db06654b6749435023d0298d4a95b02c8ad5148e3e34c98a5b9926c"
+hash = "e64f91e92c4bcbd40af04870437f1423197a8b593bf4e0a983ccb77e9f74e3c1"
 
 [[files]]
 file = "kubejs/data/eidolon_repraised/recipe/crucible.json"
@@ -18973,6 +18977,14 @@ file = "kubejs/data/immersivetechnology/recipe/arcfurnace/raw_ore_chromium.json"
 hash = "f271659307ffcbbf039153bafc7fd608e44f222964b11130a8aaf96dc4f05749"
 
 [[files]]
+file = "kubejs/data/immersivetechnology/recipe/boiler_tank/distilled_water.json"
+hash = "c75ca3cda53ba1cf9a631fb999dc3330c6a3af6ce8cf2aafdab94118e1dd49e8"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/recipe/boiler_tank/water.json"
+hash = "609ab73b12f3b151db02f2c80c75effe35cfd512854551edba4674306baf54c9"
+
+[[files]]
 file = "kubejs/data/immersivetechnology/recipe/crafting/hammercrushing_chromium.json"
 hash = "f17d85cb4bd4401fcecdb1781dfeb488040c3450b27c901e9ebf55962ed2aa18"
 
@@ -19013,6 +19025,22 @@ file = "kubejs/data/immersivetechnology/recipe/distiller/water.json"
 hash = "49cd9f7e1fcedabc522f14cb65858197110cf1120037b5ce1123a4add3351ee4"
 
 [[files]]
+file = "kubejs/data/immersivetechnology/recipe/heat_exchanger/distwater_fluegas.json"
+hash = "4fd4bcb038b8715c4ac606a62ea31fe9f56bef12f0f5e00af4a1bf1fa39123b9"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/recipe/heat_exchanger/distwater_moltensalt.json"
+hash = "307d9935b95ae1d238816c92f130b77f7c7d5f1aa5ba7886b754172b023f018f"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/recipe/heat_exchanger/water_fluegas.json"
+hash = "6841c9c9a8539ada9e26cded3a2a546bcbde2a207fa95bdf3b7fc61f27151d41"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/recipe/heat_exchanger/water_moltensalt.json"
+hash = "abe4379daf6a658a0eaf411f962e236a9519db06c5442d7de9df5a54678c4844"
+
+[[files]]
 file = "kubejs/data/immersivetechnology/recipe/smelting/ingot_chromium_from_deepslate_ore.json"
 hash = "a43faedcfdbd0ebb1f0810dffc3be2b8264408904db568955f09a2d9c50b5f76"
 
@@ -19043,6 +19071,22 @@ hash = "9b2aadb38868530233eb4ec1e8cce402ef00b404a15e6aa314b62714baf8966b"
 [[files]]
 file = "kubejs/data/immersivetechnology/recipe/smelting/ingot_chromium_from_raw_from_blasting.json"
 hash = "f27846989f7d859227d7610a99f33b2aa177b838d619edaaf58959dbd0e4a02d"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/recipe/solar_tower/distilled_water.json"
+hash = "8532876023c115e0550d4f8e5dc0518aa3231bb6d48ed9762a3e7f42090e6f98"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/recipe/solar_tower/water.json"
+hash = "b5352a370d3171c2c81e4dd57e7409a49f750b3613656cd6c7d6027b50079cca"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/recipe/stylenox/uranium.json"
+hash = "7969698a9299a18f6ab89fda4212fbcc706754d2e8fd7212b08386002df3504a"
+
+[[files]]
+file = "kubejs/data/immersivetechnology/tags/fluid/steam.json"
+hash = "2c5c4075a59772b302b91d803a74c753afe04ca81ffe6588c13cd1f486326141"
 
 [[files]]
 file = "kubejs/data/industrialforegoing/curios/slots/head.json"
@@ -28471,6 +28515,10 @@ hash = "40fa61e9687426cce7de265e596c7a4e4599f67cdb89fb7af8ddd2b6d676b5bd"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/endrem/evil_eye.json"
 hash = "117cfce4781c43a66899aeb3587af6fb915d170f2bd2f29df5ffb4486e304884"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/haunting/charcoal_to_coal.json"
+hash = "b299d3eb567a18e09e20026b223a0818e777493640ecd381f61dcf413ba8f714"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/mining_reinforcement/level_4_magic.json"
@@ -40118,7 +40166,7 @@ hash = "3fcfe71ce82a9e7a2c6dd81f56034bc8b4c922bfa588d26febd60bf7448931d4"
 
 [[files]]
 file = "kubejs/server_scripts/world_tier_unlocks.js"
-hash = "1eda72235ff3a6376bdd1b882458bdbf7e14f0184b459daa43cac7ec32edfd0f"
+hash = "96c789b7c89198e6c262a87372ca9edfc492d47c29a4afbf4669b8eedc278554"
 
 [[files]]
 file = "kubejs/startup_scripts/apotheosis_guns.js"
@@ -40130,7 +40178,7 @@ hash = "be8ccbffe76cb041df8bd1239dc0bf8097541109c28086728ea4d235ae359a4a"
 
 [[files]]
 file = "kubejs/startup_scripts/gear_rebalance.js"
-hash = "0958c1341fd28b6da5a1dd3c1ea8906bd5c629a56b86ed08eae37c11353b89d4"
+hash = "835d3b42bcd9dabe06802b240a09963fe113c100e64ede4f53127d9072452c03"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -40143,6 +40191,10 @@ hash = "00af8157eccbf55f57efcc03576f37bea90f6290347ed062ad768be33553095d"
 [[files]]
 file = "kubejs/startup_scripts/no_death_depletion.js"
 hash = "be16c995a55414420c2024ca8fd75dce7cc541b2f41d6016aafd28b738995b32"
+
+[[files]]
+file = "kubejs/startup_scripts/relic_tiers.js"
+hash = "9aba2ce772a44177786dfad699c22049844f4995a4c8bad5d74bc30d8f42b58f"
 
 [[files]]
 file = "kubejs/startup_scripts/spawn_protection.js"
@@ -41672,7 +41724,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "ac1dc61314a92fb0d8fe904cca6eb7b29dfd92f1fe154529986b5d7fc06c4001"
+hash = "da9a0cb171e448a8344a719cfa09c97ad980de9e213812d8c4e56fcb7ed6f615"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"
