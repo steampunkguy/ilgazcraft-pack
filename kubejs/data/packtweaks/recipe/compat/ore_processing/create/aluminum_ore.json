@@ -8,7 +8,7 @@
   "processing_time": 400,
   "results": [
     {
-      "id": "immersiveengineering:dust_aluminum"
+      "id": "tfmg:bauxite_powder"
     },
     {
       "chance": 0.75,
@@ -31,7 +31,7 @@
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:tag_empty",
-        "tag": "c:dusts/aluminum"
+        "tag": "c:dusts/bauxite"
       }
     },
     {

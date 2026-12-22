@@ -6,7 +6,7 @@
   },
   "result": {
     "basePredicate": {
-      "tag": "c:dusts/aluminum"
+      "tag": "c:dusts/bauxite"
     },
     "count": 1
   },
@@ -26,7 +26,7 @@
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:tag_empty",
-        "tag": "c:dusts/aluminum"
+        "tag": "c:dusts/bauxite"
       }
     },
     {

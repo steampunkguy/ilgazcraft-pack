@@ -6,7 +6,7 @@
   },
   "output": {
     "count": 2,
-    "id": "immersiveengineering:dust_aluminum"
+    "id": "tfmg:bauxite_powder"
   },
   "neoforge:conditions": [
     {
@@ -24,7 +24,7 @@
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:tag_empty",
-        "tag": "c:dusts/aluminum"
+        "tag": "c:dusts/bauxite"
       }
     },
     {

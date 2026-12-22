@@ -1,5 +1,5 @@
 #List of Regular Expressions to deny recipe unification of
-exceptions = []
+exceptions = [".*materials/(tungsten|uranium)/macerator/raw_metal", ".*compressor/tungsten_tiny_dust_to_ingot"]
 
 		[compat.ars_technica.transmutation_focus]
 			#Whether to double amount of items processed by Cut when a Focus of Transmutation from Ars Technica is equipped.

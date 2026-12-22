@@ -1678,7 +1678,7 @@ hash = "c4d0396bb7394dbd63a9a77fb20889341e375d4090e825bfb3cc2d916d7d82a7"
 
 [[files]]
 file = "config/ars_unification-server.toml"
-hash = "8f55d1a467bea034bbf808d138cf0925dce3bc5d82bbdee9d2c38f7a1a35edf0"
+hash = "9aa0957df0ae47fd390eb1a83d815fc2e48a7a4df8716ee81aaa8c2d814642e0"
 
 [[files]]
 file = "config/ars_zero-common.toml"
@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "2f6207d2ca78eb4cc463ac0246803ed27dc7a785c1c7766cddd33f32ccb8c652"
+hash = "c7dc809c230e32bdce3f40fdecc3e39378b1bb3704d88519d3020e50434bc440"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "6b4b7d9039dbed4e1cfe981cf448a477adeaba2a66fea80c9cf199fae60b6fd4"
+hash = "e698b555063a87fe4493975092838e7bf6d9ca7ccca2c8bdde44a18b67694e5d"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -4574,7 +4574,7 @@ hash = "0ba8118036ac089bbff3162e8a58fddb0534e12f08c49d9e587dcd53480b3a57"
 
 [[files]]
 file = "config/ftbessentials.snbt"
-hash = "1a282c0d02c627cc894a00d6f52e78f776977a3648ab7e2c8c87a95588d22382"
+hash = "8a859f1c11dd6e09dd41503045862d6827820b9382b14696d684e37750965e75"
 
 [[files]]
 file = "config/ftblibrary-client.snbt"
@@ -12625,6 +12625,10 @@ file = "kubejs/data/createmetalwork/recipe/crushing/titanium_dust_from_crushed.j
 hash = "b4a1554f1a3a18a1a2760d90a052b712a27aa53dd86e5fd3cbaf007122fbd8e7"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/crushing/tungsten_dust_from_crushed.json"
+hash = "454f6c9c419b1630fb98004d55fc88e93281cb7f5b64b8f9b8ca8c9d59d02de3"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/crushing/tungsten_dust_from_crushed_from_createmetallurgy.json"
 hash = "0c48a5b558b445f038c2f803ee9f1c9c7195f81d0e164609080cf28ac182621a"
 
@@ -12793,20 +12797,40 @@ file = "kubejs/data/createmetalwork/recipe/mixing/alloying/molten_steel_from_mol
 hash = "702379e3b29c811707d8f0a278e7c046bf142710f0d96e5d4c2bd763c23e167d"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_aluminum_from_crushed_raw.json"
+hash = "390c75e7ac06c892bbb85a06d33bece65e40b4334c8e14218bbc41fd0936019c"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_aluminum_from_crushed_raw_from_createmetallurgy.json"
 hash = "04f3f820f16a8cc82fbb6481648681cfd8e201fdfe3e860abcd3299832757c04"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_aluminum_from_dust.json"
+hash = "a01a0accd15a18dd5b6faca1fda4cab44d376793e3366b2133fb34291d9db342"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_aluminum_from_dust_from_createmetallurgy.json"
 hash = "42ebd2c28a20236bd8e694ac41c90a75b133f9426c8e3c72fab4b10470567951"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_aluminum_from_raw.json"
+hash = "7c6b3496f7ccb951644551864176397fb1b172057f932e825a630f3f8320e1fe"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_aluminum_from_raw_from_createmetallurgy.json"
 hash = "195bf5f48b5f3aff7b1856c997bc2c6b87c823dcfbff7f2075535bac484a448c"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_lithium_from_crushed_raw.json"
+hash = "17065fc037a98fd48c913322f4b0d63a50b35df40a574ddbd7aeffbad0cbda3c"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_lithium_from_crushed_raw_from_createmetallurgy.json"
 hash = "0c50b0b6687331244d9fbf0a1210c59cac0d1e8589941db6ee690c152a3b3f27"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_lithium_from_raw.json"
+hash = "31436a8fd9911f75ffca8de67128fa8755a07b66db671e555f04791dc4b02843"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_lithium_from_raw_from_createmetallurgy.json"
@@ -12837,12 +12861,24 @@ file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_titanium_from_r
 hash = "8f951ec44dd37a69031ff08ca52b3df293fa01c02227565e77e91f6fc540e9ef"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_tungsten_from_crushed_raw.json"
+hash = "489bc649303770eb73b2752915b86a8bad62da41bdfa3bf2ca88f14b701bcac3"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_tungsten_from_crushed_raw_from_createmetallurgy.json"
 hash = "2665ecc846ae447cfc96751b5616f10f41e74a1c854ccd850457828e8303599f"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_tungsten_from_dust.json"
+hash = "210deb0f96ebc2d32c2f3af923652c8e9415e76f8372a72c76e2c5e58d8ca174"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_tungsten_from_dust_from_createmetallurgy.json"
 hash = "70419a997e838d6a60ff8b59b507c656ef63f43c193c3f12f0375230f557e27e"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_tungsten_from_raw.json"
+hash = "33aa69b5ea86737d997d05ee793e0240b732db23b94ad0b0a467ed0766c355cd"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/mixing/melting/molten_tungsten_from_raw_from_createmetallurgy.json"
@@ -12921,16 +12957,32 @@ file = "kubejs/data/createmetalwork/recipe/splashing/uranium_dust_from_dirty_fro
 hash = "2e57d6f491e7fdb165bbc873e8c0394428aad4467944dd7ad9f5e88982ab8ad5"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/aluminum.json"
+hash = "a1393d48ea035bfc19efebf3982fb8e887a008d510b64c72c8226d8f160dcc5a"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/aluminum_from_createmetallurgy.json"
 hash = "5af4811ea6ff7017c253d798c4a17d0d35882e807bf59ff284e5cd37e411e948"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/aluminum_from_raw.json"
+hash = "26655a237843716119a7f09f6f3bece70ca8bba785ba91ad2f4bcf6b39563fe3"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/aluminum_from_raw_from_createmetallurgy.json"
 hash = "0fe8d258115e2a563585583f6449380195e2e0e492592124a08828be609ee123"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/lithium.json"
+hash = "7333b134f9062c9a1c737441f4feb4736631bca637e86a86007483a166f5b3b4"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/lithium_from_createmetallurgy.json"
 hash = "a13e0f0f840d45fdc653c5e952a7c8121202650a45d4cc1d68a4d5a135f7db7a"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/lithium_from_raw.json"
+hash = "4537119737aba8ded10a14add8119269395f5954e6274d9a47d1cc0770be43ba"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/lithium_from_raw_from_createmetallurgy.json"
@@ -12953,8 +13005,16 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/titanium_from_raw.js
 hash = "bcf6d1ddf879ef7363dad2ce98ce3fdf5afeb6fdb9e7adcc1e59905ff91e3870"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/tungsten.json"
+hash = "e65fae333ae47a6e97404d23515b5592a96213f91f5a9255246a053475951ac4"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/tungsten_from_createmetallurgy.json"
 hash = "d566689a1bb21d9f57da3e7c66e52973d8686f2175de1642f5d8be35151654d8"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/tungsten_from_raw.json"
+hash = "dd59b39c95209e31a18a503de23ad1d58abb3e6ebf2c568ae55ae07a33de2b5a"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/tungsten_from_raw_from_createmetallurgy.json"
@@ -12969,28 +13029,56 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/arc_furnace/uranium_from_raw.jso
 hash = "b24f43fbd4e6df08ce7704adfccb48283ffdf6ce821d7b9135a4aea4e2daa084"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/electrolysis/aluminum.json"
+hash = "ffb030d859c6261f21910ae86374074f1ae748e8924bfc25852f90c0913f1c01"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/electrolysis/aluminum_from_createmetallurgy.json"
 hash = "dd33a776e80cf496e6323f1824e67abb2a230c74a66e62d7c311bacf5ef52495"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/electrolysis/lithium.json"
+hash = "0a9f03364082f3c1da04a9d5d68b3fe73eca2a219469ca56b541c5a08669464e"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/electrolysis/lithium_from_createmetallurgy.json"
 hash = "8fed3b9f08253c17dbfc2359f0531130d131c38249f78803d6acc52412296c43"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/aluminum.json"
+hash = "7a1f60bf1cac7212e57dddc2e127288a1ec7fdc4aec8526b8b5440db3c98e975"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/aluminum_from_createmetallurgy.json"
 hash = "438988131af8ab1fc95855e11dfcd445a13f89e2b7d90f359be926de0d342f6e"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/aluminum_from_dust.json"
+hash = "72aeb3d79096d25723360a6adc61f3222c5ddfb65670148db4a867cddcf40f03"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/aluminum_from_dust_from_createmetallurgy.json"
 hash = "454790e8b99e7ad6975c79e294188bcbf42a5be80a5b61d11f22b11f619072e6"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/aluminum_from_raw.json"
+hash = "391fe00360e768c2e900647dfd2c56c3cb994a34914760ee5f8f130c80a50e94"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/aluminum_from_raw_from_createmetallurgy.json"
 hash = "6947ec734e02dfc84ea98351de54621c57e493ec9ffcbbb2ee54d03ff4d1427c"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/lithium.json"
+hash = "b235ba277c5518d74de1b590e80823c5bf1f321d2fc247365590b117ee02aa77"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/lithium_from_createmetallurgy.json"
 hash = "f164632f5a216109622188a57ca37e8305bb2c3a0e9597e3a8a43827e3f9067c"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/lithium_from_raw.json"
+hash = "21cbfb2bb123941104c660c6c01670775b8ccd9719f386545046a32407b23230"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/lithium_from_raw_from_createmetallurgy.json"
@@ -13021,12 +13109,24 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/titanium_fro
 hash = "b3e8f2c88a86075cdbf1f58cace570edf82fa25e29a7a0a2179ac1731b4dbdbc"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/tungsten.json"
+hash = "3f0b1f0982b0ec8fff8a6afe0874832cba985e4ab60edd1bcf072eacee3228a5"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/tungsten_from_createmetallurgy.json"
 hash = "3d88a79a034c7674d79cfd3dc3431e5ad1ca7642d27ea6a7579308326773525f"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/tungsten_from_dust.json"
+hash = "5cc6c75aec594c952bb4bda8933794047b7695249c8a8fe013dd4811c95c7d0c"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/tungsten_from_dust_from_createmetallurgy.json"
 hash = "2fb98cd981164675f98f62176369b379dc956b4ec6e32feaf8ea7668a388e6c7"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/tungsten_from_raw.json"
+hash = "1e325c5dc8b7cdb4963c4ad397c9a8035c607d09363e1b0a8874d97dec7694ad"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/tungsten_from_raw_from_createmetallurgy.json"
@@ -13045,8 +13145,16 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/industrial_blasting/uranium_from
 hash = "bd3be66eefcd2951f47e68ac8074e20a97275fda5f94a12dd64a68206f828c27"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/leaching/aluminum.json"
+hash = "7fc50845f5fb5c59dca95a109e2a020664b8eb278f37eb5c46e06bd8cc4d056f"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/leaching/aluminum_from_createmetallurgy.json"
 hash = "e0c701dce59775d74e757091c266acb812717a5ab0f375a922b0afeca4efbed1"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/leaching/lithium.json"
+hash = "49a686afb452ed1f182d18c07b49caca4fa4247a1bdd739631c7bf9560c8eb07"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/leaching/lithium_from_createmetallurgy.json"
@@ -13059,6 +13167,10 @@ hash = "b9c4985f81194444820e5d14344c11f89d21f37ae0d30388f527e7204071c6c9"
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/leaching/titanium.json"
 hash = "297141737510c18e71af98f498b70c8543fb03d61350d8156b8cb75b4f7e3e30"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/leaching/tungsten.json"
+hash = "5dfae21f2c25d1afdd69948ec20d3cd3fb63a74195742503b7b6c82f550e8681"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/leaching/tungsten_from_createmetallurgy.json"
@@ -13129,6 +13241,10 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_alloying/steel/molten_steel_
 hash = "aae8969b73e9b93c85ffa6df8291e82ceb6213895fc30cc431fe3cf65deb39f7"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/cast_iron/aluminum.json"
+hash = "c1dc937640f7f75a6c454cd830a2336e3d1db569f58be620eb03eebc2a378490"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/cast_iron/aluminum_from_createmetallurgy.json"
 hash = "8e7582c3310ff6da4c6806900fff38be6e740fd956ca74e1736744639c7463bd"
 
@@ -13141,12 +13257,20 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/cast_iron/titanium.
 hash = "bade6d41566cdf247585b5dec7ab6e1651933627da500aa97666ba46e307a05c"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/cast_iron/tungsten.json"
+hash = "c8d748e6114df50696c635d58ad256960f7d761124a75faa773c46e62f1bdbbf"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/cast_iron/tungsten_from_createmetallurgy.json"
 hash = "bdcf2d85131c5cb5d5c123569ab18f3d9647d8f2c6e19885dd643d2da7d1eeeb"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/cast_iron/uranium.json"
 hash = "897d37db42e3f4e65490d69709cbcb8696626e53193db5072f9c8d9609a05bda"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/fireproof/aluminum.json"
+hash = "a41a0b53770e4c083b58d4b79592c5ecc1f67a8697b6967be406fcd31d3dd4ea"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/fireproof/aluminum_from_createmetallurgy.json"
@@ -13161,12 +13285,20 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/fireproof/titanium.
 hash = "a8190eaae259c6adb7e7bc218c6ca7e539d8b1c5cf212e7239f8cc6002898686"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/fireproof/tungsten.json"
+hash = "0b06bbfea38e4346ea3f10b7c8b5e7fd605cf9f59a0c1ad4e54a116417f5bcac"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/fireproof/tungsten_from_createmetallurgy.json"
 hash = "074f67a4a2c8edc51a87e34e674040bcfe87ec8fd90b7ee9c4cdcc92b157cf92"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/fireproof/uranium.json"
 hash = "a8007599603094f99977cdbfe23d5378631c18f1717eb457c3b31869dd49d22c"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/steel/aluminum.json"
+hash = "25aef80422dff168a19c1f2c58602af12e62bb50a210b635f1427216f1aa0e9e"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/steel/aluminum_from_createmetallurgy.json"
@@ -13181,6 +13313,10 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/steel/titanium.json
 hash = "c83ec8ca74f13df50af1e00aad415d51aeac2996b16fd27d89864a3d576230a0"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/steel/tungsten.json"
+hash = "a1d59d4f25969905887b712aa96cab9f0ad4e37f04193d75bffd2a5b1c89ef81"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/steel/tungsten_from_createmetallurgy.json"
 hash = "8b38b1666bb5d29c952a3b84afe7285de5aa9445cb278086eb9160896a3a6a20"
 
@@ -13189,8 +13325,16 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting/steel/uranium.json"
 hash = "de2007907ab4981c99a818a05da60d8b73665bbf4a9f8154aad309a4a09a4a1f"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/aluminum.json"
+hash = "c7d567518f4e31aeb088864d1d0c97945da070fd8f9c06ad503c9675a47a62b7"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/aluminum_from_createmetallurgy.json"
 hash = "d3d6167dbbf85d31450a1e116ca94b736c8cf15956e5eb6e069ad52712c16f50"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/lithium.json"
+hash = "b236c5135040f7e34a1df623431f902174a943d45f0e28ab40f31bf9a765e059"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/lithium_from_createmetallurgy.json"
@@ -13205,6 +13349,10 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/tit
 hash = "21596023d761383e5f5316a97903f2625ec1ae13032bad6d79424a5fce0b22f9"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/tungsten.json"
+hash = "2f664cf8062474f5b096ab985e60dff18edf4bc3428ce034e6e35ddda5b5219d"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/tungsten_from_createmetallurgy.json"
 hash = "8236394ffca65ffa2a101c9a39f02b0c0aa2c798ca182f558dfce645358d6041"
 
@@ -13213,8 +13361,16 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/cast_iron/ura
 hash = "7cd7708e22e499b305ca09bf647fe5042dbd9ab63381291c6c11baec8601e4df"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/aluminum.json"
+hash = "f115cf61a3e1b8138f3a58f144420368f7d1fa1bda853d2ec6b48e3eb071a2ed"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/aluminum_from_createmetallurgy.json"
 hash = "5fbf63f981ccc29159f8d53d52abca4e24ed1f0d7c71714fdb4a7196b824e4c0"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/lithium.json"
+hash = "a32e8ea8e3f6c27df98e95d7a79653290b30522d0ce440822acfb5e60eeefbca"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/lithium_from_createmetallurgy.json"
@@ -13229,6 +13385,10 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/tit
 hash = "e047a3cc53ea59b099f02f590b9dd585019fadd42b6ece91c2d85b1ce572df39"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/tungsten.json"
+hash = "0d2a1df941108bd1417942865ced2446d3b429a36b8a93347ca14b5b0e99261c"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/tungsten_from_createmetallurgy.json"
 hash = "34d6cc4860fc7d855242b6ec0118bddd720b095a6c3b8441985f5d07b2a346e7"
 
@@ -13237,8 +13397,16 @@ file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/fireproof/ura
 hash = "4f9390cf617b33230c52c898aaed2ec145a3f3528d7dee7a17b81941056a2e4f"
 
 [[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/steel/aluminum.json"
+hash = "a21950d511dcece2309cc3f0c68725d4f38c708366bee7e52ce45ad85c154e8e"
+
+[[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/steel/aluminum_from_createmetallurgy.json"
 hash = "dc67aeee470dcb8a50b99a5d6688b3939ec3992ebe0cd4cad8abddf53f3b0242"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/steel/lithium.json"
+hash = "08d6ead6f00a4b3dc6627f6187a786bb39f2b334a1dd6fe210bee5b7ad845fba"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/steel/lithium_from_createmetallurgy.json"
@@ -13251,6 +13419,10 @@ hash = "5e5a6b6887168ecb689de44b3a95a81d12ae787b94f72720636a8eb82a32c812"
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/steel/titanium.json"
 hash = "8828245d665f3c8cb6b748879d644527429acecc7fe3744399823b5c1bf794f2"
+
+[[files]]
+file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/steel/tungsten.json"
+hash = "07249fdd620f75daabb8d93cd6f0e278f52c3d379a9e6e38549286818ba5d9ad"
 
 [[files]]
 file = "kubejs/data/createmetalwork/recipe/tfmg/vat_smelting_dirty/steel/tungsten_from_createmetallurgy.json"
@@ -23105,6 +23277,38 @@ file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
 hash = "2b8f80c58439f592a9ed1cdf6d3ea372eb7b7382724fcee767b3d949cf3ed41f"
 
 [[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/corrupted_lithium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/corrupted_platinum.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/corrupted_titanium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/corrupted_uranium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/dust_lithium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/dust_platinum.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/dust_titanium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/alchemytable/dust_uranium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
 file = "kubejs/data/neovitae/recipe/alchemytable/plantoil_from_wheat.json"
 hash = "8ef60efd033d4c2b49dbc8303e45d4ec02b26fde719fa35b8ed4211344176a53"
 
@@ -23121,8 +23325,72 @@ file = "kubejs/data/neovitae/recipe/ara_vitae/tabula_animata.json"
 hash = "11e6ecdb3a21f6301440eea53c012a669803f7bd3dbe1de2791781106945e5e8"
 
 [[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/dusts_from_gravel_lithium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/dusts_from_gravel_platinum.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/dusts_from_gravel_titanium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/dusts_from_gravel_uranium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_ore_lithium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_ore_platinum.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_ore_titanium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_ore_uranium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_raw_lithium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_raw_platinum.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_raw_titanium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/fragments_from_raw_uranium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
 file = "kubejs/data/neovitae/recipe/athanor/cutting_fluids/netherrack_to_sulfur.json"
 hash = "296c7741ed1e5e3cbeaafe70d4d0ce9b64db2198ba112604a33ba48759a14b4a"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/resonator/gravels_lithium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/resonator/gravels_platinum.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/resonator/gravels_titanium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/athanor/resonator/gravels_uranium.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
 
 [[files]]
 file = "kubejs/data/neovitae/recipe/flask/suspended_to_flight.json"
@@ -23131,6 +23399,30 @@ hash = "ec9633371370eaa7b7ecd5433e4d8d5318b939ab2e56177d6a893de922471824"
 [[files]]
 file = "kubejs/data/neovitae/recipe/hellfire_forge/spiritus_gem_lesser.json"
 hash = "43c93e815db1589ad90df32090098c06854ec62ee5636cf0e49de359923767a7"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/materials/blasting_platinum_dust.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/materials/blasting_titanium_dust.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/materials/blasting_uranium_dust.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/materials/smelting_platinum_dust.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/materials/smelting_titanium_dust.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
+
+[[files]]
+file = "kubejs/data/neovitae/recipe/materials/smelting_uranium_dust.json"
+hash = "f4b419a3263a0a9b2bc2c5ec2816d1585955a9b723a44f0f11196d35ad39b26e"
 
 [[files]]
 file = "kubejs/data/neovitae/recipe/ritual_stone_master.json"
@@ -24217,6 +24509,10 @@ file = "kubejs/data/oritech/recipe/centrifuge/compat/clump/crushed_uranium.json"
 hash = "4af904a0ff1f247ecb92faec75333de581b47a81cbe3f85fbf91eb6901df98df"
 
 [[files]]
+file = "kubejs/data/oritech/recipe/centrifuge/compat/mekanism/clump/osmium.json"
+hash = "caa7546526f446da70d901766b03292151193fc67e68730c3aa4009959d497f3"
+
+[[files]]
 file = "kubejs/data/oritech/recipe/centrifuge/fluid/clump/copper.json"
 hash = "aa7fa2646acfe7d15c0a3232a78f18e32caae64795dbf7baeb815838e0b8d8d1"
 
@@ -24413,8 +24709,16 @@ file = "kubejs/data/oritech/recipe/foundry/alloy/gem/platinum.json"
 hash = "a4ec7966a670e596651ca398fe7abeee5b4800f1e26565a7f905ebfa960859b4"
 
 [[files]]
+file = "kubejs/data/oritech/recipe/grinder/compat/immersiveengineering/raw/aluminum.json"
+hash = "5a717af6eea7c7ff397f90a38e93ff7b7cc830b68b2a2640685d3c46dce61b8a"
+
+[[files]]
 file = "kubejs/data/oritech/recipe/grinder/compat/ironsspellbooks/rawmithril.json"
 hash = "bf7ffb95e74b2486fc19f2e0b1611924618037d69c0ac91264e12937baceb5d6"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/grinder/compat/mekanism/raw/osmium.json"
+hash = "ce98ae104cad8309baecfec0f3dd7760b746db038d9761a7dc7f744e9bd28a1c"
 
 [[files]]
 file = "kubejs/data/oritech/recipe/grinder/raw/nickel.json"
@@ -24477,6 +24781,10 @@ file = "kubejs/data/oritech/recipe/platinum_nugget_from_smelting_small_platinum_
 hash = "7aa54f03b6c652b6c33266e3a9fc5d167024fa5f411cbe478bcaf9fc69abb294"
 
 [[files]]
+file = "kubejs/data/oritech/recipe/pulverizer/compat/immersiveengineering/raw/aluminum.json"
+hash = "8e7fc9b2e1bad08f0a8ae0ac4fc74fdc4db07e6eb66910cd3f08ed52813f515b"
+
+[[files]]
 file = "kubejs/data/oritech/recipe/pulverizer/compat/ironsspellbooks/rawmithril.json"
 hash = "252e5ebdabc8a2ed7304356e984d59d30b0b6dcc13a2ee8ba2e4baf1781b8a44"
 
@@ -24487,6 +24795,10 @@ hash = "72dc5821cb11293e77f5c8e494abe01460b705a91e9fc0d8f0938026c3c4f613"
 [[files]]
 file = "kubejs/data/oritech/recipe/pulverizer/uranium.json"
 hash = "c1f0c04720d00cddcc09c08d7f367b7b736b086e017436e4ff7a2f86e4cda543"
+
+[[files]]
+file = "kubejs/data/oritech/recipe/refinery/compat/immersiveengineering/rawsheol/aluminum.json"
+hash = "808d052aed0de161c626131086dd38ab7842d5a336a536f8f5a8c5043e034a73"
 
 [[files]]
 file = "kubejs/data/oritech/recipe/refinery/rawsheol/platinum.json"
@@ -28046,11 +28358,11 @@ hash = "b1114f831440c296a6d0f5df9229245b52ce7b7c1e3bc71436211774d95acd8d"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/aluminum_ore.json"
-hash = "42164480812196aceecf9c3c793904af9a59f7a77912dff395563cf478338baa"
+hash = "2d34ead95a4abe4ab0cdcbc6845d81e968b20b3d3035fa284fea0bcf8ebc65e7"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/aluminum_raw.json"
-hash = "6c3fceb75dcde869a55e467c3ce5be89fdf3373db71df483c733a90ef9e370f1"
+hash = "657c8194595e5ae6c1536a09457348773d7c9e797234da5f94f17d72695c3d14"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/boron_ore.json"
@@ -28061,28 +28373,12 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/boron_raw.jso
 hash = "12dd0a1ad0479714b2e52a0906be5c87aa05b7a96f9ab9ca578378fe131786af"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/chromium_ore.json"
-hash = "ba6108466f4fc11bd04261474c3f85bae1ec1066db8556a196dcc5ecd28243ff"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/chromium_raw.json"
-hash = "41f9665b55923022ad3a5a680d07f093a66297643bf25754e9dce698ccc99ee2"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/iesnium_ore.json"
 hash = "3b3ad24dab82aea51fa5610230636caeca51f27eb32a5bdc7d0189eca18b45e2"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/iesnium_raw.json"
 hash = "60b8f7b47c6d86121918d54a508addd34292e13eab552dcbb91ed7c1c2a3adb4"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/platinum_ore.json"
-hash = "1fc66e59b5225034fb0253d55dd5160fe3dfa08698760bfd41b7451fd6cf5d38"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/platinum_raw.json"
-hash = "2306785b00d5fa4a42d2a8ab2aba65b6d2004a22fe54c52b0f580a9886d1313c"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/thorium_ore.json"
@@ -28093,32 +28389,8 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/thorium_raw.j
 hash = "a412514ac0263c28ea0ffe5688a5779ea5e7a054595ed9e2064c5db0cb9128bd"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/titanium_ore.json"
-hash = "48a12be8cd274b29bba8d0dd2545368727fcf4e089093837e5ff439438e28d7e"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/titanium_raw.json"
-hash = "ca49b592bbbf5ed9241750d92af91a3b9295322af3c5835d6327f137a7e0c2e0"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/tungsten_ore.json"
-hash = "90fcc6168982451684c30c5fd3d5cd54b3a4e5455f1f7725e4f9378565bc5df7"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/tungsten_raw.json"
-hash = "ae9a75249cffe241be5fafa4bdbfe59cb4d25f0d3093b0968b12ed0f379c4156"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/uranium_ore.json"
-hash = "62b841c02e2ff81ef1380b4cdc3d4df1dcdd052a61ea1e7856a4f48396152abf"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/create/uranium_raw.json"
-hash = "9fdb3cc39827123b1283b1f8f664f36673cf12a049d77c5e7ac25f8fc6b3372c"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/aluminum_raw.json"
-hash = "ef54fccb756bd9872d4ba62e67cffc705aaf0f50ee95d3f2f08e6c0c620e3ac7"
+hash = "2efc9480be592d9d369f8ec56a51d443a1687679bc9bb83c13469a988f2e5cb9"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/boron_ore.json"
@@ -28133,10 +28405,6 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/chromium_ore
 hash = "fac6cb3694aff8c5f63b187a76a8334eceb459c277395f48016d07baf270cf71"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/chromium_raw.json"
-hash = "a25593ee3e3c8849cd9639ed62b889271eab944ada94e71bed207c923dff1576"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/iesnium_ore.json"
 hash = "b6ccefb7d1f7825d013575f6ceb88bae51324f51c1fdc8dd6381a3d7c19d9cb4"
 
@@ -28147,10 +28415,6 @@ hash = "41c47be01504fb9336e5bbd08d1b00c4480e03900cda0461444b60af8295ba25"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/platinum_ore.json"
 hash = "eddb4d015762dd96acf36786e121a600655f6d27f6fc9d4eaf93aa8175f9edac"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/platinum_raw.json"
-hash = "cafd3387e18b9cf83fa19c242f76ccdd9f757c5076ea4331830ab71292f6e111"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/thorium_ore.json"
@@ -28165,28 +28429,16 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/titanium_ore
 hash = "f84fdb7747704c6adf843ff69f2ee78634a0e3a9b25a82640394329273261f3a"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/titanium_raw.json"
-hash = "833f3fc89ee71c3a22e8b66302b14311dabe511acdef901b0a77443ad2c2b556"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/tungsten_ore.json"
 hash = "dd3b0e1a2b1c482d67da77786e9494302faac0dd95c38da56072b15de65ae62c"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/tungsten_raw.json"
-hash = "b10e1f4802afff321f147bf250e2c97e68839b9a7966287aae91c1a7fc5ed8f2"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/enderio/uranium_raw.json"
-hash = "22a0ff94a6b8e9d87e071e786a9df762af43f8f63c91b5c9e795a2f8106cbb36"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/aluminum_ore.json"
-hash = "df160342927be3e9bdc63f3980cc3c2ccebf91f7533163f1dbefea1717355b7f"
+hash = "582c2750ca59b236c0656cb1a05e1ea3192093395f32132b8c888aa899d327a2"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/aluminum_raw.json"
-hash = "b1d17f4b0103ba01b5049aafdf8f57f31cc9d6c0efccf2cd52935e11f8a41941"
+hash = "ed5c2b22f8850214c53e3de4caf1d61b5765986b048dc913cc94640290785a62"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/boron_ore.json"
@@ -28197,28 +28449,12 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering
 hash = "fe6ba585354ed332c7c2fec3f287d06201fe96deeeac0b08fd5f7a819472f2d8"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/chromium_ore.json"
-hash = "4481fd2df852defeeef5725936ef7032998404927865fe4f40d51209e050ade4"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/chromium_raw.json"
-hash = "897a32f96ca30b73abf7e0266d5eab95ad6ab3a4609e38fff4e69a7d5231233b"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/iesnium_ore.json"
 hash = "8dcaafdaf89b578bd47822a0e5f58f1d6c7f8b43cb78890f89a69a7b33aaae92"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/iesnium_raw.json"
 hash = "b593d32e900bbb71e3bb4c274b9172620fe44a39da2fcabc458437b04ab2f247"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/platinum_ore.json"
-hash = "68d1de886450fb1b36d834070d55b8d5494bd3f07fb62492f524c120d9d797dc"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/platinum_raw.json"
-hash = "9de7b23eb561bd1bc6640329771a6570e58fd10e4a808723b9a6d22b99795a15"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/thorium_ore.json"
@@ -28229,36 +28465,12 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering
 hash = "fca3602d2b70b4c388e5c8d5d3a8392e998c10c2c65dd189a4e9f7258398cf36"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/titanium_ore.json"
-hash = "c5ab016be0cc3aa8f1f287736476acad6a6900eace5f862d993a2011467d8e37"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/titanium_raw.json"
-hash = "5f18259aab17cacc6fadfa73af02bab809fb46ec403740fb413c0cc0388504d0"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/tungsten_ore.json"
-hash = "5fed13dc163046f8deb0e6aaedf0ecbcc06cf4f157946a0b51b09675878b5087"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/tungsten_raw.json"
-hash = "7811cd350646cd272d00ce5ee4bfee322800b32ee85dff4307269e77b5d7fe26"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/uranium_ore.json"
-hash = "a9b0da07b40d845df4659403060d118bfa5364c104c93dc6bab6acbf7801d6b1"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/immersiveengineering/uranium_raw.json"
-hash = "bf7fee0e7fd454cb5dc043f8a4af3bb93fd7139059688ad311fffcf4c85978f4"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/aluminum_ore.json"
-hash = "7957f6651650dff800ed626d73b78f15e6259440a18b0ff57b08427b8cdd166e"
+hash = "2701650e3333618b4b7c2462da51a9877f18df9cb66da45978d7af681fe673c6"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/aluminum_raw.json"
-hash = "256bf40a24ff1b56bbf6432b6baeb9eb19c4f186f9164f25a66e2a183777027f"
+hash = "099fc688d9aca731328b577e36fd91b409278c23201f3a59ba6b046529f48d4c"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/boron_ore.json"
@@ -28269,14 +28481,6 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/boron_raw.j
 hash = "02f7d66faa08e4d23b7a4b544042dd5269d57073dbc4a85641d7dd0c2f7c4ad8"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/chromium_ore.json"
-hash = "e32f5cde46616baa8bcbb7573210002bfece257d3b832ae21182894502cf747d"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/chromium_raw.json"
-hash = "941a6899c7518693141fea16be12b003dc0a49afd376448077d76291bfd47644"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/iesnium_ore.json"
 hash = "94405a378fe806ea9634e1856fcb7a7125d1535c393a1c7c928d149f82057f55"
 
@@ -28285,36 +28489,12 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/iesnium_raw
 hash = "91bff8415f31045a9324abdf4afa1e0d89e02ef2ce5c92bc0487565c38ba4198"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/platinum_ore.json"
-hash = "a2cd5972dff59cfd02539c81a11d993735a9a158c3bdeba14930472bca99a2c2"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/platinum_raw.json"
-hash = "ccad421e862d6e6a93feab09e65033c1ac87dea83a2157189f15a4cfd71fc67f"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/thorium_ore.json"
 hash = "e540b2e4c1de2f4c3d452653e9bc9bd1e60bcab15c58106fb95c208ed7de6f41"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/thorium_raw.json"
 hash = "f5c0adc8ab0144460bc834b07f8f5f9a0808ea2883e1bf7b941ab5b97ea048c9"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/titanium_ore.json"
-hash = "e020aae4ed651f5813c31bceaf1ff11d8961528a3a849597929a80944ec85d4f"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/titanium_raw.json"
-hash = "b39c08386e255f0f8beb2c0e3e67f3a738b362dd73a9aba4fcf50c908925c282"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/tungsten_ore.json"
-hash = "f40b5724e97bd07615ceca11ca7478433aaf401508700d22633f5b22faed5392"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/mekanism/tungsten_raw.json"
-hash = "1937df9948052f120aaec6c0b37621650df1ad9b9f9802b2d84b09fd157cd1bb"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrialization/boron_ore.json"
@@ -28329,20 +28509,12 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrializa
 hash = "973b5418671d2e3463bd25057986ead24247206ae359a184665ea61394d7278e"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrialization/chromium_raw.json"
-hash = "04a6914cea3ed71c9db290d881390efee1445e1174f71e103803c9b3dc3e7307"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrialization/iesnium_ore.json"
 hash = "63343037719361a0b8f8fe3ef90870492f26417cada86eb8c6a46f1d0e0583a3"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrialization/iesnium_raw.json"
 hash = "1a19a2eb00f3e1b476008a48a0670a274ea8ec032f7564eb5a2e68bd29fe02c0"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrialization/platinum_raw.json"
-hash = "02db26adb4582f3822d4f6501bfc19e756ceb80fb3db7c4196ced039757d52f5"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrialization/thorium_ore.json"
@@ -28353,16 +28525,12 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrializa
 hash = "f017ece8bbc71ad9074f2d63e2617d7801d24d27ddd3855acdc1c39c95814e47"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/modern_industrialization/titanium_raw.json"
-hash = "b40b03f135f9a25b2f15b915ad4b90c396080ca47cb151fdd317aec1be7e8951"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/aluminum_ore.json"
-hash = "64be71e2f8ebbd3cc3abdfc7c0889256ca9842f16ec360fde631cc0fbe0f0460"
+hash = "58467bc667a1819e41771c3dd781e35a31bd4129cbc857cbd81a18894fe78f54"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/aluminum_raw.json"
-hash = "f4c46ea5c4e74fe9f02d0a0ced16929256846f1a815ebc456d5ae47c06321614"
+hash = "fc50d620049a14c56ab1f97c925a1bcde87f25c06279507c4073d953fc7587a9"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/boron_ore.json"
@@ -28373,22 +28541,6 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/boron_raw.
 hash = "686a682c2782c5a3b27bd23203053e13fbd4d60308bc900304cbe6d880383ebd"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/chromium_ore.json"
-hash = "ac5ab6df316fae8bd7d5efde2b8577c79dd6a5fbc174f61fa1d6530e1fe6c14c"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/chromium_raw.json"
-hash = "92758060b8d0fceaf0619f93a3e7f97c937834f5293f42ff88f1218b4ceefb25"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/platinum_ore.json"
-hash = "b7fe3a0a28f59cfcd8d3f2672a571411ce055f3c4f2cd0a37bdb190ec206388e"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/platinum_raw.json"
-hash = "b6d63a6d5fe233998056a9c5d64a88d4aadcb4093249607c924e26ed60e0dcdf"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/thorium_ore.json"
 hash = "0dbac744fcdf54d24be680ac80529e30fb7021fcfe1402335f520b411339c52a"
 
@@ -28397,36 +28549,12 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/thorium_ra
 hash = "8f5ecf80d0bb90ee2428034ea4de40df5bba9033774bc70b66cb0995c4033e52"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/titanium_ore.json"
-hash = "398a5d025fde27b607e84ff213c283d87b1732b2924b36e3e0ac9f3faebf571e"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/titanium_raw.json"
-hash = "32a0bcebf48193e3f56a9a87ace64b52978e4f21fbdd3c2c85b2721e3ea37356"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/tungsten_ore.json"
-hash = "1edf162db9ec67c44bfb6b7b5fe0a4d80a1e9d991eaf4d6923b6cd25c0236afb"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/tungsten_raw.json"
-hash = "36640a3f48053d0a972fba21ff0aadbc3e625f2f218e9feba53230cd6ee0a1c0"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/uranium_ore.json"
-hash = "5991c90df9534c44fd5f1a8f06c015604b72f4c67ab82695e14e7c6b714e98cf"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/occultism/uranium_raw.json"
-hash = "061e20f5a85479b1fb6f21b1679833c0cbda9653ce8f9a2a63924609b6da6ba7"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/aluminum_ore.json"
-hash = "3c8ffcbe93cc6827c40b8ce7e7e1ac49d13c4235779f83608b5bde8582de9d27"
+hash = "ac0bfd868d7a604e2c8b389999350f86e43a5e5c6c88864f4c2791be04a6d3ee"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/aluminum_raw.json"
-hash = "7beb8feb141bcb2c70b73021d55d3a90750e718ba00bfc5143555efc39ea7edb"
+hash = "1caa9cd95435953c31f8a8d3129737961981ef962719914db42e64cf62a90543"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/boron_ore.json"
@@ -28439,10 +28567,6 @@ hash = "8769dbcf6707cd563f775f567f87419672d538a4f88859daa7b109fb1627df01"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/chromium_ore.json"
 hash = "68ec833075eb881cecb0a2df12c4767d43c5cbaacc57157dfce2d4637a6c37b0"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/chromium_raw.json"
-hash = "26a56ecf93a2f4e69cc2af0b5800f67480b2e65711f63eeab40eca0aa017ca0a"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/iesnium_ore.json"
@@ -28467,10 +28591,6 @@ hash = "2425f118e7801d73f624436d0f0443be00bb17b4addcad7b688239751b90be34"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/osmium_raw.json"
 hash = "c148326c09715ffbb823e75c739a14677623fa798029c0ba368d0d1bfbf13bdd"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/platinum_raw.json"
-hash = "241f9c9e497df05c900ed16ff2b99ca243a43da080a009458aa157728d175866"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/silver_ore.json"
@@ -28501,20 +28621,8 @@ file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/titanium_ore
 hash = "61d93d621270da06229f81adb1fa76b47d147fe3ecc55bff13d1129920509386"
 
 [[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/titanium_raw.json"
-hash = "b131556bf4dc99f7ba2de0cdfc535dde5a478f6363351bd4af5558f896eb4cfc"
-
-[[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/tungsten_ore.json"
 hash = "77ded2957f4136c48fd55a209f1d11b69b74116ca521298aa85b93ef3a5df944"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/tungsten_raw.json"
-hash = "029c8fc60d0099388c2fcec34800e96f0e2e74a76388f2e8022a11a5e4a7b0a9"
-
-[[files]]
-file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/uranium_raw.json"
-hash = "35b9ef4c5a96f39dbe691a39a868f3e1a6f072f31806bedf26f036e14f2e6aee"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/compat/ore_processing/oritech/zinc_ore.json"
@@ -28675,6 +28783,10 @@ hash = "b0a26a2085f1c4afab93e087ebe64955a563ceb4c78bd0d97591ce4f17a4970b"
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/chains/bauxite_from_raw_aluminum.json"
 hash = "6e7a275c970b22e28998b9058d7657411fc56bab90d7bda16b339c479020e578"
+
+[[files]]
+file = "kubejs/data/packtweaks/recipe/r5/chains/chromium_from_raw.json"
+hash = "4027bddc4b659d9c330ea1e1bdad54fff25cf9ae73e4de95571f64ec2b45a0b9"
 
 [[files]]
 file = "kubejs/data/packtweaks/recipe/r5/chains/lithium_from_raw_lithium.json"
@@ -40241,6 +40353,10 @@ file = "kubejs/startup_scripts/cyclic_heart_fix.js"
 hash = "8995120f96e46fb299b9b161735823c6ad2c54870260b9e55520023a29dd5a58"
 
 [[files]]
+file = "kubejs/startup_scripts/embers_blasting_no_blocks.js"
+hash = "b4970d779d2be258659819ae79c2d08c86d3b93693580ba2d40de821f455067a"
+
+[[files]]
 file = "kubejs/startup_scripts/gear_rebalance.js"
 hash = "835d3b42bcd9dabe06802b240a09963fe113c100e64ede4f53127d9072452c03"
 
@@ -40263,6 +40379,10 @@ hash = "d77b892dbc11d3731a76fcf3443ec0c2fcccfe5f71c7c5e86412e3a904fa587d"
 [[files]]
 file = "kubejs/startup_scripts/spawn_protection.js"
 hash = "fe10c500b8eeaec3a8fc193925fe74e698bf0a35c137c6fa6e43d65b75733faf"
+
+[[files]]
+file = "kubejs/startup_scripts/spike_damage.js"
+hash = "5e31125af9d8612132ee228df650542c20b3b45965950a85f361f99f768dd202"
 
 [[files]]
 file = "kubejs/startup_scripts/tier_locks_native.js"
@@ -41738,7 +41858,7 @@ metafile = true
 
 [[files]]
 file = "mods/lidgazcraft-0.1.0.jar"
-hash = "8930f1809977c997fd5789b42ca768175034a1e8e60f92531cc2c0ab88e12a8b"
+hash = "a048bdb3cb352738144cbe98139df9d2a0fe6ac7ba67f18c5e4175a4208cac73"
 
 [[files]]
 file = "mods/lightmans-currency.pw.toml"

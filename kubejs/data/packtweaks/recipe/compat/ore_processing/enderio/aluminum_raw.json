@@ -8,14 +8,14 @@
     {
       "item": {
         "count": 1,
-        "tag": "c:dusts/aluminum"
+        "tag": "c:dusts/bauxite"
       }
     },
     {
       "chance": 0.8,
       "item": {
         "count": 1,
-        "tag": "c:dusts/aluminum"
+        "tag": "c:dusts/bauxite"
       }
     }
   ],
@@ -35,7 +35,7 @@
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:tag_empty",
-        "tag": "c:dusts/aluminum"
+        "tag": "c:dusts/bauxite"
       }
     }
   ]

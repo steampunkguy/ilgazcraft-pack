@@ -5,7 +5,7 @@
     "tag": "c:raw_materials/aluminum"
   },
   "result": {
-    "tag": "c:dusts/aluminum"
+    "tag": "c:dusts/bauxite"
   },
   "neoforge:conditions": [
     {
@@ -23,7 +23,7 @@
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:tag_empty",
-        "tag": "c:dusts/aluminum"
+        "tag": "c:dusts/bauxite"
       }
     }
   ]

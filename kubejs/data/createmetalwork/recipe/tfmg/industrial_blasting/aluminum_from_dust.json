@@ -1,0 +1,65 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "tfmg:industrial_blasting",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "tfmg"
+      ]
+    },
+    {
+      "condition": "fabric:tags_populated",
+      "registry": "minecraft:item",
+      "values": [
+        "c:dusts/aluminum"
+      ]
+    },
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "createmetallurgy"
+        ]
+      }
+    },
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "alltheores"
+        ]
+      }
+    },
+    {
+      "condition": "createmetalwork:enabled",
+      "id": "molten_aluminum"
+    }
+  ],
+  "hot_air_usage": 20,
+  "ingredients": [
+    {
+      "tag": "c:dusts/aluminum"
+    },
+    {
+      "tag": "tfmg:flux"
+    }
+  ],
+  "processing_time": 20,
+  "results": [
+    {
+      "amount": 90,
+      "id": "createmetalwork:molten_aluminum"
+    },
+    {
+      "amount": 20,
+      "id": "tfmg:furnace_gas"
+    }
+  ]
+}
