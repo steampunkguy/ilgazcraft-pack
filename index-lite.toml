@@ -4314,7 +4314,7 @@ hash = "f930d33103e107e709172dc02fd048c84c9191280654752e1cd804554793596f"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/latest.txt"
-hash = "c62555e113753775ca1a7eb2082716e1c8f67784ec9a87a0cacc080c366f0dcc"
+hash = "f168442a4d076fe9b726f422546c57a0874158af32e8d86ab0caaef28e3472df"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/logo.png"
@@ -4326,7 +4326,7 @@ hash = "35ad316738b79e6d5c84cd73c4cefbe0d9158fd5d232de588acb89a829f863a7"
 
 [[files]]
 file = "config/fancymenu/assets/lidgazcraft/version.txt"
-hash = "e346ef0f7b1d2146b8c5280ac3d1c1b7165e806720b293a8cf3a5d58fb339ab4"
+hash = "a6bb6deebad7e88f85c2f3125bcddb908c3655675a77cb28c6c7d82021320c10"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -22798,7 +22798,7 @@ hash = "6a5a72d88d1217bea47d91e67654769af6ba1d400bfbb41ac690eb36711907f2"
 
 [[files]]
 file = "kubejs/data/mob_grinding_utils/tags/entity_type/no_dreadful_spawn.json"
-hash = "26de6ec8556f7ea87c284d927b8039c06a4b12f581ed9d11c0de8a575a195e92"
+hash = "3d625a302931e3a05358ead9f913ca059b231b9a7c0fcd1085d6f6daeef079e1"
 
 [[files]]
 file = "kubejs/data/mob_grinding_utils/tags/entity_type/no_spawn.json"
@@ -40347,6 +40347,10 @@ hash = "96c789b7c89198e6c262a87372ca9edfc492d47c29a4afbf4669b8eedc278554"
 [[files]]
 file = "kubejs/startup_scripts/apotheosis_guns.js"
 hash = "0375927daf3307eeb5a32e6f2896096a29fd849f3ce895d97fbabe09a3de5c12"
+
+[[files]]
+file = "kubejs/startup_scripts/armour_wear_cap.js"
+hash = "939b99adc6e45f19b3e3b0f1130117eadc371e76b21086608e8aa42914627c89"
 
 [[files]]
 file = "kubejs/startup_scripts/combat_rules.js"
